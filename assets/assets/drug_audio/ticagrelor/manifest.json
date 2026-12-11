@@ -1,0 +1,53 @@
+{
+  "folder": "ticagrelor",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "7c3201aab2c75dca": {
+      "file": "7c3201aab2c75dca.mp3",
+      "ms": 6827,
+      "text": "Ticagrelor, brand Brilinta. Class: P2Y12 platelet inhibitor (reversible)."
+    },
+    "cae1974671940c8b": {
+      "file": "cae1974671940c8b.mp3",
+      "ms": 12214,
+      "text": "Uses. Acute coronary syndrome (with aspirin); Preventing stent thrombosis after PCI; Lowering stroke risk after minor stroke or high-risk TIA."
+    },
+    "9a7261cbfd65d148": {
+      "file": "9a7261cbfd65d148.mp3",
+      "ms": 17554,
+      "text": "Quick tip. Keep daily aspirin at 75-100 mg - aspirin above 100 mg a day makes ticagrelor less effective (boxed warning). New shortness of breath is common and usually harmless, but assess it."
+    },
+    "409d9ab8f294fbef": {
+      "file": "409d9ab8f294fbef.mp3",
+      "ms": 13375,
+      "text": "Administration. Oral 180 mg loading dose, then twice daily with or without food. Tablets may be crushed, mixed with water and swallowed or given by NG tube."
+    },
+    "4cdc018bcb209c47": {
+      "file": "4cdc018bcb209c47.mp3",
+      "ms": 8406,
+      "text": "Side effects. Bleeding, Shortness of breath (dyspnea), Slow heart rate or pauses, Bruising, GI bleeding."
+    },
+    "deaf104a923051f3": {
+      "file": "deaf104a923051f3.mp3",
+      "ms": 15418,
+      "text": "Mechanism of action. Reversibly blocks the P2Y12 (ADP) receptor on platelets so they cannot activate and clump; unlike clopidogrel, it does not need liver activation to work."
+    },
+    "593aa45bcc5e2e9e": {
+      "file": "593aa45bcc5e2e9e.mp3",
+      "ms": 6269,
+      "text": "Simplified. Tapes over the platelets' stick-together button - and it works without waiting on the liver."
+    },
+    "879fdd1d2b48bf72": {
+      "file": "879fdd1d2b48bf72.mp3",
+      "ms": 58003,
+      "text": "Nursing considerations. Boxed warning for bleeding: do not give with active bleeding or a history of intracranial hemorrhage; it is stopped 5 days before elective surgery only with cardiology agreement; Dyspnea affects roughly 1 in 7 patients and is usually mild; check lung sounds and oxygen saturation to rule out heart failure before reassuring; Premature discontinuation raises the risk of MI, stent thrombosis and death - a missed dose is skipped and the next one taken on schedule; Avoid strong CYP3A4 inhibitors (ketoconazole, clarithromycin) and inducers (rifampin), and keep simvastatin or lovastatin at 40 mg or less; There is no routinely available reversal agent; teach patients to tell every provider and dentist they take it."
+    }
+  }
+}

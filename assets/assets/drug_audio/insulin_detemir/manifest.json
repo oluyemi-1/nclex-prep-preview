@@ -1,0 +1,53 @@
+{
+  "folder": "insulin_detemir",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "3335e80a1a196074": {
+      "file": "3335e80a1a196074.mp3",
+      "ms": 5898,
+      "text": "Insulin detemir, brand Levemir. Class: Long-acting basal insulin analog."
+    },
+    "729d243acc7929b0": {
+      "file": "729d243acc7929b0.mp3",
+      "ms": 11053,
+      "text": "Uses. Basal (background) insulin for type 1 and type 2 diabetes; Twice-daily basal coverage when one dose does not last 24 hours."
+    },
+    "d5981118620e701a": {
+      "file": "d5981118620e701a.mp3",
+      "ms": 13839,
+      "text": "Quick tip. Basal insulin only: never mix it in a syringe with another insulin and never give it IV. Its duration shortens at lower doses, so twice-daily dosing is common."
+    },
+    "7d4db2dd44bf56db": {
+      "file": "7d4db2dd44bf56db.mp3",
+      "ms": 15372,
+      "text": "Administration. Subcut once daily with the evening meal or at bedtime, or twice daily about 12 hours apart, in its own syringe or pen. Not for IV or IM use and not for insulin pumps."
+    },
+    "84d32825f21d7dff": {
+      "file": "84d32825f21d7dff.mp3",
+      "ms": 13003,
+      "text": "Side effects. Hypoglycemia, often overnight, Weight gain (less than with NPH), Hypokalemia, Injection-site redness or itching, Swelling of hands and feet."
+    },
+    "cd351b9a4ed93535": {
+      "file": "cd351b9a4ed93535.mp3",
+      "ms": 15882,
+      "text": "Mechanism of action. A fatty acid chain attached to the insulin makes it bind albumin at the injection site and in the blood, so it is released slowly and evenly for up to 24 hours to match the liver's baseline glucose output."
+    },
+    "7b8cef850b1f98af": {
+      "file": "7b8cef850b1f98af.mp3",
+      "ms": 7755,
+      "text": "Simplified. A slow-release reservoir: insulin hitches a ride on albumin and hops off a little at a time."
+    },
+    "c086ca434edf9be4": {
+      "file": "c086ca434edf9be4.mp3",
+      "ms": 50898,
+      "text": "Nursing considerations. Continue basal doses during NPO status unless the provider reduces them; withholding basal insulin in type 1 diabetes invites DKA; It looks clear like rapid-acting insulin - read the label at the bedside and use an independent double check if policy requires; Judge the dose by fasting morning glucose; nightmares, night sweats or a morning headache can signal overnight lows; Rotate sites within one body region; an in-use pen or vial lasts 42 days at room temperature; The Levemir brand was discontinued in the US in 2024, so patients may be switched to another basal insulin - confirm the exact product and dose on transfer."
+    }
+  }
+}

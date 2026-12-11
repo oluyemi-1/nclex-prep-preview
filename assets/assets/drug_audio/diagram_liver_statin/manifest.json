@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_liver_statin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "6a739842d19f509f": {
+      "file": "6a739842d19f509f.mp3",
+      "ms": 18855,
+      "text": "Most cholesterol is made by the liver overnight, not eaten. Statins block the enzyme that runs the factory, so the liver pulls LDL out of the blood instead. Take in the evening; report muscle pain — rare rhabdomyolysis — and have liver enzymes checked."
+    },
+    "47e564395364d297": {
+      "file": "47e564395364d297.mp3",
+      "ms": 5851,
+      "text": "HMG-CoA reductase. What does the statin block, and when is the dose taken?"
+    },
+    "9c1e498804767bcc": {
+      "file": "9c1e498804767bcc.mp3",
+      "ms": 8638,
+      "text": "The rate-limiting enzyme of cholesterol synthesis. The liver works hardest at night, so most statins are taken in the evening."
+    },
+    "847259690707f564": {
+      "file": "847259690707f564.mp3",
+      "ms": 5288,
+      "text": "LDL in the blood. Which lab shows the drug is working, and which shows harm?"
+    },
+    "faeadba3de088e95": {
+      "file": "faeadba3de088e95.mp3",
+      "ms": 11517,
+      "text": "Lipid panel: LDL falls (goal often under 100). Harm: rising liver enzymes (AST/ALT) or creatine kinase with muscle pain."
+    },
+    "dc9c66e3d0231ee9": {
+      "file": "dc9c66e3d0231ee9.mp3",
+      "ms": 3855,
+      "text": "Muscle. What symptom must the patient report immediately?"
+    },
+    "6409b17c2ff6e96f": {
+      "file": "6409b17c2ff6e96f.mp3",
+      "ms": 11656,
+      "text": "Unexplained muscle pain, tenderness or weakness, especially with dark urine — possible rhabdomyolysis. Avoid grapefruit juice, which raises statin levels."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "lamotrigine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "7fba3c4fd31d1196": {
+      "file": "7fba3c4fd31d1196.mp3",
+      "ms": 11656,
+      "text": "Lamotrigine, brand Lamictal or Lamictal XR or Lamictal ODT. Class: Anticonvulsant (phenyltriazine) / mood stabilizer."
+    },
+    "862ec47a864b1648": {
+      "file": "862ec47a864b1648.mp3",
+      "ms": 8127,
+      "text": "Uses. Focal and generalized tonic-clonic seizures; Lennox-Gastaut syndrome; Bipolar I maintenance."
+    },
+    "94d60c7fb61e3a23": {
+      "file": "94d60c7fb61e3a23.mp3",
+      "ms": 14489,
+      "text": "Quick tip. Black box warning: life-threatening rash such as Stevens-Johnson syndrome, most likely when the dose is raised too fast or valproate is added; titrate slowly over weeks."
+    },
+    "0f716b9c1717e52f": {
+      "file": "0f716b9c1717e52f.mp3",
+      "ms": 17972,
+      "text": "Administration. Follow the starter-kit titration exactly, with or without food. Swallow XR tablets whole; place orally disintegrating tablets on the tongue; chewable dispersible tablets can be chewed or mixed in a little water."
+    },
+    "ce25de301a10446f": {
+      "file": "ce25de301a10446f.mp3",
+      "ms": 9613,
+      "text": "Side effects. Serious rash (SJS/TEN), Dizziness, Double or blurred vision, Headache, Nausea, Unsteady gait."
+    },
+    "03e68fc9b3b500de": {
+      "file": "03e68fc9b3b500de.mp3",
+      "ms": 9427,
+      "text": "Mechanism of action. Blocks voltage-sensitive sodium channels and reduces glutamate release, steadying neurons that fire too easily."
+    },
+    "a0cb12ab808e1cbd": {
+      "file": "a0cb12ab808e1cbd.mp3",
+      "ms": 8777,
+      "text": "Simplified. Low and slow: a well-tolerated stabilizer whose one big danger is a rash from rushing the dose."
+    },
+    "0470a3a10a280428": {
+      "file": "0470a3a10a280428.mp3",
+      "ms": 46533,
+      "text": "Nursing considerations. Teach to hold the dose and call right away for any rash, especially with fever, mouth sores, or swollen glands, most often 2-8 weeks in; With valproate the lamotrigine dose is roughly halved; carbamazepine, phenytoin, and estrogen birth control lower its levels; If doses stop for more than about 5 half-lives (roughly a week), restart the titration from the beginning instead of resuming the full dose; Double-check the label: Lamictal is easily confused with Lamisil, lamivudine, and labetalol; Taper over at least 2 weeks and monitor mood for depression or suicidal thoughts."
+    }
+  }
+}

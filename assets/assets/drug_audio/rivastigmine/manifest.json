@@ -1,0 +1,53 @@
+{
+  "folder": "rivastigmine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "fb95a98931d60aa9": {
+      "file": "fb95a98931d60aa9.mp3",
+      "ms": 5991,
+      "text": "Rivastigmine, brand Exelon or Exelon Patch. Class: Cholinesterase inhibitor."
+    },
+    "81df5cdbfd3e3bab": {
+      "file": "81df5cdbfd3e3bab.mp3",
+      "ms": 8034,
+      "text": "Uses. Mild to severe Alzheimer dementia (patch); Mild to moderate Parkinson disease dementia."
+    },
+    "d11c27647e6c5c3a": {
+      "file": "d11c27647e6c5c3a.mp3",
+      "ms": 11517,
+      "text": "Quick tip. Remove yesterday's patch before applying today's and rotate sites; wearing more than one patch has caused overdoses with vomiting, slow heart rate, and collapse."
+    },
+    "a736515a9958f1a6": {
+      "file": "a736515a9958f1a6.mp3",
+      "ms": 19180,
+      "text": "Administration. Apply one patch daily to clean, dry, hairless skin on the upper or lower back, upper arm, or chest, not reusing a site for 14 days. Capsules are taken twice daily with breakfast and dinner, swallowed whole."
+    },
+    "1c0b5e640fb338ac": {
+      "file": "1c0b5e640fb338ac.mp3",
+      "ms": 8220,
+      "text": "Side effects. Nausea, Vomiting, Slow heart rate, Diarrhea, Patch-site redness and itching, Dizziness."
+    },
+    "a8ce4b8d55a4b935": {
+      "file": "a8ce4b8d55a4b935.mp3",
+      "ms": 13235,
+      "text": "Mechanism of action. Inhibits both acetylcholinesterase and butyrylcholinesterase, so acetylcholine is broken down more slowly and memory circuits get a stronger signal."
+    },
+    "aead7fb5c8c8d277": {
+      "file": "aead7fb5c8c8d277.mp3",
+      "ms": 7338,
+      "text": "Simplified. Blocks two cleanup enzymes instead of one; the patch releases it gently to spare the stomach."
+    },
+    "36f23df7c9e1d9d1": {
+      "file": "36f23df7c9e1d9d1.mp3",
+      "ms": 41842,
+      "text": "Nursing considerations. Label each patch with date, time, and initials; fold the removed patch sticky sides together and discard it out of reach of children and pets; Check apical pulse before dosing and report a rate under 60, fainting, or dizziness, especially with beta blockers; Weigh weekly; GI effects peak with dose increases and are stronger with capsules than the patch; If more than 3 days of doses are missed, restart at the lowest strength to avoid severe vomiting; Report black stools or worsening tremor in Parkinson patients."
+    }
+  }
+}

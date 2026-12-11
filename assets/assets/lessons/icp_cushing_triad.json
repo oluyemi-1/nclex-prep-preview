@@ -1,0 +1,327 @@
+{
+  "id": "icp_cushing_triad",
+  "title": "Raised ICP and Cushing's triad",
+  "system": "Neurological",
+  "category": "medsurg",
+  "summary": "The skull as a closed box, CPP = MAP − ICP, early vs late signs, and care that keeps pressure down.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "intracranial",
+    "icp",
+    "head injury",
+    "brain injury",
+    "herniation"
+  ],
+  "terms": [
+    "intracranial pressure|ICP",
+    "Cushing'?s? (triad|response|reflex)",
+    "cerebral perfusion pressure|CPP",
+    "(brain|uncal|tentorial) herniation",
+    "widen\\w* pulse pressure"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Raised ICP: a full, closed box",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "In an adult, the skull is a rigid box. Once the fontanels close, it cannot stretch."
+    },
+    {
+      "action": "draw",
+      "id": "sk",
+      "asset": "skull_compartments",
+      "at": [
+        0.25,
+        0.53
+      ],
+      "w": 0.4,
+      "narration": "It holds three things: brain tissue, about 80 percent of the space, plus blood and cerebrospinal fluid, about 10 percent each."
+    },
+    {
+      "action": "animate",
+      "target": "sk",
+      "narration": "If one grows, from a bleed, a tumor or swelling, the others must make room: CSF moves into the spinal canal and less venous blood stays in the skull. When that room runs out, the pressure climbs steeply."
+    },
+    {
+      "action": "write",
+      "id": "r1",
+      "text": "Normal ICP: 5–15 mm Hg",
+      "at": [
+        0.5,
+        0.24
+      ],
+      "size": 0.04,
+      "color": "green",
+      "align": "left",
+      "narration": "Normal intracranial pressure is about 5 to 15 millimeters of mercury."
+    },
+    {
+      "action": "write",
+      "id": "r2",
+      "text": "CPP = MAP − ICP\nKeep CPP ≥ 60 mm Hg",
+      "at": [
+        0.5,
+        0.44
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "align": "left",
+      "narration": "Blood must be pushed into the brain against that pressure. The cerebral perfusion pressure is the mean arterial pressure minus the intracranial pressure, and it should stay at 60 or higher."
+    },
+    {
+      "action": "write",
+      "id": "r3",
+      "text": "MAP 80 − ICP 30 = CPP 50\n→ brain ischemia",
+      "at": [
+        0.5,
+        0.68
+      ],
+      "size": 0.04,
+      "color": "red",
+      "align": "left",
+      "narration": "For example, a MAP of 80 with an ICP of 30 leaves a perfusion pressure of only 50. The brain is ischemic. A rising ICP, or a falling MAP, starves it."
+    },
+    {
+      "action": "erase",
+      "narration": "How do you spot rising pressure before it is too late?"
+    },
+    {
+      "action": "write",
+      "id": "e",
+      "text": "Early",
+      "at": [
+        0.25,
+        0.1
+      ],
+      "size": 0.055,
+      "color": "orange",
+      "narration": "First, the early signs."
+    },
+    {
+      "action": "write",
+      "id": "el",
+      "text": "LOC changes first:\nrestless, confused\nHeadache, vomiting\nOne pupil sluggish\nNew one-sided weakness",
+      "at": [
+        0.04,
+        0.44
+      ],
+      "size": 0.034,
+      "color": "ink",
+      "align": "left",
+      "narration": "A change in level of consciousness is the earliest and most sensitive sign: new restlessness, irritability or confusion. Headache and vomiting, a pupil that reacts sluggishly, and new weakness on one side follow."
+    },
+    {
+      "action": "write",
+      "id": "l",
+      "text": "Late",
+      "at": [
+        0.75,
+        0.1
+      ],
+      "size": 0.055,
+      "color": "red",
+      "narration": "Then the late signs."
+    },
+    {
+      "action": "write",
+      "id": "ll",
+      "text": "Cushing's triad:\n• systolic BP ↑, wide PP\n• heart rate ↓\n• irregular breathing\nFixed, dilated pupil\nPosturing",
+      "at": [
+        0.53,
+        0.46
+      ],
+      "size": 0.034,
+      "color": "red",
+      "align": "left",
+      "narration": "Late signs mean the brainstem is being squeezed. Cushing's triad: a rising systolic pressure with a widening pulse pressure, a slowing heart rate, and an irregular breathing pattern. Add a fixed, dilated pupil and abnormal posturing, and herniation is close."
+    },
+    {
+      "action": "highlight",
+      "target": "ll",
+      "color": "highlight",
+      "narration": "Cushing's triad is an emergency. The body is forcing blood into a compressed brain. Call the rapid response team or the provider at once."
+    },
+    {
+      "action": "erase",
+      "narration": "Nursing care keeps the pressure down and the perfusion up."
+    },
+    {
+      "action": "write",
+      "id": "k1",
+      "text": "Head of bed 30°, head and neck midline",
+      "at": [
+        0.05,
+        0.12
+      ],
+      "size": 0.042,
+      "color": "teal",
+      "align": "left",
+      "narration": "Raise the head of the bed to 30 degrees and keep the head and neck midline, so venous blood drains freely from the brain. Avoid sharp hip flexion."
+    },
+    {
+      "action": "write",
+      "id": "k2",
+      "text": "Avoid straining, coughing, long suctioning; space out care",
+      "at": [
+        0.05,
+        0.28
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "Avoid anything that raises pressure in the chest or abdomen: straining at stool, so give stool softeners; coughing; and suctioning for more than about 10 seconds. Space out nursing care so the pressure settles between activities, and keep the room calm."
+    },
+    {
+      "action": "write",
+      "id": "k3",
+      "text": "PaCO₂ 35–45 · prevent hypoxia · treat fever",
+      "at": [
+        0.05,
+        0.44
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "align": "left",
+      "narration": "Keep the carbon dioxide normal, because a high PaCO₂ dilates brain vessels and raises the pressure. Prevent hypoxia, and treat fever, which raises the brain's oxygen demand."
+    },
+    {
+      "action": "write",
+      "id": "k4",
+      "text": "Mannitol or hypertonic saline: watch Na⁺, osmolality, urine",
+      "at": [
+        0.05,
+        0.6
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "align": "left",
+      "narration": "Mannitol or hypertonic saline draws water out of the brain. Monitor the serum sodium, osmolality and urine output."
+    },
+    {
+      "action": "write",
+      "id": "k5",
+      "text": "Seizure precautions; frequent GCS and pupil checks",
+      "at": [
+        0.05,
+        0.76
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "align": "left",
+      "narration": "Use seizure precautions, and check the Glasgow Coma Scale and pupils often. A drop of 2 points or more is significant: report it."
+    },
+    {
+      "action": "showFigure",
+      "figure": "increased-icp",
+      "narration": "This table sets the early and late signs side by side."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Skull is a closed box: brain, blood, CSF",
+        "CPP = MAP − ICP; keep it at 60 or more",
+        "Earliest sign: a change in LOC",
+        "Cushing's triad: SBP ↑ with wide PP, HR ↓, irregular RR",
+        "HOB 30°, midline, normal CO₂, no straining"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with a head injury was alert and oriented at 0800. At 1000, the client is restless and keeps asking the same question. Vital signs are unchanged. What should the nurse do?",
+        "options": [
+          {
+            "text": "Document the behavior and reassess at the next scheduled check",
+            "correct": false,
+            "explanation": "Waiting risks missing the window before herniation. A new change needs escalation now."
+          },
+          {
+            "text": "Report the change in level of consciousness to the provider",
+            "correct": true,
+            "explanation": "A change in LOC is the earliest sign of rising ICP, often before the vital signs change. Report it promptly."
+          },
+          {
+            "text": "Apply wrist restraints to prevent a fall",
+            "correct": false,
+            "explanation": "Restraints increase agitation and straining, which raise ICP, and do nothing about the cause."
+          },
+          {
+            "text": "Give the PRN sedative so the client can rest",
+            "correct": false,
+            "explanation": "Sedation masks the neurological exam, which is how rising ICP is detected."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Which set of findings in a client with a brain injury requires immediate action?",
+        "options": [
+          {
+            "text": "BP 132/84 mm Hg, HR 88/min, regular respirations 18/min",
+            "correct": false,
+            "explanation": "These are within expected limits."
+          },
+          {
+            "text": "BP 142/90 mm Hg, HR 96/min, temperature 99.5°F",
+            "correct": false,
+            "explanation": "Slightly raised values that fit pain or stress. Keep monitoring and treat any fever, but this is not the herniation pattern."
+          },
+          {
+            "text": "BP 188/62 mm Hg, HR 46/min, irregular respirations",
+            "correct": true,
+            "explanation": "A rising systolic pressure with a wide pulse pressure, a slow pulse and irregular breathing is Cushing's triad: the brainstem is compressed and herniation is near."
+          },
+          {
+            "text": "BP 124/80 mm Hg, HR 62/min while asleep, respirations 14/min",
+            "correct": false,
+            "explanation": "A slower pulse during sleep with a normal BP and regular breathing is expected."
+          }
+        ]
+      },
+      "narration": "Question two."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Which action should the nurse avoid for a client with increased ICP?",
+        "options": [
+          {
+            "text": "Positioning the client with the hips flexed to 90 degrees",
+            "correct": true,
+            "explanation": "Sharp hip flexion raises abdominal and chest pressure and slows venous drainage from the brain, which raises ICP."
+          },
+          {
+            "text": "Keeping the head of the bed at 30 degrees",
+            "correct": false,
+            "explanation": "This helps venous drainage and is recommended."
+          },
+          {
+            "text": "Giving a prescribed stool softener",
+            "correct": false,
+            "explanation": "Preventing straining stops ICP from spiking, so this is appropriate."
+          },
+          {
+            "text": "Keeping the neck in a neutral, midline position",
+            "correct": false,
+            "explanation": "A midline neck keeps the jugular veins open. This is correct care."
+          }
+        ]
+      },
+      "narration": "Question three."
+    }
+  ]
+}

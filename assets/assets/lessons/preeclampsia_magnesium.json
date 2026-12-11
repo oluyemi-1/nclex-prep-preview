@@ -1,0 +1,290 @@
+{
+  "id": "preeclampsia_magnesium",
+  "title": "Preeclampsia and magnesium sulfate",
+  "system": "Maternity",
+  "category": "maternity",
+  "summary": "From the placenta to every organ, severe-range BP, and magnesium sulfate: monitoring, toxicity, antidote.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies",
+    "Physiological Adaptation",
+    "Health Promotion and Maintenance"
+  ],
+  "topics": [
+    "preeclampsia",
+    "eclampsia",
+    "magnesium sulfate",
+    "hypertensive disorders of pregnancy",
+    "hellp"
+  ],
+  "terms": [
+    "pre-?eclampsia|eclamp\\w*|HELLP",
+    "magnesium sulfate|magnesium toxicity",
+    "calcium gluconate",
+    "(absent|diminished|loss of) (deep tendon |patellar )?reflexes"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Preeclampsia and magnesium sulfate",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Preeclampsia is new high blood pressure after 20 weeks of pregnancy with signs of organ damage. Delivering the placenta is the only cure."
+    },
+    {
+      "action": "write",
+      "id": "m1",
+      "text": "Placental arteries fail to widen → placenta underperfused",
+      "at": [
+        0.5,
+        0.19
+      ],
+      "size": 0.038,
+      "color": "ink",
+      "narration": "It begins in the placenta. The spiral arteries that should widen to feed it stay narrow, so the placenta is underperfused."
+    },
+    {
+      "action": "write",
+      "id": "m2",
+      "text": "→ factors released that injure vessel linings everywhere",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "size": 0.038,
+      "color": "ink",
+      "narration": "The stressed placenta releases factors into the mother's blood that injure the lining of her blood vessels throughout the body."
+    },
+    {
+      "action": "draw",
+      "id": "vc",
+      "asset": "diagram:vessel:constrict",
+      "at": [
+        0.24,
+        0.62
+      ],
+      "w": 0.4,
+      "narration": "The vessels spasm and narrow, the blood pressure rises, and the injured lining leaks fluid and protein."
+    },
+    {
+      "action": "write",
+      "id": "organs",
+      "text": "Brain: headache, vision ↓\nLiver: epigastric pain\nKidneys: protein, creat ↑\nBlood: platelets ↓ (HELLP)\nLungs: pulmonary edema",
+      "at": [
+        0.48,
+        0.63
+      ],
+      "size": 0.03,
+      "color": "red",
+      "align": "left",
+      "narration": "Every organ suffers. In the brain: a severe headache, blurred vision or spots, and seizures, which is eclampsia. In the liver: right upper quadrant or epigastric pain. In the kidneys: protein in the urine and a rising creatinine. In the blood: falling platelets, part of HELLP syndrome. And in the lungs: pulmonary edema."
+    },
+    {
+      "action": "write",
+      "id": "sev",
+      "text": "Severe range: 160/110 or higher → treat within 30–60 min",
+      "at": [
+        0.5,
+        0.92
+      ],
+      "size": 0.036,
+      "color": "purple",
+      "narration": "A systolic pressure of 160 or a diastolic of 110 or higher is severe range. Treat it within 30 to 60 minutes, usually with IV labetalol, IV hydralazine or immediate-release oral nifedipine, to prevent a stroke."
+    },
+    {
+      "action": "erase",
+      "narration": "Now magnesium sulfate, the drug that prevents eclamptic seizures."
+    },
+    {
+      "action": "write",
+      "id": "g1",
+      "text": "Magnesium sulfate prevents seizures (CNS depressant)",
+      "at": [
+        0.5,
+        0.1
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "narration": "Magnesium sulfate calms the nervous system and prevents seizures. It is not given to lower the blood pressure, although it may lower it a little."
+    },
+    {
+      "action": "write",
+      "id": "g2",
+      "text": "Load 4–6 g IV over 15–30 min, then 1–2 g/h on a pump",
+      "at": [
+        0.5,
+        0.24
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "narration": "A loading dose of 4 to 6 grams goes in IV over 15 to 30 minutes, then a maintenance infusion of 1 to 2 grams an hour, always on an infusion pump. It is a high-alert medication."
+    },
+    {
+      "action": "write",
+      "id": "g3",
+      "text": "Therapeutic level: 4–7 mEq/L",
+      "at": [
+        0.5,
+        0.38
+      ],
+      "size": 0.044,
+      "color": "green",
+      "narration": "The therapeutic serum level is about 4 to 7 milliequivalents per liter. Feeling warm, flushed and drowsy is expected."
+    },
+    {
+      "action": "write",
+      "id": "g4",
+      "text": "Excreted by the kidneys: keep urine ≥ 30 mL/h",
+      "at": [
+        0.5,
+        0.52
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "narration": "Magnesium leaves through the kidneys. If the urine output falls below 30 milliliters an hour, magnesium builds up and toxicity follows."
+    },
+    {
+      "action": "write",
+      "id": "tox",
+      "text": "Toxicity, in order:\nreflexes lost → RR < 12 → cardiac arrest",
+      "at": [
+        0.5,
+        0.7
+      ],
+      "size": 0.042,
+      "color": "red",
+      "narration": "Toxicity shows in a predictable order. The deep tendon reflexes fade and disappear first. Then breathing slows below 12 a minute. Then the heart stops."
+    },
+    {
+      "action": "highlight",
+      "target": "tox",
+      "color": "highlight",
+      "narration": "So every hour, check the reflexes, respirations, level of consciousness, oxygen saturation and urine output."
+    },
+    {
+      "action": "write",
+      "id": "anti",
+      "text": "Antidote: calcium gluconate IV, kept at the bedside",
+      "at": [
+        0.5,
+        0.9
+      ],
+      "size": 0.04,
+      "color": "orange",
+      "narration": "If toxicity appears, stop the infusion, notify the provider, support breathing, and give calcium gluconate IV slowly as prescribed. Keep it at the bedside."
+    },
+    {
+      "action": "showFigure",
+      "figure": "preeclampsia-severe-features",
+      "narration": "Here are the severe features of preeclampsia."
+    },
+    {
+      "action": "showFigure",
+      "figure": "magnesium-sulfate-levels",
+      "narration": "And here are the magnesium levels, from therapeutic to toxic."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Preeclampsia: BP ≥ 140/90 after 20 wk + organ signs",
+        "Severe: ≥ 160/110, headache, vision, epigastric pain",
+        "Magnesium prevents seizures; DTRs, RR, urine hourly",
+        "Toxic order: reflexes → breathing → heart",
+        "Antidote: calcium gluconate"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client receiving magnesium sulfate at 2 g/h has absent patellar reflexes and respirations of 10/min. What is the first action?",
+        "options": [
+          {
+            "text": "Give calcium gluconate IV",
+            "correct": false,
+            "explanation": "Calcium gluconate is the antidote, but more magnesium keeps flowing until the infusion is stopped, so stopping comes first."
+          },
+          {
+            "text": "Stop the magnesium sulfate infusion",
+            "correct": true,
+            "explanation": "Absent reflexes with slow breathing are toxicity. Stop the source first, then notify the provider and prepare calcium gluconate."
+          },
+          {
+            "text": "Decrease the infusion to 1 g/h",
+            "correct": false,
+            "explanation": "Any further magnesium deepens the toxicity. The infusion must be stopped."
+          },
+          {
+            "text": "Recheck the reflexes in 1 hour",
+            "correct": false,
+            "explanation": "Waiting allows respiratory arrest. These findings need action now."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Four hours into a magnesium sulfate infusion, which finding should the nurse report?",
+        "options": [
+          {
+            "text": "Patellar reflexes 2+",
+            "correct": false,
+            "explanation": "2+ is a normal reflex, showing no toxicity."
+          },
+          {
+            "text": "Feeling warm and flushed",
+            "correct": false,
+            "explanation": "Warmth and flushing are expected side effects of magnesium."
+          },
+          {
+            "text": "Urine output of 80 mL over the 4 hours",
+            "correct": true,
+            "explanation": "That is 20 mL an hour, below 30. The kidneys are not clearing the magnesium, so it will build up to toxic levels."
+          },
+          {
+            "text": "Serum magnesium 5.8 mEq/L",
+            "correct": false,
+            "explanation": "This is within the therapeutic range of 4 to 7."
+          }
+        ]
+      },
+      "narration": "Question two."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client at 34 weeks with preeclampsia reports a new severe headache and seeing spots. Her BP is 166/112 mm Hg and stays there 15 minutes later. What should the nurse anticipate?",
+        "options": [
+          {
+            "text": "Recheck the BP in 4 hours to confirm the diagnosis",
+            "correct": false,
+            "explanation": "Readings 4 hours apart are for diagnosing preeclampsia without severe features. A severe-range BP that persists for 15 minutes is treated now."
+          },
+          {
+            "text": "IV labetalol or hydralazine within 30 to 60 minutes, plus magnesium sulfate",
+            "correct": true,
+            "explanation": "A sustained severe-range BP with neurological symptoms threatens stroke and eclampsia. It needs prompt antihypertensives and seizure prevention."
+          },
+          {
+            "text": "Acetaminophen and a dark, quiet room, then reassess",
+            "correct": false,
+            "explanation": "A quiet room helps, but this headache is a warning sign of eclampsia, not an ordinary headache."
+          },
+          {
+            "text": "Methylergonovine to prevent hemorrhage after birth",
+            "correct": false,
+            "explanation": "Methylergonovine raises the BP and is contraindicated in preeclampsia."
+          }
+        ]
+      },
+      "narration": "Question three."
+    }
+  ]
+}

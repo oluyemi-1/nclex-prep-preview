@@ -1,0 +1,298 @@
+{
+  "id": "opioid_respiratory_depression",
+  "title": "Opioids: sedation comes before apnea",
+  "system": "Respiratory",
+  "category": "pharm",
+  "summary": "How opioids blunt the breathing drive, why rising sedation is the early warning, naloxone titration, and re-sedation when it wears off.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies",
+    "Reduction of Risk Potential",
+    "Safety and Infection Control"
+  ],
+  "topics": [
+    "opioids",
+    "naloxone",
+    "pca",
+    "respiratory depression",
+    "sedation"
+  ],
+  "terms": [
+    "naloxone|Narcan",
+    "(?:opioid[- ]induced )?respiratory depression",
+    "opioid (?:overdose|toxicity)|overdos\\w* on (?:an )?(?:opioids?|heroin|fentanyl|oxycodone|morphine|hydromorphone)",
+    "sedation (?:scale|score|level)|POSS|(?:over|excessive(?:ly)?)[- ]?sedat\\w*",
+    "PCA|patient-controlled analgesia",
+    "pinpoint pupils|miosis"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Opioids: sedation comes before apnea",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.052,
+      "color": "teal",
+      "narration": "Opioids are excellent pain relievers. Their most dangerous effect is on breathing, and it gives a warning first if you know where to look."
+    },
+    {
+      "action": "draw",
+      "id": "ago",
+      "asset": "diagram:synapse:opioidAgonist",
+      "at": [
+        0.3,
+        0.5
+      ],
+      "w": 0.5,
+      "narration": "Here is a nerve synapse. Opioids such as morphine, hydromorphone and fentanyl bind mu opioid receptors."
+    },
+    {
+      "action": "animate",
+      "target": "ago",
+      "narration": "In pain pathways, that quiets the pain signal. But mu receptors also sit in the brainstem breathing center."
+    },
+    {
+      "action": "write",
+      "id": "mu",
+      "text": "Brainstem mu receptors:\nCO₂ response ↓\nslow, shallow breaths\nCO₂ ↑ → more drowsy",
+      "at": [
+        0.58,
+        0.5
+      ],
+      "size": 0.034,
+      "color": "red",
+      "align": "left",
+      "narration": "There, opioids blunt the response to rising carbon dioxide. Breathing becomes slow and shallow, carbon dioxide builds up, and the extra carbon dioxide deepens the drowsiness. It is a downward spiral."
+    },
+    {
+      "action": "erase",
+      "narration": "The good news is that the brain gets sleepy before the breathing fails."
+    },
+    {
+      "action": "write",
+      "id": "order",
+      "text": "Sedation ↑ comes BEFORE breathing ↓",
+      "at": [
+        0.5,
+        0.15
+      ],
+      "size": 0.045,
+      "color": "purple",
+      "narration": "Sedation rises before respiratory depression. So check how easily the client wakes every time you check the vital signs."
+    },
+    {
+      "action": "write",
+      "id": "scale",
+      "text": "S  Sleeping, easy to wake\n1  Awake and alert\n2  Slightly drowsy, easy to rouse\n3  Often drowsy, drifts off mid-sentence\n4  Hard to rouse, minimal response",
+      "at": [
+        0.06,
+        0.52
+      ],
+      "size": 0.037,
+      "align": "left",
+      "narration": "A sedation scale, such as the Pasero scale, puts this into numbers. Normal sleep with easy waking is fine. One is awake and alert. Two is slightly drowsy but easy to rouse. Three is frequently drowsy, drifting off in the middle of a sentence. Four barely responds."
+    },
+    {
+      "action": "highlight",
+      "target": "scale",
+      "color": "highlight",
+      "narration": "Levels one and two are acceptable. Level three is not: hold the opioid, keep the client awake, and notify the provider to lower the dose. Level four is an emergency: stop the opioid and be ready with naloxone."
+    },
+    {
+      "action": "write",
+      "id": "risk",
+      "text": "Highest risk: first 24 h, opioid-naive, sleep apnea,\nolder adults, plus benzodiazepines or alcohol",
+      "at": [
+        0.5,
+        0.88
+      ],
+      "size": 0.033,
+      "color": "orange",
+      "narration": "Watch most closely in the first 24 hours and in clients new to opioids. Sleep apnea, older age and other sedatives such as benzodiazepines add to the risk. With a PCA, only the client presses the button. A drowsy client stops pressing, which is the built-in safety; a family member pressing it removes that safety."
+    },
+    {
+      "action": "erase",
+      "narration": "When sedation goes too far, here is what you see, and what you do."
+    },
+    {
+      "action": "write",
+      "id": "signs",
+      "text": "RR < 10 · SpO₂ ↓ · pinpoint pupils · hard to rouse",
+      "at": [
+        0.5,
+        0.15
+      ],
+      "size": 0.036,
+      "color": "red",
+      "narration": "Breathing below about 10 a minute and shallow, falling oxygen saturation, pinpoint pupils, and a client you cannot keep awake. Oxygen can keep the saturation normal while carbon dioxide climbs, so a good pulse oximeter reading does not prove good breathing."
+    },
+    {
+      "action": "write",
+      "id": "act",
+      "text": "1 Stop the opioid or PCA\n2 Stimulate: name, shoulder\n3 Airway, O₂, bag-mask\n4 Naloxone per protocol\n5 Call for help",
+      "at": [
+        0.04,
+        0.55
+      ],
+      "size": 0.034,
+      "align": "left",
+      "narration": "First stop the opioid or pause the pump. Call the client by name and shake the shoulder. Open the airway, give oxygen, and ventilate with a bag-valve mask if breathing is inadequate. Then give naloxone and call for help."
+    },
+    {
+      "action": "draw",
+      "id": "ant",
+      "asset": "diagram:synapse:opioidAntagonist",
+      "at": [
+        0.78,
+        0.55
+      ],
+      "w": 0.4,
+      "narration": "Naloxone is a pure opioid antagonist. It pushes the opioid off the mu receptors and holds them empty."
+    },
+    {
+      "action": "animate",
+      "target": "ant",
+      "narration": "Given IV, it works within about 2 minutes. Dilute it and give small doses every 2 to 3 minutes, titrating to breathing, not to full alertness. A large dose all at once brings sudden severe pain, vomiting, a racing heart and withdrawal."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the trap that catches nurses: re-sedation."
+    },
+    {
+      "action": "write",
+      "id": "dur",
+      "text": "Naloxone lasts 30–90 minutes\nMany opioids last longer:\nlong-acting tablets, patches, methadone",
+      "at": [
+        0.06,
+        0.35
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "Naloxone lasts only 30 to 90 minutes. Many opioids last longer, especially extended-release tablets, fentanyl patches and methadone."
+    },
+    {
+      "action": "write",
+      "id": "rese",
+      "text": "When naloxone wears off → sedation returns",
+      "at": [
+        0.5,
+        0.66
+      ],
+      "size": 0.042,
+      "color": "red",
+      "narration": "When the naloxone wears off, the opioid is still on board. It binds the receptors again, and the client can slip back into respiratory depression."
+    },
+    {
+      "action": "highlight",
+      "target": "rese",
+      "color": "highlight",
+      "narration": "So an awake client after naloxone is not a safe client yet. Check breathing, sedation and oxygen saturation often for at least 2 hours, and expect repeat doses or a naloxone infusion for long-acting opioids."
+    },
+    {
+      "action": "showFigure",
+      "figure": "opioid-overdose-naloxone",
+      "narration": "This figure lists the response step by step."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Opioids blunt the brainstem CO₂ drive",
+        "Sedation rises before breathing falls",
+        "Drifting off mid-sentence: hold opioid, notify",
+        "Naloxone IV in small doses, titrated to breathing",
+        "Naloxone wears off first: watch ≥ 2 hours"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "On the first night after surgery, a client using a morphine PCA falls asleep mid-sentence. RR 12/min, SpO₂ 95% on 2 L oxygen. What should the nurse do first?",
+        "options": [
+          {
+            "text": "Stop the PCA, keep the client awake and notify the provider",
+            "correct": true,
+            "explanation": "Drifting off mid-sentence is unacceptable sedation that comes before respiratory depression. Stopping the opioid and stimulating the client now prevents the breathing from failing."
+          },
+          {
+            "text": "Give naloxone IV right away",
+            "correct": false,
+            "explanation": "The client still rouses and breathes 12 times a minute. Naloxone now would reverse all pain relief; it is for clients who cannot be roused or are not breathing adequately."
+          },
+          {
+            "text": "Let the client sleep, since the pain is finally controlled",
+            "correct": false,
+            "explanation": "Natural sleep is easy to wake from. Falling asleep mid-conversation is drug-induced sedation, the early warning sign."
+          },
+          {
+            "text": "Increase the oxygen to 6 L/min",
+            "correct": false,
+            "explanation": "More oxygen raises the saturation but does nothing for rising carbon dioxide. It can hide hypoventilation instead of treating it."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client who took extra extended-release oxycodone received naloxone 40 minutes ago. The client is now awake with RR 16/min. Which action is most important?",
+        "options": [
+          {
+            "text": "Keep checking breathing, sedation and SpO₂ closely for at least 2 hours",
+            "correct": true,
+            "explanation": "Naloxone lasts 30 to 90 minutes, while the extended-release opioid lasts many hours. Sedation and slow breathing can return as the naloxone wears off."
+          },
+          {
+            "text": "Transfer the client to a lower level of care",
+            "correct": false,
+            "explanation": "Waking up after naloxone does not mean the opioid is gone. Moving the client now risks unobserved re-sedation."
+          },
+          {
+            "text": "Give the next scheduled oxycodone dose for comfort",
+            "correct": false,
+            "explanation": "The client already has more opioid than is safe. Another dose would add to it just as the naloxone fades."
+          },
+          {
+            "text": "Give a large naloxone dose now to prevent relapse",
+            "correct": false,
+            "explanation": "Naloxone is titrated to need. Extra doses while the client is breathing well cause withdrawal and severe pain without adding safety."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "Which client receiving opioids is at highest risk for respiratory depression?",
+        "options": [
+          {
+            "text": "An opioid-naive adult with sleep apnea, on the first postoperative night, also receiving lorazepam",
+            "correct": true,
+            "explanation": "This client has several risks together: no tolerance, the first 24 hours, an airway that collapses in sleep, and a second sedative."
+          },
+          {
+            "text": "An adult on long-term opioids for cancer pain taking the usual dose",
+            "correct": false,
+            "explanation": "Regular use builds tolerance to the breathing effects. The risk rises with a dose change, not the usual dose."
+          },
+          {
+            "text": "An alert adult on oral oxycodone on day 4 after surgery",
+            "correct": false,
+            "explanation": "The highest risk is in the first 24 hours. An alert client on an established oral dose is lower risk."
+          },
+          {
+            "text": "A young adult receiving ibuprofen and acetaminophen",
+            "correct": false,
+            "explanation": "These are not opioids and do not depress breathing. Combining them can reduce the opioid needed."
+          }
+        ]
+      }
+    }
+  ]
+}

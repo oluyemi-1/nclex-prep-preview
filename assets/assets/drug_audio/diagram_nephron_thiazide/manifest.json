@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_nephron_thiazide",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "20260f30a509f792": {
+      "file": "20260f30a509f792.mp3",
+      "ms": 11192,
+      "text": "Thiazides block sodium reabsorption in the distal tubule, a gentler site. They still waste potassium, and they raise calcium, glucose and uric acid."
+    },
+    "3c96ee7d4f75297a": {
+      "file": "3c96ee7d4f75297a.mp3",
+      "ms": 3297,
+      "text": "Glomerulus. What happens here, before any drug acts?"
+    },
+    "995a171300a9079c": {
+      "file": "995a171300a9079c.mp3",
+      "ms": 10774,
+      "text": "Blood is filtered — water, sodium, potassium and glucose enter the tube. Most is reabsorbed downstream; diuretics stop some of that reabsorption."
+    },
+    "5338e8e5d94ef370": {
+      "file": "5338e8e5d94ef370.mp3",
+      "ms": 5016,
+      "text": "Distal tubule. What does the drug block here, and which electrolyte is at risk?"
+    },
+    "43b473a734a1906d": {
+      "file": "43b473a734a1906d.mp3",
+      "ms": 8824,
+      "text": "The Na⁺/Cl⁻ pump. Potassium falls; sodium can fall too. Take in the morning; expect more urination early on."
+    },
+    "f4c05da7854d0b1f": {
+      "file": "f4c05da7854d0b1f.mp3",
+      "ms": 4644,
+      "text": "Urine output. What should the nurse monitor after giving a diuretic?"
+    },
+    "de438106b7c28ffe": {
+      "file": "de438106b7c28ffe.mp3",
+      "ms": 12307,
+      "text": "Urine output and daily weights (1 kg ≈ 1 L), blood pressure for orthostatic drops, and the electrolyte the drug affects. Give in the morning so the patient is not up all night."
+    }
+  }
+}

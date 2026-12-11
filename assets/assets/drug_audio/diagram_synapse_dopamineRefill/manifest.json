@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_synapse_dopamineRefill",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "e8fb39c7f55df36a": {
+      "file": "e8fb39c7f55df36a.mp3",
+      "ms": 9427,
+      "text": "In Parkinson's the dopamine neurons are dying. Levodopa crosses into the brain and is converted to dopamine, refilling the vesicles."
+    },
+    "d5d686a0507d9c17": {
+      "file": "d5d686a0507d9c17.mp3",
+      "ms": 5062,
+      "text": "Presynaptic neuron. What does the sending neuron release into the gap?"
+    },
+    "ede22e1ab3e1b055": {
+      "file": "ede22e1ab3e1b055.mp3",
+      "ms": 5341,
+      "text": "dopamine. It is packaged in vesicles and released when the neuron fires."
+    },
+    "8e84dcd95c705e56": {
+      "file": "8e84dcd95c705e56.mp3",
+      "ms": 5155,
+      "text": "Synaptic cleft. What happens to dopamine in the gap with this drug on board?"
+    },
+    "62133403832c9383": {
+      "file": "62133403832c9383.mp3",
+      "ms": 3855,
+      "text": "More dopamine crosses because the terminal has been restocked."
+    },
+    "a8c2353e4faae1f8": {
+      "file": "a8c2353e4faae1f8.mp3",
+      "ms": 3994,
+      "text": "Dopamine receptors. What does the drug do at dopamine receptors?"
+    },
+    "988eb4ee9dd46d04": {
+      "file": "988eb4ee9dd46d04.mp3",
+      "ms": 7663,
+      "text": "They receive dopamine again, so movement improves — but effect can wear off between doses over time."
+    },
+    "3c7d7a13450849b5": {
+      "file": "3c7d7a13450849b5.mp3",
+      "ms": 5283,
+      "text": "The drug. Where does the drug act — and what should the nurse watch for?"
+    },
+    "050076906856c0a7": {
+      "file": "050076906856c0a7.mp3",
+      "ms": 11424,
+      "text": "It is converted to dopamine inside the neuron. Give on a schedule, avoid high-protein meals with doses, watch for orthostatic hypotension and dyskinesias."
+    }
+  }
+}

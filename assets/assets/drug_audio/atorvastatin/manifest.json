@@ -1,0 +1,53 @@
+{
+  "folder": "atorvastatin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "4cae6522cc4e2a8b": {
+      "file": "4cae6522cc4e2a8b.mp3",
+      "ms": 8081,
+      "text": "Atorvastatin, brand Lipitor. Class: HMG-CoA reductase inhibitor (statin)."
+    },
+    "b5ae571bd7d04c17": {
+      "file": "b5ae571bd7d04c17.mp3",
+      "ms": 6502,
+      "text": "Uses. High LDL cholesterol; Prevention of MI and stroke; Coronary artery disease."
+    },
+    "1b8078f79c9fd624": {
+      "file": "1b8078f79c9fd624.mp3",
+      "ms": 12725,
+      "text": "Quick tip. Unexplained muscle pain or weakness plus dark urine means possible rhabdomyolysis - stop the drug and check CK. Monitor liver enzymes."
+    },
+    "18d4754671fadf10": {
+      "file": "18d4754671fadf10.mp3",
+      "ms": 11471,
+      "text": "Administration. Once daily at any time (atorvastatin's long half-life does not require bedtime dosing). Avoid large amounts of grapefruit juice."
+    },
+    "4d96b08e6235048c": {
+      "file": "4d96b08e6235048c.mp3",
+      "ms": 8777,
+      "text": "Side effects. Muscle pain, Liver enzyme elevation, GI upset, Headache, Raised blood glucose."
+    },
+    "23be9b892e206041": {
+      "file": "23be9b892e206041.mp3",
+      "ms": 9149,
+      "text": "Mechanism of action. Blocks the liver enzyme that makes cholesterol, so the liver pulls more LDL out of the blood to compensate."
+    },
+    "152eada743b92f75": {
+      "file": "152eada743b92f75.mp3",
+      "ms": 3715,
+      "text": "Simplified. Shuts down the liver's cholesterol factory."
+    },
+    "b874f56e8f715987": {
+      "file": "b874f56e8f715987.mp3",
+      "ms": 29582,
+      "text": "Nursing considerations. Baseline and periodic LFTs; hold and notify for muscle pain, weakness, or dark urine; Contraindicated in pregnancy, breastfeeding, and active liver disease; Teach to limit alcohol and report yellow skin or eyes; Lifestyle changes (diet, exercise) continue alongside the drug; Recheck lipid panel in 4-12 weeks after starting or changing dose."
+    }
+  }
+}

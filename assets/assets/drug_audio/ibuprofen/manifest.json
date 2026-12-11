@@ -1,0 +1,53 @@
+{
+  "folder": "ibuprofen",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "98ebb5d4f8b7d7af": {
+      "file": "98ebb5d4f8b7d7af.mp3",
+      "ms": 5480,
+      "text": "Ibuprofen, brand Advil or Motrin or Caldolor. Class: NSAID."
+    },
+    "da7afbe7a661eaeb": {
+      "file": "da7afbe7a661eaeb.mp3",
+      "ms": 7384,
+      "text": "Uses. Mild to moderate pain; Inflammation (arthritis, sprains); Fever; Menstrual cramps."
+    },
+    "f14e7cc8e7bf4f88": {
+      "file": "f14e7cc8e7bf4f88.mp3",
+      "ms": 8963,
+      "text": "Quick tip. Take with food and avoid in kidney disease, GI bleeding history, heart failure, and after 20 weeks of pregnancy."
+    },
+    "c00e2ec3710644bb": {
+      "file": "c00e2ec3710644bb.mp3",
+      "ms": 7802,
+      "text": "Administration. PO with food, milk, or a full glass of water; IV form infuses over 30 minutes."
+    },
+    "3787af286077c376": {
+      "file": "3787af286077c376.mp3",
+      "ms": 7245,
+      "text": "Side effects. GI bleeding, Stomach upset, Kidney injury, Hypertension, Fluid retention, Bleeding risk."
+    },
+    "886e43c520a59c6e": {
+      "file": "886e43c520a59c6e.mp3",
+      "ms": 14025,
+      "text": "Mechanism of action. Blocks COX-1 and COX-2, cutting prostaglandin production that drives pain, fever, and inflammation - and also the prostaglandins that protect the stomach and kidney."
+    },
+    "888127406d7ac549": {
+      "file": "888127406d7ac549.mp3",
+      "ms": 7895,
+      "text": "Simplified. Less prostaglandin means less pain and swelling, but also less stomach lining protection."
+    },
+    "8bdb45a74baa783e": {
+      "file": "8bdb45a74baa783e.mp3",
+      "ms": 31300,
+      "text": "Nursing considerations. Report black tarry stools, coffee-ground emesis, or unusual bruising; Check BUN, creatinine, and BP with regular use; NSAIDs shrink kidney blood flow; Avoid combining with warfarin, other NSAIDs, or corticosteroids; can blunt low-dose aspirin's heart protection; Use the lowest dose for the shortest time; OTC use should not exceed 10 days without checking in."
+    }
+  }
+}

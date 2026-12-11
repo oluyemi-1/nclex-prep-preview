@@ -1,0 +1,327 @@
+{
+  "id": "assistive_devices_gait",
+  "title": "Canes, walkers, crutches: the strong side",
+  "system": "Musculoskeletal",
+  "category": "fundamentals",
+  "summary": "Why a cane goes on the strong side, how to fit and walk with a cane, walker and crutches, the stair rule, and safe transfers with a gait belt.",
+  "clientNeeds": [
+    "Basic Care and Comfort",
+    "Safety and Infection Control"
+  ],
+  "topics": [
+    "cane",
+    "walker",
+    "crutch",
+    "assistive device",
+    "transfer",
+    "progressive mobility",
+    "early mobility"
+  ],
+  "terms": [
+    "canes?",
+    "walkers?",
+    "crutch(?:es)?|axilla\\w*|three-point gait|two-point gait|four-point gait|swing-through|tripod position",
+    "gait belts?|transfer belts?|pivot\\w*|wheelchair",
+    "(?:non|partial|full|toe-touch)[- ]weight[- ]bearing|weight-bearing as tolerated|(?:strong|weak|good|bad)(?:er)? (?:leg|side)|(?:un)?affected (?:leg|side)|operative (?:leg|side)|(?:right|left)-sided (?:leg )?weakness|hemiparesis",
+    "steps? (?:into|toward) (?:it|the walker|the frame)|(?:chair|bed) arms|arms of the (?:chair|bed)|wrist crease|crease of the wrist"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Canes, walkers, crutches",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "An assistive device takes weight off a weak or painful leg. Every rule for using one comes from a single idea."
+    },
+    {
+      "action": "write",
+      "id": "idea",
+      "text": "The device does the work of the weak leg",
+      "at": [
+        0.5,
+        0.22
+      ],
+      "size": 0.045,
+      "narration": "The device does the job the weak leg cannot. So it has to be on the ground, sharing the load, whenever the weak leg is carrying weight."
+    },
+    {
+      "action": "write",
+      "id": "cane",
+      "text": "Cane: hold it on the STRONG side\n(opposite the weak leg)",
+      "at": [
+        0.5,
+        0.42
+      ],
+      "size": 0.042,
+      "color": "teal",
+      "narration": "That is why a cane is held in the hand on the strong side, opposite the weak leg. In normal walking, each arm swings forward with the opposite leg."
+    },
+    {
+      "action": "drawArrow",
+      "id": "a1",
+      "from": [
+        0.3,
+        0.55
+      ],
+      "to": [
+        0.3,
+        0.72
+      ],
+      "label": "cane + weak leg together",
+      "color": "blue",
+      "narration": "So the cane moves forward together with the weak leg, and the two share the weight."
+    },
+    {
+      "action": "write",
+      "id": "seq",
+      "text": "1. Cane forward\n2. Weak leg to the cane\n3. Strong leg past them",
+      "at": [
+        0.6,
+        0.78
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "The sequence is simple. Move the cane forward a short step, bring the weak leg up to it, then step through with the strong leg."
+    },
+    {
+      "action": "highlight",
+      "target": "cane",
+      "color": "highlight",
+      "narration": "A common mistake is holding the cane on the weak side. That leans the body over the weak leg and puts more weight on it, not less."
+    },
+    {
+      "action": "erase",
+      "narration": "Fit matters as much as technique. A device that is too tall or too short throws off balance."
+    },
+    {
+      "action": "write",
+      "id": "fit",
+      "text": "Cane or walker height:\nhandgrip at the wrist crease\nelbow bent 20 to 30 degrees",
+      "at": [
+        0.06,
+        0.3
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "With the client standing, arms hanging, a cane or walker handgrip should sit at the crease of the wrist. When the client holds it, the elbow bends about 20 to 30 degrees."
+    },
+    {
+      "action": "write",
+      "id": "walker",
+      "text": "Walker:\nLift it forward about 6 to 8 inches\nStep into it, weak leg first\nNever pull up on it to stand",
+      "at": [
+        0.06,
+        0.66
+      ],
+      "size": 0.04,
+      "align": "left",
+      "color": "teal",
+      "narration": "With a standard walker, the client lifts it forward a short distance, sets all four legs down, then steps into it, weak leg first. To stand, push up from the chair arms, not the walker, which can tip."
+    },
+    {
+      "action": "erase",
+      "narration": "Crutches carry the most weight, so their fit protects nerves."
+    },
+    {
+      "action": "write",
+      "id": "cfit",
+      "text": "Crutch fit:\n2 to 3 finger-widths below the armpit\nweight on the HANDS, not the armpits",
+      "at": [
+        0.06,
+        0.3
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "There should be a gap of two to three finger-widths between the top of the crutch and the armpit. The weight goes on the hands. Leaning on the armpits presses the brachial plexus nerves."
+    },
+    {
+      "action": "write",
+      "id": "nerve",
+      "text": "Numb, tingling hands or arms\n→ crutches too long or leaning",
+      "at": [
+        0.06,
+        0.62
+      ],
+      "size": 0.04,
+      "align": "left",
+      "color": "red",
+      "narration": "Numbness or tingling in the arms or hands means nerve pressure. Check the fit and reteach the client to bear weight on the hands."
+    },
+    {
+      "action": "write",
+      "id": "gait",
+      "text": "No weight on one leg: three-point gait\n(both crutches + bad leg, then good leg)",
+      "at": [
+        0.06,
+        0.84
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "When one leg cannot bear weight, the client uses a three-point gait. Both crutches and the injured leg go forward together, then the good leg swings through."
+    },
+    {
+      "action": "erase",
+      "narration": "Stairs have their own rule, and it works for a cane and for crutches."
+    },
+    {
+      "action": "write",
+      "id": "up",
+      "text": "UP with the good",
+      "at": [
+        0.29,
+        0.3
+      ],
+      "size": 0.06,
+      "color": "green",
+      "narration": "Going up, the good leg leads. The strong leg steps up first and lifts the body. Then the device and the weak leg follow."
+    },
+    {
+      "action": "write",
+      "id": "down",
+      "text": "DOWN with the bad",
+      "at": [
+        0.74,
+        0.3
+      ],
+      "size": 0.06,
+      "color": "red",
+      "narration": "Going down, the device and the weak leg go first. The strong leg stays behind to lower the body under control, then steps down."
+    },
+    {
+      "action": "write",
+      "id": "why2",
+      "text": "The strong leg always does the lifting\nand the lowering",
+      "at": [
+        0.5,
+        0.58
+      ],
+      "size": 0.042,
+      "narration": "Both halves of the rule say the same thing. The strong leg does the hard work of lifting and lowering, and the weak leg never carries the body's weight alone."
+    },
+    {
+      "action": "erase",
+      "narration": "Last, moving a client from bed to chair."
+    },
+    {
+      "action": "write",
+      "id": "transfer",
+      "text": "Transfer:\nLock the bed and wheelchair brakes\nChair on the client's STRONG side\nGait belt; pivot on the strong leg",
+      "at": [
+        0.06,
+        0.38
+      ],
+      "size": 0.04,
+      "align": "left",
+      "color": "teal",
+      "narration": "Lock the brakes on the bed and the wheelchair. Place the chair at an angle on the client's strong side, so the client pivots on the strong leg. A gait belt gives the nurse a safe hold at the waist, never under the arms."
+    },
+    {
+      "action": "write",
+      "id": "dangle",
+      "text": "Sit on the edge first: dizzy? wait",
+      "at": [
+        0.06,
+        0.74
+      ],
+      "size": 0.04,
+      "align": "left",
+      "color": "orange",
+      "narration": "Before standing, let the client sit on the edge of the bed for a minute. Dizziness means orthostatic hypotension, so wait before standing."
+    },
+    {
+      "action": "recap",
+      "narration": "Let's recap.",
+      "points": [
+        "Cane in the hand on the strong side; moves with the weak leg",
+        "Handgrip at the wrist crease, elbow bent 20 to 30 degrees",
+        "Crutches: 2 to 3 finger-widths below the armpit, weight on hands",
+        "Stairs: up with the good, down with the bad",
+        "Transfer toward the strong side; lock brakes, gait belt"
+      ]
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client with left leg weakness after a stroke is learning to walk with a single-point cane. Which technique should the nurse reinforce?",
+        "options": [
+          {
+            "text": "Hold the cane in the right hand and advance it with the left leg",
+            "correct": true,
+            "explanation": "The cane goes on the strong side and moves with the weak leg, so the two share the weight that the left leg cannot carry alone."
+          },
+          {
+            "text": "Hold the cane in the left hand and advance it with the left leg",
+            "explanation": "Holding the cane on the weak side seems logical, since that is the leg needing help. But it makes the client lean over the weak leg and narrows the base of support."
+          },
+          {
+            "text": "Hold the cane in the right hand and advance it with the right leg",
+            "explanation": "The hand is right, but moving the cane with the strong leg leaves the weak leg unsupported when it bears weight."
+          },
+          {
+            "text": "Move the cane forward only after both legs have stepped",
+            "explanation": "If the cane trails behind, the weak leg takes its step without support. The cane goes forward first, then the weak leg joins it."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client using axillary crutches reports numbness and tingling in both hands. Which action should the nurse take?",
+        "options": [
+          {
+            "text": "Check that 2 to 3 finger-widths fit below the armpit and reteach weight-bearing on the hands",
+            "correct": true,
+            "explanation": "Numbness and tingling suggest pressure on the brachial plexus from crutches that are too long or from leaning on the armpits. Correct fit and hand weight-bearing relieve it."
+          },
+          {
+            "text": "Pad the crutch tops so the client can rest the armpits on them",
+            "explanation": "Padding feels more comfortable, but resting weight on the armpits is the cause of the nerve pressure. Padding does not remove it."
+          },
+          {
+            "text": "Raise the crutches so the client stands more upright",
+            "explanation": "Longer crutches push higher into the armpits and worsen the nerve pressure."
+          },
+          {
+            "text": "Reassure the client that numbness is expected for the first week",
+            "explanation": "Numbness is a warning sign of nerve compression, not an expected adjustment. It needs correcting now."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "A client who had a right total knee replacement uses a cane in the left hand. How should the client go down a flight of stairs?",
+        "options": [
+          {
+            "text": "Cane and right leg down first, then the left leg",
+            "correct": true,
+            "explanation": "Down with the bad: the cane and the operated leg go down first, while the strong left leg lowers the body under control."
+          },
+          {
+            "text": "Left leg down first, then the cane and right leg",
+            "explanation": "Leading with the strong leg is the rule for going up. Going down, it would leave the operated knee to lower the full body weight."
+          },
+          {
+            "text": "Right leg down first, then the cane, then the left leg",
+            "explanation": "Moving the operated leg without the cane means it lands unsupported. The cane and weak leg move together."
+          },
+          {
+            "text": "Cane down first, then the left leg, then the right leg",
+            "explanation": "Stepping down with the strong leg first leaves the operated leg holding the body on the upper step, which is the hard work it cannot yet do."
+          }
+        ]
+      }
+    }
+  ]
+}

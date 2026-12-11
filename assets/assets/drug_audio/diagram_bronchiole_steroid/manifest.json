@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_bronchiole_steroid",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "3d8c21fce1e4005d": {
+      "file": "3d8c21fce1e4005d.mp3",
+      "ms": 13560,
+      "text": "Inhaled steroids shrink the swollen, mucus-heavy lining over days. They prevent attacks but cannot rescue one, and steroid left in the mouth grows thrush — rinse and spit after every dose."
+    },
+    "c4491c52483337d3": {
+      "file": "c4491c52483337d3.mp3",
+      "ms": 3901,
+      "text": "Smooth muscle band. Does the steroid relax this muscle?"
+    },
+    "fd506976463f8459": {
+      "file": "fd506976463f8459.mp3",
+      "ms": 8220,
+      "text": "No. It reduces inflammation in the lining; it does nothing for a sudden spasm — never use it as a rescue inhaler."
+    },
+    "af02a7f24bebb8a5": {
+      "file": "af02a7f24bebb8a5.mp3",
+      "ms": 3715,
+      "text": "Airway lining. What does inflammation do to the lining?"
+    },
+    "906cdb89fe5d1e20": {
+      "file": "906cdb89fe5d1e20.mp3",
+      "ms": 13421,
+      "text": "Swells it and fills it with mucus, narrowing the airway from the inside — the part steroids treat. Wheezing that goes silent means the airway is nearly closed: an emergency."
+    },
+    "f162c6cec9d674f9": {
+      "file": "f162c6cec9d674f9.mp3",
+      "ms": 4087,
+      "text": "Inflammatory cells. What side effect comes from this target?"
+    },
+    "ea681c0e5aac940e": {
+      "file": "ea681c0e5aac940e.mp3",
+      "ms": 5944,
+      "text": "Thrush (rinse mouth), hoarseness; minimal systemic effects at inhaled doses."
+    }
+  }
+}

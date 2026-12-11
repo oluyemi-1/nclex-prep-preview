@@ -1,0 +1,53 @@
+{
+  "folder": "prochlorperazine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "8eeeac6ec7ad7465": {
+      "file": "8eeeac6ec7ad7465.mp3",
+      "ms": 9520,
+      "text": "Prochlorperazine, brand Compazine or Compro. Class: Phenothiazine antiemetic / first-generation antipsychotic."
+    },
+    "134c67fa22ea1958": {
+      "file": "134c67fa22ea1958.mp3",
+      "ms": 7477,
+      "text": "Uses. Severe nausea and vomiting; Migraine-associated nausea (off-label); Schizophrenia."
+    },
+    "f8d7e6a91a5115d5": {
+      "file": "f8d7e6a91a5115d5.mp3",
+      "ms": 15604,
+      "text": "Quick tip. Watch for extrapyramidal symptoms, especially acute dystonia and akathisia in children and young adults; treat with diphenhydramine or benztropine, and never use under age 2 or 20 lb."
+    },
+    "d1543d6df081b084": {
+      "file": "d1543d6df081b084.mp3",
+      "ms": 18437,
+      "text": "Administration. Orally, as a rectal suppository, deep IM into a large muscle, or IV no faster than 5 mg/min and never as a bolus. Avoid subcut injection and wear gloves, since the solution irritates skin."
+    },
+    "964ac832d4cbca96": {
+      "file": "964ac832d4cbca96.mp3",
+      "ms": 10820,
+      "text": "Side effects. Extrapyramidal symptoms, Drowsiness, Low blood pressure after injection, Dry mouth, Blurred vision, Sun sensitivity."
+    },
+    "f75650da6a9dde2b": {
+      "file": "f75650da6a9dde2b.mp3",
+      "ms": 12307,
+      "text": "Mechanism of action. Blocks dopamine D2 receptors in the chemoreceptor trigger zone, with lesser histamine, muscarinic, and alpha-adrenergic blockade."
+    },
+    "8251712d12c81403": {
+      "file": "8251712d12c81403.mp3",
+      "ms": 7988,
+      "text": "Simplified. A low dose of an old antipsychotic that shuts the brain's nausea gate, with the same movement side effects."
+    },
+    "312d752d16c9ed2b": {
+      "file": "312d752d16c9ed2b.mp3",
+      "ms": 41471,
+      "text": "Nursing considerations. Assess for jaw, neck, or eye spasms and inner restlessness after each dose, and keep diphenhydramine on hand; Check BP after an injection and have the patient stay lying down briefly, then rise slowly; Teach sunscreen and protective clothing, and caution against overheating since heat regulation is impaired; Black box warning: increased mortality in older adults with dementia-related psychosis; report fever with muscle rigidity; Avoid alcohol and other sedatives; no driving until the drowsiness is known."
+    }
+  }
+}

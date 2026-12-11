@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_synapse_calciumChannel",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "881055bd4447b2ea": {
+      "file": "881055bd4447b2ea.mp3",
+      "ms": 8220,
+      "text": "The drug binds the calcium channel on the sending neuron, so fewer vesicles release and the over-excited signal calms down."
+    },
+    "d5d686a0507d9c17": {
+      "file": "d5d686a0507d9c17.mp3",
+      "ms": 5062,
+      "text": "Presynaptic neuron. What does the sending neuron release into the gap?"
+    },
+    "ff4b84252e1dad0f": {
+      "file": "ff4b84252e1dad0f.mp3",
+      "ms": 11564,
+      "text": "excitatory glutamate. It is packaged in vesicles and released when the neuron fires — but calcium must enter first, and that is what this drug limits."
+    },
+    "85c04590415cec9c": {
+      "file": "85c04590415cec9c.mp3",
+      "ms": 5898,
+      "text": "Synaptic cleft. What happens to excitatory glutamate in the gap with this drug on board?"
+    },
+    "9d934713b675e23f": {
+      "file": "9d934713b675e23f.mp3",
+      "ms": 8591,
+      "text": "Less transmitter crosses the gap because calcium entry into the terminal is reduced — the signal is turned down, not off."
+    },
+    "f1f411753fc20783": {
+      "file": "f1f411753fc20783.mp3",
+      "ms": 4365,
+      "text": "Glutamate receptors. What does the drug do at glutamate receptors?"
+    },
+    "7ce025c98d8dc25a": {
+      "file": "7ce025c98d8dc25a.mp3",
+      "ms": 8684,
+      "text": "Nothing directly — the receptors simply receive less transmitter. That is why the effect is calming rather than sedating."
+    },
+    "3c7d7a13450849b5": {
+      "file": "3c7d7a13450849b5.mp3",
+      "ms": 5283,
+      "text": "The drug. Where does the drug act — and what should the nurse watch for?"
+    },
+    "018786180bafd602": {
+      "file": "018786180bafd602.mp3",
+      "ms": 8452,
+      "text": "On the presynaptic calcium channel. Watch for drowsiness, dizziness and ataxia; taper rather than stop abruptly."
+    }
+  }
+}

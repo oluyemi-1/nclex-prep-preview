@@ -1,0 +1,53 @@
+{
+  "folder": "carboprost",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "d01dc4c2d9298953": {
+      "file": "d01dc4c2d9298953.mp3",
+      "ms": 7012,
+      "text": "Carboprost, brand Hemabate. Class: Prostaglandin F2-alpha analog (uterotonic)."
+    },
+    "fb09defeb6d48bc3": {
+      "file": "fb09defeb6d48bc3.mp3",
+      "ms": 8777,
+      "text": "Uses. Postpartum hemorrhage from uterine atony not controlled by oxytocin; Second-trimester pregnancy termination."
+    },
+    "188b6349b0fb5d56": {
+      "file": "188b6349b0fb5d56.mp3",
+      "ms": 10588,
+      "text": "Quick tip. Do not give to a patient with asthma - it can trigger severe bronchospasm. Diarrhea, vomiting and a temperature rise are expected after the dose."
+    },
+    "31935b219620f92d": {
+      "file": "31935b219620f92d.mp3",
+      "ms": 15557,
+      "text": "Administration. Deep IM injection, 250 mcg, repeated every 15-90 minutes as ordered to a maximum of 2 mg (8 doses). Keep vials refrigerated; never give IV."
+    },
+    "4b2c4adf80dfa489": {
+      "file": "4b2c4adf80dfa489.mp3",
+      "ms": 8824,
+      "text": "Side effects. Diarrhea, Nausea and vomiting, Fever and chills, Bronchospasm in asthma, Flushing, Transient hypertension."
+    },
+    "a4a472e7d8df9ebc": {
+      "file": "a4a472e7d8df9ebc.mp3",
+      "ms": 14907,
+      "text": "Mechanism of action. Mimics prostaglandin F2-alpha to trigger strong, sustained uterine contractions that compress bleeding vessels; the same action tightens bronchial and intestinal smooth muscle."
+    },
+    "f92b7053e1f34489": {
+      "file": "f92b7053e1f34489.mp3",
+      "ms": 6269,
+      "text": "Simplified. A chemical fist for the uterus that squeezes the gut and airways along with it."
+    },
+    "3e8fb3f11d7717e7": {
+      "file": "3e8fb3f11d7717e7.mp3",
+      "ms": 45604,
+      "text": "Nursing considerations. Screen for asthma before giving; afterward listen to lung sounds and watch oxygen saturation; Premedicate with an antiemetic and antidiarrheal as ordered to limit GI effects; A temperature rise after dosing is usually drug-related, but keep assessing for infection such as endometritis; Assess fundal tone, bleeding and vital signs every 15 minutes, and track total doses against the 2 mg limit; The two second-line uterotonics have opposite contraindications: carboprost is chosen when BP is high, methylergonovine when the patient has asthma."
+    }
+  }
+}

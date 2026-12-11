@@ -1,0 +1,53 @@
+{
+  "folder": "diazepam",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "15d3c907bd224929": {
+      "file": "15d3c907bd224929.mp3",
+      "ms": 9056,
+      "text": "Diazepam, brand Valium or Diastat or Valtoco. Class: Long-acting benzodiazepine (Schedule IV)."
+    },
+    "1ce9a2fa96c786af": {
+      "file": "1ce9a2fa96c786af.mp3",
+      "ms": 9381,
+      "text": "Uses. Anxiety disorders; Acute alcohol withdrawal; Skeletal muscle spasm; Seizure clusters and status epilepticus."
+    },
+    "00fa04d08f80c656": {
+      "file": "00fa04d08f80c656.mp3",
+      "ms": 12725,
+      "text": "Quick tip. Black box warning: with opioids it can cause fatal respiratory depression. Flumazenil reverses it, but diazepam outlasts the antidote, so sedation can return."
+    },
+    "f61d3f5ddd3d758b": {
+      "file": "f61d3f5ddd3d758b.mp3",
+      "ms": 18344,
+      "text": "Administration. IV undiluted, slowly (no faster than 5 mg/min) into a large vein; do not mix with other drugs or fluids. IM absorption is erratic. Rectal gel or nasal spray treats seizure clusters at home."
+    },
+    "00ee5ed379c83fb5": {
+      "file": "00ee5ed379c83fb5.mp3",
+      "ms": 13235,
+      "text": "Side effects. Prolonged drowsiness, Respiratory depression, Poor coordination and falls, Confusion in older adults, Physical dependence, Hypotension with IV use."
+    },
+    "b81ce01efbc6cbe6": {
+      "file": "b81ce01efbc6cbe6.mp3",
+      "ms": 12864,
+      "text": "Mechanism of action. Attaches to the benzodiazepine site on GABA-A receptors so each GABA signal opens the chloride channel more often, making neurons harder to fire."
+    },
+    "fe436e677e8bfdfd": {
+      "file": "fe436e677e8bfdfd.mp3",
+      "ms": 9520,
+      "text": "Simplified. The long-haul benzo: calms quickly and lingers for days, which smooths withdrawal but builds up in older adults."
+    },
+    "ad5e795dc565803f": {
+      "file": "ad5e795dc565803f.mp3",
+      "ms": 45976,
+      "text": "Nursing considerations. During IV use, monitor RR, oxygen saturation, and BP, with bag-valve mask and suction ready; After flumazenil, keep monitoring for resedation; the antidote can also trigger seizures in long-term benzodiazepine users; Active metabolites last for days, so older adults accumulate the drug; it is on the Beers list and needs strict fall precautions; Taper gradually after regular use; withdrawal (tremor, anxiety, seizures) may appear days after the last dose; Teach caregivers how and when to give the rectal gel for a seizure cluster, and when to call 911."
+    }
+  }
+}

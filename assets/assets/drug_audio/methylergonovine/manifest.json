@@ -1,0 +1,53 @@
+{
+  "folder": "methylergonovine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "543564e7539812ae": {
+      "file": "543564e7539812ae.mp3",
+      "ms": 6316,
+      "text": "Methylergonovine, brand Methergine. Class: Ergot alkaloid uterotonic."
+    },
+    "d6cf2f0a4f58a977": {
+      "file": "d6cf2f0a4f58a977.mp3",
+      "ms": 6920,
+      "text": "Uses. Postpartum hemorrhage from uterine atony; Subinvolution of the uterus after delivery."
+    },
+    "4ca71dbbd5fb03ce": {
+      "file": "4ca71dbbd5fb03ce.mp3",
+      "ms": 12074,
+      "text": "Quick tip. Take the blood pressure first - it is contraindicated in hypertension and preeclampsia because it constricts blood vessels throughout the body as well as the uterus."
+    },
+    "f3033351da19450c": {
+      "file": "f3033351da19450c.mp3",
+      "ms": 22616,
+      "text": "Administration. 0.2 mg IM every 2-4 hours as needed; IV only in emergencies, given slowly over at least 60 seconds with BP monitoring. Oral 0.2 mg three or four times daily for up to 1 week. Store the injection refrigerated and protected from light."
+    },
+    "9a3a3affecd088f4": {
+      "file": "9a3a3affecd088f4.mp3",
+      "ms": 12353,
+      "text": "Side effects. Sudden severe hypertension, Headache, Nausea and vomiting, Strong uterine cramping, Palpitations and chest pain, Seizures or stroke with a BP spike."
+    },
+    "bb2c2d710d0bddc0": {
+      "file": "bb2c2d710d0bddc0.mp3",
+      "ms": 18112,
+      "text": "Mechanism of action. Stimulates alpha-adrenergic and serotonin receptors in uterine smooth muscle, producing a sustained, forceful contraction that clamps bleeding vessels at the placental site; it narrows blood vessels elsewhere too."
+    },
+    "e8ca5903223c11bc": {
+      "file": "e8ca5903223c11bc.mp3",
+      "ms": 6641,
+      "text": "Simplified. A long, hard squeeze that clamps the uterus - and the arteries everywhere else."
+    },
+    "c38f6170be4f8e6f": {
+      "file": "c38f6170be4f8e6f.mp3",
+      "ms": 59072,
+      "text": "Nursing considerations. Check BP and pulse before every dose and frequently after IV use; hold and notify for BP of 140/90 or higher or signs of preeclampsia; Never give before the placenta delivers; it is contraindicated during pregnancy and in hypertension, preeclampsia and eclampsia; Assess fundal firmness and height, lochia amount and cramping; offer analgesia for the expected cramps; Avoid with strong CYP3A4 inhibitors such as HIV protease inhibitors, azole antifungals and macrolide antibiotics - ergot toxicity causes severe vasospasm and limb ischemia; Teach patients on oral doses at home to report headache, chest pain, or numb, cold or pale fingers and toes, and not to smoke."
+    }
+  }
+}

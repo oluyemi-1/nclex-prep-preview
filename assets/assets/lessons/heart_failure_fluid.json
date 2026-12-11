@@ -1,0 +1,279 @@
+{
+  "id": "heart_failure_fluid",
+  "title": "Heart failure: where the fluid goes",
+  "system": "Cardiovascular",
+  "category": "medsurg",
+  "summary": "Left-sided failure backs fluid into the lungs, right-sided into the body. Assessment cues and nursing care.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Reduction of Risk Potential"
+  ],
+  "terms": [
+    "(?:heart|cardiac) failure|HF",
+    "crackles",
+    "daily weights?",
+    "pulmonary edema",
+    "fluid (?:volume )?(?:overload|excess)",
+    "jugular venous distension|JVD"
+  ],
+  "topics": [
+    "heart failure",
+    "fluid volume",
+    "fluid overload",
+    "fluid balance",
+    "fluid restriction"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Heart failure: where does the fluid go?",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "In heart failure, the pump cannot move blood forward well enough, so blood backs up behind the weak side. Where it backs up decides the symptoms."
+    },
+    {
+      "action": "draw",
+      "id": "heart",
+      "asset": "heart_chambers",
+      "at": [
+        0.5,
+        0.42
+      ],
+      "w": 0.28,
+      "narration": "Think of the heart as two pumps side by side. The right side sends blood to the lungs, and the left side sends it out to the body."
+    },
+    {
+      "action": "draw",
+      "id": "lungs",
+      "asset": "lungs_fluid",
+      "at": [
+        0.85,
+        0.36
+      ],
+      "w": 0.26,
+      "narration": "When the left ventricle fails, blood backs up into the pulmonary veins and the lungs."
+    },
+    {
+      "action": "drawArrow",
+      "id": "a1",
+      "from": [
+        0.62,
+        0.4
+      ],
+      "to": [
+        0.73,
+        0.36
+      ],
+      "color": "red",
+      "narration": "Pressure in the lungs rises."
+    },
+    {
+      "action": "animate",
+      "target": "lungs",
+      "narration": "That pressure forces fluid into the alveoli. Listen for crackles, and expect dyspnea, orthopnea, a cough, pink frothy sputum in severe cases, and a falling oxygen saturation."
+    },
+    {
+      "action": "write",
+      "id": "left",
+      "text": "Left → Lungs",
+      "at": [
+        0.85,
+        0.66
+      ],
+      "size": 0.05,
+      "color": "red",
+      "narration": "A memory hook: Left failure, Lungs."
+    },
+    {
+      "action": "draw",
+      "id": "leg",
+      "asset": "leg_edema",
+      "at": [
+        0.15,
+        0.42
+      ],
+      "w": 0.15,
+      "narration": "When the right ventricle fails, blood backs up into the veins and the rest of the body."
+    },
+    {
+      "action": "drawArrow",
+      "id": "a2",
+      "from": [
+        0.38,
+        0.42
+      ],
+      "to": [
+        0.25,
+        0.42
+      ],
+      "color": "blue",
+      "narration": "Pressure in the systemic veins rises."
+    },
+    {
+      "action": "write",
+      "id": "right",
+      "text": "Right → Rest of body",
+      "at": [
+        0.17,
+        0.74
+      ],
+      "size": 0.045,
+      "color": "blue",
+      "narration": "Look for jugular venous distention, edema in the legs and sacrum, weight gain, an enlarged liver and abdominal swelling. Right failure, the Rest of the body."
+    },
+    {
+      "action": "highlight",
+      "target": "leg",
+      "color": "highlight",
+      "narration": "Weight is the most sensitive sign of fluid retention. A gain of more than about 2 to 3 pounds in a day, or 5 pounds in a week, should be reported."
+    },
+    {
+      "action": "erase",
+      "narration": "So how does the nurse help?"
+    },
+    {
+      "action": "write",
+      "id": "n1",
+      "text": "Daily weight: same time, same scale",
+      "at": [
+        0.05,
+        0.12
+      ],
+      "size": 0.045,
+      "color": "ink",
+      "align": "left",
+      "narration": "Weigh the client daily, at the same time, on the same scale, in similar clothing."
+    },
+    {
+      "action": "write",
+      "id": "n2",
+      "text": "Loop diuretic (furosemide): watch K⁺",
+      "at": [
+        0.05,
+        0.3
+      ],
+      "size": 0.045,
+      "color": "blue",
+      "align": "left",
+      "narration": "Loop diuretics such as furosemide remove the extra fluid. They also waste potassium, so check the level, especially if the client takes digoxin."
+    },
+    {
+      "action": "write",
+      "id": "n3",
+      "text": "Limit sodium (and fluid, if ordered)",
+      "at": [
+        0.05,
+        0.48
+      ],
+      "size": 0.045,
+      "color": "ink",
+      "align": "left",
+      "narration": "Limit sodium, and fluids if ordered, because sodium holds water in the body."
+    },
+    {
+      "action": "write",
+      "id": "n4",
+      "text": "Breathless? High Fowler's + oxygen",
+      "at": [
+        0.05,
+        0.66
+      ],
+      "size": 0.045,
+      "color": "red",
+      "align": "left",
+      "narration": "For acute shortness of breath, sit the client upright, give oxygen, and monitor the saturation and lung sounds."
+    },
+    {
+      "action": "write",
+      "id": "n5",
+      "text": "Report: weight ↑, new crackles, SpO₂ ↓",
+      "at": [
+        0.05,
+        0.84
+      ],
+      "size": 0.045,
+      "color": "orange",
+      "align": "left",
+      "narration": "Report rapid weight gain, new crackles, or a falling oxygen saturation promptly."
+    },
+    {
+      "action": "showFigure",
+      "figure": "heart-failure-left-right",
+      "narration": "Here is the left versus right heart failure figure to review side by side."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Left failure → lungs: crackles, dyspnea, orthopnea",
+        "Right failure → body: JVD, edema, liver enlargement",
+        "Daily weight: report > 2–3 lb/day or 5 lb/week",
+        "Diuretics, sodium limit, upright + O₂; watch K⁺"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with left-sided heart failure reports waking up breathless at night. Which finding best supports the cause?",
+        "options": [
+          {
+            "text": "Crackles in both lung bases",
+            "correct": true,
+            "explanation": "Left-sided failure backs blood into the lungs and pushes fluid into the alveoli, so crackles and orthopnea follow."
+          },
+          {
+            "text": "3+ pitting edema of both ankles",
+            "correct": false,
+            "explanation": "Dependent edema points to right-sided failure, where blood backs up into the systemic veins."
+          },
+          {
+            "text": "Jugular venous distention at 45 degrees",
+            "correct": false,
+            "explanation": "JVD reflects right-sided congestion in the systemic veins, not fluid in the lungs."
+          },
+          {
+            "text": "An enlarged, tender liver",
+            "correct": false,
+            "explanation": "An enlarged liver comes from systemic venous congestion, which is right-sided failure."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Which finding in a client with heart failure should the nurse report first?",
+        "options": [
+          {
+            "text": "A weight gain of 3 lb (1.4 kg) since yesterday",
+            "correct": true,
+            "explanation": "A rapid gain is fluid, not fat. More than 2 to 3 pounds in a day signals worsening failure, often before symptoms peak."
+          },
+          {
+            "text": "A potassium of 4.2 mEq/L while taking furosemide",
+            "correct": false,
+            "explanation": "That is within the normal range of 3.5 to 5.0. Keep monitoring, but there is nothing to report."
+          },
+          {
+            "text": "Mild ankle swelling at the end of the day that is gone by morning",
+            "correct": false,
+            "explanation": "Slight dependent edema that clears overnight is common in chronic heart failure and does not signal acute worsening."
+          },
+          {
+            "text": "Urinating often after the morning diuretic",
+            "correct": false,
+            "explanation": "That is the diuretic working as intended."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

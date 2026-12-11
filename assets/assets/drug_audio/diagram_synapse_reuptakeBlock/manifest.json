@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_synapse_reuptakeBlock",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "d8181621bc25cd36": {
+      "file": "d8181621bc25cd36.mp3",
+      "ms": 9799,
+      "text": "The reuptake pump normally vacuums serotonin back up. Block the pump and serotonin lingers in the gap, strengthening the signal."
+    },
+    "d5d686a0507d9c17": {
+      "file": "d5d686a0507d9c17.mp3",
+      "ms": 5062,
+      "text": "Presynaptic neuron. What does the sending neuron release into the gap?"
+    },
+    "44cc22159c7aa377": {
+      "file": "44cc22159c7aa377.mp3",
+      "ms": 5248,
+      "text": "serotonin. It is packaged in vesicles and released when the neuron fires."
+    },
+    "6402e8a6b4880013": {
+      "file": "6402e8a6b4880013.mp3",
+      "ms": 5387,
+      "text": "Synaptic cleft. What happens to serotonin in the gap with this drug on board?"
+    },
+    "0e800cdc0c3e0244": {
+      "file": "0e800cdc0c3e0244.mp3",
+      "ms": 6966,
+      "text": "It stays longer: the pump that recycles it is blocked, so more serotonin is available to the receptors."
+    },
+    "0b94a7cc69096f39": {
+      "file": "0b94a7cc69096f39.mp3",
+      "ms": 4690,
+      "text": "Serotonin receptors. What does the drug do at serotonin receptors?"
+    },
+    "3ad269b713b32618": {
+      "file": "3ad269b713b32618.mp3",
+      "ms": 6873,
+      "text": "Receptors see more serotonin for longer. Full benefit takes 4-6 weeks as the receptors adapt."
+    },
+    "3c7d7a13450849b5": {
+      "file": "3c7d7a13450849b5.mp3",
+      "ms": 5283,
+      "text": "The drug. Where does the drug act — and what should the nurse watch for?"
+    },
+    "deac69546c855755": {
+      "file": "deac69546c855755.mp3",
+      "ms": 12864,
+      "text": "On the reuptake pump. Watch for serotonin syndrome (agitation, fever, tremor) especially with other serotonergic drugs, and for suicidal thoughts early in treatment."
+    }
+  }
+}

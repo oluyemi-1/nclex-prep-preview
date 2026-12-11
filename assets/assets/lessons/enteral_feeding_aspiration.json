@@ -1,0 +1,325 @@
+{
+  "id": "enteral_feeding_aspiration",
+  "title": "Tube feeding: keeping formula out of the lungs",
+  "system": "Gastrointestinal",
+  "category": "fundamentals",
+  "summary": "Why tube-fed clients aspirate, how to confirm placement, head-of-bed rules, residuals, flushing and medications, and what to do when a feeding goes wrong.",
+  "clientNeeds": [
+    "Basic Care and Comfort",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "enteral",
+    "tube feeding",
+    "feeding tube",
+    "gastrostomy",
+    "nasogastric tube placement",
+    "feeding tube verification"
+  ],
+  "terms": [
+    "enteral|tube[- ]feedings?|feeding tubes?|gastrostomy|G-tube|PEG(?: tube)?|jejunostomy|J-tube|nasoenteric|small-bore|nasogastric(?: tube)?|NG tube",
+    "gastric residual(?: volumes?)?s?|residual volumes?|GRV",
+    "aspiration pneumonia|aspiration of (?:the )?(?:formula|feeding)",
+    "pH (?:of )?(?:the )?(?:aspirate|gastric)|tube placement|placement of the tube|x-ray (?:confirm\\w*|verif\\w*)|nose[- ](?:to[- ])?(?:ear(?:lobe)?)[- ](?:to[- ])?xiphoid|NEX|external (?:tube )?mark\\w*|tube mark\\w*",
+    "head of (?:the )?bed (?:at |to |elevated (?:to )?)?(?:at least )?(?:30|45)",
+    "clog(?:ged|s)?|unclog\\w*|occluded (?:feeding )?tube|flush(?:ed|ing)? (?:the tube )?with (?:\\d+ mL (?:of )?)?(?:warm )?water",
+    "diarrhea|(?:loose|liquid) stools"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Tube feeding: keep it out of the lungs",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Enteral feeding delivers formula straight into the stomach or small intestine. Its most dangerous complication is aspiration, so almost every rule protects the airway."
+    },
+    {
+      "action": "draw",
+      "id": "bed",
+      "asset": "hob_feeding",
+      "at": [
+        0.32,
+        0.52
+      ],
+      "w": 0.56,
+      "narration": "Here is a client in bed with a feeding tube passing through the nose, down the esophagus, into the stomach."
+    },
+    {
+      "action": "animate",
+      "target": "bed",
+      "narration": "Formula runs down the tube into the stomach. A tube holds the lower esophageal sphincter slightly open, so formula can flow back up."
+    },
+    {
+      "action": "write",
+      "id": "why",
+      "text": "Flat: formula\nrefluxes into\nthe airway\nUpright: gravity\nkeeps it down",
+      "at": [
+        0.64,
+        0.45
+      ],
+      "size": 0.034,
+      "align": "left",
+      "color": "red",
+      "narration": "Lying flat, refluxed formula can trickle into the trachea and lungs. Sitting up lets gravity keep it in the stomach."
+    },
+    {
+      "action": "highlight",
+      "target": "bed",
+      "color": "highlight",
+      "narration": "So the head of the bed stays at 30 to 45 degrees during a continuous feeding, all the time. For an intermittent feeding, keep it raised during the feeding and for 30 to 60 minutes after."
+    },
+    {
+      "action": "erase",
+      "narration": "The second danger is a tube in the wrong place. Formula poured into a lung is a disaster, so placement is confirmed before anything goes down the tube."
+    },
+    {
+      "action": "write",
+      "id": "first",
+      "text": "Newly placed tube:\nX-ray confirms before first use",
+      "at": [
+        0.06,
+        0.28
+      ],
+      "size": 0.042,
+      "align": "left",
+      "color": "teal",
+      "narration": "When a tube is placed blindly at the bedside, an x-ray confirms its position before the first feeding or medication. That is the most reliable check."
+    },
+    {
+      "action": "write",
+      "id": "ongoing",
+      "text": "Before each feeding or med:\n• Mark at the nose unchanged?\n• Aspirate pH 5 or less = gastric\n• Look at the aspirate",
+      "at": [
+        0.06,
+        0.6
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "After that, check before every intermittent feeding and medication, and about every 4 hours during a continuous feeding. Is the mark where the tube leaves the nose in the same place? Gastric aspirate usually has a pH of 5 or less, and looks cloudy, green or tan."
+    },
+    {
+      "action": "write",
+      "id": "notair",
+      "text": "Not reliable: air 'whoosh'   Not safe: end in water",
+      "at": [
+        0.06,
+        0.88
+      ],
+      "size": 0.038,
+      "align": "left",
+      "color": "red",
+      "narration": "Listening for a whoosh of injected air is not reliable. The sound carries even from a tube in the lung. Never put the end in water and watch for bubbles."
+    },
+    {
+      "action": "erase",
+      "narration": "When the nurse places a nasogastric tube, a few steps set up success."
+    },
+    {
+      "action": "write",
+      "id": "insert",
+      "text": "Measure: nose → earlobe → xiphoid\nHigh Fowler's, chin to chest\nSwallow sips as it advances\nCough, gasping, color change → pull back",
+      "at": [
+        0.06,
+        0.4
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "Measure the length from the tip of the nose to the earlobe, then down to the xiphoid process. Sit the client in high Fowler's position. Tilting the chin forward and swallowing guides the tube into the esophagus. Coughing, gasping or a color change means it may be in the airway, so withdraw it."
+    },
+    {
+      "action": "erase",
+      "narration": "Next, gastric residual volume: how much formula is still in the stomach."
+    },
+    {
+      "action": "write",
+      "id": "grv",
+      "text": "Residual = what's left in the stomach\nReturn it (it holds fluid and electrolytes)\nHold and recheck above the agency limit\n(often 250 to 500 mL)",
+      "at": [
+        0.06,
+        0.36
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "A large residual means the stomach is emptying slowly, which raises reflux and aspiration risk. Return the aspirate to the stomach, because it contains fluid and electrolytes. Agencies set a limit, often between 250 and 500 milliliters, above which the feeding is held and rechecked."
+    },
+    {
+      "action": "write",
+      "id": "grv2",
+      "text": "Look at the whole client:\ndistension, nausea, vomiting",
+      "at": [
+        0.06,
+        0.78
+      ],
+      "size": 0.038,
+      "align": "left",
+      "color": "orange",
+      "narration": "Never judge by the number alone. A distended abdomen, nausea or vomiting matters more, and it means stop and report."
+    },
+    {
+      "action": "erase",
+      "narration": "Keeping the tube open and medications safe comes next."
+    },
+    {
+      "action": "write",
+      "id": "flush",
+      "text": "Flush 30 mL water before and after\nfeedings and medications\nOne med at a time, flush between\nNever mix meds into the formula",
+      "at": [
+        0.06,
+        0.34
+      ],
+      "size": 0.038,
+      "align": "left",
+      "color": "teal",
+      "narration": "Flush with about 30 milliliters of water before and after each feeding and medication. Give medications one at a time with a flush between them. Never add medications to the formula bag."
+    },
+    {
+      "action": "write",
+      "id": "clog",
+      "text": "Clogged? warm water, gentle push-pull\nwith a 60 mL syringe; never force",
+      "at": [
+        0.06,
+        0.74
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "A clogged tube is cleared with warm water and a gentle push and pull using a 60 milliliter syringe. Never force it, and never push a wire or stylet back in."
+    },
+    {
+      "action": "write",
+      "id": "diarrhea",
+      "text": "Diarrhea? rate too fast, concentrated formula,\nsorbitol in liquid meds, formula hung too long",
+      "at": [
+        0.5,
+        0.9
+      ],
+      "size": 0.032,
+      "color": "orange",
+      "narration": "Diarrhea on tube feeding has a short list of causes. A rate that is too fast, a concentrated formula, sorbitol in liquid medications, or formula left hanging too long. Report it, and expect a stool test for C. diff if the client is on antibiotics."
+    },
+    {
+      "action": "erase",
+      "narration": "Finally, what does aspiration look like, and what comes first?"
+    },
+    {
+      "action": "write",
+      "id": "signs",
+      "text": "Coughing, choking\nSpO₂ falls, breathing fast\nCrackles, fever later",
+      "at": [
+        0.06,
+        0.4
+      ],
+      "size": 0.042,
+      "align": "left",
+      "color": "red",
+      "narration": "Sudden coughing, choking, a falling oxygen saturation and fast breathing during a feeding suggest aspiration. Crackles and a fever may follow as pneumonia develops."
+    },
+    {
+      "action": "write",
+      "id": "act",
+      "text": "1. STOP the feeding\n2. Sit up, suction if needed\n3. Oxygen, assess, notify",
+      "at": [
+        0.58,
+        0.4
+      ],
+      "size": 0.042,
+      "align": "left",
+      "color": "teal",
+      "narration": "Stop the feeding first, so no more formula enters. Then raise the head of the bed, suction the airway if needed, give oxygen as ordered, assess, and notify the provider."
+    },
+    {
+      "action": "recap",
+      "narration": "Let's recap.",
+      "points": [
+        "Head of bed 30 to 45 degrees during feeding",
+        "X-ray before first use; then mark and pH before each use",
+        "Air whoosh is not a reliable placement check",
+        "Flush 30 mL water; one med at a time",
+        "Coughing or desaturation: stop the feeding first"
+      ]
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client has a nasogastric feeding tube whose position was confirmed by x-ray yesterday. Before giving an intermittent feeding, which action best checks that the tube is still in the stomach?",
+        "options": [
+          {
+            "text": "Confirm the external length mark is unchanged and test the pH of the aspirate",
+            "correct": true,
+            "explanation": "An unchanged mark shows the tube has not migrated, and an aspirate pH of 5 or less is consistent with stomach contents. Together they are the recommended bedside checks."
+          },
+          {
+            "text": "Inject 10 mL of air and listen over the stomach for a whoosh",
+            "explanation": "This check is familiar but unreliable. Injected air can be heard over the stomach even when the tube tip sits in the esophagus or lung."
+          },
+          {
+            "text": "Place the end of the tube in a cup of water and watch for bubbles",
+            "explanation": "Bubbles do not prove the tube is in the airway, and their absence does not prove it is in the stomach. If the tube is in the lung, the client could inhale water."
+          },
+          {
+            "text": "Ask the client to speak and confirm the voice is clear",
+            "explanation": "A clear voice can help rule out a large tube through the vocal cords, but a small-bore tube can sit in the airway while the client still talks. It does not confirm gastric placement."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "During a continuous tube feeding, a client suddenly begins coughing, and the oxygen saturation falls from 96% to 88%. Which action should the nurse take first?",
+        "options": [
+          {
+            "text": "Stop the tube feeding",
+            "correct": true,
+            "explanation": "These are signs of aspiration. Stopping the feeding first prevents more formula from reaching the lungs; then the nurse positions, suctions, gives oxygen and notifies."
+          },
+          {
+            "text": "Check the gastric residual volume",
+            "explanation": "Residual volume helps judge stomach emptying, but checking it while formula keeps running delays the most important step. Stop the feeding first."
+          },
+          {
+            "text": "Lower the head of the bed to suction the airway",
+            "explanation": "Lowering the head of the bed would let more formula reflux into the lungs. Suctioning is done with the client upright, after the feeding is stopped."
+          },
+          {
+            "text": "Notify the provider and request a chest x-ray",
+            "explanation": "The provider needs to know, and an x-ray may follow, but formula keeps flowing while the nurse calls. Stop the feeding first."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "A client receives an intermittent bolus feeding through a gastrostomy tube. Which instruction should the nurse give assistive personnel after the feeding is finished?",
+        "options": [
+          {
+            "text": "Keep the head of the bed raised at least 30 degrees for 30 to 60 minutes",
+            "correct": true,
+            "explanation": "The stomach is fullest right after a bolus. Staying upright lets it empty while gravity keeps formula out of the esophagus and airway."
+          },
+          {
+            "text": "Lower the bed flat so the client can rest",
+            "explanation": "Rest is reasonable, but lying flat with a full stomach is when reflux and aspiration are most likely."
+          },
+          {
+            "text": "Turn the client onto the left side, flat, for an hour",
+            "explanation": "Side-lying does not replace raising the head of the bed. Flat on either side, a full stomach can still reflux into the airway."
+          },
+          {
+            "text": "Encourage the client to lie prone to ease bloating",
+            "explanation": "Lying prone presses on a full stomach and the tube site and keeps the head low. It increases reflux rather than easing it."
+          }
+        ]
+      }
+    }
+  ]
+}

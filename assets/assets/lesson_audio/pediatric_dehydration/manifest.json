@@ -1,0 +1,193 @@
+{
+  "lesson": "pediatric_dehydration",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "a955f39fc45d566e": {
+      "file": "a955f39fc45d566e.mp3",
+      "ms": 9752,
+      "text": "Vomiting and diarrhea dry out an infant much faster than an adult. Let's see why, and how every step of care is counted in kilograms."
+    },
+    "db7c20388da887d8": {
+      "file": "db7c20388da887d8.mp3",
+      "ms": 21734,
+      "text": "An infant's body is about three quarters water, and more of it sits outside the cells where it is easily lost. Infants have more skin for their size and a faster metabolism, so they lose more water every hour. Their kidneys cannot concentrate urine well. And they depend on someone else to offer a drink."
+    },
+    "806d10f7708f6614": {
+      "file": "806d10f7708f6614.mp3",
+      "ms": 4216,
+      "text": "The best measure of how much fluid was lost is the scale."
+    },
+    "070a797a037d424c": {
+      "file": "070a797a037d424c.mp3",
+      "ms": 8127,
+      "text": "Sudden weight loss in a sick child is almost all water. One kilogram lost is about one liter of fluid lost."
+    },
+    "1fddc805edee0e5f": {
+      "file": "1fddc805edee0e5f.mp3",
+      "ms": 14025,
+      "text": "To grade it, find the percent of body weight lost. A toddler weighed 10 kilograms last week and 9.2 today. 0.8 divided by 10 is 8 percent, which is moderate dehydration."
+    },
+    "de3bd4e1f83fbe02": {
+      "file": "de3bd4e1f83fbe02.mp3",
+      "ms": 3523,
+      "text": "Here is what each grade looks like at the bedside."
+    },
+    "3a26bc5cababe79f": {
+      "file": "3a26bc5cababe79f.mp3",
+      "ms": 7430,
+      "text": "Mild dehydration looks almost normal: an alert child, slightly dry lips and a little less urine."
+    },
+    "54f413dafc5a1350": {
+      "file": "54f413dafc5a1350.mp3",
+      "ms": 10867,
+      "text": "Moderate dehydration makes the child irritable, with a dry mouth and few tears. An infant's fontanel sinks, the heart rate climbs and capillary refill slows."
+    },
+    "ba9d77ab34d9a9d3": {
+      "file": "ba9d77ab34d9a9d3.mp3",
+      "ms": 8591,
+      "text": "Severe dehydration brings lethargy, no tears, a rapid weak pulse, cool mottled skin and almost no urine."
+    },
+    "258d82c4680cea5b": {
+      "file": "258d82c4680cea5b.mp3",
+      "ms": 15000,
+      "text": "Notice what is missing: low blood pressure. Children hold their pressure with a fast heart rate and tight vessels until very late, then crash. A falling blood pressure in a child is a late, ominous sign."
+    },
+    "f6734ed677b42446": {
+      "file": "f6734ed677b42446.mp3",
+      "ms": 1765,
+      "text": "Treatment follows the grade."
+    },
+    "357ec8bda6b92798": {
+      "file": "357ec8bda6b92798.mp3",
+      "ms": 19644,
+      "text": "Mild and moderate dehydration are treated by mouth with oral rehydration solution. Its sugar and sodium are absorbed together, pulling water in with them. Give small amounts often, about 5 milliliters every minute or two by spoon or syringe, even with some vomiting."
+    },
+    "81acefddb5c93bad": {
+      "file": "81acefddb5c93bad.mp3",
+      "ms": 15929,
+      "text": "Avoid juice, soda and sports drinks. Their high sugar draws water into the gut and worsens diarrhea, and plain water lacks sodium. Keep breastfeeding, and restart the usual diet once the child is rehydrated."
+    },
+    "e694fc6f371dc17e": {
+      "file": "e694fc6f371dc17e.mp3",
+      "ms": 3111,
+      "text": "Severe dehydration needs IV fluid."
+    },
+    "9550ea0b23dbc178": {
+      "file": "9550ea0b23dbc178.mp3",
+      "ms": 18947,
+      "text": "Give an isotonic bolus of 20 milliliters per kilogram, normal saline or lactated Ringer's. For a 12 kilogram child that is 240 milliliters. Then reassess the pulse, refill, alertness and urine, and repeat if ordered."
+    },
+    "79d324e193e5153e": {
+      "file": "79d324e193e5153e.mp3",
+      "ms": 27725,
+      "text": "After the bolus, daily maintenance fluid is also counted by weight. 100 milliliters per kilogram for the first 10 kilograms, 50 for the next 10, and 20 for each kilogram above 20. A 24 kilogram child needs 1,580 milliliters a day, about 66 milliliters per hour. Potassium is added only after the child urinates, which proves the kidneys can excrete it."
+    },
+    "0cafd9bddc50e97b": {
+      "file": "0cafd9bddc50e97b.mp3",
+      "ms": 3522,
+      "text": "How do you know rehydration is working? Measure the urine."
+    },
+    "1d1919f202d988e3": {
+      "file": "1d1919f202d988e3.mp3",
+      "ms": 18530,
+      "text": "Urine output is the best sign that the kidneys are perfused again. Aim for at least 2 milliliters per kilogram per hour in an infant, 1 in a child and 0.5 in an adolescent. Some references accept 1 for infants too, but more is reassuring."
+    },
+    "9866e4ca77d26161": {
+      "file": "9866e4ca77d26161.mp3",
+      "ms": 15372,
+      "text": "Weigh diapers and subtract the dry weight. One gram is one milliliter of urine. An 8 kilogram infant who wet 64 milliliters in 4 hours made 2 milliliters per kilogram per hour, which meets the goal."
+    },
+    "5ff47ec1dbd38a29": {
+      "file": "5ff47ec1dbd38a29.mp3",
+      "ms": 3715,
+      "text": "This table puts the grades and treatments side by side."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "9e24d00ee4122ad7": {
+      "file": "9e24d00ee4122ad7.mp3",
+      "ms": 18669,
+      "text": "Question one. A 9-month-old with diarrhea is irritable, with dry mucous membranes, few tears, a sunken fontanel and capillary refill of 3 seconds. The infant is taking small sips. Which intervention should the nurse expect?"
+    },
+    "fddb49f97c785a40": {
+      "file": "fddb49f97c785a40.mp3",
+      "ms": 11378,
+      "text": "Correct. These are signs of moderate dehydration in an infant who can still drink. Small, frequent amounts of oral rehydration solution are the first-line treatment."
+    },
+    "711cbc534702c325": {
+      "file": "711cbc534702c325.mp3",
+      "ms": 10031,
+      "text": "Not quite. Juice seems gentle, but its sugar draws water into the bowel and worsens diarrhea, and it has too little sodium. Try another option."
+    },
+    "ec1ad6b8ca3d45fd": {
+      "file": "ec1ad6b8ca3d45fd.mp3",
+      "ms": 12260,
+      "text": "Not quite. Resting the bowel was once common advice. An infant cannot afford a day without fluid, and early feeding speeds recovery. Try another option."
+    },
+    "6cc827607ba09eeb": {
+      "file": "6cc827607ba09eeb.mp3",
+      "ms": 11656,
+      "text": "Not quite. Water replaces volume but not sodium. Large amounts of plain water can cause low sodium and seizures in an infant. Try another option."
+    },
+    "04255f06541d67a4": {
+      "file": "04255f06541d67a4.mp3",
+      "ms": 10449,
+      "text": "Question two. A 12-kg toddler being rehydrated produced 36 mL of urine over 4 hours. Which interpretation is correct?"
+    },
+    "c629da4e942a40be": {
+      "file": "c629da4e942a40be.mp3",
+      "ms": 12539,
+      "text": "Correct. 36 divided by 12 kilograms, divided by 4 hours, is 0.75. That is below the 1 milliliter per kilogram per hour goal for a child."
+    },
+    "d4e42289b1c50344": {
+      "file": "d4e42289b1c50344.mp3",
+      "ms": 9660,
+      "text": "Not quite. This divides by weight but forgets the hours. Urine output goals are per kilogram per hour. Try another option."
+    },
+    "d18119d9ff1d0c48": {
+      "file": "d18119d9ff1d0c48.mp3",
+      "ms": 11842,
+      "text": "Not quite. The arithmetic is right, but 0.5 is the adolescent and adult goal. A toddler needs at least 1. Try another option."
+    },
+    "3510c8b4de2cbb6a": {
+      "file": "3510c8b4de2cbb6a.mp3",
+      "ms": 11099,
+      "text": "Not quite. Hourly volume alone ignores size. Converting to milliliters per kilogram per hour is what shows it is low. Try another option."
+    },
+    "fe21e1b1d40e1d05": {
+      "file": "fe21e1b1d40e1d05.mp3",
+      "ms": 13235,
+      "text": "Question three. A 15-kg child with severe dehydration is lethargic, with a weak rapid pulse and mottled skin. Which IV fluid order should the nurse expect first?"
+    },
+    "e9fd05b5f3cfa1fd": {
+      "file": "e9fd05b5f3cfa1fd.mp3",
+      "ms": 13514,
+      "text": "Correct. Severe dehydration needs an isotonic bolus of 20 mL per kilogram: 15 times 20 is 300 mL. Isotonic fluid stays in the vessels and restores circulation."
+    },
+    "c70056eb7b17a5e0": {
+      "file": "c70056eb7b17a5e0.mp3",
+      "ms": 12307,
+      "text": "Not quite. The volume is right, but D5W acts like free water once the sugar is used. It moves into the cells and does little for the circulation. Try another option."
+    },
+    "dbe097dc29b10f69": {
+      "file": "dbe097dc29b10f69.mp3",
+      "ms": 12585,
+      "text": "Not quite. That is 100 mL per kilogram, close to a full day's maintenance for this child. A bolus is 20 mL per kilogram, then reassess. Try another option."
+    },
+    "4226142580526681": {
+      "file": "4226142580526681.mp3",
+      "ms": 8777,
+      "text": "Not quite. Potassium waits until the child voids, and a slow maintenance rate does not treat shock. Try another option."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "metformin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "1a5c447f32801aab": {
+      "file": "1a5c447f32801aab.mp3",
+      "ms": 7941,
+      "text": "Metformin, brand Glucophage or Fortamet or Glumetza. Class: Biguanide oral antidiabetic."
+    },
+    "fb228ac9b61272db": {
+      "file": "fb228ac9b61272db.mp3",
+      "ms": 10635,
+      "text": "Uses. First-line drug for type 2 diabetes; Prediabetes and PCOS (off-label); Gestational diabetes when diet fails."
+    },
+    "ca1a3d2c37b68146": {
+      "file": "ca1a3d2c37b68146.mp3",
+      "ms": 11378,
+      "text": "Quick tip. Hold 48 hr before and after IV contrast dye and watch for lactic acidosis; alone, it does not cause hypoglycemia."
+    },
+    "85f7def63ca39def": {
+      "file": "85f7def63ca39def.mp3",
+      "ms": 9009,
+      "text": "Administration. Take with meals to limit stomach upset; swallow extended-release tablets whole (the shell may appear in stool)."
+    },
+    "3e7b6fd99ee6d971": {
+      "file": "3e7b6fd99ee6d971.mp3",
+      "ms": 13189,
+      "text": "Side effects. GI upset and bloating, Diarrhea, Nausea, Metallic taste, B12 deficiency (fatigue, numbness), Kidney-related lactic acidosis risk."
+    },
+    "75dd54d936b03c6e": {
+      "file": "75dd54d936b03c6e.mp3",
+      "ms": 11192,
+      "text": "Mechanism of action. Tells the liver to stop overproducing glucose and helps muscle respond to insulin, so blood sugar falls without extra insulin release."
+    },
+    "1458739c54102428": {
+      "file": "1458739c54102428.mp3",
+      "ms": 5666,
+      "text": "Simplified. Turns down the liver's sugar factory and makes cells listen to insulin again."
+    },
+    "b210b68509133569": {
+      "file": "b210b68509133569.mp3",
+      "ms": 29350,
+      "text": "Nursing considerations. Check kidney function; not used when eGFR is under 30 mL/min; Report muscle aches, deep rapid breathing, or unusual drowsiness: possible lactic acidosis; Limit alcohol, which raises lactic acidosis risk; Hold for surgery, dehydration, or any acute illness that could stress the kidneys; Monitor B12 levels with long-term use."
+    }
+  }
+}

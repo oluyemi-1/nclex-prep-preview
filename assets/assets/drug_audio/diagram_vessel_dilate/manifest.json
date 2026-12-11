@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_vessel_dilate",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "7c31ffd2306b33c1": {
+      "file": "7c31ffd2306b33c1.mp3",
+      "ms": 13839,
+      "text": "Nitrates release nitric oxide, which tells vessel walls to relax. Veins widen first (less blood returning to the heart), then coronary arteries — chest pain eases within minutes."
+    },
+    "3a2de4e272f2aad6": {
+      "file": "3a2de4e272f2aad6.mp3",
+      "ms": 4222,
+      "text": "Smooth muscle wall. What does the vessel wall do with this drug?"
+    },
+    "5b38ea4bcaa4d7b2": {
+      "file": "5b38ea4bcaa4d7b2.mp3",
+      "ms": 7430,
+      "text": "It relaxes under nitric oxide. Headache and a drop in blood pressure follow — sit or lie down when taking it."
+    },
+    "6ca3da05738c1207": {
+      "file": "6ca3da05738c1207.mp3",
+      "ms": 3994,
+      "text": "Blood flow. What happens to blood pressure and to blood flow?"
+    },
+    "5214877f0fa7925b": {
+      "file": "5214877f0fa7925b.mp3",
+      "ms": 13839,
+      "text": "Pressure falls (watch for hypotension) and coronary flow improves, relieving angina. Take no more than 3 sublingual doses 5 minutes apart; call for help if pain persists."
+    },
+    "98162d90a43c9d19": {
+      "file": "98162d90a43c9d19.mp3",
+      "ms": 4644,
+      "text": "Nitric oxide. Which drug combination is dangerous with nitrates?"
+    },
+    "a72bec3142a820f9": {
+      "file": "a72bec3142a820f9.mp3",
+      "ms": 8777,
+      "text": "PDE-5 inhibitors (sildenafil and relatives) — together they cause a profound, sometimes fatal drop in blood pressure."
+    }
+  }
+}

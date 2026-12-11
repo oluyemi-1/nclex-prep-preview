@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_bacteria_rna",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "13f9395bc1544275": {
+      "file": "13f9395bc1544275.mp3",
+      "ms": 11146,
+      "text": "The drug blocks the bacterial enzyme that reads DNA into RNA, so no proteins can be made. Rifampin famously stains body fluids orange."
+    },
+    "2622281725e9c6b2": {
+      "file": "2622281725e9c6b2.mp3",
+      "ms": 4040,
+      "text": "Cell wall. Which antibiotic families attack the wall instead?"
+    },
+    "cab8152b9174f7b3": {
+      "file": "cab8152b9174f7b3.mp3",
+      "ms": 9845,
+      "text": "Penicillins, cephalosporins and vancomycin. Cross-allergy between penicillins and cephalosporins is possible — ask before giving."
+    },
+    "00b3a49f3b0c6aa0": {
+      "file": "00b3a49f3b0c6aa0.mp3",
+      "ms": 2508,
+      "text": "Ribosomes. What do ribosomes do?"
+    },
+    "090129346f488552": {
+      "file": "090129346f488552.mp3",
+      "ms": 8545,
+      "text": "They build proteins from RNA instructions — the target of aminoglycosides, tetracyclines and macrolides."
+    },
+    "61bdbed287a4f1af": {
+      "file": "61bdbed287a4f1af.mp3",
+      "ms": 3715,
+      "text": "DNA / RNA. What teaching goes with this drug?"
+    },
+    "447d19a3c694e8a5": {
+      "file": "447d19a3c694e8a5.mp3",
+      "ms": 12121,
+      "text": "Rifampin: orange urine, sweat and tears are harmless but stain contact lenses; oral contraceptives fail; watch liver enzymes; never miss TB doses."
+    },
+    "f9ac12b300521c5c": {
+      "file": "f9ac12b300521c5c.mp3",
+      "ms": 3994,
+      "text": "The patient. What applies to nearly every antibiotic?"
+    },
+    "8791e0173e76d006": {
+      "file": "8791e0173e76d006.mp3",
+      "ms": 11889,
+      "text": "Take the full course, check allergies, collect cultures before the first dose, report watery diarrhea (C. difficile), and watch for superinfection such as thrush."
+    }
+  }
+}

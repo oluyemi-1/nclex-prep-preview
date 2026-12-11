@@ -1,0 +1,163 @@
+{
+  "lesson": "sickle_cell_crisis",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5d11e0d07b99b182": {
+      "file": "5d11e0d07b99b182.mp3",
+      "ms": 8777,
+      "text": "Sickle cell disease is an inherited disorder of hemoglobin. The red cells carry hemoglobin S instead of normal adult hemoglobin."
+    },
+    "b70342a22cfdcfad": {
+      "file": "b70342a22cfdcfad.mp3",
+      "ms": 10635,
+      "text": "When hemoglobin S gives up its oxygen, its molecules stick together in long, stiff chains that bend the red cell into a crescent, or sickle."
+    },
+    "681fc0761e9ec18d": {
+      "file": "681fc0761e9ec18d.mp3",
+      "ms": 5201,
+      "text": "Normal red cells are soft discs that fold to squeeze through tiny capillaries."
+    },
+    "1e3ea0202b430d12": {
+      "file": "1e3ea0202b430d12.mp3",
+      "ms": 16022,
+      "text": "Sickled cells are rigid and sticky. They jam in small vessels and block the flow. The tissue beyond the block becomes ischemic, and ischemia is intensely painful. This is a vaso-occlusive crisis."
+    },
+    "928e242d5d93d51f": {
+      "file": "928e242d5d93d51f.mp3",
+      "ms": 9660,
+      "text": "Sickled cells also break down in 10 to 20 days instead of 120, so the client has a chronic hemolytic anemia and may look jaundiced."
+    },
+    "95249814a5a9eec2": {
+      "file": "95249814a5a9eec2.mp3",
+      "ms": 7105,
+      "text": "What sets off a crisis? Anything that lowers oxygen, thickens the blood, or narrows the vessels."
+    },
+    "e5cf48138f123077": {
+      "file": "e5cf48138f123077.mp3",
+      "ms": 8266,
+      "text": "Dehydration, low oxygen, infection, cold, stress, high altitude and strenuous exercise can all start a crisis."
+    },
+    "648a6a34d4020041": {
+      "file": "648a6a34d4020041.mp3",
+      "ms": 23638,
+      "text": "Pain relief is the priority, and it is urgent. Give an IV opioid within an hour of arrival, then on a schedule or by patient-controlled analgesia, not only as needed. Believe the client's pain rating: undertreating sickle cell pain out of fear of addiction is a real and harmful bias."
+    },
+    "00cdf7d226fdffaf": {
+      "file": "00cdf7d226fdffaf.mp3",
+      "ms": 9056,
+      "text": "Hydrate with IV and oral fluids to ease sickling, and listen to the lungs, because too much fluid can bring on acute chest syndrome."
+    },
+    "afa9dfe0c9132196": {
+      "file": "afa9dfe0c9132196.mp3",
+      "ms": 6827,
+      "text": "Give oxygen when the saturation is low. Oxygen for a normal saturation does not end a crisis."
+    },
+    "08466bd8facc3667": {
+      "file": "08466bd8facc3667.mp3",
+      "ms": 8034,
+      "text": "Use warmth: warm packs and a warm room. Cold narrows the vessels and worsens sickling, so never apply ice."
+    },
+    "e6da7eba7a9e68b1": {
+      "file": "e6da7eba7a9e68b1.mp3",
+      "ms": 8963,
+      "text": "Encourage the incentive spirometer every 2 hours while awake to keep the lungs expanded and help prevent acute chest syndrome."
+    },
+    "590280a80125a34e": {
+      "file": "590280a80125a34e.mp3",
+      "ms": 2322,
+      "text": "Now the complications that kill."
+    },
+    "d310b05a8fcfb00d": {
+      "file": "d310b05a8fcfb00d.mp3",
+      "ms": 15697,
+      "text": "Acute chest syndrome is sickling in the lungs: new chest pain, fever, cough, shortness of breath and a falling saturation, with a new infiltrate on the chest x-ray. It is a leading cause of death. Report it at once."
+    },
+    "14b3205723378c5d": {
+      "file": "14b3205723378c5d.mp3",
+      "ms": 8916,
+      "text": "Sickled cells can block a brain artery. Sudden weakness, slurred speech or a change in vision is a stroke until proven otherwise."
+    },
+    "54872580638ec142": {
+      "file": "54872580638ec142.mp3",
+      "ms": 11517,
+      "text": "In a child, a rapidly enlarging spleen with a falling hemoglobin and signs of shock is splenic sequestration: blood is pooling in the spleen."
+    },
+    "2fcc08156800e293": {
+      "file": "2fcc08156800e293.mp3",
+      "ms": 19040,
+      "text": "Repeated infarcts destroy the spleen's function, so infection is a constant danger. A fever of 101.3 degrees Fahrenheit, 38.5 Celsius, or more is an emergency. Children take penicillin prophylaxis and receive every recommended vaccine."
+    },
+    "b52128deaedff141": {
+      "file": "b52128deaedff141.mp3",
+      "ms": 11935,
+      "text": "Long term, hydroxyurea raises fetal hemoglobin, which does not sickle, so crises come less often. It suppresses the bone marrow, so blood counts are monitored."
+    },
+    "2a783696aacd5294": {
+      "file": "2a783696aacd5294.mp3",
+      "ms": 2833,
+      "text": "Here is crisis care, step by step."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "bdf16e46ad6f2fe0": {
+      "file": "bdf16e46ad6f2fe0.mp3",
+      "ms": 11238,
+      "text": "Question one. A client in vaso-occlusive crisis rates pain 9 out of 10 on arrival in the emergency department. Which action is the priority?"
+    },
+    "6e4e17c66c7dc4a5": {
+      "file": "6e4e17c66c7dc4a5.mp3",
+      "ms": 9706,
+      "text": "Correct. Severe crisis pain needs an IV opioid within an hour of arrival. Fast, adequate analgesia is the core of crisis care."
+    },
+    "3bf738b1e12016d7": {
+      "file": "3bf738b1e12016d7.mp3",
+      "ms": 8127,
+      "text": "Not quite. Cold narrows the vessels and increases sickling. Use warmth instead. Try another option."
+    },
+    "7d6ddefba3d8dedb": {
+      "file": "7d6ddefba3d8dedb.mp3",
+      "ms": 11331,
+      "text": "Not quite. Distraction can support, but not replace, an opioid for pain this severe. Delaying analgesia is undertreatment. Try another option."
+    },
+    "f8230ca558aa1b2d": {
+      "file": "f8230ca558aa1b2d.mp3",
+      "ms": 10681,
+      "text": "Not quite. Frequent visits reflect a painful chronic disease. Treat the pain the client reports; suspicion delays care. Try another option."
+    },
+    "60ad661f4d39ee6b": {
+      "file": "60ad661f4d39ee6b.mp3",
+      "ms": 6780,
+      "text": "Question two. On day 2 of a sickle cell crisis, which finding should the nurse report immediately?"
+    },
+    "1dd5ddbcf0179fa2": {
+      "file": "1dd5ddbcf0179fa2.mp3",
+      "ms": 10728,
+      "text": "Not quite. Jaundice from ongoing hemolysis is common in sickle cell disease. Note it, but on its own it is not an emergency. Try another option."
+    },
+    "304e741e99899a5d": {
+      "file": "304e741e99899a5d.mp3",
+      "ms": 5573,
+      "text": "Not quite. Falling pain shows the analgesia is working. Try another option."
+    },
+    "03f57c42069c2394": {
+      "file": "03f57c42069c2394.mp3",
+      "ms": 8173,
+      "text": "Correct. Chest pain, fever and hypoxemia suggest acute chest syndrome, a leading cause of death in sickle cell disease."
+    },
+    "c5cc22749f42bc64": {
+      "file": "c5cc22749f42bc64.mp3",
+      "ms": 8173,
+      "text": "Not quite. Chronic anemia is expected, and this small change from baseline is not alarming. Try another option."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_bronchiole_beta2",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "2c0dc70719891fa6": {
+      "file": "2c0dc70719891fa6.mp3",
+      "ms": 16811,
+      "text": "Beta-2 receptors on airway muscle are the \"open up\" switch. A short-acting beta agonist flips it within minutes — the rescue inhaler. Because the same receptors sit on the heart, expect tremor and a fast pulse."
+    },
+    "f27aed0c4ff30a4d": {
+      "file": "f27aed0c4ff30a4d.mp3",
+      "ms": 6341,
+      "text": "Smooth muscle band. How fast does this drug relax the airway, and what does that mean for use?"
+    },
+    "7e2a9ea2f8c16bfd": {
+      "file": "7e2a9ea2f8c16bfd.mp3",
+      "ms": 8113,
+      "text": "Within 5 minutes — it is the rescue inhaler, used first in an attack and before the steroid inhaler when both are due."
+    },
+    "af02a7f24bebb8a5": {
+      "file": "af02a7f24bebb8a5.mp3",
+      "ms": 3715,
+      "text": "Airway lining. What does inflammation do to the lining?"
+    },
+    "906cdb89fe5d1e20": {
+      "file": "906cdb89fe5d1e20.mp3",
+      "ms": 13421,
+      "text": "Swells it and fills it with mucus, narrowing the airway from the inside — the part steroids treat. Wheezing that goes silent means the airway is nearly closed: an emergency."
+    },
+    "d32b62eee022ae20": {
+      "file": "d32b62eee022ae20.mp3",
+      "ms": 3855,
+      "text": "Beta-2 receptor. What side effect comes from this target?"
+    },
+    "8a3b8601f14da861": {
+      "file": "8a3b8601f14da861.mp3",
+      "ms": 10588,
+      "text": "Tremor, palpitations, nervousness — beta receptors on the heart and muscle respond too. Overuse is a warning sign of poor control."
+    }
+  }
+}

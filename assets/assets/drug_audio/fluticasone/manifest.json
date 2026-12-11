@@ -1,0 +1,53 @@
+{
+  "folder": "fluticasone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "98de975ccb871b58": {
+      "file": "98de975ccb871b58.mp3",
+      "ms": 10124,
+      "text": "Fluticasone (inhaled), brand Flovent or Arnuity Ellipta. Class: Inhaled corticosteroid (ICS)."
+    },
+    "d24680fd75ad401f": {
+      "file": "d24680fd75ad401f.mp3",
+      "ms": 8684,
+      "text": "Uses. Long-term asthma control; COPD (combined with a LABA); Reducing exacerbations and rescue inhaler use."
+    },
+    "4f8b6d1adc1d2a4d": {
+      "file": "4f8b6d1adc1d2a4d.mp3",
+      "ms": 8810,
+      "text": "Quick tip. Not a rescue inhaler - full effect takes 1-2 weeks. Rinse the mouth and spit after every use to prevent thrush."
+    },
+    "2e4f943bb9dab68e": {
+      "file": "2e4f943bb9dab68e.mp3",
+      "ms": 13189,
+      "text": "Administration. Inhaled on a fixed schedule even when symptom-free; if albuterol is also due, give albuterol first, then use a spacer for the steroid, then rinse and spit."
+    },
+    "060349c74a1bdb32": {
+      "file": "060349c74a1bdb32.mp3",
+      "ms": 9799,
+      "text": "Side effects. Oral thrush, Hoarseness, cough, Headache, Bone loss (high doses), Cataracts, glaucoma (long-term)."
+    },
+    "c689e6d9b10bbd2a": {
+      "file": "c689e6d9b10bbd2a.mp3",
+      "ms": 11378,
+      "text": "Mechanism of action. Acts inside airway cells to switch off inflammatory gene activity, shrinking swelling, mucus, and airway twitchiness over days."
+    },
+    "bb70e579def6af4b": {
+      "file": "bb70e579def6af4b.mp3",
+      "ms": 5433,
+      "text": "Simplified. Calms the airway inflammation so attacks happen less often."
+    },
+    "d13d542f844e5ca0": {
+      "file": "d13d542f844e5ca0.mp3",
+      "ms": 25356,
+      "text": "Nursing considerations. Inspect the mouth for white patches; a spacer plus rinse-and-spit cuts thrush and hoarseness; Never stop abruptly when switching from oral steroids - adrenal insufficiency can follow; Track growth in children on long-term therapy; Report if the rescue inhaler is needed more often - the controller dose may need adjusting."
+    }
+  }
+}

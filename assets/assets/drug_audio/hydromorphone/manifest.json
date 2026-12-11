@@ -1,0 +1,53 @@
+{
+  "folder": "hydromorphone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "10b33f75a5c63e37": {
+      "file": "10b33f75a5c63e37.mp3",
+      "ms": 6037,
+      "text": "Hydromorphone, brand Dilaudid. Class: Opioid agonist (Schedule II)."
+    },
+    "3bc447003cd40f3c": {
+      "file": "3bc447003cd40f3c.mp3",
+      "ms": 7338,
+      "text": "Uses. Moderate to severe acute pain; Cancer pain; Patient-controlled analgesia (PCA)."
+    },
+    "7b070bd1af20d39e": {
+      "file": "7b070bd1af20d39e.mp3",
+      "ms": 14443,
+      "text": "Quick tip. Roughly 5-7 times stronger than morphine milligram for milligram; mix-ups between hydromorphone and morphine, or with the high-potency concentration, have caused fatal overdoses."
+    },
+    "3fdb0a449e71d856": {
+      "file": "3fdb0a449e71d856.mp3",
+      "ms": 15047,
+      "text": "Administration. IV push slowly over at least 2-3 minutes; also given orally, subcut, IM, or by PCA. The high-potency 10 mg/mL product is only for opioid-tolerant patients."
+    },
+    "71a1462d24d88342": {
+      "file": "71a1462d24d88342.mp3",
+      "ms": 8545,
+      "text": "Side effects. Respiratory depression, Sedation, Constipation, Nausea, Low blood pressure, Dizziness."
+    },
+    "f1dca6ab63beeccb": {
+      "file": "f1dca6ab63beeccb.mp3",
+      "ms": 11378,
+      "text": "Mechanism of action. A semisynthetic relative of morphine that binds mu-opioid receptors in the brain and spinal cord with much greater strength per milligram."
+    },
+    "59ade1c4b8073237": {
+      "file": "59ade1c4b8073237.mp3",
+      "ms": 7198,
+      "text": "Simplified. Morphine's stronger cousin: small numbers on the syringe, big effect in the body."
+    },
+    "483d12f19dd8cb8a": {
+      "file": "483d12f19dd8cb8a.mp3",
+      "ms": 54010,
+      "text": "Nursing considerations. Use an independent double-check with a second nurse for IV and PCA doses; confirm the drug name and concentration match the order; Rate sedation with a scale before and 15-30 min after IV doses; increasing sleepiness is the warning sign before breathing slows; For respiratory depression give naloxone in small titrated doses in patients on long-term opioids to avoid sudden withdrawal and pain crisis; Pair every scheduled dose with a stimulant laxative and softener, and ask about the last bowel movement each shift; Rise slowly and use fall precautions; no alcohol or other sedatives with any form, including extended-release tablets."
+    }
+  }
+}

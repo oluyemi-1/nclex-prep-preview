@@ -1,0 +1,321 @@
+{
+  "id": "pressure_injury_staging",
+  "title": "Pressure injuries: why they form, how to stage",
+  "system": "Integumentary",
+  "category": "fundamentals",
+  "summary": "How pressure and shear starve skin of blood, the Braden scale, the six stages, and the turning, heel, moisture and nutrition care that prevents them.",
+  "clientNeeds": [
+    "Basic Care and Comfort",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "pressure injur",
+    "pressure ulcer",
+    "braden",
+    "complications of immobility",
+    "wound healing"
+  ],
+  "terms": [
+    "pressure (?:injur\\w*|ulcers?|sores?)|decubitus|bedsores?|stage (?:[1-4]|I{1,3}|IV)(?= pressure| wound| injur| ulcer)",
+    "Braden(?: scale| score)?",
+    "nonblanchable|non-blanchable|blanch\\w*",
+    "unstageable|deep tissue (?:pressure )?injury|slough|eschar|undermining|tunneling",
+    "turn(?:ed|ing)? (?:the client )?(?:at least )?every 2 hours|float(?:ing)? the heels|shear(?:ing)? (?:forces?|injur\\w*)|30-degree lateral"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Pressure injuries: why they form",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "A pressure injury is damage to skin and the tissue under it. It forms where body weight presses soft tissue against bone."
+    },
+    {
+      "action": "draw",
+      "id": "skin",
+      "asset": "skin_layers",
+      "at": [
+        0.3,
+        0.5
+      ],
+      "w": 0.52,
+      "narration": "Here is skin in cross-section, from the surface down. Epidermis, dermis, fat, muscle, and a bony prominence underneath."
+    },
+    {
+      "action": "animate",
+      "target": "skin",
+      "narration": "Watch the blood in the small vessels. At the edges it keeps moving. In the middle, the tissue is pinched between the weight above and the bone below."
+    },
+    {
+      "action": "write",
+      "id": "why",
+      "text": "Squeezed shut:\n→ no blood flow\n→ no oxygen\n→ tissue dies",
+      "at": [
+        0.61,
+        0.4
+      ],
+      "size": 0.036,
+      "align": "left",
+      "color": "red",
+      "narration": "When outside pressure is higher than the pressure inside the capillaries, blood stops flowing. Without oxygen, cells start to die within a few hours."
+    },
+    {
+      "action": "write",
+      "id": "deep",
+      "text": "Deep muscle\ndies first",
+      "at": [
+        0.61,
+        0.74
+      ],
+      "size": 0.034,
+      "align": "left",
+      "narration": "Muscle and fat need more oxygen than skin, and they sit right against the bone. So damage often starts deep and shows on the surface later."
+    },
+    {
+      "action": "erase",
+      "narration": "Pressure is not the only force. Two partners make it worse."
+    },
+    {
+      "action": "write",
+      "id": "forces",
+      "text": "Pressure + time\nShear: skin stays, bone slides\nFriction: rubbing on sheets\nMoisture: softens skin",
+      "at": [
+        0.08,
+        0.36
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "Shear happens when the skin sticks to the sheet while the skeleton slides down the bed. It tears the small vessels underneath. Friction rubs the surface, and moisture from sweat or incontinence softens skin so it breaks easily."
+    },
+    {
+      "action": "write",
+      "id": "hob",
+      "text": "Head of bed ≤ 30° (if allowed)\nLift with a sheet, never drag",
+      "at": [
+        0.08,
+        0.72
+      ],
+      "size": 0.04,
+      "align": "left",
+      "color": "teal",
+      "narration": "That is why the head of the bed stays at 30 degrees or lower when the client's condition allows. Higher, and the client slides down, creating shear. Move clients with a lift sheet rather than dragging them."
+    },
+    {
+      "action": "erase",
+      "narration": "Who is at risk? Nurses measure it with the Braden scale."
+    },
+    {
+      "action": "write",
+      "id": "braden",
+      "text": "Braden scale: 6 areas\nSensory perception · Moisture\nActivity · Mobility\nNutrition · Friction and shear",
+      "at": [
+        0.08,
+        0.32
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "The Braden scale scores six areas. Sensory perception, moisture, activity, mobility, nutrition, and friction and shear. Each area scores one to four, except friction and shear, which scores one to three."
+    },
+    {
+      "action": "write",
+      "id": "score",
+      "text": "Total 6 to 23\nLOWER score = HIGHER risk\n18 or less: at risk",
+      "at": [
+        0.08,
+        0.72
+      ],
+      "size": 0.042,
+      "align": "left",
+      "color": "red",
+      "narration": "Totals run from 6 to 23. Here is the trap: a lower score means higher risk. Most agencies treat 18 or below as at risk, and 9 or below as very high risk."
+    },
+    {
+      "action": "highlight",
+      "target": "score",
+      "color": "highlight",
+      "narration": "Reassess the Braden score on admission and on a regular schedule, and whenever the client's condition changes."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the stages. Staging describes how deep the damage goes, and you stage by the deepest tissue you can see."
+    },
+    {
+      "action": "write",
+      "id": "s12",
+      "text": "Stage 1: intact skin, red,\n  does NOT blanch\nStage 2: shallow open wound or\n  blister; pink dermis, no slough",
+      "at": [
+        0.06,
+        0.3
+      ],
+      "size": 0.037,
+      "align": "left",
+      "narration": "Stage 1 is intact skin with redness that does not blanch. Press it, and it stays red. In darker skin, look for purple or maroon color, warmth, firmness or pain instead. Stage 2 is a shallow open wound with a pink, moist bed, or an intact or broken blister."
+    },
+    {
+      "action": "write",
+      "id": "s34",
+      "text": "Stage 3: full thickness, fat visible\n  (may tunnel or undermine)\nStage 4: bone, tendon or muscle\n  exposed",
+      "at": [
+        0.06,
+        0.66
+      ],
+      "size": 0.037,
+      "align": "left",
+      "narration": "Stage 3 goes through the full thickness of skin, so fat may show. It can tunnel under the edges. Stage 4 exposes bone, tendon or muscle."
+    },
+    {
+      "action": "erase",
+      "narration": "Two more categories are used when you cannot see the bottom."
+    },
+    {
+      "action": "write",
+      "id": "un",
+      "text": "Unstageable: base hidden by\n  slough (yellow) or eschar (black)\nDeep tissue injury: intact skin,\n  deep purple or maroon, or blood blister",
+      "at": [
+        0.06,
+        0.32
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "purple",
+      "narration": "Unstageable means slough or eschar covers the wound bed, so the depth is unknown. Deep tissue injury is intact skin over damaged deep tissue. It looks deep purple or maroon, or like a blood-filled blister."
+    },
+    {
+      "action": "write",
+      "id": "rule",
+      "text": "Never reverse-stage:\na healing stage 4 stays stage 4",
+      "at": [
+        0.5,
+        0.75
+      ],
+      "size": 0.04,
+      "color": "red",
+      "narration": "Stages never go backward. A stage 4 that is filling in is documented as a healing stage 4, not a stage 2."
+    },
+    {
+      "action": "erase",
+      "narration": "Prevention follows straight from the cause. Take away pressure, shear and moisture, and feed the tissue."
+    },
+    {
+      "action": "write",
+      "id": "prev",
+      "text": "Turn at least every 2 hours (30° tilt)\nFloat heels: pillow under the calves\nPressure-redistribution surface\nNo massage over red bony areas\nNo donut cushions",
+      "at": [
+        0.06,
+        0.34
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "teal",
+      "narration": "Reposition a client in bed at least every 2 hours, using a 30-degree side tilt. Float the heels by placing a pillow under the calves. Use a pressure-redistribution mattress. Never massage reddened bony areas, and avoid donut cushions, which press a ring of tissue around the area."
+    },
+    {
+      "action": "write",
+      "id": "prev2",
+      "text": "Clean and dry promptly; barrier cream\nProtein, calories, fluids → dietitian",
+      "at": [
+        0.06,
+        0.78
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "teal",
+      "narration": "Clean incontinence promptly and protect the skin with a moisture barrier. Healing needs protein, calories and fluids, so refer a client with poor intake to the dietitian."
+    },
+    {
+      "action": "recap",
+      "narration": "Let's recap.",
+      "points": [
+        "Pressure squeezes tissue against bone and stops blood flow",
+        "Braden: lower score = higher risk",
+        "Stage 1 does not blanch; stage 4 shows bone or muscle",
+        "Slough or eschar hiding the base = unstageable",
+        "Turn every 2 hours, float heels, HOB 30° or less"
+      ]
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "The nurse assesses the sacrum of a client on bed rest and finds a shallow open wound with a moist, pink wound bed and no slough. How should the nurse document this?",
+        "options": [
+          {
+            "text": "Stage 2 pressure injury",
+            "correct": true,
+            "explanation": "A shallow, partial-thickness wound with a pink, moist bed and no slough is stage 2. The dermis is exposed but fat is not."
+          },
+          {
+            "text": "Stage 1 pressure injury",
+            "explanation": "Stage 1 is intact skin with redness that does not blanch. Once the skin is open, the injury is at least stage 2."
+          },
+          {
+            "text": "Stage 3 pressure injury",
+            "explanation": "Stage 3 is full-thickness loss, where fat may be visible and the wound may tunnel. A shallow pink bed has not reached that depth."
+          },
+          {
+            "text": "Unstageable pressure injury",
+            "explanation": "Unstageable means slough or eschar hides the wound bed. Here the bed is clearly visible, so the wound can be staged."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "An older adult who is incontinent and eats about half of each meal has a Braden score of 11. Which intervention should the nurse include in the plan of care?",
+        "options": [
+          {
+            "text": "Reposition at least every 2 hours and float the heels with a pillow under the calves",
+            "correct": true,
+            "explanation": "A Braden score of 11 means high risk. Regular repositioning relieves pressure, and floating the heels removes weight from one of the most common injury sites."
+          },
+          {
+            "text": "Massage reddened areas over the hips at each turn",
+            "explanation": "Massage seems like it would bring blood to the area, but rubbing damages already-fragile tissue and vessels. Red bony areas should be offloaded, not massaged."
+          },
+          {
+            "text": "Seat the client on a donut-shaped cushion when out of bed",
+            "explanation": "A donut cushion looks like it lifts the sacrum, but it presses a ring of tissue and cuts off blood flow to the center. A pressure-redistribution cushion is used instead."
+          },
+          {
+            "text": "Keep the head of the bed at 60 degrees between meals",
+            "explanation": "Raising the head of the bed this high makes the client slide down, creating shear over the sacrum. Keep it at 30 degrees or lower when the condition allows."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "A client's heel has an area covered by thick black eschar, and the depth of the wound cannot be seen. Which documentation is accurate?",
+        "options": [
+          {
+            "text": "Unstageable pressure injury",
+            "correct": true,
+            "explanation": "When eschar or slough hides the wound bed, its depth is unknown, so it cannot be staged. It is documented as unstageable until the base can be seen."
+          },
+          {
+            "text": "Stage 4 pressure injury",
+            "explanation": "Black eschar suggests deep damage, but staging is by what can be seen. Stage 4 needs visible bone, tendon or muscle."
+          },
+          {
+            "text": "Deep tissue pressure injury",
+            "explanation": "Deep tissue injury is intact skin that is purple or maroon, or a blood-filled blister. An eschar-covered wound is open tissue loss with a hidden base, which makes it unstageable."
+          },
+          {
+            "text": "Stage 1 pressure injury",
+            "explanation": "Stage 1 is intact skin with nonblanchable redness. Eschar means the tissue underneath has already died."
+          }
+        ]
+      }
+    }
+  ]
+}

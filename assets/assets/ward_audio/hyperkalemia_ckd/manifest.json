@@ -1,0 +1,468 @@
+{
+  "folder": "hyperkalemia_ckd",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5454be0f98095e72": {
+      "file": "5454be0f98095e72.mp3",
+      "ms": 5759,
+      "text": "Weakness after a missed dialysis. Robert, 68 · chronic kidney disease."
+    },
+    "6a390beb7df29203": {
+      "file": "6a390beb7df29203.mp3",
+      "ms": 15372,
+      "text": "Weakness after a missed dialysis. Robert has end-stage kidney disease and missed his Friday hemodialysis. On Monday morning his legs feel heavy and weak, and the monitor shows a slow rhythm with tall T waves."
+    },
+    "e8996a573fa8778f": {
+      "file": "e8996a573fa8778f.mp3",
+      "ms": 23684,
+      "text": "The cues that matter are: Potassium 6.8 mEq/L (specimen not hemolyzed); Tall, narrow, peaked T waves on the monitor; Heart rate 54/min with flattened P waves; Bilateral leg weakness and lip tingling; Missed Friday hemodialysis; Uses a salt substitute at home."
+    },
+    "121d935c7b6c5e4c": {
+      "file": "121d935c7b6c5e4c.mp3",
+      "ms": 46997,
+      "text": "Rising extracellular potassium makes the cardiac cells less excitable: T waves peak first, then P waves flatten, the PR lengthens and the rate slows. The next stage is a widening QRS. A high potassium level partly depolarizes resting membranes, so nerves and muscles cannot fire normally. Symmetric weakness with tingling fits an electrolyte cause, not a stroke. With failed kidneys, dialysis is the only way potassium leaves. The high creatinine and BUN confirm he is uremic and overdue. In acidosis, hydrogen ions move into cells and potassium moves out, raising the serum level further."
+    },
+    "930e9c06b3f7fe38": {
+      "file": "930e9c06b3f7fe38.mp3",
+      "ms": 12678,
+      "text": "The top priority is Fatal dysrhythmia from hyperkalemia. Circulation comes first: with ECG changes he can progress to a wide QRS, a sine wave and cardiac arrest within minutes."
+    },
+    "236481b373b6da05": {
+      "file": "236481b373b6da05.mp3",
+      "ms": 20387,
+      "text": "Include: Continuous cardiac monitoring; IV calcium gluconate to stabilize the heart muscle; IV regular insulin with dextrose; Nebulized albuterol; Urgent hemodialysis to remove potassium; Recheck potassium and glucose after treatment."
+    },
+    "b46d2c00625b8fc4": {
+      "file": "b46d2c00625b8fc4.mp3",
+      "ms": 18297,
+      "text": "You protected Robert's heart first with calcium, shifted potassium into cells with insulin, dextrose and albuterol, stopped the potassium sources and arranged dialysis to remove it. The T waves flattened, the rate recovered and the QRS stayed narrow."
+    },
+    "35e6a501d3a0e90f": {
+      "file": "35e6a501d3a0e90f.mp3",
+      "ms": 18297,
+      "text": "Potassium kept acting on Robert's heart. Without early calcium and a shift into cells, conduction slowed further; every delay or added potassium moved the ECG toward a wide QRS and a sine wave, the last step before arrest."
+    },
+    "416c1bfc9a2a6f84": {
+      "file": "416c1bfc9a2a6f84.mp3",
+      "ms": 24288,
+      "text": "Labs drawn at 08:00. Potassium (K⁺) 6.8 mEq/L, Glucose 118 mg/dL, Creatinine 6.4 mg/dL, BUN 74 mg/dL, Sodium 136 mEq/L, Bicarbonate (HCO₃⁻) 18 mEq/L, Calcium (total) 8.6 mg/dL."
+    },
+    "3578e33c8bdd66f6": {
+      "file": "3578e33c8bdd66f6.mp3",
+      "ms": 29071,
+      "text": "Robert, 68, has end-stage kidney disease from diabetes and hypertension and has hemodialysis Monday, Wednesday and Friday through a left forearm fistula. He missed Friday's session because of a family event. Other history: type 2 diabetes, hypertension. Weight 78 kg. No known drug allergies. He tells you he has been seasoning his food with a salt substitute to cut down on salt."
+    },
+    "5dfca7d18a9918d6": {
+      "file": "5dfca7d18a9918d6.mp3",
+      "ms": 26331,
+      "text": "07:50 Admitted from the clinic. Reports that both legs have felt \"heavy and weak\" since yesterday and that his lips tingle. Alert and oriented. Grip strength weak bilaterally. Lungs clear, no edema. Fistula with a good thrill and bruit. Monitor: slow sinus rhythm with tall, narrow, peaked T waves. Asks for his reading glasses."
+    },
+    "3df129d8c00862c0": {
+      "file": "3df129d8c00862c0.mp3",
+      "ms": 26703,
+      "text": "Medication record: lisinopril 20 mg PO daily (due 09:00); potassium chloride 20 mEq PO daily (due 09:00, started at an outside clinic for leg cramps); insulin glargine 12 units at bedtime. Diet: renal, 2 g potassium. Activity: up with assistance. Emergency orders come from the provider once the change in condition is reported."
+    },
+    "7d16a323e944cdd7": {
+      "file": "7d16a323e944cdd7.mp3",
+      "ms": 5526,
+      "text": "Potassium 6.8 mEq/L (specimen not hemolyzed)"
+    },
+    "e291c99a3bff3284": {
+      "file": "e291c99a3bff3284.mp3",
+      "ms": 3390,
+      "text": "Tall, narrow, peaked T waves on the monitor"
+    },
+    "69cf631008fd2a5d": {
+      "file": "69cf631008fd2a5d.mp3",
+      "ms": 3344,
+      "text": "Heart rate 54/min with flattened P waves"
+    },
+    "67fccb727736f666": {
+      "file": "67fccb727736f666.mp3",
+      "ms": 2972,
+      "text": "Bilateral leg weakness and lip tingling"
+    },
+    "f3dc708c94483f46": {
+      "file": "f3dc708c94483f46.mp3",
+      "ms": 2090,
+      "text": "Missed Friday hemodialysis"
+    },
+    "33134144310de761": {
+      "file": "33134144310de761.mp3",
+      "ms": 2322,
+      "text": "Uses a salt substitute at home"
+    },
+    "ae36a85278b9ce6d": {
+      "file": "ae36a85278b9ce6d.mp3",
+      "ms": 2879,
+      "text": "SpO₂ 97% on room air"
+    },
+    "3ba51cdda9bb34ed": {
+      "file": "3ba51cdda9bb34ed.mp3",
+      "ms": 2415,
+      "text": "Temperature 98.2 °F"
+    },
+    "78faf5a6008dce30": {
+      "file": "78faf5a6008dce30.mp3",
+      "ms": 3158,
+      "text": "Sodium 136 mEq/L"
+    },
+    "2002116f3669e184": {
+      "file": "2002116f3669e184.mp3",
+      "ms": 1997,
+      "text": "Asks for his reading glasses"
+    },
+    "fa4bee7c64518674": {
+      "file": "fa4bee7c64518674.mp3",
+      "ms": 4412,
+      "text": "Peaked T waves, flattened P waves, HR 54:"
+    },
+    "2ef50657cb97780b": {
+      "file": "2ef50657cb97780b.mp3",
+      "ms": 3019,
+      "text": "Hyperkalemia slowing cardiac conduction"
+    },
+    "91c383c5d97d7e26": {
+      "file": "91c383c5d97d7e26.mp3",
+      "ms": 2601,
+      "text": "An acute myocardial infarction"
+    },
+    "3cb8573638e91cab": {
+      "file": "3cb8573638e91cab.mp3",
+      "ms": 2183,
+      "text": "An expected rhythm for his age"
+    },
+    "eb7e467585f60da6": {
+      "file": "eb7e467585f60da6.mp3",
+      "ms": 2415,
+      "text": "Leg weakness and tingling lips:"
+    },
+    "e961fb0d5452c6e6": {
+      "file": "e961fb0d5452c6e6.mp3",
+      "ms": 3762,
+      "text": "Potassium excess disturbing nerve and muscle excitability"
+    },
+    "1eecd1ff30ec3d89": {
+      "file": "1eecd1ff30ec3d89.mp3",
+      "ms": 2276,
+      "text": "A stroke affecting both legs"
+    },
+    "5a492dc9343fc5f0": {
+      "file": "5a492dc9343fc5f0.mp3",
+      "ms": 1950,
+      "text": "Deconditioning from bed rest"
+    },
+    "689eb796ed9ed887": {
+      "file": "689eb796ed9ed887.mp3",
+      "ms": 7988,
+      "text": "Missed dialysis, creatinine 6.4 mg/dL, BUN 74 mg/dL:"
+    },
+    "16e9f194c8a2447b": {
+      "file": "16e9f194c8a2447b.mp3",
+      "ms": 2972,
+      "text": "Nothing is removing potassium from his body"
+    },
+    "3c58175bfb44bbaf": {
+      "file": "3c58175bfb44bbaf.mp3",
+      "ms": 2368,
+      "text": "Dehydration from poor intake"
+    },
+    "cafc42ed1c830ba5": {
+      "file": "cafc42ed1c830ba5.mp3",
+      "ms": 1625,
+      "text": "A laboratory error"
+    },
+    "ef4e645a069eb604": {
+      "file": "ef4e645a069eb604.mp3",
+      "ms": 2926,
+      "text": "Bicarbonate 18 mEq/L:"
+    },
+    "504e9e8d16e4e259": {
+      "file": "504e9e8d16e4e259.mp3",
+      "ms": 3483,
+      "text": "Metabolic acidosis shifting potassium out of cells"
+    },
+    "d58c771e58f5f3f3": {
+      "file": "d58c771e58f5f3f3.mp3",
+      "ms": 2183,
+      "text": "Respiratory alkalosis"
+    },
+    "8a2d8b07f4ec8e38": {
+      "file": "8a2d8b07f4ec8e38.mp3",
+      "ms": 2786,
+      "text": "A normal finding that changes nothing"
+    },
+    "351d459cc40993cd": {
+      "file": "351d459cc40993cd.mp3",
+      "ms": 2833,
+      "text": "Fatal dysrhythmia from hyperkalemia"
+    },
+    "d31aa9ec26e24bb7": {
+      "file": "d31aa9ec26e24bb7.mp3",
+      "ms": 2647,
+      "text": "Weakness spreading to the breathing muscles"
+    },
+    "07b434e14ddfc04f": {
+      "file": "07b434e14ddfc04f.mp3",
+      "ms": 2786,
+      "text": "Fluid overload from the missed dialysis"
+    },
+    "244cfd3913459ef5": {
+      "file": "244cfd3913459ef5.mp3",
+      "ms": 1579,
+      "text": "Falls from leg weakness"
+    },
+    "fac78240609019a3": {
+      "file": "fac78240609019a3.mp3",
+      "ms": 2368,
+      "text": "Continuous cardiac monitoring"
+    },
+    "dadf90ba37967118": {
+      "file": "dadf90ba37967118.mp3",
+      "ms": 3297,
+      "text": "IV calcium gluconate to stabilize the heart muscle"
+    },
+    "085abc3dceae0080": {
+      "file": "085abc3dceae0080.mp3",
+      "ms": 2601,
+      "text": "IV regular insulin with dextrose"
+    },
+    "e35c1c9ed39585ab": {
+      "file": "e35c1c9ed39585ab.mp3",
+      "ms": 1858,
+      "text": "Nebulized albuterol"
+    },
+    "eda20b399d65e3c4": {
+      "file": "eda20b399d65e3c4.mp3",
+      "ms": 3019,
+      "text": "Urgent hemodialysis to remove potassium"
+    },
+    "f4e49510198a726c": {
+      "file": "f4e49510198a726c.mp3",
+      "ms": 3251,
+      "text": "Recheck potassium and glucose after treatment"
+    },
+    "e7474ce49433ec03": {
+      "file": "e7474ce49433ec03.mp3",
+      "ms": 4319,
+      "text": "Give the 09:00 potassium chloride with breakfast"
+    },
+    "a253c869bb26db73": {
+      "file": "a253c869bb26db73.mp3",
+      "ms": 1950,
+      "text": "Vital signs every 4 hours"
+    },
+    "51af59780190c56f": {
+      "file": "51af59780190c56f.mp3",
+      "ms": 3166,
+      "text": "Walk him to the bathroom to assess his strength"
+    },
+    "16995914dafdb04d": {
+      "file": "16995914dafdb04d.mp3",
+      "ms": 2647,
+      "text": "Place on continuous cardiac monitoring."
+    },
+    "1528cf9cb2cb1d7b": {
+      "file": "1528cf9cb2cb1d7b.mp3",
+      "ms": 7709,
+      "text": "Right first move. The monitor shows how potassium is affecting his heart and will alarm if the rhythm worsens."
+    },
+    "9b31586b35810431": {
+      "file": "9b31586b35810431.mp3",
+      "ms": 13978,
+      "text": "Essential, but late: drugs that change his heart rhythm went in before he was on the monitor. With a potassium of 6.8, the monitor goes on first so you can see the rhythm respond or worsen."
+    },
+    "5f185aaefadabb61": {
+      "file": "5f185aaefadabb61.mp3",
+      "ms": 3529,
+      "text": "Call the rapid response team and notify the provider."
+    },
+    "2c40262445898894": {
+      "file": "2c40262445898894.mp3",
+      "ms": 12678,
+      "text": "Potassium 6.8 with ECG changes is an emergency. Using SBAR, you report it and receive orders for calcium, insulin with dextrose, albuterol and urgent dialysis."
+    },
+    "b2101dddab60ede5": {
+      "file": "b2101dddab60ede5.mp3",
+      "ms": 3524,
+      "text": "Leave a message for the provider to review at rounds."
+    },
+    "afe9bfb8901a7fca": {
+      "file": "afe9bfb8901a7fca.mp3",
+      "ms": 7988,
+      "text": "Too slow. A critical potassium with ECG changes needs an immediate response, not a review hours from now."
+    },
+    "97fd84ba40278d82": {
+      "file": "97fd84ba40278d82.mp3",
+      "ms": 3669,
+      "text": "Focused assessment: strength, breathing, lung sounds."
+    },
+    "d923d2dccb434ae2": {
+      "file": "d923d2dccb434ae2.mp3",
+      "ms": 8916,
+      "text": "Useful: his grip is weak but breathing is unlabored and the lungs are clear. Keep it brief — the heart is the priority."
+    },
+    "89a776fa38879f0c": {
+      "file": "89a776fa38879f0c.mp3",
+      "ms": 2322,
+      "text": "Obtain a 12-lead ECG."
+    },
+    "2da33441a39f9b99": {
+      "file": "2da33441a39f9b99.mp3",
+      "ms": 5759,
+      "text": "Confirms peaked T waves and a long PR interval. Helpful, but it does not replace treatment."
+    },
+    "77b33f382bfeeab6": {
+      "file": "77b33f382bfeeab6.mp3",
+      "ms": 3874,
+      "text": "Give calcium gluconate 1 g IV slowly, on the monitor."
+    },
+    "a6b20ac9d32a8f17": {
+      "file": "a6b20ac9d32a8f17.mp3",
+      "ms": 14257,
+      "text": "Calcium stabilizes the heart muscle within minutes, so the ECG improves. It does not lower potassium, and the protection fades in 30 to 60 minutes, so the shift and removal treatments must follow."
+    },
+    "dcae4ce5c4d95788": {
+      "file": "dcae4ce5c4d95788.mp3",
+      "ms": 9195,
+      "text": "There is no order for this yet. Escalate first: call the rapid response team and the provider, who will order the emergency treatment."
+    },
+    "ddacf5cd0cdaf7dd": {
+      "file": "ddacf5cd0cdaf7dd.mp3",
+      "ms": 4969,
+      "text": "Give regular insulin 10 units IV with dextrose 25 g IV."
+    },
+    "9be6160ecf12521d": {
+      "file": "9be6160ecf12521d.mp3",
+      "ms": 11424,
+      "text": "Insulin moves potassium into cells within 15 to 30 minutes. The dextrose protects against hypoglycemia; check glucose regularly for the next several hours."
+    },
+    "22fbd4d49a2de2b4": {
+      "file": "22fbd4d49a2de2b4.mp3",
+      "ms": 3947,
+      "text": "Give regular insulin 10 units IV (no dextrose)."
+    },
+    "2f9f08e994ee82cc": {
+      "file": "2f9f08e994ee82cc.mp3",
+      "ms": 13096,
+      "text": "Insulin lowers potassium, but without dextrose his glucose falls dangerously. Unless glucose is already high, insulin for hyperkalemia is always paired with dextrose."
+    },
+    "e31f38f9fcc2ea2e": {
+      "file": "e31f38f9fcc2ea2e.mp3",
+      "ms": 2043,
+      "text": "Give nebulized albuterol 10 mg."
+    },
+    "14cfeea51fd98808": {
+      "file": "14cfeea51fd98808.mp3",
+      "ms": 11703,
+      "text": "Albuterol stimulates beta-2 receptors, which pushes potassium into cells and adds to the insulin effect. Expect a faster heart rate and some tremor."
+    },
+    "94a7c80a3d00242f": {
+      "file": "94a7c80a3d00242f.mp3",
+      "ms": 3576,
+      "text": "Arrange urgent hemodialysis through his fistula."
+    },
+    "0cdc1cecb13adcf5": {
+      "file": "0cdc1cecb13adcf5.mp3",
+      "ms": 7663,
+      "text": "Calcium, insulin and albuterol only buy time; dialysis actually removes potassium from his body."
+    },
+    "44aef9db39a0ffc4": {
+      "file": "44aef9db39a0ffc4.mp3",
+      "ms": 4969,
+      "text": "Give a potassium binder (sodium zirconium cyclosilicate) PO."
+    },
+    "931d3aac7e85a091": {
+      "file": "931d3aac7e85a091.mp3",
+      "ms": 9567,
+      "text": "Binders remove potassium through the gut, but they take hours. Reasonable as an addition, never instead of the emergency treatment."
+    },
+    "01183dac84e791f0": {
+      "file": "01183dac84e791f0.mp3",
+      "ms": 5294,
+      "text": "Hold the 09:00 potassium chloride and remove the salt substitute."
+    },
+    "d0d140c3e1c04ec2": {
+      "file": "d0d140c3e1c04ec2.mp3",
+      "ms": 10728,
+      "text": "Good catch. Stop every source of potassium, and report the potassium chloride and the lisinopril (which also raises potassium) to the provider."
+    },
+    "2e5b2fe2b59dccef": {
+      "file": "2e5b2fe2b59dccef.mp3",
+      "ms": 5666,
+      "text": "Give the scheduled 09:00 potassium chloride 20 mEq PO."
+    },
+    "fef38374698fe1ad": {
+      "file": "fef38374698fe1ad.mp3",
+      "ms": 13468,
+      "text": "Harmful. Giving potassium to a patient with a potassium of 6.8 pushes him toward a lethal rhythm. A scheduled medication is never given without checking whether it is still safe."
+    },
+    "d3f71b5adfb04d64": {
+      "file": "d3f71b5adfb04d64.mp3",
+      "ms": 2786,
+      "text": "Recheck potassium and bedside glucose."
+    },
+    "d47fe7b1cc70bf8f": {
+      "file": "d47fe7b1cc70bf8f.mp3",
+      "ms": 12817,
+      "text": "New results are in the chart. After insulin, keep checking glucose: hypoglycemia can appear hours later, especially in kidney failure, where insulin clears slowly."
+    },
+    "d1e643148ed57c96": {
+      "file": "d1e643148ed57c96.mp3",
+      "ms": 13793,
+      "text": "Too soon. Nothing has lowered his potassium yet, so a repeat level only confirms the danger and costs minutes. Treat first, then recheck potassium, and glucose after insulin."
+    },
+    "f13e300ba02b6e7c": {
+      "file": "f13e300ba02b6e7c.mp3",
+      "ms": 4272,
+      "text": "Finish the 09:00 medication pass for your other patients."
+    },
+    "5dd3431bceabae1e": {
+      "file": "5dd3431bceabae1e.mp3",
+      "ms": 11006,
+      "text": "Thirty minutes away from an unstable patient. His potassium kept rising while you were gone and the ECG has worsened. Hand other patients to a colleague and stay."
+    },
+    "b4fed6ef2613c94e": {
+      "file": "b4fed6ef2613c94e.mp3",
+      "ms": 3172,
+      "text": "Walk him to the bathroom to assess his strength."
+    },
+    "c2fe2a481b24df09": {
+      "file": "c2fe2a481b24df09.mp3",
+      "ms": 9427,
+      "text": "Unsafe: with profound weakness he could fall, and he is off the monitor at the worst time. Offer a bedside commode with assistance."
+    },
+    "78de0fa8131b1908": {
+      "file": "78de0fa8131b1908.mp3",
+      "ms": 3529,
+      "text": "Rhythm: no peaked T waves or wide QRS:"
+    },
+    "68f2bc1568f0e9dc": {
+      "file": "68f2bc1568f0e9dc.mp3",
+      "ms": 4226,
+      "text": "Potassium 5.5 mEq/L or lower:"
+    },
+    "0111b6be642b7028": {
+      "file": "0111b6be642b7028.mp3",
+      "ms": 2322,
+      "text": "Heart rate 60–100/min:"
+    },
+    "e0ce2f6be8c14662": {
+      "file": "e0ce2f6be8c14662.mp3",
+      "ms": 4087,
+      "text": "Glucose 70–180 mg/dL:"
+    },
+    "387b44c9eb75b350": {
+      "file": "387b44c9eb75b350.mp3",
+      "ms": 2601,
+      "text": "Systolic BP 90 mm Hg or higher:"
+    }
+  }
+}

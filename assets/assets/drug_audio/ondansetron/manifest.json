@@ -1,0 +1,53 @@
+{
+  "folder": "ondansetron",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "98eb9f32ed53341c": {
+      "file": "98eb9f32ed53341c.mp3",
+      "ms": 8081,
+      "text": "Ondansetron, brand Zofran or Zuplenz. Class: 5-HT3 receptor antagonist antiemetic."
+    },
+    "9b2f9d4db0d4040a": {
+      "file": "9b2f9d4db0d4040a.mp3",
+      "ms": 9102,
+      "text": "Uses. Chemotherapy and radiation nausea; Postoperative nausea and vomiting; Severe pregnancy nausea (off-label)."
+    },
+    "39225f93e392ff15": {
+      "file": "39225f93e392ff15.mp3",
+      "ms": 12028,
+      "text": "Quick tip. Give before the trigger, not after: 30 min before chemo or at the end of surgery. Watch QT prolongation and serotonin syndrome with SSRIs."
+    },
+    "d8f911f56bd16a99": {
+      "file": "d8f911f56bd16a99.mp3",
+      "ms": 18576,
+      "text": "Administration. Oral or dissolvable tablet 30 min before chemo (place ODT on tongue with dry hands); IV over 2-5 min, or 15 min for chemo doses; single IV dose limited to 16 mg."
+    },
+    "ea04abc49073466c": {
+      "file": "ea04abc49073466c.mp3",
+      "ms": 6641,
+      "text": "Side effects. Headache, Constipation, Diarrhea, Dizziness, QT prolongation, Fatigue."
+    },
+    "b62ea7d8edb6e621": {
+      "file": "b62ea7d8edb6e621.mp3",
+      "ms": 9938,
+      "text": "Mechanism of action. Blocks serotonin receptors on gut nerves and in the brain's vomiting center, so the nausea signal never gets delivered."
+    },
+    "80bd30ba4a56067b": {
+      "file": "80bd30ba4a56067b.mp3",
+      "ms": 5759,
+      "text": "Simplified. Cuts the serotonin phone line between the gut and the vomiting center."
+    },
+    "9b0cdb1ecd37b0bc": {
+      "file": "9b0cdb1ecd37b0bc.mp3",
+      "ms": 32183,
+      "text": "Nursing considerations. Check ECG and correct low potassium or magnesium before use in at-risk patients; Avoid with other QT-prolonging drugs such as haloperidol or antiarrhythmics; Report agitation, fever, or muscle twitching in patients also on serotonergic drugs; Assess bowel pattern; encourage fluids and fiber for constipation; Do not give with apomorphine; profound hypotension can result."
+    }
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "lactate_perfusion",
+  "title": "Lactate: the perfusion alarm",
+  "system": "Sepsis and shock",
+  "category": "labs",
+  "summary": "Cells short of oxygen make lactate. What the level means, hidden shock, and lactate clearance.",
+  "clientNeeds": [
+    "Reduction of Risk Potential",
+    "Physiological Adaptation"
+  ],
+  "topics": [
+    "lactate",
+    "lactic",
+    "sepsis",
+    "perfusion"
+  ],
+  "terms": [
+    "(serum )?lactate( level)?|lactic acid(osis)?",
+    "anaerobic metabolism",
+    "lactate clearance"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Lactate: the perfusion alarm",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Blood pressure tells you about the pipes. Lactate tells you whether the tissues are actually getting enough oxygen. Let's see why."
+    },
+    {
+      "action": "draw",
+      "id": "cell",
+      "asset": "anaerobic_cell",
+      "at": [
+        0.5,
+        0.47
+      ],
+      "w": 0.56,
+      "narration": "Every cell first splits glucose into pyruvate. That first step makes only a little energy."
+    },
+    {
+      "action": "label",
+      "id": "mito",
+      "text": "mitochondrion",
+      "at": [
+        0.14,
+        0.87
+      ],
+      "point": [
+        0.33,
+        0.62
+      ],
+      "size": 0.04,
+      "color": "green",
+      "narration": "With enough oxygen, pyruvate enters the mitochondria and yields about thirty molecules of ATP from each glucose. That is aerobic metabolism."
+    },
+    {
+      "action": "animate",
+      "target": "cell",
+      "narration": "Without enough oxygen, the cell takes a shortcut. Pyruvate is turned into lactate, which yields only two ATP. The cell survives for a while, but lactate pours out into the blood."
+    },
+    {
+      "action": "write",
+      "id": "acid",
+      "text": "Lactate ↑ = tissues short of oxygen",
+      "at": [
+        0.62,
+        0.87
+      ],
+      "size": 0.036,
+      "color": "red",
+      "narration": "So a rising lactate means the tissues are not getting enough oxygen. Lactic acid also lowers the bicarbonate, causing a metabolic acidosis."
+    },
+    {
+      "action": "erase",
+      "narration": "How is the number read?"
+    },
+    {
+      "action": "write",
+      "id": "unit",
+      "text": "Serum lactate (mmol/L)",
+      "at": [
+        0.5,
+        0.1
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Lactate is reported in millimoles per liter, even in the United States."
+    },
+    {
+      "action": "write",
+      "id": "r1",
+      "text": "Below 2: normal",
+      "at": [
+        0.05,
+        0.27
+      ],
+      "size": 0.042,
+      "color": "green",
+      "align": "left",
+      "narration": "Below 2 is normal."
+    },
+    {
+      "action": "write",
+      "id": "r2",
+      "text": "2 or more: hypoperfusion. Report; remeasure in 2–4 h",
+      "at": [
+        0.05,
+        0.43
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "align": "left",
+      "narration": "Two or higher in a client with a suspected infection signals hypoperfusion. Report it, and remeasure within 2 to 4 hours to see which way it is going."
+    },
+    {
+      "action": "write",
+      "id": "r3",
+      "text": "4 or more: 30 mL/kg fluids, even with a normal BP",
+      "at": [
+        0.05,
+        0.59
+      ],
+      "size": 0.042,
+      "color": "red",
+      "align": "left",
+      "narration": "Four or higher triggers a 30 milliliter per kilogram crystalloid bolus, even when the blood pressure looks normal, and it carries a much higher risk of death."
+    },
+    {
+      "action": "highlight",
+      "target": "r3",
+      "color": "highlight",
+      "narration": "Here is the trap. A client can have a normal blood pressure and a lactate of 4 or more. That is hidden, or cryptic, shock: the vessels squeeze hard to hold the pressure up while the tissues starve."
+    },
+    {
+      "action": "write",
+      "id": "r4",
+      "text": "Pressor needed for MAP ≥ 65 + lactate still > 2 after fluids = septic shock",
+      "at": [
+        0.05,
+        0.78
+      ],
+      "size": 0.036,
+      "color": "purple",
+      "align": "left",
+      "narration": "If a client needs a vasopressor to keep the mean arterial pressure at 65 or more, and the lactate is still above 2 after adequate fluids, that is septic shock."
+    },
+    {
+      "action": "erase",
+      "narration": "A lactate is a trend, not a snapshot. Watch how fast it clears."
+    },
+    {
+      "action": "write",
+      "id": "cl1",
+      "text": "Clearance = (first − repeat) ÷ first",
+      "at": [
+        0.5,
+        0.13
+      ],
+      "size": 0.048,
+      "color": "teal",
+      "narration": "Lactate clearance compares the repeat value with the first one."
+    },
+    {
+      "action": "write",
+      "id": "cl2",
+      "text": "4.8 → 2.6: (4.8 − 2.6) ÷ 4.8 ≈ 46% cleared ✓",
+      "at": [
+        0.5,
+        0.29
+      ],
+      "size": 0.042,
+      "color": "green",
+      "narration": "For example, a lactate of 4.8 that falls to 2.6 has cleared by about 46 percent. The resuscitation is working: oxygen is reaching the tissues again."
+    },
+    {
+      "action": "write",
+      "id": "cl3",
+      "text": "3.1 → 4.0: rising → perfusion worse → escalate",
+      "at": [
+        0.5,
+        0.45
+      ],
+      "size": 0.042,
+      "color": "red",
+      "narration": "A lactate that rises despite treatment means perfusion is getting worse. Escalate at once: the client may need more fluid, a vasopressor, or a search for an uncontrolled source of infection."
+    },
+    {
+      "action": "write",
+      "id": "cl4",
+      "text": "Pair it with: urine ≥ 0.5 mL/kg/h · capillary refill · mental status · skin",
+      "at": [
+        0.5,
+        0.63
+      ],
+      "size": 0.036,
+      "color": "ink",
+      "narration": "Lactate is one marker among several. Pair it with the bedside signs of perfusion: urine output of at least half a milliliter per kilogram per hour, capillary refill, mental status and the skin."
+    },
+    {
+      "action": "write",
+      "id": "cl5",
+      "text": "Other causes of a high lactate: seizure, liver failure, metformin, epinephrine",
+      "at": [
+        0.5,
+        0.83
+      ],
+      "size": 0.034,
+      "color": "purple",
+      "narration": "Lactate can also rise for other reasons: a seizure, liver failure that slows its clearance, metformin, or an epinephrine infusion. Read it with the whole picture."
+    },
+    {
+      "action": "showFigure",
+      "figure": "acid-base-imbalances",
+      "narration": "Lactic acid from shock is one of the causes of metabolic acidosis in this table."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "No O₂ → pyruvate becomes lactate (2 ATP)",
+        "Lactate 2 or more: report and remeasure in 2–4 h",
+        "Lactate 4 or more: 30 mL/kg fluids, even with a normal BP",
+        "Falling lactate: resuscitation is working",
+        "Rising lactate: perfusion worse, escalate"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with sepsis had a lactate of 4.6 mmol/L at 0900. After 2 L of crystalloid, the 1200 lactate is 5.2 mmol/L and the BP is 104/62 mm Hg. How should the nurse interpret this?",
+        "options": [
+          {
+            "text": "The fluids are working, because the systolic BP is above 90",
+            "correct": false,
+            "explanation": "Blood pressure can be held up by vasoconstriction while the tissues starve. The lactate trend is the better perfusion marker here."
+          },
+          {
+            "text": "The lactate rose only because lactated Ringer's contains lactate",
+            "correct": false,
+            "explanation": "The liver metabolizes the lactate in lactated Ringer's, and it does not meaningfully raise the serum lactate. Never explain away a rising value this way."
+          },
+          {
+            "text": "This rise is expected on the first day; recheck the lactate in 24 hours",
+            "correct": false,
+            "explanation": "A rising lactate is never expected during resuscitation, and in sepsis it is repeated within hours, not a day."
+          },
+          {
+            "text": "Tissue perfusion is worsening despite fluids; escalate to the provider now",
+            "correct": true,
+            "explanation": "A rising lactate after fluids means oxygen delivery is still failing. The BP looks acceptable, but the tissues are not; the client may need a vasopressor or source control."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Which client's lactate result should the nurse act on first?",
+        "options": [
+          {
+            "text": "After a 5-minute seizure, lactate 3.0 mmol/L",
+            "correct": false,
+            "explanation": "Muscle activity during a seizure raises the lactate briefly. It is expected and usually clears within hours."
+          },
+          {
+            "text": "Septic shock on day 2, lactate 1.6 mmol/L, down from 3.9 mmol/L",
+            "correct": false,
+            "explanation": "This lactate has returned to normal: the resuscitation worked."
+          },
+          {
+            "text": "Suspected sepsis, BP 122/76 mm Hg, lactate 4.3 mmol/L",
+            "correct": true,
+            "explanation": "A lactate of 4 or more is hidden shock even with a normal BP. It needs a 30 mL/kg fluid bolus and urgent escalation."
+          },
+          {
+            "text": "Healthy client after surgery, lactate 1.2 mmol/L",
+            "correct": false,
+            "explanation": "This lactate is normal and needs no action."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

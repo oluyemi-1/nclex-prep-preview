@@ -1,0 +1,53 @@
+{
+  "folder": "dexamethasone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "23846b9bc02dea44": {
+      "file": "23846b9bc02dea44.mp3",
+      "ms": 7616,
+      "text": "Dexamethasone, brand Decadron or Hemady. Class: Corticosteroid (long-acting glucocorticoid)."
+    },
+    "bd317d52afec893d": {
+      "file": "bd317d52afec893d.mp3",
+      "ms": 13560,
+      "text": "Uses. Cerebral edema from brain tumors; Severe allergic and inflammatory conditions; Preventing chemotherapy nausea and vomiting; Fetal lung maturity in threatened preterm birth."
+    },
+    "3585762fc12da7d9": {
+      "file": "3585762fc12da7d9.mp3",
+      "ms": 16765,
+      "text": "Quick tip. About 25-30 times as potent as hydrocortisone with almost no salt-retaining effect - expect a steep glucose rise, masked infection, and a taper rather than an abrupt stop after longer courses."
+    },
+    "41c40543875d3f89": {
+      "file": "41c40543875d3f89.mp3",
+      "ms": 15557,
+      "text": "Administration. Oral once daily in the morning with food or milk. IV push slowly over 1-4 minutes - a rapid push can cause intense perineal burning or itching - or deep IM into a large muscle."
+    },
+    "d8ac776c2fa98f0c": {
+      "file": "d8ac776c2fa98f0c.mp3",
+      "ms": 15650,
+      "text": "Side effects. Hyperglycemia, Insomnia and restlessness, Infection risk, Euphoria, mood swings or psychosis, Stomach ulcer or GI bleeding, Increased appetite and weight gain."
+    },
+    "178fedc4960cc86b": {
+      "file": "178fedc4960cc86b.mp3",
+      "ms": 17043,
+      "text": "Mechanism of action. Activates glucocorticoid receptors to turn off genes for inflammatory chemicals and tighten leaky capillaries, shrinking swelling; it has almost no aldosterone-like action, so it does not hold sodium."
+    },
+    "a68430549df7a367": {
+      "file": "a68430549df7a367.mp3",
+      "ms": 6827,
+      "text": "Simplified. Heavy-duty, long-acting cortisol that quiets swelling without making the body hang on to salt."
+    },
+    "3af630b2d9109586": {
+      "file": "3af630b2d9109586.mp3",
+      "ms": 48019,
+      "text": "Nursing considerations. After a morning dose glucose tends to peak in the afternoon and evening; check before meals and at bedtime, even in patients without diabetes; Fever and redness may be muted - follow WBC trends, wounds and lung sounds, and avoid live vaccines; Antenatal use: 6 mg IM every 12 hours for 4 doses between 24 and 34 weeks to mature fetal lungs; monitor the mother's glucose; Give with a meal, report black stools or stomach pain, and expect a PPI or H2 blocker for patients at GI risk; After more than about 2-3 weeks of use, taper as ordered - abrupt withdrawal can trigger adrenal crisis."
+    }
+  }
+}

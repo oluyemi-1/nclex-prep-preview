@@ -1,0 +1,53 @@
+{
+  "folder": "gabapentin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "d1b076308dc79861": {
+      "file": "d1b076308dc79861.mp3",
+      "ms": 9102,
+      "text": "Gabapentin, brand Neurontin or Gralise or Horizant. Class: Anticonvulsant / neuropathic pain agent."
+    },
+    "bae3f793ee665373": {
+      "file": "bae3f793ee665373.mp3",
+      "ms": 8173,
+      "text": "Uses. Add-on therapy for partial seizures; Postherpetic neuralgia and diabetic nerve pain; Restless legs syndrome."
+    },
+    "2c17586e08d5a124": {
+      "file": "2c17586e08d5a124.mp3",
+      "ms": 9567,
+      "text": "Quick tip. Drowsiness and dizziness make falls the main danger. Taper over at least a week; stopping suddenly can trigger seizures."
+    },
+    "b26ab8e1a573085e": {
+      "file": "b26ab8e1a573085e.mp3",
+      "ms": 11564,
+      "text": "Administration. Orally with or without food, usually three times daily; separate from antacids by 2 hr. Doses are reduced for kidney impairment."
+    },
+    "d6f046e224a7d6a8": {
+      "file": "d6f046e224a7d6a8.mp3",
+      "ms": 8081,
+      "text": "Side effects. Drowsiness, Dizziness, Unsteady gait, Swelling of feet and legs, Weight gain, Fatigue."
+    },
+    "c154b90cf517b1ff": {
+      "file": "c154b90cf517b1ff.mp3",
+      "ms": 11331,
+      "text": "Mechanism of action. Binds a subunit of voltage-gated calcium channels on nerve endings, reducing the release of excitatory neurotransmitters."
+    },
+    "9ddd7b3515aad430": {
+      "file": "9ddd7b3515aad430.mp3",
+      "ms": 6594,
+      "text": "Simplified. Puts a brake on overexcited nerves so they stop firing pain and seizure signals."
+    },
+    "6e97a06cae9d3578": {
+      "file": "6e97a06cae9d3578.mp3",
+      "ms": 31208,
+      "text": "Nursing considerations. Fall precautions and no driving until the response is known; Avoid alcohol and other CNS depressants; respiratory depression is possible with opioids; Monitor for new depression or suicidal thoughts, as with all anticonvulsants; Check renal function; the drug is cleared unchanged by the kidneys; Full pain relief may take 1-2 weeks; the dose is increased gradually."
+    }
+  }
+}

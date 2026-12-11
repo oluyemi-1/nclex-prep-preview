@@ -1,0 +1,53 @@
+{
+  "folder": "omeprazole",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "60547ae664d3015e": {
+      "file": "60547ae664d3015e.mp3",
+      "ms": 6130,
+      "text": "Omeprazole, brand Prilosec or Zegerid. Class: Proton pump inhibitor (PPI)."
+    },
+    "92395c3a5c5309b3": {
+      "file": "92395c3a5c5309b3.mp3",
+      "ms": 12074,
+      "text": "Uses. GERD and erosive esophagitis; Peptic ulcer disease; H. pylori eradication (with antibiotics); Zollinger-Ellison syndrome."
+    },
+    "9d856012a47cfdb0": {
+      "file": "9d856012a47cfdb0.mp3",
+      "ms": 13468,
+      "text": "Quick tip. Take 30-60 minutes before breakfast and swallow capsules whole. Long-term use raises the risk of C. diff, fractures, low magnesium, and B12 deficiency."
+    },
+    "a1d9fcf4c0341fb0": {
+      "file": "a1d9fcf4c0341fb0.mp3",
+      "ms": 11564,
+      "text": "Administration. PO before the first meal of the day; delayed-release capsules can be opened and the pellets sprinkled on applesauce, but never chewed or crushed."
+    },
+    "babc11a6027b63db": {
+      "file": "babc11a6027b63db.mp3",
+      "ms": 11331,
+      "text": "Side effects. Headache, Diarrhea (C. diff risk), Nausea, Fractures (long-term), Low magnesium, cramps, Interstitial nephritis."
+    },
+    "1fad5fe2df6d658f": {
+      "file": "1fad5fe2df6d658f.mp3",
+      "ms": 13235,
+      "text": "Mechanism of action. Permanently shuts down the H+/K+ ATPase proton pump in stomach parietal cells - the final step in acid production - until new pumps are made."
+    },
+    "7682b6dde0189afd": {
+      "file": "7682b6dde0189afd.mp3",
+      "ms": 5433,
+      "text": "Simplified. Unplugs the acid pump itself, so almost no acid gets made."
+    },
+    "9ea68198bbfee07f": {
+      "file": "9ea68198bbfee07f.mp3",
+      "ms": 27771,
+      "text": "Nursing considerations. Give before meals because the pump has to be active for the drug to bind it; Reassess the need after 8 weeks and use the lowest effective dose; Check magnesium and B12 with use beyond a year; Blunts clopidogrel activation; pantoprazole is preferred in that combination; Taper rather than stop cold - rebound acid is common."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "propranolol",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "fbce15a0970018cb": {
+      "file": "fbce15a0970018cb.mp3",
+      "ms": 6966,
+      "text": "Propranolol, brand Inderal or Inderal LA. Class: Beta blocker (nonselective)."
+    },
+    "46e392b89c6a594b": {
+      "file": "46e392b89c6a594b.mp3",
+      "ms": 7059,
+      "text": "Uses. Hypertension; Migraine prevention; Essential tremor; Performance anxiety."
+    },
+    "488f08430f172106": {
+      "file": "488f08430f172106.mp3",
+      "ms": 10635,
+      "text": "Quick tip. Nonselective means it blocks beta-2 in the lungs too - contraindicated in asthma and COPD because it can trigger bronchospasm."
+    },
+    "dd638569eae714a9": {
+      "file": "dd638569eae714a9.mp3",
+      "ms": 12353,
+      "text": "Administration. Give consistently with food to improve absorption; extended-release once daily, do not crush. IV only for emergencies with continuous ECG."
+    },
+    "3d31e73703944205": {
+      "file": "3d31e73703944205.mp3",
+      "ms": 7755,
+      "text": "Side effects. Bradycardia, Bronchospasm, Hypotension, Fatigue, Depression, Masked hypoglycemia."
+    },
+    "6f633a0e21383fe3": {
+      "file": "6f633a0e21383fe3.mp3",
+      "ms": 11796,
+      "text": "Mechanism of action. Blocks both beta-1 (heart) and beta-2 (lungs, vessels) receptors, slowing the heart and blunting the body's adrenaline response."
+    },
+    "5ec0c845b1334a8b": {
+      "file": "5ec0c845b1334a8b.mp3",
+      "ms": 6037,
+      "text": "Simplified. Mutes adrenaline everywhere - heart, lungs, and nerves."
+    },
+    "6519b43345854a90": {
+      "file": "6519b43345854a90.mp3",
+      "ms": 34783,
+      "text": "Nursing considerations. Assess lung sounds and respiratory history; avoid in asthma, COPD, and heart block; Hold for HR under 60 or SBP under 90 and notify the provider; Taper gradually - abrupt withdrawal can cause rebound hypertension and angina; Monitor diabetics closely; hypoglycemia warning signs are hidden except sweating; Screen for mood changes; report new depression or vivid dreams."
+    }
+  }
+}

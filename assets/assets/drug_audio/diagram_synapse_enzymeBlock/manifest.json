@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_synapse_enzymeBlock",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "1df8cad5281a434f": {
+      "file": "1df8cad5281a434f.mp3",
+      "ms": 9613,
+      "text": "An enzyme in the gap normally chops up acetylcholine. Blocking the enzyme lets acetylcholine linger, supporting memory pathways."
+    },
+    "d5d686a0507d9c17": {
+      "file": "d5d686a0507d9c17.mp3",
+      "ms": 5062,
+      "text": "Presynaptic neuron. What does the sending neuron release into the gap?"
+    },
+    "1eb91d5881f6d85d": {
+      "file": "1eb91d5881f6d85d.mp3",
+      "ms": 5991,
+      "text": "acetylcholine. It is packaged in vesicles and released when the neuron fires."
+    },
+    "5c408a0166c8b897": {
+      "file": "5c408a0166c8b897.mp3",
+      "ms": 5666,
+      "text": "Synaptic cleft. What happens to acetylcholine in the gap with this drug on board?"
+    },
+    "7dd01e4d33985a14": {
+      "file": "7dd01e4d33985a14.mp3",
+      "ms": 7523,
+      "text": "It is broken down more slowly because the enzyme is inhibited, so more of it reaches the receptors."
+    },
+    "8b7f3e98847e8d41": {
+      "file": "8b7f3e98847e8d41.mp3",
+      "ms": 5480,
+      "text": "Acetylcholine receptors. What does the drug do at acetylcholine receptors?"
+    },
+    "a2285b6960d1f8ae": {
+      "file": "a2285b6960d1f8ae.mp3",
+      "ms": 2461,
+      "text": "They receive acetylcholine for longer."
+    },
+    "3c7d7a13450849b5": {
+      "file": "3c7d7a13450849b5.mp3",
+      "ms": 5283,
+      "text": "The drug. Where does the drug act — and what should the nurse watch for?"
+    },
+    "b625da54b96184de": {
+      "file": "b625da54b96184de.mp3",
+      "ms": 9706,
+      "text": "On the breakdown enzyme (acetylcholinesterase). Expect GI upset and watch for bradycardia — cholinergic effects."
+    }
+  }
+}

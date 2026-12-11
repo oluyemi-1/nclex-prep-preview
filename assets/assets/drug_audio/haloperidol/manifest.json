@@ -1,0 +1,53 @@
+{
+  "folder": "haloperidol",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "ec4bd88ac7e74542": {
+      "file": "ec4bd88ac7e74542.mp3",
+      "ms": 6873,
+      "text": "Haloperidol, brand Haldol. Class: First-generation (typical) antipsychotic."
+    },
+    "249c5161e6ebcafa": {
+      "file": "249c5161e6ebcafa.mp3",
+      "ms": 7570,
+      "text": "Uses. Schizophrenia and acute psychosis; Severe agitation and delirium; Tourette syndrome tics."
+    },
+    "0f7e2069f5a3d2e9": {
+      "file": "0f7e2069f5a3d2e9.mp3",
+      "ms": 15279,
+      "text": "Quick tip. High risk of EPS. Acute dystonia (neck or eye spasm) is treated with IM benztropine or diphenhydramine; fever plus rigidity means NMS, an emergency."
+    },
+    "7875f833c5f5953d": {
+      "file": "7875f833c5f5953d.mp3",
+      "ms": 15279,
+      "text": "Administration. Oral doses with water or food; IM lactate for agitation; decanoate is a deep IM depot every 4 weeks using Z-track. IV use requires ECG monitoring."
+    },
+    "72a349ca43b11f14": {
+      "file": "72a349ca43b11f14.mp3",
+      "ms": 12399,
+      "text": "Side effects. Extrapyramidal symptoms, Drowsiness, QT prolongation, Orthostatic hypotension, Dry mouth, Fever with rigidity (NMS)."
+    },
+    "24a2e4f462252ce1": {
+      "file": "24a2e4f462252ce1.mp3",
+      "ms": 11935,
+      "text": "Mechanism of action. Strongly blocks dopamine D2 receptors, quieting hallucinations and delusions but also the movement pathways that rely on dopamine."
+    },
+    "34fba3b534128dbb": {
+      "file": "34fba3b534128dbb.mp3",
+      "ms": 5712,
+      "text": "Simplified. Blocks dopamine everywhere: fewer voices, stiffer muscles."
+    },
+    "1bdafe8677443c9c": {
+      "file": "1bdafe8677443c9c.mp3",
+      "ms": 29582,
+      "text": "Nursing considerations. Screen with the AIMS scale for tardive dyskinesia, which can be permanent; Check ECG and electrolytes before IV use and with other QT-prolonging drugs; Rise slowly; monitor orthostatic BP; Sun protection and fluids; report constipation or trouble urinating; Black box warning: not for dementia-related psychosis in older adults."
+    }
+  }
+}

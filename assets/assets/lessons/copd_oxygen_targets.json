@@ -1,0 +1,289 @@
+{
+  "id": "copd_oxygen_targets",
+  "title": "COPD: oxygen to a target",
+  "system": "Respiratory",
+  "category": "medsurg",
+  "summary": "Why too much oxygen raises CO₂ in a retainer, the 88–92% target, devices, and never withholding oxygen.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies",
+    "Safety and Infection Control"
+  ],
+  "topics": [
+    "copd",
+    "chronic obstructive",
+    "emphysema",
+    "oxygen",
+    "respiratory acidosis"
+  ],
+  "terms": [
+    "COPD|chronic obstructive( pulmonary disease)?|emphysema",
+    "88%? (to|and|-|–) ?92%",
+    "hypoxic drive|CO2 narcosis|carbon dioxide narcosis",
+    "Venturi( mask)?",
+    "pursed[- ]lip"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "COPD: oxygen to a target, not to 100%",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.046,
+      "color": "teal",
+      "narration": "In chronic obstructive pulmonary disease, air is trapped behind narrowed, floppy airways, and the client cannot breathe out all the carbon dioxide."
+    },
+    {
+      "action": "draw",
+      "id": "br",
+      "asset": "diagram:bronchiole:anticholinergic",
+      "at": [
+        0.26,
+        0.47
+      ],
+      "w": 0.44,
+      "narration": "Chronic inflammation thickens the airway walls, and the smooth muscle narrows them further. Long-acting bronchodilators, such as anticholinergic inhalers, hold them open day to day."
+    },
+    {
+      "action": "write",
+      "id": "c1",
+      "text": "Chronic CO₂ retention:\nPaCO₂ ↑ · HCO₃⁻ ↑ · pH near normal",
+      "at": [
+        0.52,
+        0.32
+      ],
+      "size": 0.036,
+      "color": "purple",
+      "align": "left",
+      "narration": "Many clients with severe COPD retain carbon dioxide all the time. Over days, the kidneys hold on to bicarbonate to balance it, so the pH sits near normal. That is a compensated respiratory acidosis."
+    },
+    {
+      "action": "write",
+      "id": "c2",
+      "text": "Baseline SpO₂ may be 88–92%",
+      "at": [
+        0.52,
+        0.58
+      ],
+      "size": 0.038,
+      "color": "blue",
+      "align": "left",
+      "narration": "Their usual oxygen saturation may sit around 88 to 92 percent, and that can be their baseline."
+    },
+    {
+      "action": "erase",
+      "narration": "So what happens if this client gets too much oxygen?"
+    },
+    {
+      "action": "write",
+      "id": "m1",
+      "text": "Old idea: oxygen takes away the 'hypoxic drive'",
+      "at": [
+        0.5,
+        0.12
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "narration": "The classic teaching says these clients breathe only because their oxygen is low, so oxygen removes their drive to breathe. That is only a small part of the story."
+    },
+    {
+      "action": "write",
+      "id": "m2",
+      "text": "The main reasons CO₂ rises:",
+      "at": [
+        0.5,
+        0.26
+      ],
+      "size": 0.044,
+      "color": "teal",
+      "narration": "Carbon dioxide rises mainly for two other reasons."
+    },
+    {
+      "action": "write",
+      "id": "m3",
+      "text": "1. Vessels around poorly ventilated alveoli relax → more V/Q mismatch",
+      "at": [
+        0.05,
+        0.42
+      ],
+      "size": 0.038,
+      "color": "ink",
+      "align": "left",
+      "narration": "First, the lungs normally narrow the vessels around poorly ventilated alveoli, sending blood to better ones. Extra oxygen relaxes those vessels, so blood flows past air sacs that cannot clear carbon dioxide, and the mismatch worsens."
+    },
+    {
+      "action": "write",
+      "id": "m4",
+      "text": "2. Oxygen pushes CO₂ off hemoglobin (Haldane effect)",
+      "at": [
+        0.05,
+        0.58
+      ],
+      "size": 0.038,
+      "color": "ink",
+      "align": "left",
+      "narration": "Second, oxygen-rich hemoglobin carries less carbon dioxide, so more is released into the blood."
+    },
+    {
+      "action": "write",
+      "id": "m5",
+      "text": "Too much O₂ → CO₂ narcosis: headache, drowsy, confused, slow shallow breathing",
+      "at": [
+        0.05,
+        0.78
+      ],
+      "size": 0.038,
+      "color": "red",
+      "align": "left",
+      "narration": "Either way, the result is carbon dioxide narcosis: headache, drowsiness, confusion, and slow, shallow breathing."
+    },
+    {
+      "action": "highlight",
+      "target": "m5",
+      "color": "highlight",
+      "narration": "A client with COPD who becomes sleepy on high-flow oxygen needs an ABG and the provider, not a nap."
+    },
+    {
+      "action": "erase",
+      "narration": "So oxygen is given to a target, and it is never withheld from a hypoxemic client."
+    },
+    {
+      "action": "write",
+      "id": "t1",
+      "text": "Target SpO₂ 88–92% (or as prescribed)",
+      "at": [
+        0.5,
+        0.13
+      ],
+      "size": 0.05,
+      "color": "green",
+      "narration": "The usual target for a client known to retain carbon dioxide is a saturation of 88 to 92 percent."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "Nasal cannula 1–2 L/min, or Venturi mask 24–28%",
+      "at": [
+        0.5,
+        0.29
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "narration": "Start low: a nasal cannula at 1 to 2 liters per minute, or a Venturi mask, which delivers an exact percentage such as 24 or 28 percent."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "SpO₂ below 88%? Increase O₂ and report. Never withhold it.",
+      "at": [
+        0.5,
+        0.45
+      ],
+      "size": 0.042,
+      "color": "red",
+      "narration": "If the saturation is below 88 percent, increase the oxygen and report. Hypoxemia kills faster than carbon dioxide does."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "Pursed-lip breathing · upright, leaning forward",
+      "at": [
+        0.5,
+        0.61
+      ],
+      "size": 0.042,
+      "color": "teal",
+      "narration": "Teach pursed-lip breathing: in through the nose, out slowly through pursed lips. It keeps the airways open longer and lets trapped air out. Sitting upright and leaning forward helps the diaphragm."
+    },
+    {
+      "action": "write",
+      "id": "t5",
+      "text": "Home O₂: no smoking, candles or open flames nearby",
+      "at": [
+        0.5,
+        0.77
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "narration": "With home oxygen: no smoking, candles or open flames nearby. Oxygen does not explode, but it makes anything that burns burn fiercely."
+    },
+    {
+      "action": "showFigure",
+      "figure": "oxygen-delivery-devices",
+      "narration": "Here are the oxygen devices, with how much each delivers."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "COPD: chronic CO₂ retention, HCO₃⁻ ↑",
+        "Too much O₂ worsens V/Q mismatch → CO₂ ↑",
+        "Target SpO₂ 88–92%; Venturi for an exact FiO₂",
+        "Never withhold O₂ from hypoxemia",
+        "Drowsy + slow RR on O₂: think CO₂ narcosis"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with COPD on oxygen at 6 L/min by nasal cannula has an SpO₂ of 99%. The client has become drowsy, with respirations of 10/min. What should the nurse do first?",
+        "options": [
+          {
+            "text": "Remove the oxygen until the client wakes up",
+            "correct": false,
+            "explanation": "Stopping oxygen abruptly can drop the saturation dangerously. Reduce it to the target instead."
+          },
+          {
+            "text": "Let the client rest, since a saturation of 99% shows good oxygenation",
+            "correct": false,
+            "explanation": "A high saturation says nothing about ventilation. Rising CO₂ is causing the drowsiness."
+          },
+          {
+            "text": "Switch to a nonrebreather mask",
+            "correct": false,
+            "explanation": "That delivers even more oxygen and would worsen the CO₂ retention."
+          },
+          {
+            "text": "Reduce the oxygen toward the prescribed target and notify the provider",
+            "correct": true,
+            "explanation": "Drowsiness and slow breathing on high-flow oxygen suggest CO₂ narcosis. Titrate down toward 88 to 92% and report for an ABG; do not stop the oxygen completely."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with COPD arrives with an SpO₂ of 82% and severe dyspnea. A colleague says not to give oxygen because of the hypoxic drive. Which response is best?",
+        "options": [
+          {
+            "text": "Agree, and give no oxygen until the ABG results are back",
+            "correct": false,
+            "explanation": "Withholding oxygen at a saturation of 82% risks hypoxic injury and cardiac arrest."
+          },
+          {
+            "text": "Give oxygen at 15 L/min by nonrebreather until the SpO₂ is 100%",
+            "correct": false,
+            "explanation": "Aiming for 100% in a CO₂ retainer worsens hypercapnia. Treat to the target."
+          },
+          {
+            "text": "Give oxygen titrated to 88–92% and monitor the client closely",
+            "correct": true,
+            "explanation": "Hypoxemia is the immediate threat. Controlled oxygen to a target treats it while limiting CO₂ retention."
+          },
+          {
+            "text": "Coach pursed-lip breathing instead of giving oxygen",
+            "correct": false,
+            "explanation": "Pursed-lip breathing helps, but it cannot correct a saturation of 82%."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

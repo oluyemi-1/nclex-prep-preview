@@ -1,0 +1,273 @@
+{
+  "id": "erythropoiesis_ckd",
+  "title": "Kidneys, EPO and anemia",
+  "system": "Hematology",
+  "category": "medsurg",
+  "summary": "How the kidney's erythropoietin drives red cell production, why chronic kidney disease causes anemia, and ESA nursing points.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies"
+  ],
+  "terms": [
+    "erythropoietin|epoetin(?: alfa)?|darbepoetin|EPO",
+    "anemia",
+    "CKD|chronic kidney disease|end-stage (?:renal|kidney) disease|ESRD|ESKD"
+  ],
+  "topics": [
+    "anemia",
+    "chronic kidney",
+    "ckd",
+    "renal failure",
+    "erythropoie"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Kidneys, EPO and red cells",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Why do so many clients with chronic kidney disease have anemia? The answer starts in the kidney."
+    },
+    {
+      "action": "draw",
+      "id": "kid",
+      "asset": "kidney",
+      "at": [
+        0.15,
+        0.46
+      ],
+      "w": 0.2,
+      "narration": "Special cells in the kidney sense how much oxygen the blood is delivering."
+    },
+    {
+      "action": "label",
+      "id": "sense",
+      "text": "senses low O₂",
+      "at": [
+        0.15,
+        0.84
+      ],
+      "point": [
+        0.17,
+        0.6
+      ],
+      "color": "blue",
+      "size": 0.04,
+      "narration": "When oxygen delivery drops, from anemia, blood loss or high altitude, the kidney responds."
+    },
+    {
+      "action": "drawArrow",
+      "id": "epo",
+      "from": [
+        0.28,
+        0.42
+      ],
+      "to": [
+        0.5,
+        0.42
+      ],
+      "color": "purple",
+      "label": "EPO",
+      "bend": -0.3,
+      "narration": "It releases a hormone called erythropoietin, or E P O, into the blood."
+    },
+    {
+      "action": "animate",
+      "target": "kid",
+      "narration": "Watch the hormone leave the kidney."
+    },
+    {
+      "action": "draw",
+      "id": "bone",
+      "asset": "bone_marrow",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "w": 0.13,
+      "narration": "E P O travels to the red bone marrow, inside bones such as the pelvis, sternum and long bones."
+    },
+    {
+      "action": "highlight",
+      "target": "bone",
+      "color": "highlight",
+      "narration": "There, it stimulates stem cells to make more red blood cells."
+    },
+    {
+      "action": "drawArrow",
+      "id": "out",
+      "from": [
+        0.68,
+        0.42
+      ],
+      "to": [
+        0.76,
+        0.42
+      ],
+      "color": "red",
+      "narration": "New red cells are released into the circulation."
+    },
+    {
+      "action": "draw",
+      "id": "rbc",
+      "asset": "red_blood_cells",
+      "at": [
+        0.87,
+        0.44
+      ],
+      "w": 0.22,
+      "narration": "They carry more oxygen, so the kidney's signal quiets down again. A neat feedback loop."
+    },
+    {
+      "action": "animate",
+      "target": "rbc",
+      "narration": "That keeps the hemoglobin steady in health."
+    },
+    {
+      "action": "erase",
+      "narration": "Now damage the kidneys."
+    },
+    {
+      "action": "draw",
+      "id": "kid2",
+      "asset": "kidney",
+      "at": [
+        0.15,
+        0.42
+      ],
+      "w": 0.2,
+      "narration": "In chronic kidney disease, the tissue that makes E P O is lost."
+    },
+    {
+      "action": "write",
+      "id": "ckd",
+      "text": "CKD → little EPO → anemia",
+      "at": [
+        0.15,
+        0.82
+      ],
+      "size": 0.04,
+      "color": "red",
+      "narration": "Little E P O is released, the marrow is not stimulated, and a normocytic anemia develops."
+    },
+    {
+      "action": "write",
+      "id": "sx",
+      "text": "Hgb ↓: fatigue, pallor, dyspnea, feeling cold",
+      "at": [
+        0.33,
+        0.2
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "align": "left",
+      "narration": "The client feels tired, looks pale, gets short of breath on exertion, and may feel cold."
+    },
+    {
+      "action": "write",
+      "id": "tx",
+      "text": "Treat: ESA (epoetin alfa, darbepoetin) + iron",
+      "at": [
+        0.33,
+        0.44
+      ],
+      "size": 0.04,
+      "color": "green",
+      "align": "left",
+      "narration": "Treatment replaces the missing signal with an erythropoiesis-stimulating agent, such as epoetin alfa or darbepoetin, plus iron, because the marrow needs iron to build hemoglobin."
+    },
+    {
+      "action": "write",
+      "id": "watch",
+      "text": "Check BP · report Hgb above ~11 g/dL",
+      "at": [
+        0.33,
+        0.68
+      ],
+      "size": 0.04,
+      "color": "orange",
+      "align": "left",
+      "narration": "Nursing points: E S As can raise blood pressure and increase the risk of clots and stroke. Check blood pressure, and hold the dose and report if the hemoglobin rises above about 11 grams per deciliter."
+    },
+    {
+      "action": "highlight",
+      "target": "watch",
+      "color": "highlight",
+      "narration": "This safety point is a favorite on the exam."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Low O₂ → kidney releases EPO → marrow makes RBCs",
+        "CKD → little EPO → normocytic anemia",
+        "Treat with an ESA plus iron",
+        "ESA risks: hypertension, clots; hold if Hgb above ~11 g/dL"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with chronic kidney disease has a hemoglobin of 8.9 g/dL. Which explanation of the anemia is accurate?",
+        "options": [
+          {
+            "text": "The kidneys make too little erythropoietin to stimulate the bone marrow",
+            "correct": true,
+            "explanation": "Correct. The missing hormone signal is the main cause, which is why an ESA works."
+          },
+          {
+            "text": "Uremic toxins have destroyed the bone marrow",
+            "correct": false,
+            "explanation": "Uremia shortens red cell life a little, but the marrow still works and responds well to an ESA. The main cause is missing EPO."
+          },
+          {
+            "text": "The kidneys filter red blood cells out into the urine",
+            "correct": false,
+            "explanation": "Red cells are not lost through the kidneys in this anemia. The problem is the missing hormone signal."
+          },
+          {
+            "text": "A low-protein renal diet stops hemoglobin from forming",
+            "correct": false,
+            "explanation": "Protein restriction does not cause this anemia. The missing EPO signal does."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client receiving epoetin alfa has a blood pressure of 168/98 mm Hg and a hemoglobin of 11.8 g/dL. What is the priority action?",
+        "options": [
+          {
+            "text": "Hold the dose and notify the provider",
+            "correct": true,
+            "explanation": "A hemoglobin above about 11 g/dL with rising blood pressure increases the risk of hypertension, clots and stroke. The dose needs review."
+          },
+          {
+            "text": "Give the dose and recheck the blood pressure in 4 hours",
+            "correct": false,
+            "explanation": "More ESA pushes the hemoglobin and blood pressure higher, raising the risk of stroke and clots."
+          },
+          {
+            "text": "Increase the iron supplement",
+            "correct": false,
+            "explanation": "Iron supports red cell production. More is not the answer when the hemoglobin is already above target."
+          },
+          {
+            "text": "Encourage extra fluids to thin the blood",
+            "correct": false,
+            "explanation": "In kidney disease, extra fluid risks overload, and it does nothing about the ESA-driven rise."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "cardiac_tamponade_filling",
+  "title": "Tamponade: why the heart can't fill",
+  "system": "Cardiovascular",
+  "category": "medsurg",
+  "summary": "Fluid in the pericardial sac squeezes the heart so it cannot fill: Beck's triad, pulsus paradoxus and why pericardiocentesis is the fix.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "tamponade",
+    "pericardial"
+  ],
+  "terms": [
+    "(?:cardiac |pericardial )?tamponade",
+    "Beck'?s? triad",
+    "muffled|distant heart (?:sounds|tones)",
+    "pulsus paradoxus|paradoxical pulse",
+    "pericardiocentesis|pericardial (?:effusion|window|sac)"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Tamponade: the heart can't fill",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "The heart sits inside a tough sac called the pericardium. Normally it holds only a few spoonfuls of fluid, so the heart can move freely."
+    },
+    {
+      "action": "draw",
+      "id": "sac",
+      "asset": "tamponade",
+      "at": [
+        0.27,
+        0.53
+      ],
+      "w": 0.4,
+      "narration": "Here is the heart inside its sac. Now fluid or blood collects in the space between them. The sac cannot stretch quickly, so the pressure inside it climbs."
+    },
+    {
+      "action": "animate",
+      "target": "sac",
+      "narration": "The fluid presses inward on every chamber. The thin-walled right side collapses first, because it fills at the lowest pressure."
+    },
+    {
+      "action": "write",
+      "id": "causes",
+      "text": "Causes:\nChest trauma\nAfter heart surgery\nPericarditis, cancer\nKidney failure",
+      "at": [
+        0.55,
+        0.36
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Common causes are chest trauma, bleeding after heart surgery or a cardiac procedure, pericarditis, cancer and kidney failure. A sudden 100 to 200 milliliters can be fatal, while a slow effusion can stretch the sac to hold far more."
+    },
+    {
+      "action": "write",
+      "id": "chain",
+      "text": "Less filling →\nless stroke volume → BP ↓",
+      "at": [
+        0.52,
+        0.72
+      ],
+      "size": 0.032,
+      "color": "red",
+      "align": "left",
+      "narration": "This is the key idea. The problem is filling, not pumping. A heart that cannot fill has nothing to pump out, so the stroke volume and blood pressure fall."
+    },
+    {
+      "action": "erase",
+      "narration": "Now let's connect that to what the nurse finds."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "Beck's triad",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Three findings, called Beck's triad, follow straight from a squeezed heart."
+    },
+    {
+      "action": "write",
+      "id": "triad",
+      "text": "1. Hypotension: little blood pumped out\n2. JVD: blood backs up into the veins\n3. Muffled heart sounds: fluid\n   between the heart and stethoscope",
+      "at": [
+        0.05,
+        0.36
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "First, hypotension, because so little blood is pumped out. Second, distended neck veins, because blood returning to the heart cannot get in and backs up. Third, muffled, distant heart sounds, because fluid lies between the heart and the stethoscope."
+    },
+    {
+      "action": "highlight",
+      "target": "triad",
+      "color": "highlight",
+      "narration": "The body compensates with a fast heart rate, and the pulse pressure narrows. The client is often anxious, short of breath and restless."
+    },
+    {
+      "action": "write",
+      "id": "more",
+      "text": "Also: HR ↑, narrow pulse pressure,\ndyspnea, anxiety; after surgery,\nchest tube drainage suddenly stops",
+      "at": [
+        0.05,
+        0.75
+      ],
+      "size": 0.032,
+      "color": "orange",
+      "align": "left",
+      "narration": "After heart surgery, one clue is chest tube drainage that suddenly stops. A clot may be blocking the tube, so the blood collects around the heart instead."
+    },
+    {
+      "action": "erase",
+      "narration": "One more sign explains the physiology best."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "Pulsus paradoxus",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Pulsus paradoxus is a fall in systolic pressure of more than 10 millimeters of mercury when the client breathes in."
+    },
+    {
+      "action": "write",
+      "id": "pp",
+      "text": "Inhale → more blood into the right heart\n→ septum bulges left (no room to expand)\n→ left side fills less → SBP falls > 10",
+      "at": [
+        0.05,
+        0.38
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Breathing in draws more blood into the right ventricle. Normally the heart simply expands. Inside a tight sac it cannot, so the wall between the ventricles bulges to the left. The left ventricle fills less, and the systolic pressure drops with each breath in."
+    },
+    {
+      "action": "write",
+      "id": "measure",
+      "text": "Measure: note the SBP when beats are heard\nonly on exhalation, then when heard on\nevery beat. Difference > 10 = paradoxus",
+      "at": [
+        0.05,
+        0.7
+      ],
+      "size": 0.032,
+      "color": "blue",
+      "align": "left",
+      "narration": "To measure it, deflate the cuff slowly. Note the pressure when sounds first appear only during expiration, then when you hear every beat. A difference over 10 is pulsus paradoxus."
+    },
+    {
+      "action": "showFigure",
+      "figure": "tamponade-vs-tension-pneumo",
+      "narration": "Tension pneumothorax also squeezes the heart. This table shows how to tell them apart: listen to the heart and the lungs."
+    },
+    {
+      "action": "erase",
+      "narration": "So what fixes it?"
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "Remove the fluid",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Because the problem is the fluid in the sac, the fix is removing it."
+    },
+    {
+      "action": "write",
+      "id": "tx",
+      "text": "Notify the provider at once\nPrepare for pericardiocentesis\n  (or return to surgery)\nIV fluids may support filling briefly\nAfterward: watch for muffled sounds,\n  JVD and BP ↓ returning",
+      "at": [
+        0.06,
+        0.45
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Report the findings at once, and prepare for pericardiocentesis, a needle drawn into the sac to remove the fluid. After heart surgery, the client may return to the operating room. IV fluids can support filling for a short time, but they do not fix it. Afterward, watch for the signs returning."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Fluid in the sac squeezes the heart: filling fails",
+        "Beck's triad: BP ↓, JVD, muffled heart sounds",
+        "Pulsus paradoxus: SBP falls > 10 on inspiration",
+        "Chest tube drainage that suddenly stops: suspect it",
+        "Fix: pericardiocentesis or surgery"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "Four hours after coronary artery bypass surgery, a client's chest tube drained 150 mL/h but has drained nothing in the last 45 minutes. BP is 82/60 mm Hg, neck veins are distended and heart sounds are muffled. What should the nurse do first?",
+        "options": [
+          {
+            "text": "Notify the surgeon immediately of suspected cardiac tamponade",
+            "correct": true,
+            "explanation": "Sudden loss of chest tube drainage with hypotension, distended neck veins and muffled heart sounds suggests blood collecting around the heart. It needs urgent decompression, often a return to surgery."
+          },
+          {
+            "text": "Document that the bleeding has stopped",
+            "correct": false,
+            "explanation": "Drainage that stops suddenly while the client deteriorates is not a sign of improvement. The tube is likely blocked and blood is collecting around the heart."
+          },
+          {
+            "text": "Increase the IV rate and recheck the BP in 30 minutes",
+            "correct": false,
+            "explanation": "Fluid may support filling briefly, but waiting 30 minutes delays the only real fix, which is removing the fluid."
+          },
+          {
+            "text": "Place the client flat and elevate the legs",
+            "correct": false,
+            "explanation": "Extra venous return may help the heart fill a little, but positioning cannot relieve the pressure in the sac. It wastes time the client needs for urgent decompression."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client with a pericardial effusion has a systolic pressure of 120 mm Hg when sounds are first heard on expiration, and 104 mm Hg when sounds are heard with every beat. How should the nurse interpret this?",
+        "options": [
+          {
+            "text": "A 16 mm Hg pulsus paradoxus, consistent with tamponade",
+            "correct": true,
+            "explanation": "A fall of more than 10 during inspiration means the left heart fills less when the client breathes in, because the sac leaves no room to expand."
+          },
+          {
+            "text": "A normal respiratory variation",
+            "correct": false,
+            "explanation": "A small fall in systolic pressure with breathing is normal, but it is under 10. Sixteen is abnormal."
+          },
+          {
+            "text": "A cuff that is too small for the arm",
+            "correct": false,
+            "explanation": "A small cuff reads falsely high throughout. It does not cause a difference between expiration and inspiration."
+          },
+          {
+            "text": "A widening pulse pressure from rising ICP",
+            "correct": false,
+            "explanation": "This is about systolic pressure changing with breathing, not the gap between systolic and diastolic pressure. Tamponade narrows the pulse pressure."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "Why does a client with cardiac tamponade develop distended neck veins?",
+        "options": [
+          {
+            "text": "Blood returning to the heart cannot enter the compressed right side",
+            "correct": true,
+            "explanation": "The fluid around the heart stops the right atrium and ventricle filling, so returning blood backs up into the veins of the neck."
+          },
+          {
+            "text": "The left ventricle fails and pushes fluid back into the lungs",
+            "correct": false,
+            "explanation": "That describes left-sided heart failure, which causes crackles. In tamponade the muscle is not failing; it is squeezed from outside."
+          },
+          {
+            "text": "IV fluids have overloaded the circulation",
+            "correct": false,
+            "explanation": "Distended neck veins appear in tamponade even without IV fluids. The cause is blocked filling, not extra volume."
+          },
+          {
+            "text": "The neck veins constrict in response to low BP",
+            "correct": false,
+            "explanation": "Constriction would flatten the veins, not distend them. Distension means blood is backing up."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "olanzapine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "e7f67119afe40524": {
+      "file": "e7f67119afe40524.mp3",
+      "ms": 11610,
+      "text": "Olanzapine, brand Zyprexa or Zyprexa Zydis or Zyprexa Relprevv. Class: Second-generation (atypical) antipsychotic."
+    },
+    "d11a59855a6d0292": {
+      "file": "d11a59855a6d0292.mp3",
+      "ms": 11842,
+      "text": "Uses. Schizophrenia; Bipolar I mania and maintenance; Acute agitation (short-acting IM); Treatment-resistant depression (with fluoxetine)."
+    },
+    "15168b537d7cd767": {
+      "file": "15168b537d7cd767.mp3",
+      "ms": 11471,
+      "text": "Quick tip. Among the highest risks for weight gain, high blood sugar, and high lipids: weigh the patient and check fasting glucose and lipids at baseline and regularly."
+    },
+    "32f4931344c71db1": {
+      "file": "32f4931344c71db1.mp3",
+      "ms": 16765,
+      "text": "Administration. Orally once daily with or without food; orally disintegrating tablets dissolve on the tongue. The long-acting pamoate injection requires at least 3 hours of observation afterward in a registered facility."
+    },
+    "394ae468a8503255": {
+      "file": "394ae468a8503255.mp3",
+      "ms": 11331,
+      "text": "Side effects. Significant weight gain, High blood sugar and new diabetes, Sedation, Orthostatic hypotension, Constipation, Dry mouth."
+    },
+    "708f12f6a3a1928c": {
+      "file": "708f12f6a3a1928c.mp3",
+      "ms": 15279,
+      "text": "Mechanism of action. Blocks dopamine D2 and serotonin 5-HT2A receptors; its strong histamine and muscarinic blockade explains the sedation, hunger, and anticholinergic effects."
+    },
+    "1ac254e7032b2998": {
+      "file": "1ac254e7032b2998.mp3",
+      "ms": 8499,
+      "text": "Simplified. Settles psychosis and mania well but switches on appetite, so the scale and glucose meter tell the story."
+    },
+    "0a843bd1d11363df": {
+      "file": "0a843bd1d11363df.mp3",
+      "ms": 52895,
+      "text": "Nursing considerations. Record weight, BMI, and waist size, plus fasting glucose and lipids, before starting, at 12 weeks, and then periodically; Teach signs of high glucose (thirst, frequent urination, fatigue) and encourage diet and activity from day one; Do not give IM olanzapine together with an IM or IV benzodiazepine; dangerous cardiorespiratory depression can result; After a long-acting injection, watch for post-injection delirium and sedation syndrome: confusion, slurred speech, and excessive sleepiness; Black box warning: higher mortality in older adults with dementia-related psychosis; report fever with rigid muscles (NMS)."
+    }
+  }
+}

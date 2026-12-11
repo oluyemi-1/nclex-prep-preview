@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_clot_factorXa",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "e6e7c6ea71fef1cb": {
+      "file": "e6e7c6ea71fef1cb.mp3",
+      "ms": 18855,
+      "text": "Apixaban and rivaroxaban switch off factor Xa directly. Without Xa, little thrombin is made, so the fibrin mesh never forms. Fixed doses with no routine INR checks; andexanet alfa or 4-factor PCC reverses major bleeding."
+    },
+    "fd9c52b60e863597": {
+      "file": "fd9c52b60e863597.mp3",
+      "ms": 3065,
+      "text": "Platelets. What do platelets do at an injury?"
+    },
+    "4c824f0d2a6bac4f": {
+      "file": "4c824f0d2a6bac4f.mp3",
+      "ms": 9474,
+      "text": "They rush to the damaged wall and clump into a plug — the first, fast step of clotting. Anticoagulants act on the later fibrin step."
+    },
+    "a523df8aebba89f7": {
+      "file": "a523df8aebba89f7.mp3",
+      "ms": 3808,
+      "text": "Fibrin mesh. Why must the drug never be stopped abruptly?"
+    },
+    "f6884d8a1f334bba": {
+      "file": "f6884d8a1f334bba.mp3",
+      "ms": 14536,
+      "text": "Its effect wears off within about a day, so stopping suddenly or skipping doses quickly raises the risk of stroke and new clots. Before surgery or procedures, hold it only as the prescriber directs."
+    },
+    "064773182f08f818": {
+      "file": "064773182f08f818.mp3",
+      "ms": 4133,
+      "text": "Factor Xa. What lab or reversal agent goes with this drug?"
+    },
+    "e9029de74ce1f8ba": {
+      "file": "e9029de74ce1f8ba.mp3",
+      "ms": 19226,
+      "text": "No routine INR or aPTT monitoring — doses are fixed. Reversal for life-threatening bleeding: andexanet alfa, or 4-factor prothrombin complex concentrate (4F-PCC). Kidney function still guides the dose."
+    },
+    "27b1acd57dcebc0e": {
+      "file": "27b1acd57dcebc0e.mp3",
+      "ms": 5062,
+      "text": "Thrombin. What happens to thrombin, and which bleeding precautions apply?"
+    },
+    "ab96e307ccdd5ddc": {
+      "file": "ab96e307ccdd5ddc.mp3",
+      "ms": 19040,
+      "text": "Factor Xa turns prothrombin into thrombin, so blocking Xa leaves little thrombin to build fibrin. Teach: soft toothbrush, electric razor, no NSAIDs or aspirin unless prescribed; report black stools, blood in the urine or unusual bruising."
+    }
+  }
+}

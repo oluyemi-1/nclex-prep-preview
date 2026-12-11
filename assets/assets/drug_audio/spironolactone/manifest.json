@@ -1,0 +1,53 @@
+{
+  "folder": "spironolactone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "4f6baa989890fd7f": {
+      "file": "4f6baa989890fd7f.mp3",
+      "ms": 9938,
+      "text": "Spironolactone, brand Aldactone or CaroSpir. Class: Potassium-sparing diuretic (aldosterone antagonist)."
+    },
+    "2395e31855840be4": {
+      "file": "2395e31855840be4.mp3",
+      "ms": 5851,
+      "text": "Uses. Heart failure; Hypertension; Ascites from cirrhosis; Hyperaldosteronism."
+    },
+    "016f43dfd2e263e6": {
+      "file": "016f43dfd2e263e6.mp3",
+      "ms": 12492,
+      "text": "Quick tip. The opposite potassium problem - it RETAINS potassium, so avoid salt substitutes and watch for hyperkalemia, especially with ACE inhibitors or ARBs."
+    },
+    "93da99cf8b9b2d01": {
+      "file": "93da99cf8b9b2d01.mp3",
+      "ms": 9056,
+      "text": "Administration. Once daily with food to improve absorption; take in the morning. Full diuretic effect takes 2-3 days."
+    },
+    "39de20ec12a00e17": {
+      "file": "39de20ec12a00e17.mp3",
+      "ms": 9149,
+      "text": "Side effects. Hyperkalemia, Gynecomastia, Menstrual changes, Dizziness, GI upset, Hyponatremia."
+    },
+    "5c487a6d4c60e2cf": {
+      "file": "5c487a6d4c60e2cf.mp3",
+      "ms": 8684,
+      "text": "Mechanism of action. Blocks aldosterone in the collecting duct, so the kidney dumps sodium and water but holds onto potassium."
+    },
+    "45df72526176f785": {
+      "file": "45df72526176f785.mp3",
+      "ms": 3994,
+      "text": "Simplified. Lets water out while keeping potassium in."
+    },
+    "2c7d33d0cd17bf5a": {
+      "file": "2c7d33d0cd17bf5a.mp3",
+      "ms": 31951,
+      "text": "Nursing considerations. Monitor potassium closely; hold and notify for K+ above 5.0; Teach to avoid potassium-rich foods, potassium supplements, and salt substitutes; Report muscle weakness, palpitations, or irregular pulse - signs of high potassium; Breast tenderness or enlargement in men is reversible after stopping; Weak diuretic alone; often paired with a loop or thiazide diuretic."
+    }
+  }
+}

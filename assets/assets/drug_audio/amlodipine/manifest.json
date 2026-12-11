@@ -1,0 +1,53 @@
+{
+  "folder": "amlodipine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "1c9ab0b2764fd55d": {
+      "file": "1c9ab0b2764fd55d.mp3",
+      "ms": 5712,
+      "text": "Amlodipine, brand Norvasc. Class: Calcium channel blocker (dihydropyridine)."
+    },
+    "7cb025047e7e80bf": {
+      "file": "7cb025047e7e80bf.mp3",
+      "ms": 6269,
+      "text": "Uses. Hypertension; Chronic stable angina; Vasospastic angina."
+    },
+    "b5f1b3c593f32305": {
+      "file": "b5f1b3c593f32305.mp3",
+      "ms": 8313,
+      "text": "Quick tip. Works mostly on blood vessels, not the heart, so expect ankle swelling and flushing rather than bradycardia."
+    },
+    "5477de092a096799": {
+      "file": "5477de092a096799.mp3",
+      "ms": 9102,
+      "text": "Administration. Once daily, any time of day, with or without food. Avoid grapefruit juice, which raises drug levels."
+    },
+    "aaff8995a908d644": {
+      "file": "aaff8995a908d644.mp3",
+      "ms": 8266,
+      "text": "Side effects. Peripheral edema, Flushing, Headache, Dizziness, Reflex tachycardia, Gum overgrowth."
+    },
+    "92e7bdc6765b55c3": {
+      "file": "92e7bdc6765b55c3.mp3",
+      "ms": 9660,
+      "text": "Mechanism of action. Blocks calcium from entering smooth muscle in artery walls, so the vessels relax and blood pressure falls."
+    },
+    "bef03c35683521ec": {
+      "file": "bef03c35683521ec.mp3",
+      "ms": 3251,
+      "text": "Simplified. Loosens the belt around the arteries."
+    },
+    "9c1560b454359107": {
+      "file": "9c1560b454359107.mp3",
+      "ms": 30047,
+      "text": "Nursing considerations. Check BP and pulse before giving; hold for SBP under 90; Ankle edema is dose-related and not fluid overload; elevate legs and report if severe; Teach to avoid grapefruit and to rise slowly from sitting; Encourage good oral hygiene to limit gingival hyperplasia; Long half-life - missed doses can be taken the same day but never doubled."
+    }
+  }
+}

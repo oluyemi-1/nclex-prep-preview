@@ -1,0 +1,53 @@
+{
+  "folder": "prednisone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5f590e5dae8fa9fc": {
+      "file": "5f590e5dae8fa9fc.mp3",
+      "ms": 7988,
+      "text": "Prednisone, brand Deltasone or Rayos. Class: Systemic corticosteroid (glucocorticoid)."
+    },
+    "eb18bafdb4b11c0d": {
+      "file": "eb18bafdb4b11c0d.mp3",
+      "ms": 13003,
+      "text": "Uses. Asthma and COPD flares; Autoimmune disease such as lupus and rheumatoid arthritis; Adrenal insufficiency replacement; Transplant rejection prevention."
+    },
+    "3abbf954de4bffaf": {
+      "file": "3abbf954de4bffaf.mp3",
+      "ms": 9520,
+      "text": "Quick tip. Never stop abruptly; taper to prevent adrenal crisis. Expect high glucose, masked infection, and mood swings."
+    },
+    "43a95fcd1b67225f": {
+      "file": "43a95fcd1b67225f.mp3",
+      "ms": 10124,
+      "text": "Administration. Once daily in the morning with food to mirror natural cortisol and spare the stomach; taper any course longer than about 2 weeks."
+    },
+    "5a5008a750ff0a81": {
+      "file": "5a5008a750ff0a81.mp3",
+      "ms": 13560,
+      "text": "Side effects. High blood sugar, Infection (signs masked), Weight gain and moon face, Insomnia and mood changes, Osteoporosis, GI bleeding and ulcers."
+    },
+    "13044eaba562a33e": {
+      "file": "13044eaba562a33e.mp3",
+      "ms": 11006,
+      "text": "Mechanism of action. Mimics cortisol: it enters cells and switches off the genes that make inflammatory chemicals while quieting immune cells."
+    },
+    "1f4c2f92435f98d4": {
+      "file": "1f4c2f92435f98d4.mp3",
+      "ms": 6966,
+      "text": "Simplified. Borrowed cortisol that calms inflammation but tells the adrenals to take a nap."
+    },
+    "c0a23f929b85e8bd": {
+      "file": "c0a23f929b85e8bd.mp3",
+      "ms": 35109,
+      "text": "Nursing considerations. Monitor glucose, BP, weight, and potassium; watch for edema and hypokalemia; Fever may be blunted; report any low-grade temperature or wound change; Teach stress dosing during illness or surgery and to carry a steroid alert card; Encourage calcium, vitamin D, and weight-bearing exercise; report black stools; No live vaccines while on high doses; long-term use can cause cataracts and thin skin."
+    }
+  }
+}

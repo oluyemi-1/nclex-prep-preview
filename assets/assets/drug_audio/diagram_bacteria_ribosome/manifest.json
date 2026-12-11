@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_bacteria_ribosome",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5da6b5a8bc70558c": {
+      "file": "5da6b5a8bc70558c.mp3",
+      "ms": 15836,
+      "text": "Bacterial ribosomes (protein factories) differ from ours. The drug jams them so no proteins are made and the bacterium dies or stops dividing. Some of these drugs also hurt the human ear and kidney."
+    },
+    "2622281725e9c6b2": {
+      "file": "2622281725e9c6b2.mp3",
+      "ms": 4040,
+      "text": "Cell wall. Which antibiotic families attack the wall instead?"
+    },
+    "cab8152b9174f7b3": {
+      "file": "cab8152b9174f7b3.mp3",
+      "ms": 9845,
+      "text": "Penicillins, cephalosporins and vancomycin. Cross-allergy between penicillins and cephalosporins is possible — ask before giving."
+    },
+    "504e7c211a305294": {
+      "file": "504e7c211a305294.mp3",
+      "ms": 4876,
+      "text": "Ribosomes. What must the nurse monitor with ribosome-blocking drugs?"
+    },
+    "172f95865e6f2d46": {
+      "file": "172f95865e6f2d46.mp3",
+      "ms": 17322,
+      "text": "Aminoglycosides: peak and trough levels, creatinine, hearing and balance (ototoxicity). Tetracyclines: photosensitivity, no dairy or antacids, avoid in pregnancy and young children (teeth)."
+    },
+    "4d3be73ced13a1ee": {
+      "file": "4d3be73ced13a1ee.mp3",
+      "ms": 4783,
+      "text": "DNA / RNA. Which drugs attack bacterial DNA or RNA?"
+    },
+    "974c93c70777259d": {
+      "file": "974c93c70777259d.mp3",
+      "ms": 4644,
+      "text": "Fluoroquinolones and metronidazole (DNA); rifampin (RNA)."
+    },
+    "f9ac12b300521c5c": {
+      "file": "f9ac12b300521c5c.mp3",
+      "ms": 3994,
+      "text": "The patient. What applies to nearly every antibiotic?"
+    },
+    "8791e0173e76d006": {
+      "file": "8791e0173e76d006.mp3",
+      "ms": 11889,
+      "text": "Take the full course, check allergies, collect cultures before the first dose, report watery diarrhea (C. difficile), and watch for superinfection such as thrush."
+    }
+  }
+}

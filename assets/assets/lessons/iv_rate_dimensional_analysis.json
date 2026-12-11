@@ -1,0 +1,319 @@
+{
+  "id": "iv_rate_dimensional_analysis",
+  "title": "IV rates: gtt/min, mL/h and mcg/kg/min",
+  "system": "Dosage calculation",
+  "category": "labs",
+  "summary": "Set up every IV rate as a chain of fractions so the units cancel: drops per minute, pump mL per hour and weight-based drips.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies"
+  ],
+  "topics": [
+    "iv flow rate",
+    "flow rate",
+    "infusion rate"
+  ],
+  "terms": [
+    "gtt/min|gtts?/min(?:ute)?|drops? per minute|drop factor|gtt/mL|macro ?drip|micro ?drip",
+    "(?:flow|drip|infusion) rate|rate of (?:the )?infusion",
+    "mcg/kg/min(?:ute)?|micrograms? per kilogram per minute",
+    "infusion pump",
+    "(?:rate|mL/hr?) (?:should|will) the nurse (?:program|set|regulate)"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "IV rates: let the units do the math",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "IV rate questions look different, but they all use one method. Write the numbers as fractions, cancel the units, and what is left is the answer."
+    },
+    {
+      "action": "draw",
+      "id": "bag",
+      "asset": "iv_bag",
+      "at": [
+        0.2,
+        0.5
+      ],
+      "w": 0.2,
+      "narration": "Here is an IV bag. A pump is set in milliliters per hour. Gravity tubing is counted in drops per minute, so it needs a drop factor."
+    },
+    {
+      "action": "write",
+      "id": "df",
+      "text": "Drop factor = drops per mL (gtt/mL)\nMacrodrip: 10, 15 or 20 gtt/mL\nMicrodrip: 60 gtt/mL",
+      "at": [
+        0.38,
+        0.45
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "The drop factor is printed on the tubing package. It tells you how many drops make one milliliter. Macrodrip sets give 10, 15 or 20. Microdrip sets give 60 drops per milliliter."
+    },
+    {
+      "action": "erase",
+      "narration": "Example one: a pump."
+    },
+    {
+      "action": "write",
+      "id": "ex1",
+      "text": "Pump: 1,000 mL over 8 h\n1,000 mL ÷ 8 h = 125 mL/h",
+      "at": [
+        0.5,
+        0.27
+      ],
+      "size": 0.045,
+      "color": "purple",
+      "narration": "The order reads 1,000 milliliters of normal saline over 8 hours, on a pump. A pump wants milliliters per hour. Divide the volume by the hours: 125 milliliters per hour."
+    },
+    {
+      "action": "write",
+      "id": "ex2",
+      "text": "Same bag by gravity, tubing 15 gtt/mL",
+      "at": [
+        0.5,
+        0.52
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "narration": "Now the same order runs by gravity with 15 drop tubing. We need drops per minute, so we chain three fractions."
+    },
+    {
+      "action": "write",
+      "id": "f1",
+      "text": "1,000 mL\n———\n8 h",
+      "at": [
+        0.15,
+        0.75
+      ],
+      "size": 0.04,
+      "narration": "Start with what was ordered: 1,000 milliliters over 8 hours."
+    },
+    {
+      "action": "write",
+      "id": "f2",
+      "text": "× 15 gtt\n———\n1 mL",
+      "at": [
+        0.37,
+        0.75
+      ],
+      "size": 0.04,
+      "narration": "Multiply by the drop factor, 15 drops over 1 milliliter. Milliliters on top and bottom cancel."
+    },
+    {
+      "action": "write",
+      "id": "f3",
+      "text": "× 1 h\n———\n60 min",
+      "at": [
+        0.59,
+        0.75
+      ],
+      "size": 0.04,
+      "narration": "Multiply by 1 hour over 60 minutes. Hours cancel, leaving drops over minutes."
+    },
+    {
+      "action": "write",
+      "id": "ans2",
+      "text": "= 31 gtt/min",
+      "at": [
+        0.85,
+        0.75
+      ],
+      "size": 0.045,
+      "color": "green",
+      "narration": "15,000 divided by 480 is 31.25. You cannot count a quarter drop, so round to 31 drops per minute. A shortcut: milliliters per hour times the drop factor, divided by 60."
+    },
+    {
+      "action": "erase",
+      "narration": "Example three: a weight-based drip in micrograms per kilogram per minute."
+    },
+    {
+      "action": "write",
+      "id": "ex3",
+      "text": "Dobutamine 5 mcg/kg/min · client 154 lb\nBag: 250 mg in 250 mL",
+      "at": [
+        0.5,
+        0.17
+      ],
+      "size": 0.04,
+      "color": "purple",
+      "narration": "The order is dobutamine 5 micrograms per kilogram per minute. The client weighs 154 pounds. The bag holds 250 milligrams in 250 milliliters."
+    },
+    {
+      "action": "write",
+      "id": "prep",
+      "text": "154 lb ÷ 2.2 = 70 kg\n250 mg ÷ 250 mL = 1 mg/mL = 1,000 mcg/mL",
+      "at": [
+        0.5,
+        0.37
+      ],
+      "size": 0.038,
+      "narration": "Two set-up steps first. Convert pounds to kilograms: 154 divided by 2.2 is 70. Then find the concentration: 1 milligram per milliliter, which is 1,000 micrograms per milliliter."
+    },
+    {
+      "action": "write",
+      "id": "g1",
+      "text": "5 mcg\n———\nkg·min",
+      "at": [
+        0.11,
+        0.7
+      ],
+      "size": 0.036,
+      "narration": "Start with the dose: 5 micrograms per kilogram per minute."
+    },
+    {
+      "action": "write",
+      "id": "g2",
+      "text": "× 70 kg",
+      "at": [
+        0.3,
+        0.7
+      ],
+      "size": 0.036,
+      "narration": "Multiply by 70 kilograms. Kilograms cancel."
+    },
+    {
+      "action": "write",
+      "id": "g3",
+      "text": "× 60 min\n———\n1 h",
+      "at": [
+        0.47,
+        0.7
+      ],
+      "size": 0.036,
+      "narration": "Multiply by 60 minutes over 1 hour, because the pump runs per hour. Minutes cancel."
+    },
+    {
+      "action": "write",
+      "id": "g4",
+      "text": "× 1 mL\n———\n1,000 mcg",
+      "at": [
+        0.66,
+        0.7
+      ],
+      "size": 0.036,
+      "narration": "Multiply by 1 milliliter over 1,000 micrograms, the concentration flipped. Micrograms cancel, leaving milliliters per hour."
+    },
+    {
+      "action": "write",
+      "id": "ans3",
+      "text": "= 21 mL/h",
+      "at": [
+        0.88,
+        0.7
+      ],
+      "size": 0.045,
+      "color": "green",
+      "narration": "5 times 70 times 60 is 21,000. Divided by 1,000, the pump is set at 21 milliliters per hour. Always ask if the answer makes sense; hundreds of milliliters an hour would mean a slip in the units."
+    },
+    {
+      "action": "showFigure",
+      "figure": "iv-medication-rate",
+      "narration": "And these are the drip formulas, with the concentration step first."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Pump: mL ÷ hours = mL/h",
+        "Gravity: mL/h × drop factor ÷ 60 = gtt/min",
+        "Weight drips: convert lb → kg and mg → mcg first",
+        "mcg/kg/min × kg × 60 ÷ mcg/mL = mL/h",
+        "Units must cancel; round drops to whole numbers"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "The nurse must infuse 500 mL over 4 hours by gravity, with tubing that delivers 20 gtt/mL. How many drops per minute?",
+        "options": [
+          {
+            "text": "42 gtt/min",
+            "correct": true,
+            "explanation": "500 mL over 4 hours is 125 mL/h. 125 times 20, divided by 60, is 41.7, which rounds to 42 drops per minute."
+          },
+          {
+            "text": "125 gtt/min",
+            "correct": false,
+            "explanation": "That is the rate in milliliters per hour. Gravity tubing needs the drop factor and the change from hours to minutes."
+          },
+          {
+            "text": "2,500 gtt/min",
+            "correct": false,
+            "explanation": "This multiplies by the drop factor but forgets to divide by 60 minutes. A rate that high would empty the bag in minutes."
+          },
+          {
+            "text": "31 gtt/min",
+            "correct": false,
+            "explanation": "This uses a 15 drop factor. Always use the factor printed on the tubing being used, here 20."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "Dopamine 3 mcg/kg/min is ordered for a client who weighs 132 lb. The bag has 400 mg in 250 mL. At what rate should the nurse set the pump?",
+        "options": [
+          {
+            "text": "6.8 mL/h",
+            "correct": true,
+            "explanation": "132 pounds is 60 kg. The bag holds 1,600 mcg per mL. 3 times 60 times 60 is 10,800, divided by 1,600 gives 6.75, about 6.8 mL/h."
+          },
+          {
+            "text": "14.9 mL/h",
+            "correct": false,
+            "explanation": "This uses 132 as kilograms. Converting pounds to kilograms first matters, or the dose is more than doubled."
+          },
+          {
+            "text": "0.1 mL/h",
+            "correct": false,
+            "explanation": "This leaves out the 60 minutes. The order is per minute but the pump runs per hour."
+          },
+          {
+            "text": "6,750 mL/h",
+            "correct": false,
+            "explanation": "This skips the milligram to microgram conversion. The bag concentration must be in the same units as the order."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "An antibiotic of 50 mL is to infuse over 20 minutes by pump. What rate should the nurse program?",
+        "options": [
+          {
+            "text": "150 mL/h",
+            "correct": true,
+            "explanation": "Pumps run per hour. 50 mL in 20 minutes is 2.5 mL each minute, times 60 is 150 mL/h."
+          },
+          {
+            "text": "50 mL/h",
+            "correct": false,
+            "explanation": "At 50 mL/h the dose would take a full hour, three times longer than ordered."
+          },
+          {
+            "text": "2.5 mL/h",
+            "correct": false,
+            "explanation": "That is the amount per minute. Entering it as an hourly rate would take 20 hours."
+          },
+          {
+            "text": "1,000 mL/h",
+            "correct": false,
+            "explanation": "This multiplies 50 by 20 instead of converting 20 minutes into a third of an hour."
+          }
+        ]
+      }
+    }
+  ]
+}

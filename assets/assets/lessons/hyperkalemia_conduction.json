@@ -1,0 +1,267 @@
+{
+  "id": "hyperkalemia_conduction",
+  "title": "Why high potassium slows the heart",
+  "system": "Cardiovascular",
+  "category": "medsurg",
+  "summary": "How a high K⁺ changes the resting membrane potential, and why that peaks the T wave, widens the QRS and slows the rate.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Reduction of Risk Potential"
+  ],
+  "terms": [
+    "hyperkal\\w*",
+    "peaked T[- ]waves?",
+    "(?:potassium|K\\+)(?: level)?(?: is| of)? (?:[6-9]\\.\\d|[6-9]) mEq/L"
+  ],
+  "topics": [
+    "hyperkalemia",
+    "potassium",
+    "dysrhythm",
+    "ecg",
+    "electrolyte"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "High K⁺ and the heart",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Let's see why a high potassium level is dangerous for the heart. Normal serum potassium is 3.5 to 5.0 milliequivalents per liter."
+    },
+    {
+      "action": "draw",
+      "id": "cell",
+      "asset": "cell_membrane",
+      "at": [
+        0.29,
+        0.42
+      ],
+      "w": 0.5,
+      "narration": "Here is the membrane of a heart muscle cell. Most of the body's potassium is inside the cells, and only a little is in the blood. That steep difference is what gives a resting cell its strongly negative charge."
+    },
+    {
+      "action": "draw",
+      "id": "graph",
+      "asset": "potential_normal",
+      "at": [
+        0.76,
+        0.42
+      ],
+      "w": 0.44,
+      "narration": "On a graph, the resting membrane potential sits around minus 90 millivolts, a safe distance below the threshold where the cell fires."
+    },
+    {
+      "action": "highlight",
+      "target": "graph",
+      "color": "green",
+      "narration": "That safe gap between resting and threshold is what keeps the heart's rhythm orderly."
+    },
+    {
+      "action": "erase",
+      "narration": "Now raise the potassium in the blood, as happens in kidney failure, when the kidneys can no longer excrete it."
+    },
+    {
+      "action": "draw",
+      "id": "cell2",
+      "asset": "cell_membrane_high_k",
+      "at": [
+        0.29,
+        0.38
+      ],
+      "w": 0.5,
+      "narration": "With more potassium outside the cell, the gradient is smaller, so less potassium leaves the cell. The inside becomes less negative. The cell is partly depolarized."
+    },
+    {
+      "action": "draw",
+      "id": "graph2",
+      "asset": "potential_hyperkalemia",
+      "at": [
+        0.76,
+        0.38
+      ],
+      "w": 0.44,
+      "narration": "The resting potential creeps up toward threshold. At first the cell is irritable. But a cell held partly depolarized inactivates its fast sodium channels, so each impulse spreads more slowly."
+    },
+    {
+      "action": "write",
+      "id": "slow",
+      "text": "Result: slower conduction",
+      "at": [
+        0.5,
+        0.82
+      ],
+      "size": 0.05,
+      "color": "red",
+      "narration": "The overall result is that electrical conduction through the heart slows down."
+    },
+    {
+      "action": "erase",
+      "narration": "Here is how that shows up on the cardiac monitor."
+    },
+    {
+      "action": "draw",
+      "id": "ecg1",
+      "asset": "ecg_normal",
+      "at": [
+        0.62,
+        0.24
+      ],
+      "w": 0.6,
+      "narration": "First, a normal strip for comparison: a small P wave, a narrow QRS, and a gentle, rounded T wave."
+    },
+    {
+      "action": "write",
+      "id": "l1",
+      "text": "Normal",
+      "at": [
+        0.03,
+        0.24
+      ],
+      "size": 0.045,
+      "color": "ink",
+      "align": "left",
+      "narration": "This is the normal pattern."
+    },
+    {
+      "action": "draw",
+      "id": "ecg2",
+      "asset": "ecg_peaked_t",
+      "at": [
+        0.62,
+        0.68
+      ],
+      "w": 0.6,
+      "narration": "As potassium climbs, repolarization speeds up and the T waves become tall, narrow and peaked. This is often the earliest ECG sign."
+    },
+    {
+      "action": "write",
+      "id": "l2",
+      "text": "Peaked T",
+      "at": [
+        0.03,
+        0.68
+      ],
+      "size": 0.045,
+      "color": "red",
+      "align": "left",
+      "narration": "Peaked T waves are a cue to act on, not just to document."
+    },
+    {
+      "action": "highlight",
+      "target": "ecg2",
+      "color": "highlight",
+      "narration": "Notice how tall and pointed each T wave is compared with the strip above."
+    },
+    {
+      "action": "erase",
+      "narration": "Now let the potassium rise even higher."
+    },
+    {
+      "action": "draw",
+      "id": "ecg3",
+      "asset": "ecg_wide_qrs",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "w": 0.8,
+      "narration": "The P wave flattens, the QRS widens, and the rate slows, because conduction is so sluggish. Bradycardia and heart blocks appear."
+    },
+    {
+      "action": "animate",
+      "target": "ecg3",
+      "narration": "Left untreated, the wide QRS can merge with the T wave into a sine-wave pattern, then ventricular fibrillation or asystole. That is the risk of cardiac arrest."
+    },
+    {
+      "action": "write",
+      "id": "act",
+      "text": "Monitor · report · protect the heart",
+      "at": [
+        0.5,
+        0.74
+      ],
+      "size": 0.048,
+      "color": "teal",
+      "narration": "So for a client with high potassium: start continuous cardiac monitoring, report the level and any ECG changes to the provider right away, and expect treatment that protects the heart first."
+    },
+    {
+      "action": "showFigure",
+      "figure": "potassium",
+      "narration": "Here is the potassium reference figure, with the normal range and the key signs of high and low levels."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Normal K⁺ 3.5–5.0 mEq/L",
+        "High K⁺ → resting potential less negative → slower conduction",
+        "ECG: peaked T, flat P, wide QRS, bradycardia",
+        "Arrest risk: monitor and report at once"
+      ],
+      "narration": "Let's recap the key points before two quick questions."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with chronic kidney disease has a potassium of 6.6 mEq/L. Which ECG change should the nurse expect first?",
+        "options": [
+          {
+            "text": "Tall, peaked T waves",
+            "correct": true,
+            "explanation": "Peaked T waves are usually the earliest ECG change of hyperkalemia, because repolarization speeds up."
+          },
+          {
+            "text": "Prominent U waves",
+            "correct": false,
+            "explanation": "U waves point to LOW potassium. Hypokalemia flattens the T wave and brings out a U wave, the opposite pattern."
+          },
+          {
+            "text": "ST elevation in two neighboring leads",
+            "correct": false,
+            "explanation": "ST elevation in related leads suggests heart muscle injury such as a myocardial infarction, not an electrolyte problem."
+          },
+          {
+            "text": "A short PR interval with a fast rate",
+            "correct": false,
+            "explanation": "High potassium slows conduction, so expect a longer PR interval and a slower rate, not a faster one."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Why does hyperkalemia slow conduction through the heart?",
+        "options": [
+          {
+            "text": "The resting membrane potential becomes less negative, which inactivates fast sodium channels",
+            "correct": true,
+            "explanation": "Right. A partly depolarized cell has fewer sodium channels ready to fire, so each impulse travels more slowly."
+          },
+          {
+            "text": "Potassium blocks calcium from entering the heart cells",
+            "correct": false,
+            "explanation": "Potassium does not block calcium channels. The problem is the resting potential moving closer to threshold."
+          },
+          {
+            "text": "The heart cells run out of potassium to fire with",
+            "correct": false,
+            "explanation": "It is the opposite: there is too much potassium outside the cells, not too little inside."
+          },
+          {
+            "text": "Potassium permanently damages the SA node",
+            "correct": false,
+            "explanation": "No structural damage occurs. The change is electrical, and it reverses when the potassium level is corrected."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "insulin_glargine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "78d0486c1fd23882": {
+      "file": "78d0486c1fd23882.mp3",
+      "ms": 7523,
+      "text": "Insulin glargine, brand Lantus or Basaglar or Toujeo. Class: Long-acting basal insulin."
+    },
+    "f26b66b4e6830a3e": {
+      "file": "f26b66b4e6830a3e.mp3",
+      "ms": 9567,
+      "text": "Uses. Once-daily basal insulin in type 1 and type 2 diabetes; Background coverage alongside mealtime rapid-acting insulin."
+    },
+    "9928e75f46d45049": {
+      "file": "9928e75f46d45049.mp3",
+      "ms": 8313,
+      "text": "Quick tip. Onset 1-2 hr, no true peak, lasts about 24 hr. Never mix it with any other insulin."
+    },
+    "6cc39eb59d1084ad": {
+      "file": "6cc39eb59d1084ad.mp3",
+      "ms": 11656,
+      "text": "Administration. Subcut once daily at the same time every day. Clear solution but never IV; give in its own syringe or pen, never mixed."
+    },
+    "bec6e83ae355d98a": {
+      "file": "bec6e83ae355d98a.mp3",
+      "ms": 12585,
+      "text": "Side effects. Hypoglycemia (less than peaking insulins), Low potassium, Weight gain, Injection-site pain or lipodystrophy, Fluid retention."
+    },
+    "0c81dbf7248f7bf0": {
+      "file": "0c81dbf7248f7bf0.mp3",
+      "ms": 10217,
+      "text": "Mechanism of action. Forms tiny crystals in the acidic subcut depot that release insulin at a slow, steady rate around the clock."
+    },
+    "83df97eb60e7d36c": {
+      "file": "83df97eb60e7d36c.mp3",
+      "ms": 5944,
+      "text": "Simplified. The 24-hour flat line: background insulin with no spike."
+    },
+    "e8668abb52061ad1": {
+      "file": "e8668abb52061ad1.mp3",
+      "ms": 35944,
+      "text": "Nursing considerations. Do not hold for a missed meal; basal insulin is still needed when NPO (though the provider may reduce the dose); Mixing it with another insulin changes the pH and ruins the slow-release effect; Warn patients it is clear like regular insulin; label it to prevent a mix-up; Steady fasting glucose is the target; check morning readings; Toujeo is a concentrated U-300 product; use only its own pen to avoid dosing errors."
+    }
+  }
+}

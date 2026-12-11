@@ -1,0 +1,53 @@
+{
+  "folder": "cephalexin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "501bf5e3acc5714f": {
+      "file": "501bf5e3acc5714f.mp3",
+      "ms": 6780,
+      "text": "Cephalexin, brand Keflex. Class: First-generation cephalosporin antibiotic."
+    },
+    "87cecf8c6a34264a": {
+      "file": "87cecf8c6a34264a.mp3",
+      "ms": 12214,
+      "text": "Uses. Skin and soft tissue infections such as cellulitis; Uncomplicated urinary tract infections; Strep throat and ear infections; Bone infections."
+    },
+    "a5e13f91a04743df": {
+      "file": "a5e13f91a04743df.mp3",
+      "ms": 14582,
+      "text": "Quick tip. Its side chain resembles amoxicillin's, so ask about penicillin allergy first; a history of anaphylaxis or hives to amoxicillin or ampicillin means hold and check with the provider."
+    },
+    "6dc440bee7ca0173": {
+      "file": "6dc440bee7ca0173.mp3",
+      "ms": 15743,
+      "text": "Administration. Orally every 6-12 hours with or without food (food eases stomach upset), spaced evenly. Shake the suspension, keep it refrigerated, and discard after 14 days."
+    },
+    "c3d67dc3f7038b8e": {
+      "file": "c3d67dc3f7038b8e.mp3",
+      "ms": 9799,
+      "text": "Side effects. Diarrhea, Nausea, Abdominal pain, Rash and hives, Anaphylaxis (rare), Vaginal yeast infection."
+    },
+    "5de29dec90f55024": {
+      "file": "5de29dec90f55024.mp3",
+      "ms": 11331,
+      "text": "Mechanism of action. Blocks the enzymes that cross-link peptidoglycan in the cell wall; first-generation drugs hit gram-positive staph and strep hardest."
+    },
+    "d6123bebfd2a48d7": {
+      "file": "d6123bebfd2a48d7.mp3",
+      "ms": 6409,
+      "text": "Simplified. The oral first-generation wall breaker aimed mostly at the skin's staph and strep."
+    },
+    "ba1dd1f1acb58b5f": {
+      "file": "ba1dd1f1acb58b5f.mp3",
+      "ms": 36641,
+      "text": "Nursing considerations. Outline the edge of cellulitis with a skin marker and report redness spreading past the line or new fever; it does not cover MRSA; Teach to finish every dose even after the skin or urine symptoms clear; Report several watery or bloody stools a day, even weeks after the course ends; Doses are reduced when creatinine clearance is low; check renal function in older adults; It can cause a false-positive copper-reduction urine glucose test and a positive Coombs test."
+    }
+  }
+}

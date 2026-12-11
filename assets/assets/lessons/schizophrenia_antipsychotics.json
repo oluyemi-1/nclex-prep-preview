@@ -1,0 +1,297 @@
+{
+  "id": "schizophrenia_antipsychotics",
+  "title": "Schizophrenia: dopamine and antipsychotics",
+  "system": "Mental health",
+  "category": "mental",
+  "summary": "Positive and negative symptoms, why blocking dopamine helps, and the movement, NMS and clozapine dangers that follow.",
+  "clientNeeds": [
+    "Psychosocial Integrity",
+    "Pharmacological and Parenteral Therapies"
+  ],
+  "topics": [
+    "schizophrenia",
+    "antipsychotic",
+    "psychosis",
+    "neuroleptic"
+  ],
+  "terms": [
+    "schizophreni\\w*|schizoaffective",
+    "antipsychotics?|neuroleptics?|haloperidol|fluphenazine|chlorpromazine|olanzapine|risperidone|quetiapine|aripiprazole|ziprasidone|lurasidone|paliperidone|clozapine",
+    "extrapyramidal|EPS|tardive dyskinesia|akathisia|(?:acute )?dystonia|dystonic|pseudo-?parkinsonism",
+    "neuroleptic malignant syndrome|NMS",
+    "(?:positive|negative) symptoms?|flat(?:tened)? affect|alogia|avolition|word salad|loose associations",
+    "agranulocytosis"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Schizophrenia: dopamine and antipsychotics",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.045,
+      "color": "teal",
+      "narration": "Schizophrenia is a brain disorder of thinking and perception. To understand its drugs, start with one messenger: dopamine."
+    },
+    {
+      "action": "write",
+      "id": "idea",
+      "text": "Too much dopamine in one path, too little in another",
+      "at": [
+        0.5,
+        0.22
+      ],
+      "size": 0.04,
+      "narration": "A simple model helps. Too much dopamine activity in the brain's emotion pathway drives the hallucinations and delusions. Too little in the frontal cortex dulls drive, emotion and planning."
+    },
+    {
+      "action": "write",
+      "id": "pos",
+      "text": "Positive: ADDED\nHallucinations\nDelusions\nDisorganized speech\nBizarre behavior",
+      "at": [
+        0.05,
+        0.6
+      ],
+      "size": 0.036,
+      "color": "red",
+      "align": "left",
+      "narration": "Positive symptoms are experiences added to normal life. Hearing voices, fixed false beliefs, jumbled speech and strange behavior all belong here."
+    },
+    {
+      "action": "write",
+      "id": "neg",
+      "text": "Negative: TAKEN AWAY\nFlat affect\nAlogia (little speech)\nAvolition (no drive)\nWithdrawal, no pleasure",
+      "at": [
+        0.53,
+        0.6
+      ],
+      "size": 0.036,
+      "color": "blue",
+      "align": "left",
+      "narration": "Negative symptoms are normal abilities taken away. A flat face, very little speech, no drive to start tasks, social withdrawal and loss of pleasure are all negative symptoms."
+    },
+    {
+      "action": "highlight",
+      "target": "neg",
+      "color": "highlight",
+      "narration": "Negative symptoms are easy to miss because they are quiet. They respond less to the older drugs, and they are what most limits self-care and work. Nursing care adds structure, simple goals and help with hygiene."
+    },
+    {
+      "action": "erase",
+      "narration": "Now, what do the drugs actually do?"
+    },
+    {
+      "action": "draw",
+      "id": "syn",
+      "asset": "diagram:synapse:dopamineBlock",
+      "at": [
+        0.3,
+        0.5
+      ],
+      "w": 0.5,
+      "narration": "Here is a synapse. Dopamine crosses the gap and lands on D2 receptors on the next nerve cell."
+    },
+    {
+      "action": "animate",
+      "target": "syn",
+      "narration": "Every antipsychotic blocks those D2 receptors, some more tightly than others. In the emotion pathway, that quiets hallucinations and delusions over days to weeks."
+    },
+    {
+      "action": "write",
+      "id": "block",
+      "text": "Block D2 everywhere:\nemotion → psychosis ↓\nmotor → EPS\npituitary → prolactin ↑",
+      "at": [
+        0.58,
+        0.5
+      ],
+      "size": 0.034,
+      "align": "left",
+      "narration": "But the drug cannot choose where it goes. Blocking dopamine in the motor pathway causes movement problems, called extrapyramidal symptoms. Blocking it at the pituitary raises prolactin."
+    },
+    {
+      "action": "erase",
+      "narration": "The movement effects follow a timeline. Knowing it tells you what you are looking at."
+    },
+    {
+      "action": "write",
+      "id": "eps",
+      "text": "Extrapyramidal symptoms (EPS):\nHours–days: acute dystonia (neck, jaw, eyes)\nDays–weeks: akathisia (can't sit still)\nWeeks: pseudoparkinsonism (shuffle, tremor)\nMonths–years: tardive dyskinesia",
+      "at": [
+        0.06,
+        0.45
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Extrapyramidal symptoms are most common with older, high-potency drugs such as haloperidol. Acute dystonia comes first: a painful spasm of the neck, jaw, tongue or eyes. Akathisia is a restless inner urge to move, often mistaken for anxiety. Pseudoparkinsonism brings a shuffling gait, tremor and a mask-like face. Tardive dyskinesia comes last."
+    },
+    {
+      "action": "highlight",
+      "target": "eps",
+      "color": "highlight",
+      "narration": "Acute dystonia can close the airway if it reaches the throat. Treat it urgently with IM or IV benztropine or diphenhydramine as ordered. Tardive dyskinesia, with lip smacking and tongue thrusting, may be permanent, so screen for it with the AIMS exam and report it early."
+    },
+    {
+      "action": "erase",
+      "narration": "One reaction is a rare true emergency: neuroleptic malignant syndrome. It can kill, so learn its pattern."
+    },
+    {
+      "action": "write",
+      "id": "nms",
+      "text": "NMS, an emergency:\nHigh fever\nLead-pipe rigidity\nUnstable BP, HR ↑, sweating\nConfusion, stupor\nCK ↑ (muscle breakdown)",
+      "at": [
+        0.06,
+        0.48
+      ],
+      "size": 0.037,
+      "align": "left",
+      "narration": "It usually appears in the first weeks of treatment or after a dose increase. Dopamine blockade upsets temperature control and locks the muscles rigid. The client has a high fever, rigid lead-pipe muscles, a racing heart, swinging blood pressure and confusion. Breaking-down muscle raises the CK and can injure the kidneys."
+    },
+    {
+      "action": "write",
+      "id": "nmsAct",
+      "text": "Act now:\nStop the drug\nCool the client\nIV fluids\nDantrolene or bromocriptine",
+      "at": [
+        0.58,
+        0.48
+      ],
+      "size": 0.037,
+      "color": "teal",
+      "align": "left",
+      "narration": "Stop the antipsychotic and notify the provider at once. Cool the client, give IV fluids to protect the kidneys, and expect dantrolene to relax the muscles or bromocriptine to replace dopamine action."
+    },
+    {
+      "action": "erase",
+      "narration": "Last, clozapine. It helps many clients whose schizophrenia did not respond to two other antipsychotics, and it lowers suicide risk."
+    },
+    {
+      "action": "write",
+      "id": "clo",
+      "text": "Clozapine:\nCan wipe out neutrophils (agranulocytosis)\nANC before starting, then weekly at first\nFever, sore throat, mouth sores →\n  hold the dose, check the ANC, report",
+      "at": [
+        0.06,
+        0.45
+      ],
+      "size": 0.035,
+      "align": "left",
+      "narration": "Its serious danger is the bone marrow. It can suddenly stop neutrophil production, which is called severe neutropenia or agranulocytosis. The absolute neutrophil count is checked before starting and weekly at first, then less often. Any fever, sore throat or mouth sore means hold the dose, check the count and report."
+    },
+    {
+      "action": "write",
+      "id": "meta",
+      "text": "Newer drugs (olanzapine, clozapine): weight ↑, glucose ↑, lipids ↑",
+      "at": [
+        0.5,
+        0.84
+      ],
+      "size": 0.032,
+      "color": "orange",
+      "narration": "The newer drugs cause fewer movement effects but more weight gain, high blood glucose and high lipids. Check weight, glucose and lipids at baseline and on a schedule."
+    },
+    {
+      "action": "showFigure",
+      "figure": "antipsychotic-side-effects",
+      "narration": "This table lines up each side effect with its timing and the nursing action."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Positive = added (voices); negative = taken away (flat, no drive)",
+        "Antipsychotics block D2 receptors",
+        "EPS: dystonia → akathisia → parkinsonism → TD",
+        "NMS: fever + rigidity → stop drug, cool, fluids",
+        "Clozapine: ANC; fever or sore throat → hold, report"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client started on haloperidol 4 days ago has a temperature of 104.2°F, rigid arms, heavy sweating and BP swinging from 168/98 to 104/60 mm Hg. What should the nurse do first?",
+        "options": [
+          {
+            "text": "Withhold the haloperidol and notify the provider immediately",
+            "correct": true,
+            "explanation": "Fever, lead-pipe rigidity and unstable vital signs on an antipsychotic point to neuroleptic malignant syndrome. Stopping the drug and getting emergency treatment started comes first."
+          },
+          {
+            "text": "Give the PRN benztropine and recheck in 1 hour",
+            "correct": false,
+            "explanation": "Benztropine treats dystonia and pseudoparkinsonism. It does nothing for neuroleptic malignant syndrome, and an hour's delay lets the fever and muscle breakdown worsen."
+          },
+          {
+            "text": "Give acetaminophen and encourage oral fluids",
+            "correct": false,
+            "explanation": "This treats the fever as an ordinary infection. The heat comes from the drug's effect on temperature control and rigid muscles, so the antipsychotic must be stopped first."
+          },
+          {
+            "text": "Reassure the client that stiffness is an expected effect",
+            "correct": false,
+            "explanation": "Mild stiffness can occur, but stiffness with a high fever and swinging blood pressure is an emergency, not an expected effect."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client taking clozapine reports a sore throat and a temperature of 101.3°F. Which action is best?",
+        "options": [
+          {
+            "text": "Hold the next dose, report it, and expect an absolute neutrophil count",
+            "correct": true,
+            "explanation": "Fever and sore throat can be the first sign of clozapine-induced agranulocytosis. Without neutrophils an ordinary infection becomes life-threatening, so the count is checked before another dose."
+          },
+          {
+            "text": "Give the dose and offer throat lozenges",
+            "correct": false,
+            "explanation": "This treats it as a minor cold. On clozapine, any sign of infection is a possible sign of a failing neutrophil count."
+          },
+          {
+            "text": "Encourage fluids and recheck the temperature tomorrow",
+            "correct": false,
+            "explanation": "Waiting a day could let severe neutropenia progress to sepsis. The count needs checking now."
+          },
+          {
+            "text": "Tell the client this is a common, harmless side effect",
+            "correct": false,
+            "explanation": "Some clozapine effects, such as drooling, are common and harmless. Fever and sore throat are not; they are warning signs to report."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "The nurse is assessing a client with schizophrenia. Which finding is a negative symptom?",
+        "options": [
+          {
+            "text": "Speaks only a few words and shows little facial expression",
+            "correct": true,
+            "explanation": "Alogia and flat affect are abilities taken away, which is what makes a symptom negative."
+          },
+          {
+            "text": "Hears a voice commenting on everything the client does",
+            "correct": false,
+            "explanation": "Hallucinations are added experiences, so they are positive symptoms. Negative does not mean unpleasant."
+          },
+          {
+            "text": "Believes the television is sending private messages",
+            "correct": false,
+            "explanation": "This is a delusion of reference, an added false belief. That makes it a positive symptom."
+          },
+          {
+            "text": "Speech jumps between unrelated ideas",
+            "correct": false,
+            "explanation": "Loose associations are disorganized thinking, grouped with the positive symptoms. Negative symptoms are about reduced speech, not jumbled speech."
+          }
+        ]
+      }
+    }
+  ]
+}

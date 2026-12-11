@@ -1,0 +1,68 @@
+{
+  "folder": "diagram_bacteria_folate",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "6a4aca253f4d7095": {
+      "file": "6a4aca253f4d7095.mp3",
+      "ms": 15464,
+      "text": "Bacteria must build their own folic acid to make DNA; people get it from food. Sulfamethoxazole and trimethoprim block two steps in a row on that assembly line, so the bacterium runs out of DNA building blocks."
+    },
+    "2622281725e9c6b2": {
+      "file": "2622281725e9c6b2.mp3",
+      "ms": 4040,
+      "text": "Cell wall. Which antibiotic families attack the wall instead?"
+    },
+    "cab8152b9174f7b3": {
+      "file": "cab8152b9174f7b3.mp3",
+      "ms": 9845,
+      "text": "Penicillins, cephalosporins and vancomycin. Cross-allergy between penicillins and cephalosporins is possible — ask before giving."
+    },
+    "00b3a49f3b0c6aa0": {
+      "file": "00b3a49f3b0c6aa0.mp3",
+      "ms": 2508,
+      "text": "Ribosomes. What do ribosomes do?"
+    },
+    "090129346f488552": {
+      "file": "090129346f488552.mp3",
+      "ms": 8545,
+      "text": "They build proteins from RNA instructions — the target of aminoglycosides, tetracyclines and macrolides."
+    },
+    "61bdbed287a4f1af": {
+      "file": "61bdbed287a4f1af.mp3",
+      "ms": 3715,
+      "text": "DNA / RNA. What teaching goes with this drug?"
+    },
+    "72d751f19ed2d12d": {
+      "file": "72d751f19ed2d12d.mp3",
+      "ms": 16208,
+      "text": "Drink 2-3 L of fluid a day so drug crystals do not form in the urine, use sunscreen and cover up (photosensitivity), and stop the drug and call at the first rash — it can progress to Stevens-Johnson syndrome."
+    },
+    "3e36d513432ee236": {
+      "file": "3e36d513432ee236.mp3",
+      "ms": 4087,
+      "text": "The patient. What must the nurse check before and during therapy?"
+    },
+    "dd577f9aef7d7ec8": {
+      "file": "dd577f9aef7d7ec8.mp3",
+      "ms": 16811,
+      "text": "Sulfa allergy before the first dose. During therapy: potassium (trimethoprim can cause hyperkalemia, especially with ACE inhibitors or kidney disease), kidney function and the CBC. Finish the full course."
+    },
+    "f434d4be8de1d8ee": {
+      "file": "f434d4be8de1d8ee.mp3",
+      "ms": 5526,
+      "text": "Folate pathway. Which two steps does the drug block, and why are human cells spared?"
+    },
+    "bc141a4a4b916a94": {
+      "file": "bc141a4a4b916a94.mp3",
+      "ms": 19180,
+      "text": "Sulfamethoxazole blocks the step that uses PABA to build folic acid; trimethoprim blocks the next step that activates it. Without active folate the bacterium cannot make DNA. Human cells use folate from food instead of making it, so they are largely spared."
+    }
+  }
+}

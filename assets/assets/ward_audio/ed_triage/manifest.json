@@ -1,0 +1,248 @@
+{
+  "folder": "ed_triage",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "c0ba39dece6111e8": {
+      "file": "c0ba39dece6111e8.mp3",
+      "ms": 3994,
+      "text": "Five arrivals in ten minutes. Emergency department · triage."
+    },
+    "5a77ec9edca79233": {
+      "file": "5a77ec9edca79233.mp3",
+      "ms": 13793,
+      "text": "Five arrivals in ten minutes. Emergency department · triage. Five people arrive at once. Assign each an Emergency Severity Index level by ranking them, then delegate in the department."
+    },
+    "81ea5315bf37ce89": {
+      "file": "81ea5315bf37ce89.mp3",
+      "ms": 4458,
+      "text": "Starting Five arrivals in ten minutes again. Who do you see first?"
+    },
+    "01bf182df75413b6": {
+      "file": "01bf182df75413b6.mp3",
+      "ms": 2461,
+      "text": "Mr. Nash, 61 comes first."
+    },
+    "93cf9fb2de560345": {
+      "file": "93cf9fb2de560345.mp3",
+      "ms": 1950,
+      "text": "Mr. Nash, 61"
+    },
+    "7e8fb11132247974": {
+      "file": "7e8fb11132247974.mp3",
+      "ms": 18065,
+      "text": "Mr. Nash, 61, room Ambulance bay. Found collapsed outside a store. HR 44, RR 6, gasping, oxygen saturation 78%. Unresponsive to voice or pain. Snoring respirations."
+    },
+    "3abc6d18abca5188": {
+      "file": "3abc6d18abca5188.mp3",
+      "ms": 8731,
+      "text": "ESI level 1. He needs an immediate life-saving intervention: airway and breathing support now. That defines ESI 1."
+    },
+    "680f3097219e42bf": {
+      "file": "680f3097219e42bf.mp3",
+      "ms": 1300,
+      "text": "Right: number 1."
+    },
+    "763d1d87c9aaba81": {
+      "file": "763d1d87c9aaba81.mp3",
+      "ms": 2103,
+      "text": "Mr. Nash belongs at number 1."
+    },
+    "d57c675f352538db": {
+      "file": "d57c675f352538db.mp3",
+      "ms": 3111,
+      "text": "1. Mr. Nash, 61, ESI 1."
+    },
+    "4d361d02915d53d0": {
+      "file": "4d361d02915d53d0.mp3",
+      "ms": 1997,
+      "text": "Mr. Alvarez, 58"
+    },
+    "b5765444c4ee2052": {
+      "file": "b5765444c4ee2052.mp3",
+      "ms": 20294,
+      "text": "Mr. Alvarez, 58, room Walk-in. Crushing chest pain for 20 minutes. BP 158/94, HR 102, RR 22, oxygen saturation 95%. Pale and sweating. Pain spreads to his left arm."
+    },
+    "8edf8b5e10081bb2": {
+      "file": "8edf8b5e10081bb2.mp3",
+      "ms": 10124,
+      "text": "ESI level 2. A high-risk situation that cannot wait (a possible heart attack): ECG within 10 minutes. ESI 2."
+    },
+    "e2b289aaf3b55068": {
+      "file": "e2b289aaf3b55068.mp3",
+      "ms": 1254,
+      "text": "Right: number 2."
+    },
+    "b1730a0c19435c22": {
+      "file": "b1730a0c19435c22.mp3",
+      "ms": 2368,
+      "text": "Mr. Alvarez belongs at number 2."
+    },
+    "2ff60a42be2b5eb3": {
+      "file": "2ff60a42be2b5eb3.mp3",
+      "ms": 3204,
+      "text": "2. Mr. Alvarez, 58, ESI 2."
+    },
+    "3719bdbffc8ea237": {
+      "file": "3719bdbffc8ea237.mp3",
+      "ms": 1625,
+      "text": "Ms. Patel, 30"
+    },
+    "c84a61ab2e367a09": {
+      "file": "c84a61ab2e367a09.mp3",
+      "ms": 19365,
+      "text": "Ms. Patel, 30, room Walk-in. Right lower abdominal pain since last night. BP 124/80, HR 96, RR 18, T 100.8 degrees. Pain 6 of 10, worse walking. Will need labs and imaging."
+    },
+    "149f9fa5ec16501d": {
+      "file": "149f9fa5ec16501d.mp3",
+      "ms": 9985,
+      "text": "ESI level 3. Stable vital signs but she will need two or more resources (labs, imaging, IV fluids): ESI 3."
+    },
+    "6a7434daed5038ba": {
+      "file": "6a7434daed5038ba.mp3",
+      "ms": 1300,
+      "text": "Right: number 3."
+    },
+    "313ca510817f891b": {
+      "file": "313ca510817f891b.mp3",
+      "ms": 2106,
+      "text": "Ms. Patel belongs at number 3."
+    },
+    "c545f9b283418c3a": {
+      "file": "c545f9b283418c3a.mp3",
+      "ms": 2816,
+      "text": "3. Ms. Patel, 30, ESI 3."
+    },
+    "99e3fcec394e9a38": {
+      "file": "99e3fcec394e9a38.mp3",
+      "ms": 1904,
+      "text": "Mr. Boateng, 22"
+    },
+    "0beb82673ee99511": {
+      "file": "0beb82673ee99511.mp3",
+      "ms": 22384,
+      "text": "Mr. Boateng, 22, room Walk-in. Twisted his ankle playing basketball. BP 122/76, HR 84, RR 16, oxygen saturation 99%. Swollen ankle, bears weight with pain. Toes warm, pulses present."
+    },
+    "a44301af1edc9385": {
+      "file": "a44301af1edc9385.mp3",
+      "ms": 6269,
+      "text": "ESI level 4. Stable and needs one resource (an x-ray): ESI 4."
+    },
+    "e3268f22db11daf0": {
+      "file": "e3268f22db11daf0.mp3",
+      "ms": 1579,
+      "text": "Right: number 4."
+    },
+    "9f92d991cac6df15": {
+      "file": "9f92d991cac6df15.mp3",
+      "ms": 2368,
+      "text": "Mr. Boateng belongs at number 4."
+    },
+    "107b933f5c4bc9ab": {
+      "file": "107b933f5c4bc9ab.mp3",
+      "ms": 3111,
+      "text": "4. Mr. Boateng, 22, ESI 4."
+    },
+    "7de0a6ac6871b5d1": {
+      "file": "7de0a6ac6871b5d1.mp3",
+      "ms": 1811,
+      "text": "Ms. Romero, 40"
+    },
+    "5692628980067631": {
+      "file": "5692628980067631.mp3",
+      "ms": 23452,
+      "text": "Ms. Romero, 40, room Walk-in. Itchy rash on both forearms after gardening. BP 118/74, HR 76, RR 14, oxygen saturation 99%. Linear blisters, no facial swelling. Breathing comfortably."
+    },
+    "7b556c0f4d44ede0": {
+      "file": "7b556c0f4d44ede0.mp3",
+      "ms": 8591,
+      "text": "ESI level 5. Stable and needs no resources beyond an exam and a prescription: ESI 5."
+    },
+    "3ff13b225501fbc5": {
+      "file": "3ff13b225501fbc5.mp3",
+      "ms": 1486,
+      "text": "Right: number 5."
+    },
+    "e6ed1396f8bbeafd": {
+      "file": "e6ed1396f8bbeafd.mp3",
+      "ms": 2508,
+      "text": "Ms. Romero belongs at number 5."
+    },
+    "0f7c58ca7d7d2d4f": {
+      "file": "0f7c58ca7d7d2d4f.mp3",
+      "ms": 3622,
+      "text": "5. Ms. Romero, 40, ESI 5."
+    },
+    "f8b12bad33a2e4c2": {
+      "file": "f8b12bad33a2e4c2.mp3",
+      "ms": 2461,
+      "text": "Triage the next walk-in client:"
+    },
+    "5795af7839dbd427": {
+      "file": "5795af7839dbd427.mp3",
+      "ms": 1579,
+      "text": "Triage is an assessment."
+    },
+    "b2510df757b1695a": {
+      "file": "b2510df757b1695a.mp3",
+      "ms": 3622,
+      "text": "Reassess Ms. Patel's pain and abdomen while she waits:"
+    },
+    "c14a4f9197c94d5c": {
+      "file": "c14a4f9197c94d5c.mp3",
+      "ms": 1486,
+      "text": "Ms. Patel, 30."
+    },
+    "43d2137b9f01f9a9": {
+      "file": "43d2137b9f01f9a9.mp3",
+      "ms": 2508,
+      "text": "Waiting-room reassessment is an assessment."
+    },
+    "384ed846c3f11c9f": {
+      "file": "384ed846c3f11c9f.mp3",
+      "ms": 3111,
+      "text": "Apply ice and elevate Mr. Boateng's ankle:"
+    },
+    "0908857268672c52": {
+      "file": "0908857268672c52.mp3",
+      "ms": 1904,
+      "text": "Mr. Boateng, 22."
+    },
+    "fd7b4c53387863e2": {
+      "file": "fd7b4c53387863e2.mp3",
+      "ms": 2833,
+      "text": "A simple comfort measure for a stable client."
+    },
+    "4d09e62675bd902f": {
+      "file": "4d09e62675bd902f.mp3",
+      "ms": 3158,
+      "text": "Give Mr. Boateng his ordered oral ibuprofen:"
+    },
+    "f7bdde25c42377e3": {
+      "file": "f7bdde25c42377e3.mp3",
+      "ms": 2508,
+      "text": "An oral medication for a stable client."
+    },
+    "dccac6cffa66a6d7": {
+      "file": "dccac6cffa66a6d7.mp3",
+      "ms": 3576,
+      "text": "Take Ms. Romero's vital signs again before discharge:"
+    },
+    "1120d3b0173a58a2": {
+      "file": "1120d3b0173a58a2.mp3",
+      "ms": 1533,
+      "text": "Ms. Romero, 40."
+    },
+    "4c849453de726dc5": {
+      "file": "4c849453de726dc5.mp3",
+      "ms": 2508,
+      "text": "Routine vital signs on a stable client."
+    }
+  }
+}

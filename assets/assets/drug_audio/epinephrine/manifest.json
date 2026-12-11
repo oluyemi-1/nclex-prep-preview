@@ -1,0 +1,53 @@
+{
+  "folder": "epinephrine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5e8f6ec866e58994": {
+      "file": "5e8f6ec866e58994.mp3",
+      "ms": 9056,
+      "text": "Epinephrine, brand EpiPen or Auvi-Q or Adrenalin. Class: Adrenergic agonist (alpha and beta), catecholamine."
+    },
+    "a8894c7e95a4d4ad": {
+      "file": "a8894c7e95a4d4ad.mp3",
+      "ms": 9613,
+      "text": "Uses. Anaphylaxis; Cardiac arrest; Refractory hypotension and shock; Severe croup (nebulized racemic form)."
+    },
+    "fc5aa1df624fdc33": {
+      "file": "fc5aa1df624fdc33.mp3",
+      "ms": 23684,
+      "text": "Quick tip. Anaphylaxis: 0.3-0.5 mg of the 1 mg/mL product IM into the anterolateral thigh right away, repeated every 5-15 minutes as needed. Cardiac arrest: 1 mg of the 0.1 mg/mL product IV or IO every 3-5 minutes."
+    },
+    "ebe96966c5857a81": {
+      "file": "ebe96966c5857a81.mp3",
+      "ms": 22291,
+      "text": "Administration. Auto-injector against the outer mid-thigh, through clothing if needed, held in place for the time on the device (3 seconds for EpiPen). In arrest, push IV or IO rapidly followed by a 20 mL saline flush; continuous infusions run by pump, ideally centrally."
+    },
+    "bb11bb7de08622f7": {
+      "file": "bb11bb7de08622f7.mp3",
+      "ms": 10310,
+      "text": "Side effects. Tachycardia, Hypertension, Ventricular arrhythmias, Tremor and anxiety, Hyperglycemia, Headache."
+    },
+    "cb06815d72afdcb3": {
+      "file": "cb06815d72afdcb3.mp3",
+      "ms": 17322,
+      "text": "Mechanism of action. Stimulates alpha-1 receptors to constrict vessels and raise blood pressure, beta-1 receptors to speed and strengthen the heart, and beta-2 receptors to open airways and stop mast cells from releasing more histamine."
+    },
+    "742598ee56d7c22b": {
+      "file": "742598ee56d7c22b.mp3",
+      "ms": 5062,
+      "text": "Simplified. The body's own fight-or-flight hormone, delivered in one shot."
+    },
+    "4aa28076f4935b05": {
+      "file": "4aa28076f4935b05.mp3",
+      "ms": 57400,
+      "text": "Nursing considerations. In anaphylaxis give epinephrine first - antihistamines and steroids are add-ons, not substitutes; lay the patient flat with legs raised, or sitting up if breathing is hard; Anyone who uses an auto-injector needs emergency department follow-up, because a second (biphasic) reaction can occur hours later; Teach to carry two auto-injectors, store them at room temperature, check expiration dates and discard a solution that is brown or cloudy; Confirm the concentration before every IV dose - the 1 mg/mL IM product given IV can cause stroke or fatal arrhythmias; An accidental injection into a finger or hand can cut off blood flow; seek care right away."
+    }
+  }
+}

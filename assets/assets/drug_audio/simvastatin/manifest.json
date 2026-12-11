@@ -1,0 +1,53 @@
+{
+  "folder": "simvastatin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "1607c5af39c3ec09": {
+      "file": "1607c5af39c3ec09.mp3",
+      "ms": 8127,
+      "text": "Simvastatin, brand Zocor. Class: HMG-CoA reductase inhibitor (statin)."
+    },
+    "13077e87c8e05a90": {
+      "file": "13077e87c8e05a90.mp3",
+      "ms": 8127,
+      "text": "Uses. High LDL cholesterol; Lowering heart attack and stroke risk; Familial hypercholesterolemia."
+    },
+    "6bf1c36d68bdafca": {
+      "file": "6bf1c36d68bdafca.mp3",
+      "ms": 12260,
+      "text": "Quick tip. Give it in the evening and avoid grapefruit juice - grapefruit raises simvastatin levels, and higher levels mean a higher risk of muscle breakdown (rhabdomyolysis)."
+    },
+    "9bc881b89fdd7865": {
+      "file": "9bc881b89fdd7865.mp3",
+      "ms": 18530,
+      "text": "Administration. Oral once daily in the evening, with or without food - its short half-life works best when it overlaps the liver's overnight cholesterol production. The 80 mg dose is limited to patients already tolerating it for 12 months without muscle problems."
+    },
+    "d83c4610fa522a0c": {
+      "file": "d83c4610fa522a0c.mp3",
+      "ms": 13375,
+      "text": "Side effects. Muscle aches or weakness, Rhabdomyolysis with dark urine, Raised liver enzymes, Higher blood glucose, Constipation or abdominal pain, Headache."
+    },
+    "5e014bd0f7360d07": {
+      "file": "5e014bd0f7360d07.mp3",
+      "ms": 13607,
+      "text": "Mechanism of action. Blocks HMG-CoA reductase, the rate-limiting enzyme in the liver's cholesterol production, so liver cells add LDL receptors and pull more LDL out of the blood."
+    },
+    "71f4c9e2983e7299": {
+      "file": "71f4c9e2983e7299.mp3",
+      "ms": 8731,
+      "text": "Simplified. Turns down the liver's cholesterol factory, so the liver starts cleaning cholesterol out of the bloodstream instead."
+    },
+    "9c481d812223726f": {
+      "file": "9c481d812223726f.mp3",
+      "ms": 57678,
+      "text": "Nursing considerations. Teach to report muscle pain, tenderness or weakness, especially with fever or tea-colored urine; expect a CK level and holding the drug if rhabdomyolysis is suspected; Screen interactions: strong CYP3A4 inhibitors (clarithromycin, itraconazole, HIV protease inhibitors), gemfibrozil and cyclosporine are contraindicated; amiodarone, amlodipine, diltiazem and verapamil limit the maximum dose; Obtain a baseline lipid panel and liver enzymes; recheck lipids 4-12 weeks after starting or changing the dose; Teach to stop the drug when pregnancy is planned or confirmed and not to breastfeed while taking it; Reinforce a diet low in saturated fat, regular exercise and limited alcohol, which also strains the liver."
+    }
+  }
+}

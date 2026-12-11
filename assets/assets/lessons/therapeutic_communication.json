@@ -1,0 +1,325 @@
+{
+  "id": "therapeutic_communication",
+  "title": "Therapeutic communication: pick the response",
+  "system": "Mental health",
+  "category": "mental",
+  "summary": "Conversation trees that show why open, feeling-focused responses keep a client talking and why reassurance, advice and 'why' questions shut the door, plus when safety comes first.",
+  "clientNeeds": [
+    "Psychosocial Integrity"
+  ],
+  "topics": [
+    "therapeutic communication",
+    "therapeutic relationship",
+    "end-of-life communication",
+    "responding to",
+    "grief"
+  ],
+  "terms": [
+    "therapeutic(?:ally)? (?:communication|response|relationship|technique)s?|most therapeutic|(?:non|un)-?therapeutic",
+    "false reassurance|reassur\\w*|offering self|active listening|open-ended|reflect(?:s|ing|ion)|restat\\w*|clarif(?:y|ying|ication)|paraphras\\w*|silence",
+    "(?:which|what) (?:is the )?(?:best |most appropriate )?(?:response|statement|reply) (?:by|from) the nurse|nurse's (?:best |most appropriate )?(?:response|reply)|how should the nurse respond|respond to the client"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Therapeutic communication",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Therapeutic communication questions ask you to pick the nurse's best response. They feel like guesswork until you see the pattern behind them."
+    },
+    {
+      "action": "write",
+      "id": "goal",
+      "text": "Goal: keep the client talking about\nthe client's own feelings",
+      "at": [
+        0.5,
+        0.26
+      ],
+      "size": 0.045,
+      "narration": "The goal is simple. The best response keeps the client talking about the client's own feelings. Anything that shuts the conversation down, or turns it toward the nurse, is a weaker answer."
+    },
+    {
+      "action": "write",
+      "id": "door",
+      "text": "Open the door ✓     Close the door ✗",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Think of each response as a door. Some open it wider. Others close it, even when they sound kind."
+    },
+    {
+      "action": "erase",
+      "narration": "Let's draw a conversation tree. Here is what a client says the night before a hip replacement."
+    },
+    {
+      "action": "write",
+      "id": "c1",
+      "text": "Client: \"What if I never walk\nnormally again?\"",
+      "at": [
+        0.5,
+        0.17
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "narration": "The client says, what if I never walk normally again? Now watch where three possible replies lead."
+    },
+    {
+      "action": "label",
+      "id": "r1",
+      "text": "\"Don't worry,\nyou'll be\nfine.\"",
+      "at": [
+        0.17,
+        0.53
+      ],
+      "size": 0.034,
+      "color": "red",
+      "narration": "Don't worry, you'll be fine. This is false reassurance. It sounds comforting, but the nurse cannot promise the outcome, and it tells the client the fear is not welcome.",
+      "point": [
+        0.45,
+        0.27
+      ]
+    },
+    {
+      "action": "label",
+      "id": "r2",
+      "text": "\"Why are you\nso worried?\"",
+      "at": [
+        0.5,
+        0.53
+      ],
+      "size": 0.034,
+      "color": "red",
+      "narration": "Why are you so worried? A why question demands that the client justify a feeling. It sounds like a challenge, and clients usually become defensive.",
+      "point": [
+        0.5,
+        0.27
+      ]
+    },
+    {
+      "action": "label",
+      "id": "r3",
+      "text": "\"You sound\nworried. Tell\nme more.\"",
+      "at": [
+        0.83,
+        0.53
+      ],
+      "size": 0.034,
+      "color": "green",
+      "narration": "You sound worried. Tell me more about what concerns you. This names the feeling, which is reflection, and opens the door with an open-ended invitation.",
+      "point": [
+        0.55,
+        0.27
+      ]
+    },
+    {
+      "action": "write",
+      "id": "out",
+      "text": "closes          closes          OPENS",
+      "at": [
+        0.5,
+        0.78
+      ],
+      "size": 0.042,
+      "narration": "Two replies close the door. Only the third keeps the client talking, so it is the therapeutic response."
+    },
+    {
+      "action": "highlight",
+      "target": "r3",
+      "color": "highlight",
+      "narration": "Notice that the best answer does not fix anything. In these questions, exploring the feeling usually comes before giving information."
+    },
+    {
+      "action": "erase",
+      "narration": "Here are the doors that open, and the doors that close."
+    },
+    {
+      "action": "write",
+      "id": "open",
+      "text": "OPEN\nOpen-ended questions\nReflecting feelings\nRestating, clarifying\nSilence, offering self\nPresenting reality",
+      "at": [
+        0.06,
+        0.48
+      ],
+      "size": 0.038,
+      "align": "left",
+      "color": "green",
+      "narration": "Doors that open. Open-ended questions. Reflecting the feeling back. Restating and clarifying. Sitting in silence. Offering yourself, as in I'll sit with you for a while. And presenting reality, gently, when the client misperceives it."
+    },
+    {
+      "action": "write",
+      "id": "close",
+      "text": "CLOSE\nFalse reassurance\nGiving advice ('If I were you')\nAsking 'why'\nChanging the subject\nApproving, disagreeing, defending",
+      "at": [
+        0.52,
+        0.48
+      ],
+      "size": 0.038,
+      "align": "left",
+      "color": "red",
+      "narration": "Doors that close. False reassurance. Giving advice, as in if I were you. Asking why. Changing the subject. Approving or disagreeing, which judges the client. And defending staff, as in your doctor is excellent, which dismisses the concern."
+    },
+    {
+      "action": "showFigure",
+      "figure": "therapeutic-communication",
+      "narration": "This table pairs each technique with an example you can recognize on the exam."
+    },
+    {
+      "action": "erase",
+      "narration": "One rule outranks exploring feelings: safety. Here is a second tree."
+    },
+    {
+      "action": "write",
+      "id": "c2",
+      "text": "Client: \"Sometimes I wish I could\nfall asleep and not wake up.\"",
+      "at": [
+        0.5,
+        0.17
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "narration": "A client with depression says, sometimes I wish I could fall asleep and not wake up."
+    },
+    {
+      "action": "label",
+      "id": "s1",
+      "text": "\"You're feeling\nhopeless.\"",
+      "at": [
+        0.25,
+        0.53
+      ],
+      "size": 0.036,
+      "color": "orange",
+      "narration": "You're feeling hopeless. It is therapeutic, but it stops short. It leaves the most important question unasked.",
+      "point": [
+        0.45,
+        0.27
+      ]
+    },
+    {
+      "action": "label",
+      "id": "s2",
+      "text": "\"Are you thinking\nof killing\nyourself?\"",
+      "at": [
+        0.75,
+        0.55
+      ],
+      "size": 0.036,
+      "color": "green",
+      "narration": "Are you thinking of killing yourself? A hint of suicide calls for a direct, plain question. Asking does not plant the idea, and it tells the client the subject is safe to discuss.",
+      "point": [
+        0.55,
+        0.27
+      ]
+    },
+    {
+      "action": "write",
+      "id": "rule",
+      "text": "Safety first, then feelings",
+      "at": [
+        0.5,
+        0.82
+      ],
+      "size": 0.045,
+      "color": "teal",
+      "narration": "So, when an option addresses safety, such as suicide, harm to others or a medical emergency, it beats a purely reflective answer."
+    },
+    {
+      "action": "recap",
+      "narration": "Let's recap.",
+      "points": [
+        "Best response keeps the client talking about feelings",
+        "Open: reflect, open-ended, clarify, silence, offer self",
+        "Close: false reassurance, advice, 'why', changing subject",
+        "Explore the feeling before giving information",
+        "Any hint of suicide: ask directly"
+      ]
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client whose spouse died 2 weeks ago says, \"I keep thinking I should have noticed he was sick sooner.\" Which response by the nurse is most therapeutic?",
+        "options": [
+          {
+            "text": "\"You're wondering if you could have done something differently.\"",
+            "correct": true,
+            "explanation": "This reflects the client's thought back, which shows the nurse is listening and invites the client to keep exploring the guilt."
+          },
+          {
+            "text": "\"You did everything you could. Don't blame yourself.\"",
+            "explanation": "It feels kind, but it is false reassurance. It tells the client what to feel and closes the conversation before the guilt is explored."
+          },
+          {
+            "text": "\"Why do you think you missed the signs?\"",
+            "explanation": "A why question asks the client to defend themselves. It adds to the guilt and tends to make the client defensive."
+          },
+          {
+            "text": "\"Many people feel guilty after a loss. It will pass.\"",
+            "explanation": "Generalizing minimizes this client's experience, and promising it will pass is reassurance the nurse cannot give."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client says, \"The doctor told me about the surgery, but I'm not sure I should go through with it.\" Which response by the nurse is best?",
+        "options": [
+          {
+            "text": "\"Tell me what's making you unsure.\"",
+            "correct": true,
+            "explanation": "This open-ended invitation lets the client explain the doubt, which the nurse needs to hear before offering information or involving the surgeon."
+          },
+          {
+            "text": "\"If I were you, I'd have the surgery.\"",
+            "explanation": "Giving advice takes the decision away from the client and closes off the client's own concerns."
+          },
+          {
+            "text": "\"Your surgeon is one of the best in the hospital.\"",
+            "explanation": "Defending the surgeon answers a question the client did not ask and dismisses the doubt instead of exploring it."
+          },
+          {
+            "text": "\"Have you signed the consent form yet?\"",
+            "explanation": "A closed question about paperwork changes the subject from the client's feelings to a task."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "A client hospitalized for depression says, \"I gave my guitar to my nephew. I won't be needing it.\" Which response by the nurse is best?",
+        "options": [
+          {
+            "text": "\"Are you thinking about killing yourself?\"",
+            "correct": true,
+            "explanation": "Giving away possessions and saying they won't be needed are warning signs of suicidal thinking. Asking directly is the safety priority, and it does not put the idea in the client's head."
+          },
+          {
+            "text": "\"That was generous. Your nephew must be thrilled.\"",
+            "explanation": "Praising the gift treats a warning sign as good news. It closes the door and leaves suicide risk unassessed."
+          },
+          {
+            "text": "\"You sound like you've been thinking about the future.\"",
+            "explanation": "This is a gentle, open reflection, so it is tempting. But a hint of suicide must be assessed directly, in plain words, before exploring further."
+          },
+          {
+            "text": "\"Let's talk about something more positive.\"",
+            "explanation": "Changing the subject closes the door on a statement that may signal danger."
+          }
+        ]
+      }
+    }
+  ]
+}

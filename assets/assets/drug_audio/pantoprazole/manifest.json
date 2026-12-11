@@ -1,0 +1,53 @@
+{
+  "folder": "pantoprazole",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "d37fcf26b830ed0c": {
+      "file": "d37fcf26b830ed0c.mp3",
+      "ms": 7338,
+      "text": "Pantoprazole, brand Protonix or Protonix IV. Class: Proton pump inhibitor (PPI)."
+    },
+    "ff6c4df1f08f775b": {
+      "file": "ff6c4df1f08f775b.mp3",
+      "ms": 9334,
+      "text": "Uses. GERD and erosive esophagitis; Zollinger-Ellison syndrome; Upper GI bleeding and stress ulcer prevention (IV)."
+    },
+    "c0e6194d52430c98": {
+      "file": "c0e6194d52430c98.mp3",
+      "ms": 16115,
+      "text": "Quick tip. The PPI most often given IV; months to years of use bring low magnesium (tremor, arrhythmias), fractures, and C. difficile, so step down when the reason for it ends."
+    },
+    "379f49e566c3818d": {
+      "file": "379f49e566c3818d.mp3",
+      "ms": 17647,
+      "text": "Administration. Delayed-release tablets once daily, typically before breakfast, swallowed whole without crushing or splitting; use granules in apple juice for feeding tubes. IV over about 2 minutes or as a 15-minute infusion."
+    },
+    "c3d773d9bcd96041": {
+      "file": "c3d773d9bcd96041.mp3",
+      "ms": 15418,
+      "text": "Side effects. Headache, C. difficile diarrhea, Hip, wrist, and spine fractures, Low magnesium (cramps, tremor), B12 deficiency with years of use, Interstitial nephritis."
+    },
+    "e06f4513a0ea48f4": {
+      "file": "e06f4513a0ea48f4.mp3",
+      "ms": 14164,
+      "text": "Mechanism of action. Activated in the acidic space of the parietal cell, it bonds tightly to the H+/K+ ATPase so that pump can no longer push acid into the stomach."
+    },
+    "74e0496ae8b050b7": {
+      "file": "74e0496ae8b050b7.mp3",
+      "ms": 7338,
+      "text": "Simplified. Switches off the stomach's acid pumps one at a time; only newly built pumps can restart acid."
+    },
+    "7136571b1145920e": {
+      "file": "7136571b1145920e.mp3",
+      "ms": 42771,
+      "text": "Nursing considerations. Check magnesium before and during long-term use, especially with digoxin or diuretics; report cramps, tremor, or palpitations; Report frequent watery stools that do not improve; send a C. difficile test as ordered; Encourage calcium, vitamin D, and weight-bearing activity, and assess fall risk in older adults; Preferred PPI with clopidogrel because it interferes least with clopidogrel activation; Switch from IV to oral as soon as the patient can swallow; it can cause a false-positive urine THC screen."
+    }
+  }
+}

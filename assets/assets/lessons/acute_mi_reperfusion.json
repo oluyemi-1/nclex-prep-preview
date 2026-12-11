@@ -1,0 +1,332 @@
+{
+  "id": "acute_mi_reperfusion",
+  "title": "Acute MI: time is muscle",
+  "system": "Cardiovascular",
+  "category": "medsurg",
+  "summary": "Plaque rupture to necrosis, first actions (MONA revisited), troponin timing, and reperfusion targets.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies",
+    "Management of Care"
+  ],
+  "topics": [
+    "myocardial infarction",
+    "chest pain",
+    "acute coronary",
+    "troponin",
+    "stemi"
+  ],
+  "terms": [
+    "myocardial infarction|MI|N?STEMI|acute coronary syndrome|ACS",
+    "troponins?",
+    "ST[- ](segment )?elevation",
+    "door-to-(balloon|needle)|PCI|percutaneous coronary intervention",
+    "(chew\\w*|chewable) aspirin"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Acute MI: time is muscle",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Most heart attacks begin when a fatty plaque in a coronary artery cracks open."
+    },
+    {
+      "action": "draw",
+      "id": "plt",
+      "asset": "diagram:clot:antiplatelet",
+      "at": [
+        0.26,
+        0.43
+      ],
+      "w": 0.44,
+      "narration": "Platelets rush to the crack and stick together, and a clot builds on the plaque. If it blocks the artery, the heart muscle beyond it loses its oxygen supply."
+    },
+    {
+      "action": "write",
+      "id": "w1",
+      "text": "Ischemia → injury → necrosis, over minutes to hours",
+      "at": [
+        0.52,
+        0.24
+      ],
+      "size": 0.036,
+      "color": "red",
+      "align": "left",
+      "narration": "Ischemic muscle recovers if blood returns quickly. After about 20 to 40 minutes, cells begin to die, and the damage spreads over the next few hours. Time is muscle."
+    },
+    {
+      "action": "write",
+      "id": "w2",
+      "text": "Not always crushing pain: women, older adults and people with diabetes may have fatigue, nausea, dyspnea, jaw or back pain",
+      "at": [
+        0.52,
+        0.52
+      ],
+      "size": 0.032,
+      "color": "purple",
+      "align": "left",
+      "narration": "The pain is not always crushing. Women, older adults and people with diabetes often have fatigue, nausea, shortness of breath, or pain in the jaw, back or upper abdomen instead."
+    },
+    {
+      "action": "write",
+      "id": "w3",
+      "text": "ST elevation = STEMI: the artery is fully blocked, reperfuse now",
+      "at": [
+        0.5,
+        0.86
+      ],
+      "size": 0.038,
+      "color": "teal",
+      "narration": "On the 12-lead ECG, ST elevation means the artery is completely blocked and the damage runs through the full thickness of the wall: a STEMI. A rising troponin without ST elevation is a non-ST-elevation MI, or NSTEMI."
+    },
+    {
+      "action": "erase",
+      "narration": "First actions. You may have learned MONA: morphine, oxygen, nitroglycerin, aspirin. Current practice has changed two of those letters."
+    },
+    {
+      "action": "write",
+      "id": "a1",
+      "text": "12-lead ECG within 10 minutes",
+      "at": [
+        0.05,
+        0.12
+      ],
+      "size": 0.042,
+      "color": "teal",
+      "align": "left",
+      "narration": "Before anything else, obtain a 12-lead ECG within 10 minutes of arrival or of the first report of chest pain."
+    },
+    {
+      "action": "write",
+      "id": "a2",
+      "text": "Aspirin 162–325 mg, chewed ✓",
+      "at": [
+        0.05,
+        0.26
+      ],
+      "size": 0.042,
+      "color": "green",
+      "align": "left",
+      "narration": "Aspirin stays. Give 162 to 325 milligrams of non-enteric-coated aspirin, chewed, unless the client is allergic or actively bleeding. It stops more platelets joining the clot."
+    },
+    {
+      "action": "write",
+      "id": "a3",
+      "text": "Nitroglycerin 0.4 mg SL every 5 min, up to 3 ✓\nHold: SBP < 90, RV infarct, recent PDE-5 drug",
+      "at": [
+        0.05,
+        0.43
+      ],
+      "size": 0.038,
+      "color": "blue",
+      "align": "left",
+      "narration": "Nitroglycerin, 0.4 milligrams under the tongue every 5 minutes up to 3 doses, dilates vessels and eases ischemic pain. Hold it if the systolic pressure is below 90, if a right ventricular infarction is suspected, or if the client took sildenafil in the past 24 hours or tadalafil in the past 48."
+    },
+    {
+      "action": "write",
+      "id": "a4",
+      "text": "Oxygen only if SpO₂ < 90% ✗ not routine",
+      "at": [
+        0.05,
+        0.62
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "align": "left",
+      "narration": "Oxygen is given only if the saturation is below 90 percent or the client is in respiratory distress. Routine oxygen for a normal saturation has no benefit."
+    },
+    {
+      "action": "write",
+      "id": "a5",
+      "text": "Morphine only if nitrates fail ✗ not routine",
+      "at": [
+        0.05,
+        0.76
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "align": "left",
+      "narration": "Morphine is no longer routine. It slows the absorption of oral antiplatelet drugs and can mask ongoing ischemia, so it is kept for pain that nitroglycerin does not relieve."
+    },
+    {
+      "action": "highlight",
+      "target": "a1",
+      "color": "highlight",
+      "narration": "On a priority question, the ECG and aspirin come first, and oxygen depends on the saturation."
+    },
+    {
+      "action": "erase",
+      "narration": "Then confirm the damage and open the artery."
+    },
+    {
+      "action": "write",
+      "id": "b1",
+      "text": "Troponin: rises in hours, stays high up to 14 days",
+      "at": [
+        0.5,
+        0.11
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "narration": "Troponin is the most specific marker of heart muscle damage. It rises within a few hours, sooner with high-sensitivity tests, and stays high for up to 2 weeks."
+    },
+    {
+      "action": "write",
+      "id": "b2",
+      "text": "One normal early troponin does not rule out MI → repeat it",
+      "at": [
+        0.5,
+        0.24
+      ],
+      "size": 0.04,
+      "color": "red",
+      "narration": "One normal result early on does not rule out an MI. The test is repeated, often 1 to 3 hours later, to look for a rise."
+    },
+    {
+      "action": "draw",
+      "id": "lys",
+      "asset": "diagram:clot:thrombolytic",
+      "at": [
+        0.25,
+        0.6
+      ],
+      "w": 0.4,
+      "narration": "For a STEMI, the artery must be reopened. That is reperfusion."
+    },
+    {
+      "action": "write",
+      "id": "b3",
+      "text": "PCI: door-to-balloon ≤ 90 min\nFibrinolytic: door-to-needle ≤ 30 min,\nif PCI can't happen in time",
+      "at": [
+        0.5,
+        0.6
+      ],
+      "size": 0.034,
+      "color": "teal",
+      "align": "left",
+      "narration": "The preferred method is percutaneous coronary intervention, a catheter, balloon and stent, within 90 minutes of arrival. If a cath lab cannot be reached in time, a fibrinolytic is given within 30 minutes, after screening for bleeding risks such as recent surgery, stroke or active bleeding."
+    },
+    {
+      "action": "write",
+      "id": "b4",
+      "text": "Afterward: watch for bleeding, dysrhythmias, and pain returning",
+      "at": [
+        0.5,
+        0.92
+      ],
+      "size": 0.036,
+      "color": "orange",
+      "narration": "Afterward, watch for bleeding, especially at the access site, and for dysrhythmias, which are common as blood returns. Returning chest pain or new ST changes mean the artery may have closed again."
+    },
+    {
+      "action": "showFigure",
+      "figure": "acute-mi-first-actions",
+      "narration": "Here are the first actions for a suspected MI, in order."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Plaque ruptures → platelet clot → ischemia",
+        "ECG within 10 min; aspirin, chewed",
+        "Nitro: hold for SBP < 90, RV MI, PDE-5 drug",
+        "O₂ only if SpO₂ < 90%; morphine not routine",
+        "Repeat troponin; STEMI → PCI within 90 min"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client arrives reporting crushing chest pressure for 30 minutes. The SpO₂ is 96% on room air. What is the nurse's first action?",
+        "options": [
+          {
+            "text": "Apply oxygen at 4 L/min by nasal cannula",
+            "correct": false,
+            "explanation": "At a saturation of 96%, routine oxygen has no benefit. It is given when the SpO₂ is below 90%."
+          },
+          {
+            "text": "Give morphine 4 mg IV",
+            "correct": false,
+            "explanation": "Morphine is kept for pain that nitrates do not relieve, and it is not a first action."
+          },
+          {
+            "text": "Obtain a 12-lead ECG",
+            "correct": true,
+            "explanation": "The ECG within 10 minutes shows whether this is a STEMI and starts the reperfusion clock."
+          },
+          {
+            "text": "Draw a CK-MB level",
+            "correct": false,
+            "explanation": "Troponin, not CK-MB, is the preferred marker, and no lab comes before the ECG."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Before giving sublingual nitroglycerin for chest pain, which finding should make the nurse hold the dose and notify the provider?",
+        "options": [
+          {
+            "text": "The client took sildenafil 12 hours ago",
+            "correct": true,
+            "explanation": "A nitrate with a PDE-5 inhibitor can cause a severe, hard-to-reverse drop in blood pressure."
+          },
+          {
+            "text": "BP 132/84 mm Hg",
+            "correct": false,
+            "explanation": "This pressure is adequate for nitroglycerin."
+          },
+          {
+            "text": "The client took a daily low-dose aspirin this morning",
+            "correct": false,
+            "explanation": "Aspirin does not interact dangerously with nitroglycerin, and a chewed full dose may still be prescribed."
+          },
+          {
+            "text": "Heart rate 96/min",
+            "correct": false,
+            "explanation": "A mildly fast rate is common with pain and anxiety. Nitroglycerin is held for a rate below 50 or marked tachycardia, not this."
+          }
+        ]
+      },
+      "narration": "Question two."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client's troponin drawn 1 hour after chest pain began is within normal limits. Which statement by the nurse is accurate?",
+        "options": [
+          {
+            "text": "An MI has been ruled out, so the client can go home",
+            "correct": false,
+            "explanation": "One early normal troponin does not rule out an MI."
+          },
+          {
+            "text": "The troponin will be repeated, because it can take hours to rise",
+            "correct": true,
+            "explanation": "Troponin may not rise for a few hours after the injury starts, so serial levels are needed."
+          },
+          {
+            "text": "Myoglobin is a more heart-specific marker than troponin",
+            "correct": false,
+            "explanation": "Myoglobin is found in all muscle and is not specific to the heart. Troponin is the most specific marker."
+          },
+          {
+            "text": "With a normal troponin, the ECG is not needed",
+            "correct": false,
+            "explanation": "The ECG is needed regardless: ST elevation calls for reperfusion before any troponin result."
+          }
+        ]
+      },
+      "narration": "Question three."
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "folder": "psych_unit",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "42294d18cb675e06": {
+      "file": "42294d18cb675e06.mp3",
+      "ms": 5016,
+      "text": "Quiet morning on the acute unit. Inpatient mental health unit · day shift."
+    },
+    "5bbe22a1db71b1b5": {
+      "file": "5bbe22a1db71b1b5.mp3",
+      "ms": 13405,
+      "text": "Quiet morning on the acute unit. Inpatient mental health unit · day shift. Four clients, one of them in physical danger. Rank them, then delegate with an LPN/LVN and a UAP."
+    },
+    "880fadb8d400e2c0": {
+      "file": "880fadb8d400e2c0.mp3",
+      "ms": 4576,
+      "text": "Starting Quiet morning on the acute unit again. Who do you see first?"
+    },
+    "8bad81baa5191877": {
+      "file": "8bad81baa5191877.mp3",
+      "ms": 2136,
+      "text": "Mr. Dawson, 44 comes first."
+    },
+    "414c2346a798a508": {
+      "file": "414c2346a798a508.mp3",
+      "ms": 1950,
+      "text": "Mr. Dawson, 44"
+    },
+    "624a8b2cf3187ba9": {
+      "file": "624a8b2cf3187ba9.mp3",
+      "ms": 23684,
+      "text": "Mr. Dawson, 44, room 3B. Bipolar disorder on lithium. BP 108/66, HR 98, RR 18, T 98.8 degrees. Lithium level 2.1 mEq/L; vomiting twice. Coarse hand tremor, slurred speech."
+    },
+    "3d51e8127579166e": {
+      "file": "3d51e8127579166e.mp3",
+      "ms": 13932,
+      "text": "Vomiting, a coarse tremor and slurred speech with a level of 2.1 are lithium toxicity, which can progress to seizures. A physiological need comes first on Maslow's hierarchy."
+    },
+    "680f3097219e42bf": {
+      "file": "680f3097219e42bf.mp3",
+      "ms": 1300,
+      "text": "Right: number 1."
+    },
+    "d83e0ed24d3ed3d2": {
+      "file": "d83e0ed24d3ed3d2.mp3",
+      "ms": 2415,
+      "text": "Mr. Dawson belongs at number 1."
+    },
+    "01ed4002da190559": {
+      "file": "01ed4002da190559.mp3",
+      "ms": 1950,
+      "text": "1. Mr. Dawson, 44."
+    },
+    "b1e5ad324dce6818": {
+      "file": "b1e5ad324dce6818.mp3",
+      "ms": 2043,
+      "text": "Ms. Ferreira, 38"
+    },
+    "b1f332b7843a25b6": {
+      "file": "b1f332b7843a25b6.mp3",
+      "ms": 20619,
+      "text": "Ms. Ferreira, 38, room 3D. Major depression, day 4. BP 118/74, HR 72, RR 16, T 98.2 degrees. Suddenly calm and cheerful today. Gave her journal and ring to a peer."
+    },
+    "58002cca508973f8": {
+      "file": "58002cca508973f8.mp3",
+      "ms": 13189,
+      "text": "Sudden calm and giving away belongings can mean a decision to die. Assess suicide risk directly and start precautions: safety, right after Mr. Dawson's physical emergency."
+    },
+    "e2b289aaf3b55068": {
+      "file": "e2b289aaf3b55068.mp3",
+      "ms": 1254,
+      "text": "Right: number 2."
+    },
+    "1b91aad83447a88a": {
+      "file": "1b91aad83447a88a.mp3",
+      "ms": 2276,
+      "text": "Ms. Ferreira belongs at number 2."
+    },
+    "a40d0df3223b6c0a": {
+      "file": "a40d0df3223b6c0a.mp3",
+      "ms": 2229,
+      "text": "2. Ms. Ferreira, 38."
+    },
+    "5f5d136d738b8d71": {
+      "file": "5f5d136d738b8d71.mp3",
+      "ms": 1625,
+      "text": "Mr. Kim, 26"
+    },
+    "30006f2a1aa71219": {
+      "file": "30006f2a1aa71219.mp3",
+      "ms": 20805,
+      "text": "Mr. Kim, 26, room 3F. Schizophrenia, admitted 2 days ago. BP 124/80, HR 80, RR 16, T 98.4 degrees. Hears voices commenting on him; calm. Denies voices telling him to act."
+    },
+    "0ff6d71fa4b8370a": {
+      "file": "0ff6d71fa4b8370a.mp3",
+      "ms": 9938,
+      "text": "His hallucinations are an actual problem, but they are not command hallucinations and he is calm. See him after the clients at risk of harm."
+    },
+    "6a7434daed5038ba": {
+      "file": "6a7434daed5038ba.mp3",
+      "ms": 1300,
+      "text": "Right: number 3."
+    },
+    "2fed09f403bfa106": {
+      "file": "2fed09f403bfa106.mp3",
+      "ms": 2105,
+      "text": "Mr. Kim belongs at number 3."
+    },
+    "4f9f6f6db2ff09b3": {
+      "file": "4f9f6f6db2ff09b3.mp3",
+      "ms": 2368,
+      "text": "3. Mr. Kim, 26."
+    },
+    "16f28581c09ca6b0": {
+      "file": "16f28581c09ca6b0.mp3",
+      "ms": 1811,
+      "text": "Ms. Odum, 52"
+    },
+    "36e95e9d7674be23": {
+      "file": "36e95e9d7674be23.mp3",
+      "ms": 21548,
+      "text": "Ms. Odum, 52, room 3H. Bipolar disorder, stable, discharge Friday. BP 122/78, HR 70, RR 14, T 98.0 degrees. Sleeping 7 hours, attending groups. Wants to plan her follow-up visits."
+    },
+    "0a4244e1ddd6fd88": {
+      "file": "0a4244e1ddd6fd88.mp3",
+      "ms": 5387,
+      "text": "She is stable and improving. Discharge planning is important but can wait."
+    },
+    "e3268f22db11daf0": {
+      "file": "e3268f22db11daf0.mp3",
+      "ms": 1579,
+      "text": "Right: number 4."
+    },
+    "69b408d9f003d88a": {
+      "file": "69b408d9f003d88a.mp3",
+      "ms": 2108,
+      "text": "Ms. Odum belongs at number 4."
+    },
+    "097775f7aaa4cdcd": {
+      "file": "097775f7aaa4cdcd.mp3",
+      "ms": 2276,
+      "text": "4. Ms. Odum, 52."
+    },
+    "7e47cbf28016f3ea": {
+      "file": "7e47cbf28016f3ea.mp3",
+      "ms": 3576,
+      "text": "Assess Ms. Ferreira for a suicide plan and means:"
+    },
+    "4275e5f53df0db8c": {
+      "file": "4275e5f53df0db8c.mp3",
+      "ms": 1858,
+      "text": "Ms. Ferreira, 38."
+    },
+    "98e33a384fe87de0": {
+      "file": "98e33a384fe87de0.mp3",
+      "ms": 2740,
+      "text": "A suicide risk assessment is an assessment."
+    },
+    "093376f730ff15f0": {
+      "file": "093376f730ff15f0.mp3",
+      "ms": 4365,
+      "text": "Stay within arm's reach of Ms. Ferreira on one-to-one observation:"
+    },
+    "0f16a5ba1a36e34a": {
+      "file": "0f16a5ba1a36e34a.mp3",
+      "ms": 5805,
+      "text": "Observation is delegable to trained staff once the RN has set the precautions."
+    },
+    "0c42e68cc48f752e": {
+      "file": "0c42e68cc48f752e.mp3",
+      "ms": 3669,
+      "text": "Measure and record Mr. Dawson's intake and output:"
+    },
+    "e2852025b166b81d": {
+      "file": "e2852025b166b81d.mp3",
+      "ms": 1811,
+      "text": "Mr. Dawson, 44."
+    },
+    "b82c985ba23a191b": {
+      "file": "b82c985ba23a191b.mp3",
+      "ms": 3901,
+      "text": "Recording fluids is a task; you judge his hydration."
+    },
+    "55bba219a3558936": {
+      "file": "55bba219a3558936.mp3",
+      "ms": 3251,
+      "text": "Give Ms. Odum her scheduled oral medications:"
+    },
+    "7f22c0f402a5b40b": {
+      "file": "7f22c0f402a5b40b.mp3",
+      "ms": 1625,
+      "text": "Ms. Odum, 52."
+    },
+    "12154ed6423c574f": {
+      "file": "12154ed6423c574f.mp3",
+      "ms": 2508,
+      "text": "Oral medications for a stable client."
+    },
+    "5e862b482f7c37f4": {
+      "file": "5e862b482f7c37f4.mp3",
+      "ms": 4412,
+      "text": "Teach Ms. Odum the signs of lithium toxicity before discharge:"
+    },
+    "ad9a4f01c7105bf0": {
+      "file": "ad9a4f01c7105bf0.mp3",
+      "ms": 2229,
+      "text": "Discharge medication teaching."
+    }
+  }
+}

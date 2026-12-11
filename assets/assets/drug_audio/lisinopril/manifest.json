@@ -1,0 +1,53 @@
+{
+  "folder": "lisinopril",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "1c48abe9cfe6b906": {
+      "file": "1c48abe9cfe6b906.mp3",
+      "ms": 5341,
+      "text": "Lisinopril, brand Zestril or Prinivil. Class: ACE inhibitor."
+    },
+    "ef0e3968d8886a98": {
+      "file": "ef0e3968d8886a98.mp3",
+      "ms": 6177,
+      "text": "Uses. Hypertension; Heart failure; Post-MI; Diabetic nephropathy."
+    },
+    "d7d8581aa451db95": {
+      "file": "d7d8581aa451db95.mp3",
+      "ms": 12074,
+      "text": "Quick tip. Dry hacking cough is the classic side effect; angioedema (facial or tongue swelling) is the emergency - stop the drug and call for help immediately."
+    },
+    "060e32929ebaa63e": {
+      "file": "060e32929ebaa63e.mp3",
+      "ms": 8406,
+      "text": "Administration. Once daily, with or without food. Give the first dose at bedtime to reduce first-dose hypotension."
+    },
+    "759e121360da8f4d": {
+      "file": "759e121360da8f4d.mp3",
+      "ms": 6548,
+      "text": "Side effects. Dry cough, Angioedema, Hyperkalemia, Hypotension, Dizziness, Kidney injury."
+    },
+    "30266c38754deb6a": {
+      "file": "30266c38754deb6a.mp3",
+      "ms": 11517,
+      "text": "Mechanism of action. Stops the enzyme that turns angiotensin I into angiotensin II, so vessels relax and the body holds less sodium and water."
+    },
+    "7e2b2dbe56acadc7": {
+      "file": "7e2b2dbe56acadc7.mp3",
+      "ms": 3669,
+      "text": "Simplified. Cuts the wire that tells vessels to squeeze."
+    },
+    "5dcdc09a60fad1b6": {
+      "file": "5dcdc09a60fad1b6.mp3",
+      "ms": 33576,
+      "text": "Nursing considerations. Monitor BP, potassium, BUN, and creatinine; hold and notify for K+ above 5.0; Absolutely contraindicated in pregnancy - teach reliable contraception; Avoid potassium supplements, salt substitutes, and NSAIDs; Teach that a persistent dry cough is expected; swelling of lips or tongue is an emergency; Rise slowly; first-dose hypotension is common, especially with diuretics."
+    }
+  }
+}

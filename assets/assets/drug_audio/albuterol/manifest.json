@@ -1,0 +1,53 @@
+{
+  "folder": "albuterol",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "282405be947355e1": {
+      "file": "282405be947355e1.mp3",
+      "ms": 7338,
+      "text": "Albuterol, brand ProAir or Ventolin or Proventil. Class: Short-acting beta-2 agonist (SABA)."
+    },
+    "399f77e53094e70f": {
+      "file": "399f77e53094e70f.mp3",
+      "ms": 15975,
+      "text": "Uses. Acute bronchospasm (rescue inhaler); Prevention of exercise-induced bronchospasm; Asthma and COPD exacerbations; Adjunct to shift potassium into cells in hyperkalemia."
+    },
+    "52dd03e1b8de1972": {
+      "file": "52dd03e1b8de1972.mp3",
+      "ms": 10588,
+      "text": "Quick tip. This is the rescue inhaler and it goes first, before any inhaled steroid. Needing it more than twice a week means the asthma is not controlled."
+    },
+    "8d3c78567adaef01": {
+      "file": "8d3c78567adaef01.mp3",
+      "ms": 15139,
+      "text": "Administration. MDI: shake, exhale fully, inhale slowly while pressing, hold breath 10 seconds, wait 1 minute between puffs; use a spacer. Nebulizer over 5-15 minutes."
+    },
+    "fecb452ef3db0bf7": {
+      "file": "fecb452ef3db0bf7.mp3",
+      "ms": 6548,
+      "text": "Side effects. Tachycardia, Tremor, Palpitations, Nervousness, Hypokalemia, Headache."
+    },
+    "8e176ccaafa74e9c": {
+      "file": "8e176ccaafa74e9c.mp3",
+      "ms": 8359,
+      "text": "Mechanism of action. Stimulates beta-2 receptors on bronchial smooth muscle, relaxing the airways within minutes."
+    },
+    "d0be546fd058a6ad": {
+      "file": "d0be546fd058a6ad.mp3",
+      "ms": 4272,
+      "text": "Simplified. Flips the beta-2 switch that opens the airways fast."
+    },
+    "af90bb981574e68b": {
+      "file": "af90bb981574e68b.mp3",
+      "ms": 38127,
+      "text": "Nursing considerations. Give albuterol first, wait about 5 minutes, then the inhaled corticosteroid so it reaches opened airways; Check heart rate before and after; report chest pain, a rate over 120, or symptoms that don't ease - paradoxical bronchospasm is possible; Caution with heart disease, hyperthyroidism, and diabetes; limit caffeine; Nonselective beta-blockers (propranolol) cancel its effect; Teach dose counting so the canister isn't empty during an attack."
+    }
+  }
+}

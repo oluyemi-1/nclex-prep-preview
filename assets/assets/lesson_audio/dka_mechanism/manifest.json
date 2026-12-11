@@ -1,0 +1,158 @@
+{
+  "lesson": "dka_mechanism",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5157900b9e46e3f7": {
+      "file": "5157900b9e46e3f7.mp3",
+      "ms": 11610,
+      "text": "Diabetic ketoacidosis happens when there is too little insulin, most often in type 1 diabetes, during an illness or infection, or after missed insulin doses."
+    },
+    "a66f52aece378a28": {
+      "file": "a66f52aece378a28.mp3",
+      "ms": 14721,
+      "text": "Normally, insulin opens the door for glucose to enter the cells. Without it, glucose piles up in the blood. Hyperglycemia in DKA is usually above 250 milligrams per deciliter."
+    },
+    "22ef638226ade726": {
+      "file": "22ef638226ade726.mp3",
+      "ms": 8406,
+      "text": "So much glucose spills into the urine that it drags water with it. Polyuria, thirst, and severe dehydration follow."
+    },
+    "7faa43c01393f189": {
+      "file": "7faa43c01393f189.mp3",
+      "ms": 7755,
+      "text": "The starving cells turn to fat for fuel. The liver converts the fatty acids into ketones, which are acids."
+    },
+    "2bab8535dd3cd141": {
+      "file": "2bab8535dd3cd141.mp3",
+      "ms": 11146,
+      "text": "The acids use up bicarbonate. The arterial pH falls below 7.30 and the bicarbonate below about 18. That is a metabolic acidosis."
+    },
+    "23dca9868094e7a1": {
+      "file": "23dca9868094e7a1.mp3",
+      "ms": 3947,
+      "text": "Now watch what the acidosis does to breathing and to potassium."
+    },
+    "0cafcbc4a42976a4": {
+      "file": "0cafcbc4a42976a4.mp3",
+      "ms": 10310,
+      "text": "The lungs compensate by blowing off carbon dioxide: deep, rapid Kussmaul respirations, often with a fruity, acetone smell on the breath."
+    },
+    "1f23f84eb4625f34": {
+      "file": "1f23f84eb4625f34.mp3",
+      "ms": 12492,
+      "text": "In the cells, hydrogen ions move in, and potassium moves out into the blood in exchange. The missing insulin also leaves the pumps that would pull potassium back in switched off."
+    },
+    "dee0cb9fd713e69f": {
+      "file": "dee0cb9fd713e69f.mp3",
+      "ms": 3872,
+      "text": "Watch the hydrogen ions move in and the potassium move out."
+    },
+    "2ccb059c793f4993": {
+      "file": "2ccb059c793f4993.mp3",
+      "ms": 8458,
+      "text": "So the serum potassium may look normal or even high, even though the body has lost a great deal of potassium in the urine."
+    },
+    "ee1e214518cfb822": {
+      "file": "ee1e214518cfb822.mp3",
+      "ms": 2075,
+      "text": "Now let's treat it, in order."
+    },
+    "0fb46a24657aa433": {
+      "file": "0fb46a24657aa433.mp3",
+      "ms": 4598,
+      "text": "First, fluids. Isotonic saline restores the circulating volume."
+    },
+    "e61ad4c2f65b4275": {
+      "file": "e61ad4c2f65b4275.mp3",
+      "ms": 11889,
+      "text": "Second, check the potassium before starting insulin. Insulin drives potassium back into the cells, so if it is below 3.3, potassium is replaced first."
+    },
+    "63ae6933b2733542": {
+      "file": "63ae6933b2733542.mp3",
+      "ms": 7105,
+      "text": "Third, a continuous IV infusion of regular insulin, the insulin that is given intravenously."
+    },
+    "fabcefd589269aef": {
+      "file": "fabcefd589269aef.mp3",
+      "ms": 12399,
+      "text": "When the glucose falls to about 200 to 250, dextrose is added to the fluids, so the insulin can keep clearing the ketones without causing hypoglycemia."
+    },
+    "b23f88518f0b9ff6": {
+      "file": "b23f88518f0b9ff6.mp3",
+      "ms": 10495,
+      "text": "Monitor the glucose every hour, the potassium every few hours with a cardiac monitor, and the anion gap, to confirm the acidosis is closing."
+    },
+    "add0da28a91676ce": {
+      "file": "add0da28a91676ce.mp3",
+      "ms": 7245,
+      "text": "This step is where clients get hurt. Insulin with a low potassium can cause a deadly dysrhythmia."
+    },
+    "fdb4490d3341f970": {
+      "file": "fdb4490d3341f970.mp3",
+      "ms": 5294,
+      "text": "Here is the figure comparing DKA with the hyperosmolar hyperglycemic state."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "51973c7e2bbbeae3": {
+      "file": "51973c7e2bbbeae3.mp3",
+      "ms": 14257,
+      "text": "Question one. A client in DKA had a potassium of 5.4 mEq/L on admission. After 4 hours of an insulin infusion, which finding concerns the nurse most?"
+    },
+    "ffd28dd27657f500": {
+      "file": "ffd28dd27657f500.mp3",
+      "ms": 11610,
+      "text": "Correct. Insulin and correcting the acidosis drive potassium back into the cells. With depleted body stores, hypokalemia and dysrhythmias are the danger."
+    },
+    "cf216aa20690c8c9": {
+      "file": "cf216aa20690c8c9.mp3",
+      "ms": 10913,
+      "text": "Not quite. A steady fall of about 50 to 75 mg/dL an hour is the goal. This is expected progress. Try another option."
+    },
+    "ec71a24303a9241f": {
+      "file": "ec71a24303a9241f.mp3",
+      "ms": 8499,
+      "text": "Not quite. Kussmaul breathing eases as the acidosis resolves. This is an improving sign. Try another option."
+    },
+    "e682c8340e03fab8": {
+      "file": "e682c8340e03fab8.mp3",
+      "ms": 9567,
+      "text": "Not quite. Adequate output shows the fluids are restoring perfusion, and it means potassium can be replaced safely. Try another option."
+    },
+    "5daa4710c7a704d7": {
+      "file": "5daa4710c7a704d7.mp3",
+      "ms": 5526,
+      "text": "Question two. Why does the client in DKA breathe deeply and rapidly?"
+    },
+    "85ac07bc09f3ba12": {
+      "file": "85ac07bc09f3ba12.mp3",
+      "ms": 6734,
+      "text": "Correct. Correct. The lungs remove acid as carbon dioxide to raise the pH back toward normal."
+    },
+    "8aeb7f0a805e4281": {
+      "file": "8aeb7f0a805e4281.mp3",
+      "ms": 7895,
+      "text": "Not quite. Glucose does not affect the airways. The breathing pattern is compensation for acid. Try another option."
+    },
+    "85d76830f9879496": {
+      "file": "85d76830f9879496.mp3",
+      "ms": 8870,
+      "text": "Not quite. Oxygenation is usually normal. The drive is removing carbon dioxide, not gaining oxygen. Try another option."
+    },
+    "f61b444054392029": {
+      "file": "f61b444054392029.mp3",
+      "ms": 9613,
+      "text": "Not quite. Ketones do not cause bronchospasm. They cause acidosis, which the lungs compensate for. Try another option."
+    }
+  }
+}

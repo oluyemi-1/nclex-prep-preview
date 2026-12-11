@@ -1,0 +1,53 @@
+{
+  "folder": "metoprolol",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "c676c39fb1d14feb": {
+      "file": "c676c39fb1d14feb.mp3",
+      "ms": 7802,
+      "text": "Metoprolol, brand Lopressor or Toprol-XL. Class: Beta blocker (beta-1 selective)."
+    },
+    "689c9c1c550d5fec": {
+      "file": "689c9c1c550d5fec.mp3",
+      "ms": 4551,
+      "text": "Uses. Hypertension; Angina; Heart failure; Post-MI protection."
+    },
+    "cf6c95843f499a4d": {
+      "file": "cf6c95843f499a4d.mp3",
+      "ms": 10820,
+      "text": "Quick tip. Check apical pulse for a full minute before each dose; hold if HR under 60 or SBP under 90 and notify the provider."
+    },
+    "2dc8540b2ad5454f": {
+      "file": "2dc8540b2ad5454f.mp3",
+      "ms": 14675,
+      "text": "Administration. Give tartrate (Lopressor) with or right after meals; succinate (Toprol-XL) once daily, swallowed whole. IV push slowly over 2-5 minutes with cardiac monitoring."
+    },
+    "1826a9e8370965e1": {
+      "file": "1826a9e8370965e1.mp3",
+      "ms": 8359,
+      "text": "Side effects. Bradycardia, Hypotension, Fatigue, Dizziness, Masked hypoglycemia, Worsening heart failure."
+    },
+    "152be0d34045e80a": {
+      "file": "152be0d34045e80a.mp3",
+      "ms": 10031,
+      "text": "Mechanism of action. Blocks beta-1 receptors in the heart so it beats slower and with less force, lowering blood pressure and oxygen demand."
+    },
+    "6d34f4ae760aae07": {
+      "file": "6d34f4ae760aae07.mp3",
+      "ms": 3168,
+      "text": "Simplified. Takes the heart's foot off the gas pedal."
+    },
+    "bd26136a3632d707": {
+      "file": "bd26136a3632d707.mp3",
+      "ms": 39520,
+      "text": "Nursing considerations. Hold for HR under 60 or SBP under 90; assess apical pulse before every dose; Never stop abruptly - taper over 1-2 weeks to avoid rebound tachycardia, angina, or MI; Diabetics: masks tachycardia and tremor of hypoglycemia; sweating still occurs, so check glucose; Teach to rise slowly and report shortness of breath, edema, or sudden weight gain; Preferred over nonselective agents in asthma/COPD, but still use cautiously."
+    }
+  }
+}

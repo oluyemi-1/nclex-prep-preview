@@ -1,0 +1,258 @@
+{
+  "folder": "medsurg_day_shift",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "8cde83172305eaab": {
+      "file": "8cde83172305eaab.mp3",
+      "ms": 4180,
+      "text": "Five clients after report. Medical-surgical unit · day shift."
+    },
+    "7c11440397035b68": {
+      "file": "7c11440397035b68.mp3",
+      "ms": 16393,
+      "text": "Five clients after report. Medical-surgical unit · day shift. You take five clients at 07:00 with an LPN/LVN and a UAP. Decide whom to see first, then hand out the morning's tasks."
+    },
+    "24275eb3d9d03c22": {
+      "file": "24275eb3d9d03c22.mp3",
+      "ms": 4087,
+      "text": "Starting Five clients after report again. Who do you see first?"
+    },
+    "6a19492eea01833b": {
+      "file": "6a19492eea01833b.mp3",
+      "ms": 2461,
+      "text": "Mr. Price, 67 comes first."
+    },
+    "88554c64763fbff7": {
+      "file": "88554c64763fbff7.mp3",
+      "ms": 2136,
+      "text": "Mr. Price, 67"
+    },
+    "78a4d679a959f780": {
+      "file": "78a4d679a959f780.mp3",
+      "ms": 22430,
+      "text": "Mr. Price, 67, room 412. Thyroidectomy yesterday evening. BP 148/90, HR 104, RR 24, oxygen saturation 93%. New hoarse voice and high-pitched noisy breathing. Says the neck dressing feels tight."
+    },
+    "39eb1f138552d43c": {
+      "file": "39eb1f138552d43c.mp3",
+      "ms": 11146,
+      "text": "Stridor and a tight dressing after neck surgery mean swelling or a hematoma closing the airway. Go now, with suction and a tracheostomy tray at the bedside."
+    },
+    "680f3097219e42bf": {
+      "file": "680f3097219e42bf.mp3",
+      "ms": 1300,
+      "text": "Right: number 1."
+    },
+    "7a3aedcdcde826ef": {
+      "file": "7a3aedcdcde826ef.mp3",
+      "ms": 2276,
+      "text": "Mr. Price belongs at number 1."
+    },
+    "518f5cacc3a49cde": {
+      "file": "518f5cacc3a49cde.mp3",
+      "ms": 1950,
+      "text": "1. Mr. Price, 67."
+    },
+    "52f3628a85d154ba": {
+      "file": "52f3628a85d154ba.mp3",
+      "ms": 2276,
+      "text": "Ms. Calloway, 54"
+    },
+    "8d29d7ec4d05e941": {
+      "file": "8d29d7ec4d05e941.mp3",
+      "ms": 23684,
+      "text": "Ms. Calloway, 54, room 418. Day 1 after a bowel resection. BP 88/54, HR 122, RR 22, oxygen saturation 96%. Abdominal dressing soaked through since 06:00. Restless, skin cool and clammy."
+    },
+    "1711f5cd8a82ddea": {
+      "file": "1711f5cd8a82ddea.mp3",
+      "ms": 9613,
+      "text": "Falling pressure, a racing heart and a soaked dressing are hemorrhage and early shock. Her airway and breathing are intact, so she comes second."
+    },
+    "e2b289aaf3b55068": {
+      "file": "e2b289aaf3b55068.mp3",
+      "ms": 1254,
+      "text": "Right: number 2."
+    },
+    "e93ad805747ef9e9": {
+      "file": "e93ad805747ef9e9.mp3",
+      "ms": 2136,
+      "text": "Ms. Calloway belongs at number 2."
+    },
+    "f5a2bcf7d648cd45": {
+      "file": "f5a2bcf7d648cd45.mp3",
+      "ms": 2368,
+      "text": "2. Ms. Calloway, 54."
+    },
+    "6cc2b571a0910081": {
+      "file": "6cc2b571a0910081.mp3",
+      "ms": 1579,
+      "text": "Ms. Brooks, 59"
+    },
+    "3213f0630825b24f": {
+      "file": "3213f0630825b24f.mp3",
+      "ms": 23684,
+      "text": "Ms. Brooks, 59, room 420. Deep vein thrombosis on a heparin infusion. BP 132/80, HR 84, RR 16, oxygen saturation 98%. aPTT this morning 118 seconds (critical high). No bleeding seen yet; gums not checked."
+    },
+    "16daacef43d78ad5": {
+      "file": "16daacef43d78ad5.mp3",
+      "ms": 13468,
+      "text": "A critical aPTT is an unexpected, dangerous result: stop the infusion per protocol, assess for bleeding and call the provider. She is stable now, so she follows the two clients in trouble."
+    },
+    "6a7434daed5038ba": {
+      "file": "6a7434daed5038ba.mp3",
+      "ms": 1300,
+      "text": "Right: number 3."
+    },
+    "d99d8b18062e72ff": {
+      "file": "d99d8b18062e72ff.mp3",
+      "ms": 2109,
+      "text": "Ms. Brooks belongs at number 3."
+    },
+    "312982cb9892df60": {
+      "file": "312982cb9892df60.mp3",
+      "ms": 2554,
+      "text": "3. Ms. Brooks, 59."
+    },
+    "1041396a09dc0e11": {
+      "file": "1041396a09dc0e11.mp3",
+      "ms": 2183,
+      "text": "Ms. Bianchi, 46"
+    },
+    "90870322c6ca63f5": {
+      "file": "90870322c6ca63f5.mp3",
+      "ms": 23684,
+      "text": "Ms. Bianchi, 46, room 422. Type 1 diabetes, foot infection. BP 126/78, HR 80, RR 16, oxygen saturation 99%. Glucose 186 mg/dL before breakfast. Tray at 07:30; rapid-acting insulin due with it."
+    },
+    "17958f7c974bc0ac": {
+      "file": "17958f7c974bc0ac.mp3",
+      "ms": 12678,
+      "text": "Stable, but her meal insulin has a narrow window: given late, her glucose climbs; given without the meal, it falls. Time it with the tray once the unstable clients are safe."
+    },
+    "e3268f22db11daf0": {
+      "file": "e3268f22db11daf0.mp3",
+      "ms": 1579,
+      "text": "Right: number 4."
+    },
+    "42dc7d5aeef3f7f8": {
+      "file": "42dc7d5aeef3f7f8.mp3",
+      "ms": 2276,
+      "text": "Ms. Bianchi belongs at number 4."
+    },
+    "d47355f4a571a831": {
+      "file": "d47355f4a571a831.mp3",
+      "ms": 2322,
+      "text": "4. Ms. Bianchi, 46."
+    },
+    "e2f0db4ec337b173": {
+      "file": "e2f0db4ec337b173.mp3",
+      "ms": 1765,
+      "text": "Mr. Pierce, 71"
+    },
+    "13254044c343d2c5": {
+      "file": "13254044c343d2c5.mp3",
+      "ms": 23684,
+      "text": "Mr. Pierce, 71, room 424. COPD exacerbation, going home today. BP 138/84, HR 88, RR 20, oxygen saturation 90% on 2 L. SpO₂ 88% to 92% is his usual range. Needs teaching on his new inhaler."
+    },
+    "ff55506298842b54": {
+      "file": "ff55506298842b54.mp3",
+      "ms": 9520,
+      "text": "A saturation of 90% is expected for him and he is stable. Discharge teaching matters, but it can wait until the others are safe."
+    },
+    "3ff13b225501fbc5": {
+      "file": "3ff13b225501fbc5.mp3",
+      "ms": 1486,
+      "text": "Right: number 5."
+    },
+    "2dba0510048e24d9": {
+      "file": "2dba0510048e24d9.mp3",
+      "ms": 2183,
+      "text": "Mr. Pierce belongs at number 5."
+    },
+    "dc8fdf1b1351e570": {
+      "file": "dc8fdf1b1351e570.mp3",
+      "ms": 2043,
+      "text": "5. Mr. Pierce, 71."
+    },
+    "900c708cbf608201": {
+      "file": "900c708cbf608201.mp3",
+      "ms": 3994,
+      "text": "Assess Ms. Calloway's dressing, vital signs and pain:"
+    },
+    "77b44de40372e43c": {
+      "file": "77b44de40372e43c.mp3",
+      "ms": 1858,
+      "text": "Ms. Calloway, 54."
+    },
+    "534f458fb82a4471": {
+      "file": "534f458fb82a4471.mp3",
+      "ms": 3172,
+      "text": "She is bleeding and may be in early shock."
+    },
+    "baaea28323c6c584": {
+      "file": "baaea28323c6c584.mp3",
+      "ms": 3576,
+      "text": "Give Ms. Bianchi her rapid-acting insulin with breakfast:"
+    },
+    "6e6f4077207336c2": {
+      "file": "6e6f4077207336c2.mp3",
+      "ms": 1765,
+      "text": "Ms. Bianchi, 46."
+    },
+    "b5111fdf4b17f06b": {
+      "file": "b5111fdf4b17f06b.mp3",
+      "ms": 5108,
+      "text": "A subcutaneous medication for a stable client with a predictable response."
+    },
+    "62edd98b255f98b0": {
+      "file": "62edd98b255f98b0.mp3",
+      "ms": 3855,
+      "text": "Measure and record Mr. Pierce's vital signs every 4 hours:"
+    },
+    "6bc618a8318f23e6": {
+      "file": "6bc618a8318f23e6.mp3",
+      "ms": 2043,
+      "text": "Mr. Pierce, 71."
+    },
+    "c1da586109f0fa94": {
+      "file": "c1da586109f0fa94.mp3",
+      "ms": 7663,
+      "text": "Routine vital signs on a stable client; ask for any SpO₂ under 88% to be reported at once."
+    },
+    "c3481e6a04f1d1ca": {
+      "file": "c3481e6a04f1d1ca.mp3",
+      "ms": 3622,
+      "text": "Teach Mr. Pierce to use his new inhaler before discharge:"
+    },
+    "c9f167ef4b750ce6": {
+      "file": "c9f167ef4b750ce6.mp3",
+      "ms": 2879,
+      "text": "New medication teaching is discharge teaching."
+    },
+    "31330807013395de": {
+      "file": "31330807013395de.mp3",
+      "ms": 3344,
+      "text": "Record Ms. Bianchi's intake and output for the shift:"
+    },
+    "c1649d28a6385ac3": {
+      "file": "c1649d28a6385ac3.mp3",
+      "ms": 3855,
+      "text": "Measuring and recording is a task; you review the totals."
+    },
+    "de1bd5276757b315": {
+      "file": "de1bd5276757b315.mp3",
+      "ms": 3297,
+      "text": "Help Mr. Pierce shower and dress for going home:"
+    },
+    "269dad8c2cd4dc35": {
+      "file": "269dad8c2cd4dc35.mp3",
+      "ms": 2809,
+      "text": "Hygiene for a stable client is an ADL."
+    }
+  }
+}

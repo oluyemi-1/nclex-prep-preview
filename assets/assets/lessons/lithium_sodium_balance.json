@@ -1,0 +1,297 @@
+{
+  "id": "lithium_sodium_balance",
+  "title": "Lithium: why salt and water matter",
+  "system": "Mental health",
+  "category": "pharm",
+  "summary": "The kidney handles lithium like sodium, so dehydration, low salt and some drugs push a narrow 0.6-1.2 mEq/L range into toxicity.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies",
+    "Psychosocial Integrity"
+  ],
+  "topics": [
+    "lithium",
+    "bipolar"
+  ],
+  "terms": [
+    "lithium|Lithobid",
+    "mood stabiliz\\w*",
+    "(?:coarse|fine) (?:hand )?tremors?",
+    "(?:low|reduced|restricted)[- ](?:sodium|salt) (?:diet|intake)|(?:sodium|salt) intake"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Lithium: why salt and water matter",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Lithium is a first-line mood stabilizer for bipolar disorder. It prevents mania and depression and lowers suicide risk."
+    },
+    {
+      "action": "draw",
+      "id": "syn",
+      "asset": "diagram:synapse:moodStabilize",
+      "at": [
+        0.3,
+        0.5
+      ],
+      "w": 0.5,
+      "narration": "Its exact action is still not fully understood. It calms over-active signaling inside nerve cells, smoothing out the highs and lows."
+    },
+    {
+      "action": "animate",
+      "target": "syn",
+      "narration": "It takes one to three weeks to work. During acute mania, another drug often covers that gap."
+    },
+    {
+      "action": "write",
+      "id": "range",
+      "text": "Therapeutic: 0.6–1.2 mEq/L\nAcute mania: up to 1.5\nAbove 1.5: toxic",
+      "at": [
+        0.57,
+        0.5
+      ],
+      "size": 0.034,
+      "color": "red",
+      "align": "left",
+      "narration": "Here is the key fact. The maintenance range is 0.6 to 1.2 milliequivalents per liter. Short-term treatment of acute mania may run up to 1.5. Above 1.5, toxicity begins."
+    },
+    {
+      "action": "highlight",
+      "target": "range",
+      "color": "highlight",
+      "narration": "That is a very narrow window. The level is drawn about 12 hours after the last dose, so the morning dose waits until the blood is drawn."
+    },
+    {
+      "action": "erase",
+      "narration": "So what pushes the level up? The answer is in the kidney."
+    },
+    {
+      "action": "draw",
+      "id": "kid",
+      "asset": "kidney",
+      "at": [
+        0.22,
+        0.5
+      ],
+      "w": 0.26,
+      "narration": "Lithium is not broken down by the liver. The kidney is almost its only way out."
+    },
+    {
+      "action": "write",
+      "id": "look",
+      "text": "Kidney treats Li⁺ like Na⁺",
+      "at": [
+        0.66,
+        0.24
+      ],
+      "size": 0.045,
+      "color": "purple",
+      "narration": "In the tubule, the kidney cannot tell lithium from sodium well. It reabsorbs them together."
+    },
+    {
+      "action": "write",
+      "id": "low",
+      "text": "Na⁺ ↓ or water ↓\n→ kidney holds on to Na⁺\n→ holds Li⁺ too\n→ lithium level ↑",
+      "at": [
+        0.47,
+        0.55
+      ],
+      "size": 0.04,
+      "color": "red",
+      "align": "left",
+      "narration": "When the body is short of sodium or water, the kidney works hard to save sodium. Lithium is saved right along with it, and the blood level climbs, even on the same dose."
+    },
+    {
+      "action": "erase",
+      "narration": "What makes that happen in real life?"
+    },
+    {
+      "action": "write",
+      "id": "causes",
+      "text": "Lithium level ↑ with:\nSweating, fever, vomiting, diarrhea\nPoor intake, low-salt diet\nNSAIDs, thiazides, ACE inhibitors, ARBs",
+      "at": [
+        0.05,
+        0.36
+      ],
+      "size": 0.038,
+      "color": "red",
+      "align": "left",
+      "narration": "Anything that drains water or salt raises the level: heavy sweating, fever, vomiting, diarrhea, or simply not drinking. So does a new low-salt diet. Some drugs cut lithium clearance too, including NSAIDs such as ibuprofen, thiazide diuretics, ACE inhibitors and ARBs."
+    },
+    {
+      "action": "write",
+      "id": "opp",
+      "text": "Big jump in salt intake → Li⁺ lost → level ↓ → mood symptoms return",
+      "at": [
+        0.5,
+        0.75
+      ],
+      "size": 0.032,
+      "color": "blue",
+      "narration": "It works the other way too. A sudden jump in salt intake washes lithium out, the level falls, and mania can return."
+    },
+    {
+      "action": "highlight",
+      "target": "opp",
+      "color": "highlight",
+      "narration": "So the goal is steady: steady water and steady salt, not high and not low."
+    },
+    {
+      "action": "erase",
+      "narration": "That shapes the teaching."
+    },
+    {
+      "action": "write",
+      "id": "teach",
+      "text": "Teach:\nDrink 2–3 L (8–12 cups) of fluid a day\nKeep salt intake normal and steady\nExtra fluid in heat, exercise, illness\nAsk before NSAIDs or new diuretics\nKeep every blood level appointment",
+      "at": [
+        0.05,
+        0.42
+      ],
+      "size": 0.038,
+      "align": "left",
+      "pose": "explain",
+      "narration": "Teach the client to drink two to three liters of fluid a day and keep a normal, steady salt intake. In hot weather, exercise or a stomach bug, drink more and call the provider if unable to keep fluids down. Avoid NSAIDs and new diuretics unless the prescriber approves. Keep every blood test."
+    },
+    {
+      "action": "erase",
+      "narration": "Finally, how do you tell a side effect from toxicity?"
+    },
+    {
+      "action": "write",
+      "id": "se",
+      "text": "Expected: fine hand tremor, thirst,\npassing lots of urine, mild nausea",
+      "at": [
+        0.05,
+        0.22
+      ],
+      "size": 0.037,
+      "color": "green",
+      "align": "left",
+      "narration": "Early on, a fine hand tremor, thirst, frequent urination and mild nausea are expected. They often ease with time."
+    },
+    {
+      "action": "write",
+      "id": "tox",
+      "text": "Toxic (above 1.5): vomiting, diarrhea,\ncoarse tremor, weakness, drowsiness\nSevere (above 2.0): ataxia, confusion,\nslurred speech, seizures, dysrhythmias",
+      "at": [
+        0.05,
+        0.58
+      ],
+      "size": 0.037,
+      "color": "red",
+      "align": "left",
+      "narration": "Toxicity looks different. Persistent vomiting and diarrhea, a coarse tremor, muscle weakness and drowsiness mean the level is too high. At severe levels come unsteady gait, confusion, slurred speech, seizures and heart rhythm problems."
+    },
+    {
+      "action": "highlight",
+      "target": "tox",
+      "color": "highlight",
+      "narration": "If toxicity is suspected, hold the dose, notify the provider and expect a stat lithium level. Severe toxicity may need hemodialysis. Long term, lithium can also slow the thyroid and affect the kidneys, so TSH and creatinine are checked too."
+    },
+    {
+      "action": "showFigure",
+      "figure": "lithium-level",
+      "narration": "This range bar puts the numbers in one place."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Therapeutic 0.6–1.2 mEq/L; toxic above 1.5",
+        "Kidney reabsorbs Li⁺ with Na⁺",
+        "Dehydration, low salt, NSAIDs, thiazides → level ↑",
+        "Teach 2–3 L fluid a day and steady salt",
+        "Fine tremor expected; coarse tremor + vomiting = toxic"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client who takes lithium has had vomiting and diarrhea for 2 days. Today the client has a coarse hand tremor and is drowsy. What should the nurse do first?",
+        "options": [
+          {
+            "text": "Hold the next dose and notify the provider for a lithium level",
+            "correct": true,
+            "explanation": "Fluid and sodium losses make the kidney hold on to lithium. Coarse tremor and drowsiness after vomiting and diarrhea suggest toxicity, so the dose is held and the level checked."
+          },
+          {
+            "text": "Give the dose with a full meal to ease the nausea",
+            "correct": false,
+            "explanation": "Food helps ordinary stomach upset, but these signs point to a high level. Another dose would push it higher."
+          },
+          {
+            "text": "Reassure the client that tremor is an expected side effect",
+            "correct": false,
+            "explanation": "A fine tremor is expected. A coarse tremor with drowsiness and GI losses is a warning sign of toxicity."
+          },
+          {
+            "text": "Advise a low-salt diet until the diarrhea settles",
+            "correct": false,
+            "explanation": "Less salt makes the kidney save more sodium, and lithium with it. This would raise the level further."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "The nurse teaches a client starting lithium. Which statement shows the teaching was understood?",
+        "options": [
+          {
+            "text": "\"I'll drink 2 to 3 liters of fluid a day and keep my salt intake steady.\"",
+            "correct": true,
+            "explanation": "Steady water and salt keep the kidney from holding on to extra lithium. This is the core teaching point."
+          },
+          {
+            "text": "\"I'll cut out salt completely to protect my blood pressure.\"",
+            "correct": false,
+            "explanation": "Cutting salt sharply makes the kidney save sodium, and it saves lithium too. The level can rise into the toxic range."
+          },
+          {
+            "text": "\"I can take ibuprofen whenever my back hurts.\"",
+            "correct": false,
+            "explanation": "NSAIDs reduce lithium clearance by the kidney and can raise the level. Pain relief should be cleared with the prescriber."
+          },
+          {
+            "text": "\"Once I feel stable, I won't need blood levels anymore.\"",
+            "correct": false,
+            "explanation": "Levels are checked for as long as the client takes lithium, because illness, heat or new drugs can change them at any time."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "A client's 12-hour lithium level is 1.0 mEq/L, with a fine hand tremor and no other complaints. What is the best interpretation?",
+        "options": [
+          {
+            "text": "Therapeutic; give the scheduled dose and continue monitoring",
+            "correct": true,
+            "explanation": "A level of 1.0 sits inside the 0.6 to 1.2 range, and a fine tremor is an expected side effect."
+          },
+          {
+            "text": "Toxic; hold the dose and notify the provider",
+            "correct": false,
+            "explanation": "Toxicity begins above 1.5. Holding a therapeutic dose risks relapse of mania."
+          },
+          {
+            "text": "Too low; request a dose increase",
+            "correct": false,
+            "explanation": "The level is not low. A level below 0.6 would suggest the dose is too low or doses are being missed."
+          }
+        ]
+      }
+    }
+  ]
+}

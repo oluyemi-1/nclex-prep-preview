@@ -1,0 +1,53 @@
+{
+  "folder": "bumetanide",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "b1f41537a23fc6f6": {
+      "file": "b1f41537a23fc6f6.mp3",
+      "ms": 5619,
+      "text": "Bumetanide, brand Bumex. Class: Loop diuretic (high potency)."
+    },
+    "9b7ca948c7c80c8e": {
+      "file": "9b7ca948c7c80c8e.mp3",
+      "ms": 8359,
+      "text": "Uses. Edema from heart failure; Edema from kidney or liver disease; Acute pulmonary edema (IV)."
+    },
+    "10f41bc35332690d": {
+      "file": "10f41bc35332690d.mp3",
+      "ms": 14396,
+      "text": "Quick tip. Roughly 40 times more potent than furosemide by weight (1 mg bumetanide is about 40 mg furosemide) - a milligram mix-up causes massive fluid and potassium loss."
+    },
+    "e529813debf4dab9": {
+      "file": "e529813debf4dab9.mp3",
+      "ms": 12399,
+      "text": "Administration. Oral once daily in the morning; if a second dose is ordered, give it by mid-afternoon to spare nighttime voiding. IV push slowly over 1-2 minutes, or IM."
+    },
+    "ca44eb3041be2b6a": {
+      "file": "ca44eb3041be2b6a.mp3",
+      "ms": 13560,
+      "text": "Side effects. Hypokalemia, Low blood pressure from volume loss, Hyponatremia, Muscle cramps, Tinnitus or hearing loss, Frequent, large-volume urination."
+    },
+    "6718fb952815775d": {
+      "file": "6718fb952815775d.mp3",
+      "ms": 16208,
+      "text": "Mechanism of action. Blocks the sodium-potassium-2-chloride transporter in the thick ascending loop of Henle, so large amounts of sodium, chloride and water stay in the urine; potassium and magnesium are lost with them."
+    },
+    "ac02ed52a5f8aa16": {
+      "file": "ac02ed52a5f8aa16.mp3",
+      "ms": 6920,
+      "text": "Simplified. Pulls the plug at the kidney's busiest salt pump - a tiny dose with a big flush."
+    },
+    "a667462339169229": {
+      "file": "a667462339169229.mp3",
+      "ms": 51455,
+      "text": "Nursing considerations. Weigh daily before breakfast on the same scale and track intake and output; report weight loss of more than 2 lb (1 kg) in a day unless intended; Monitor potassium (normal 3.5-5.0 mEq/L), sodium and magnesium; low potassium is especially dangerous in patients taking digoxin; Check orthostatic vital signs and assist with walking - older adults dehydrate and fall easily; Avoid pairing with aminoglycosides such as gentamicin, which add to ear damage; report ringing or muffled hearing; Ask about sulfonamide allergy before the first dose, and teach potassium-rich foods such as bananas, potatoes and spinach."
+    }
+  }
+}

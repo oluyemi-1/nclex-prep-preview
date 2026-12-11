@@ -1,0 +1,53 @@
+{
+  "folder": "scopolamine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "cb08fbd64ee51bc7": {
+      "file": "cb08fbd64ee51bc7.mp3",
+      "ms": 7152,
+      "text": "Scopolamine, brand Transderm Scop. Class: Anticholinergic antiemetic (transdermal)."
+    },
+    "d8ddd1afe672cf16": {
+      "file": "d8ddd1afe672cf16.mp3",
+      "ms": 5944,
+      "text": "Uses. Motion sickness prevention; Prevention of postoperative nausea and vomiting."
+    },
+    "127a819eb80ff2cb": {
+      "file": "127a819eb80ff2cb.mp3",
+      "ms": 15325,
+      "text": "Quick tip. Place one patch behind the ear at least 4 hours before travel and wash hands well afterward, since drug rubbed into an eye dilates the pupil and blurs vision; avoid in angle-closure glaucoma."
+    },
+    "93cdbbcfc054117f": {
+      "file": "93cdbbcfc054117f.mp3",
+      "ms": 18994,
+      "text": "Administration. One patch on clean, dry, hairless skin behind one ear, left in place up to 3 days; replace behind the other ear if still needed. For surgery it goes on the evening before and comes off 24 hours after. Do not cut the patch."
+    },
+    "90f561fb1b8c0ef6": {
+      "file": "90f561fb1b8c0ef6.mp3",
+      "ms": 12957,
+      "text": "Side effects. Dry mouth, Drowsiness, Blurred vision and dilated pupils, Confusion and hallucinations in older adults, Urinary retention, Dizziness."
+    },
+    "59db713159a46f76": {
+      "file": "59db713159a46f76.mp3",
+      "ms": 13235,
+      "text": "Mechanism of action. Blocks muscarinic acetylcholine receptors along the inner-ear balance pathway and in the vomiting center, so motion signals do not set off nausea."
+    },
+    "500a91860f3746d8": {
+      "file": "500a91860f3746d8.mp3",
+      "ms": 7477,
+      "text": "Simplified. Mutes the inner ear's acetylcholine chatter so the motion message never reaches the vomiting center."
+    },
+    "14886b258f4fe370": {
+      "file": "14886b258f4fe370.mp3",
+      "ms": 43189,
+      "text": "Nursing considerations. Screen for glaucoma, urinary retention or enlarged prostate, and bowel obstruction before applying; Wash hands with soap and water after touching the patch, and wash the skin site after removal; fold the used patch sticky sides together; Remove the patch before an MRI because its backing contains metal that can burn the skin; After several days of use, dizziness, nausea, and headache can occur for a day or more after removal; No driving or hazardous activity until the effect is known; report eye pain or seeing halos."
+    }
+  }
+}

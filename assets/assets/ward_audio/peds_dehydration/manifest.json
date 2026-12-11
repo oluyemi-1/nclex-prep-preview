@@ -1,0 +1,448 @@
+{
+  "folder": "peds_dehydration",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "4be8a491d7b95117": {
+      "file": "4be8a491d7b95117.mp3",
+      "ms": 6316,
+      "text": "Too sleepy, no wet diapers. Mateo, 14 months · vomiting and diarrhea."
+    },
+    "ee5e080d893d5bd7": {
+      "file": "ee5e080d893d5bd7.mp3",
+      "ms": 15511,
+      "text": "Too sleepy, no wet diapers. Mateo has had vomiting and watery diarrhea for 3 days and has not had a wet diaper since last night. He is listless, his eyes are sunken and his fingerstick glucose is low."
+    },
+    "c559c8768ad0e0d5": {
+      "file": "c559c8768ad0e0d5.mp3",
+      "ms": 23684,
+      "text": "The cues that matter are: Listless, rouses only to his mother's voice; No wet diaper for about 18 hours; Heart rate 157/min, capillary refill 3 seconds, cool hands; Sunken eyes, no tears, dry sticky mouth; Fingerstick glucose 54 mg/dL; Weight 2 weeks ago 11.0 kg."
+    },
+    "04bbde4ec46ab747": {
+      "file": "04bbde4ec46ab747.mp3",
+      "ms": 44397,
+      "text": "Children compensate with tachycardia and vasoconstriction. For a 1-year-old, hypotension is a systolic below 72 mm Hg; when it falls, arrest is close. Acute weight loss is fluid: 0.9 kg is about 900 mL, 8% of 11 kg. Weigh on the same scale, ideally naked or in a dry diaper. Below 60 mg/dL with symptoms needs dextrose: 10% dextrose 5 mL/kg IV, then a recheck. Pediatric fluids are dosed by weight. Boluses are isotonic (0.9% sodium chloride); dextrose in water is hypotonic and drops the sodium."
+    },
+    "aab7820ba32eb633": {
+      "file": "aab7820ba32eb633.mp3",
+      "ms": 12585,
+      "text": "The top priority is Deficient fluid volume with compensated hypovolemic shock. Without fluid he will decompensate; a falling BP in a child is a late, pre-arrest sign."
+    },
+    "60a135c500430f70": {
+      "file": "60a135c500430f70.mp3",
+      "ms": 25542,
+      "text": "Include: Weigh him and calculate fluids per kilogram; IV bolus of 0.9% sodium chloride 20 mL/kg, then reassess; 10% dextrose 5 mL/kg IV and a glucose recheck; Strict intake and output by weighing diapers; Maintenance fluid with dextrose; add potassium once he voids."
+    },
+    "db1d5226d41bd851": {
+      "file": "db1d5226d41bd851.mp3",
+      "ms": 22105,
+      "text": "You checked Mateo's glucose, weighed him, escalated and got IV access. Two weight-based isotonic boluses with a reassessment between them restored his circulation, dextrose corrected the hypoglycemia, and maintenance fluid with dextrose holds it. He is passing urine, so potassium can be added."
+    },
+    "25bfb7d0e32a1f69": {
+      "file": "25bfb7d0e32a1f69.mp3",
+      "ms": 21130,
+      "text": "Mateo stayed dry or was harmed. A toddler's reserves are small: losses and low glucose worsen quickly. Fluids are dosed per kilogram and isotonic; dextrose in water drops sodium; potassium is never pushed and waits for urine output; juice worsens diarrhea."
+    },
+    "e603e11ad5fddddf": {
+      "file": "e603e11ad5fddddf.mp3",
+      "ms": 23684,
+      "text": "Labs drawn at 14:00. Glucose 54 mg/dL, Sodium 133 mEq/L, Potassium (K⁺) 3.3 mEq/L, Bicarbonate (HCO₃⁻) 15 mEq/L, BUN 26 mg/dL, Creatinine 0.6 mg/dL."
+    },
+    "92e824cd3069bcb4": {
+      "file": "92e824cd3069bcb4.mp3",
+      "ms": 27771,
+      "text": "Mateo, 14 months, previously healthy, immunizations up to date. Three days of vomiting and watery diarrhea; his sister had the same illness last week. Refusing his bottle since this morning. Weight at his well-child visit 2 weeks ago: 11.0 kg (24 lb 4 oz). No known drug allergies. Admitted from the clinic to the pediatric unit 20 minutes ago with his mother."
+    },
+    "beb5f53bc9c6abc2": {
+      "file": "beb5f53bc9c6abc2.mp3",
+      "ms": 23684,
+      "text": "14:00 Listless, rouses to his mother's voice but does not play. Fontanel closed. Eyes sunken, cries without tears, lips and mouth dry and sticky. Skin tents briefly; hands cool; capillary refill 3 seconds. Last wet diaper about 18 hours ago. Two loose stools in the clinic. No IV yet."
+    },
+    "3a8d651dc8bcbf92": {
+      "file": "3a8d651dc8bcbf92.mp3",
+      "ms": 14350,
+      "text": "Admission orders: weigh on arrival, strict intake and output, fingerstick glucose, NPO except sips for now. IV fluid orders come from the provider once his condition is reported."
+    },
+    "41f512711b9eaa2b": {
+      "file": "41f512711b9eaa2b.mp3",
+      "ms": 3204,
+      "text": "Listless, rouses only to his mother's voice"
+    },
+    "15bc56fc395ce76c": {
+      "file": "15bc56fc395ce76c.mp3",
+      "ms": 2508,
+      "text": "No wet diaper for about 18 hours"
+    },
+    "df81c03793e5a404": {
+      "file": "df81c03793e5a404.mp3",
+      "ms": 5062,
+      "text": "Heart rate 157/min, capillary refill 3 seconds, cool hands"
+    },
+    "6f1c474a728bd3f1": {
+      "file": "6f1c474a728bd3f1.mp3",
+      "ms": 3344,
+      "text": "Sunken eyes, no tears, dry sticky mouth"
+    },
+    "f0d600665eb92e94": {
+      "file": "f0d600665eb92e94.mp3",
+      "ms": 3947,
+      "text": "Fingerstick glucose 54 mg/dL"
+    },
+    "b70e02be4d8f12ec": {
+      "file": "b70e02be4d8f12ec.mp3",
+      "ms": 2972,
+      "text": "Weight 2 weeks ago 11.0 kg"
+    },
+    "47b38aeb64e9a91b": {
+      "file": "47b38aeb64e9a91b.mp3",
+      "ms": 2276,
+      "text": "Respiratory rate 32/min"
+    },
+    "3bfd92df9c99d9e8": {
+      "file": "3bfd92df9c99d9e8.mp3",
+      "ms": 1672,
+      "text": "Immunizations up to date"
+    },
+    "703810bdc02c0b2b": {
+      "file": "703810bdc02c0b2b.mp3",
+      "ms": 2229,
+      "text": "His sister had the same illness"
+    },
+    "8e106ba07a60a742": {
+      "file": "8e106ba07a60a742.mp3",
+      "ms": 7338,
+      "text": "HR 157/min, capillary refill 3 seconds, BP 89/55 mm Hg:"
+    },
+    "338d1e4c202da420": {
+      "file": "338d1e4c202da420.mp3",
+      "ms": 4830,
+      "text": "Compensated shock: BP is maintained by a fast heart rate"
+    },
+    "442d57bd317f4d22": {
+      "file": "442d57bd317f4d22.mp3",
+      "ms": 3019,
+      "text": "Normal vital signs for a 14-month-old"
+    },
+    "628d34dff7d4ae12": {
+      "file": "628d34dff7d4ae12.mp3",
+      "ms": 2694,
+      "text": "Decompensated shock with hypotension"
+    },
+    "dedca3181e330679": {
+      "file": "dedca3181e330679.mp3",
+      "ms": 4412,
+      "text": "Today 10.1 kg; 11.0 kg two weeks ago:"
+    },
+    "5a52580bf6205794": {
+      "file": "5a52580bf6205794.mp3",
+      "ms": 4412,
+      "text": "About 8% dehydration, roughly 900 mL lost"
+    },
+    "2120b3195a85caea": {
+      "file": "2120b3195a85caea.mp3",
+      "ms": 1625,
+      "text": "Normal weight fluctuation"
+    },
+    "dddd25731c505a33": {
+      "file": "dddd25731c505a33.mp3",
+      "ms": 2276,
+      "text": "Weight loss from poor appetite only"
+    },
+    "88cc0732d80f668e": {
+      "file": "88cc0732d80f668e.mp3",
+      "ms": 4412,
+      "text": "Glucose 54 mg/dL in a drowsy toddler:"
+    },
+    "0ae78dd4e3cd6dd6": {
+      "file": "0ae78dd4e3cd6dd6.mp3",
+      "ms": 2879,
+      "text": "Hypoglycemia needing IV dextrose"
+    },
+    "75070e720de6fd0e": {
+      "file": "75070e720de6fd0e.mp3",
+      "ms": 2740,
+      "text": "Normal fasting glucose for his age"
+    },
+    "96686493309a1934": {
+      "file": "96686493309a1934.mp3",
+      "ms": 1754,
+      "text": "A reason to give insulin"
+    },
+    "18322d502561d0d4": {
+      "file": "18322d502561d0d4.mp3",
+      "ms": 1904,
+      "text": "Bolus volume for Mateo:"
+    },
+    "2ff01c1a61b344a5": {
+      "file": "2ff01c1a61b344a5.mp3",
+      "ms": 5573,
+      "text": "20 mL/kg of isotonic fluid: about 200 mL"
+    },
+    "a0b120a44b380065": {
+      "file": "a0b120a44b380065.mp3",
+      "ms": 2136,
+      "text": "1,000 mL, the adult bolus"
+    },
+    "40d7bb582b5c743b": {
+      "file": "40d7bb582b5c743b.mp3",
+      "ms": 4412,
+      "text": "20 mL/kg of 5% dextrose in water"
+    },
+    "de5bf55c000e169b": {
+      "file": "de5bf55c000e169b.mp3",
+      "ms": 4365,
+      "text": "Deficient fluid volume with compensated hypovolemic shock"
+    },
+    "f0064cd5df09ae92": {
+      "file": "f0064cd5df09ae92.mp3",
+      "ms": 1486,
+      "text": "Hypoglycemia"
+    },
+    "6e1fded2bf35fa20": {
+      "file": "6e1fded2bf35fa20.mp3",
+      "ms": 3529,
+      "text": "Electrolyte imbalance: low potassium and bicarbonate"
+    },
+    "d081db27e35e554e": {
+      "file": "d081db27e35e554e.mp3",
+      "ms": 3251,
+      "text": "Risk for impaired skin integrity in the diaper area"
+    },
+    "7360c97f9d960fc7": {
+      "file": "7360c97f9d960fc7.mp3",
+      "ms": 2926,
+      "text": "Weigh him and calculate fluids per kilogram"
+    },
+    "c43b34fa994610f4": {
+      "file": "c43b34fa994610f4.mp3",
+      "ms": 7291,
+      "text": "IV bolus of 0.9% sodium chloride 20 mL/kg, then reassess"
+    },
+    "79ddd1955bc994bf": {
+      "file": "79ddd1955bc994bf.mp3",
+      "ms": 5666,
+      "text": "10% dextrose 5 mL/kg IV and a glucose recheck"
+    },
+    "656627bafa426512": {
+      "file": "656627bafa426512.mp3",
+      "ms": 2786,
+      "text": "Strict intake and output by weighing diapers"
+    },
+    "3a5738c16c110adf": {
+      "file": "3a5738c16c110adf.mp3",
+      "ms": 4412,
+      "text": "Maintenance fluid with dextrose; add potassium once he voids"
+    },
+    "572393a5afa946d8": {
+      "file": "572393a5afa946d8.mp3",
+      "ms": 3158,
+      "text": "Apple juice and his usual bottle to rehydrate"
+    },
+    "f052ca9c38d748ab": {
+      "file": "f052ca9c38d748ab.mp3",
+      "ms": 3065,
+      "text": "A 1,000 mL bolus, as for an adult"
+    },
+    "ffc15ea7349dd615": {
+      "file": "ffc15ea7349dd615.mp3",
+      "ms": 3166,
+      "text": "Let him sleep until his mother can feed him"
+    },
+    "61946635cd4d59d4": {
+      "file": "61946635cd4d59d4.mp3",
+      "ms": 1997,
+      "text": "Check a fingerstick glucose."
+    },
+    "40b8594fa88aed40": {
+      "file": "40b8594fa88aed40.mp3",
+      "ms": 11285,
+      "text": "The result is in the chart. Below 60 mg/dL in a drowsy child needs IV dextrose; after dextrose, recheck to confirm it worked."
+    },
+    "85786d5097dcadc0": {
+      "file": "85786d5097dcadc0.mp3",
+      "ms": 3358,
+      "text": "Weigh him on the unit scale in a dry diaper."
+    },
+    "ba62a45bddf6d8d2": {
+      "file": "ba62a45bddf6d8d2.mp3",
+      "ms": 10960,
+      "text": "10.1 kg, down from 11.0 kg: about 8% dehydration. A 20 mL/kg bolus is about 200 mL."
+    },
+    "ad9aa1ab25cacd9f": {
+      "file": "ad9aa1ab25cacd9f.mp3",
+      "ms": 2276,
+      "text": "Report to the provider with SBAR."
+    },
+    "0466f9634b4cda3f": {
+      "file": "0466f9634b4cda3f.mp3",
+      "ms": 13746,
+      "text": "Orders: IV access, 0.9% sodium chloride 20 mL/kg, 10% dextrose 5 mL/kg, maintenance fluid with dextrose, repeat glucose."
+    },
+    "0b554ba5ac371e8a": {
+      "file": "0b554ba5ac371e8a.mp3",
+      "ms": 4226,
+      "text": "Place a peripheral IV, with a child life specialist to help."
+    },
+    "1a67786275f73956": {
+      "file": "1a67786275f73956.mp3",
+      "ms": 8545,
+      "text": "IV in on the second try. If two attempts fail in a child in shock, an intraosseous line is the next step."
+    },
+    "2c27fb3bd40bdc95": {
+      "file": "2c27fb3bd40bdc95.mp3",
+      "ms": 9195,
+      "text": "Give 0.9% sodium chloride 200 mL (20 mL/kg) IV over 20 minutes."
+    },
+    "a14042598e9b944c": {
+      "file": "a14042598e9b944c.mp3",
+      "ms": 9567,
+      "text": "Isotonic fluid stays in the circulation. Run it on a pump and reassess heart rate, capillary refill and alertness when it ends."
+    },
+    "7c36b0f3e01d1892": {
+      "file": "7c36b0f3e01d1892.mp3",
+      "ms": 8111,
+      "text": "There is no order for this yet, and he needs IV access. Report to the provider and place the IV first."
+    },
+    "a6c49f4ce37b9b4c": {
+      "file": "a6c49f4ce37b9b4c.mp3",
+      "ms": 5944,
+      "text": "Reassess when the bolus finishes: HR, refill, alertness, lungs."
+    },
+    "6026f0a6d2cc3536": {
+      "file": "6026f0a6d2cc3536.mp3",
+      "ms": 14025,
+      "text": "Better, not yet good: heart rate in the 140s, refill about 2.5 seconds, still no urine. A second 20 mL/kg bolus is indicated; lungs are clear."
+    },
+    "a62e914dad2579f2": {
+      "file": "a62e914dad2579f2.mp3",
+      "ms": 17508,
+      "text": "There is no bolus to reassess yet. He is still in compensated shock: a racing heart and slow refill. Report, get IV access and give the 20 mL/kg bolus, then reassess when it finishes."
+    },
+    "76b210b7957753a1": {
+      "file": "76b210b7957753a1.mp3",
+      "ms": 7291,
+      "text": "Repeat 0.9% sodium chloride 200 mL (20 mL/kg) IV."
+    },
+    "de848d7e898cfa42": {
+      "file": "de848d7e898cfa42.mp3",
+      "ms": 8313,
+      "text": "Repeat boluses go one at a time, with a reassessment after each, listening for crackles and feeling for a large liver."
+    },
+    "d154919b7792c64e": {
+      "file": "d154919b7792c64e.mp3",
+      "ms": 15790,
+      "text": "He may need it, but not without a look first. Reassess heart rate, refill, alertness and lungs after each bolus; a child can tip into overload, and the second bolus is given only if the first was not enough."
+    },
+    "1c3b6a3b17a6dbe7": {
+      "file": "1c3b6a3b17a6dbe7.mp3",
+      "ms": 3204,
+      "text": "Give the first bolus and reassess before repeating it."
+    },
+    "f574bc13955a6b70": {
+      "file": "f574bc13955a6b70.mp3",
+      "ms": 6130,
+      "text": "Give 10% dextrose 50 mL (5 mL/kg) IV."
+    },
+    "33192e10693f0dd9": {
+      "file": "33192e10693f0dd9.mp3",
+      "ms": 8127,
+      "text": "Glucose rises within minutes. Recheck in 15 to 30 minutes; dextrose in the maintenance fluid keeps it up."
+    },
+    "f521f47d961aabdc": {
+      "file": "f521f47d961aabdc.mp3",
+      "ms": 9845,
+      "text": "Dextrose was given without a glucose result. Check a fingerstick first so you treat a number, not a guess, and can tell later whether the dose worked."
+    },
+    "d3947177bd6db7aa": {
+      "file": "d3947177bd6db7aa.mp3",
+      "ms": 6594,
+      "text": "Start 5% dextrose in 0.45% sodium chloride at the ordered rate."
+    },
+    "5c0fa514b9384e99": {
+      "file": "5c0fa514b9384e99.mp3",
+      "ms": 8313,
+      "text": "Maintenance plus ongoing losses, with dextrose. Potassium 20 mEq/L is added once he passes urine."
+    },
+    "0a18b48e50864cae": {
+      "file": "0a18b48e50864cae.mp3",
+      "ms": 3483,
+      "text": "Start strict intake and output: weigh every diaper."
+    },
+    "642b069a209653c9": {
+      "file": "642b069a209653c9.mp3",
+      "ms": 11935,
+      "text": "Dry diapers are weighed first; 1 g gained is 1 mL of urine. The goal is at least 1 mL/kg/h, about 10 mL/h for Mateo."
+    },
+    "995c55a1f12248f9": {
+      "file": "995c55a1f12248f9.mp3",
+      "ms": 2463,
+      "text": "Let him sleep; he is finally quiet."
+    },
+    "a4079d031b95865e": {
+      "file": "a4079d031b95865e.mp3",
+      "ms": 9149,
+      "text": "Harmful. Quiet was lethargy. Losses continued, his glucose kept falling and he slid toward decompensated shock."
+    },
+    "ba8bc5afc7664368": {
+      "file": "ba8bc5afc7664368.mp3",
+      "ms": 3437,
+      "text": "Offer apple juice and his bottle to rehydrate him."
+    },
+    "34436f0b830556fd": {
+      "file": "34436f0b830556fd.mp3",
+      "ms": 9334,
+      "text": "Harmful. He vomited most of it, and sugary juice draws water into the gut, worsening the diarrhea. He needs IV fluid now."
+    },
+    "4f7d4c4486981553": {
+      "file": "4f7d4c4486981553.mp3",
+      "ms": 4876,
+      "text": "Give 5% dextrose in water 200 mL IV as the bolus."
+    },
+    "68d1c7a8c37d14a8": {
+      "file": "68d1c7a8c37d14a8.mp3",
+      "ms": 10681,
+      "text": "Harmful. Dextrose in water is hypotonic: little stays in the vessels, sodium falls (risking seizures) and glucose overshoots."
+    },
+    "ac0ae1b2b1d403ab": {
+      "file": "ac0ae1b2b1d403ab.mp3",
+      "ms": 4412,
+      "text": "Give potassium chloride IV push for the K⁺ of 3.3."
+    },
+    "f2a40c50e2e962d5": {
+      "file": "f2a40c50e2e962d5.mp3",
+      "ms": 10960,
+      "text": "Never. Potassium is never given IV push: the heart sees the whole dose at once. It is diluted in fluid, and only once he voids."
+    },
+    "f1a0fd4ab15e26b2": {
+      "file": "f1a0fd4ab15e26b2.mp3",
+      "ms": 3762,
+      "text": "Heart rate 140/min or lower (toddler range):"
+    },
+    "3f2a32538252249f": {
+      "file": "3f2a32538252249f.mp3",
+      "ms": 2554,
+      "text": "Capillary refill 2 seconds or less:"
+    },
+    "1baf8d3db451bebb": {
+      "file": "1baf8d3db451bebb.mp3",
+      "ms": 5898,
+      "text": "Urine output at least 1 mL/kg/h (10 mL/h):"
+    },
+    "e0ce2f6be8c14662": {
+      "file": "e0ce2f6be8c14662.mp3",
+      "ms": 4087,
+      "text": "Glucose 70–180 mg/dL:"
+    },
+    "0117f1d18c0b310e": {
+      "file": "0117f1d18c0b310e.mp3",
+      "ms": 4087,
+      "text": "Sodium 130 mEq/L or higher:"
+    }
+  }
+}

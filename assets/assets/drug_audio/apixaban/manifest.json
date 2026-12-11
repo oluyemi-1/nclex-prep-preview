@@ -1,0 +1,53 @@
+{
+  "folder": "apixaban",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5f67c07513073c7e": {
+      "file": "5f67c07513073c7e.mp3",
+      "ms": 7105,
+      "text": "Apixaban, brand Eliquis. Class: Direct oral anticoagulant (factor Xa inhibitor)."
+    },
+    "8a0e5fc0c936286c": {
+      "file": "8a0e5fc0c936286c.mp3",
+      "ms": 12399,
+      "text": "Uses. Stroke prevention in nonvalvular atrial fibrillation; Treatment of DVT and pulmonary embolism; DVT prevention after hip or knee replacement."
+    },
+    "2b366a682912a55c": {
+      "file": "2b366a682912a55c.mp3",
+      "ms": 14814,
+      "text": "Quick tip. No INR monitoring is needed, but protection fades within a day of missed doses; life-threatening bleeding is reversed with andexanet alfa or 4-factor prothrombin complex concentrate."
+    },
+    "de2518c85a72b041": {
+      "file": "de2518c85a72b041.mp3",
+      "ms": 13375,
+      "text": "Administration. Oral twice daily about 12 hours apart, with or without food. Tablets may be crushed and mixed in water, apple juice or applesauce, or given through a nasogastric tube."
+    },
+    "819cd451969f6574": {
+      "file": "819cd451969f6574.mp3",
+      "ms": 9056,
+      "text": "Side effects. Nosebleeds and bleeding gums, Black or bloody stools, Easy bruising, Pink or red urine, Anemia and tiredness."
+    },
+    "f75014537d3151d8": {
+      "file": "f75014537d3151d8.mp3",
+      "ms": 13096,
+      "text": "Mechanism of action. Binds directly to factor Xa and blocks it, so prothrombin is not converted to thrombin and fibrin clots cannot form; it does not need antithrombin to work."
+    },
+    "727e6f975f35b3a1": {
+      "file": "727e6f975f35b3a1.mp3",
+      "ms": 6502,
+      "text": "Simplified. Jams the gear where the clotting pathways meet, stopping the chain before thrombin is made."
+    },
+    "842cb2f1eb33271b": {
+      "file": "842cb2f1eb33271b.mp3",
+      "ms": 57911,
+      "text": "Nursing considerations. Boxed warning: stopping early raises stroke and clot risk; a missed dose is taken the same day as soon as remembered, never doubled; Boxed warning: spinal or epidural hematoma after neuraxial anesthesia or lumbar puncture - check the legs for numbness, tingling or weakness; Not for mechanical heart valves; avoid with other anticoagulants, NSAIDs and strong CYP3A4/P-gp drugs such as ketoconazole or rifampin; For life-threatening bleeding, expect andexanet alfa (or prothrombin complex concentrate if unavailable); protamine and vitamin K do not reverse it; Hold before procedures as directed (often 48 hours for high bleeding-risk surgery) and monitor CBC, creatinine and liver function."
+    }
+  }
+}

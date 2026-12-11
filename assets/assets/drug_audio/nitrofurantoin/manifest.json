@@ -1,0 +1,53 @@
+{
+  "folder": "nitrofurantoin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "26e3f40259735758": {
+      "file": "26e3f40259735758.mp3",
+      "ms": 8731,
+      "text": "Nitrofurantoin, brand Macrobid or Macrodantin. Class: Urinary anti-infective (nitrofuran)."
+    },
+    "2292e7412086d99f": {
+      "file": "2292e7412086d99f.mp3",
+      "ms": 7895,
+      "text": "Uses. Uncomplicated bladder infections (cystitis); Long-term prevention of recurrent UTIs."
+    },
+    "4f433084ac5ca450": {
+      "file": "4f433084ac5ca450.mp3",
+      "ms": 15186,
+      "text": "Quick tip. Treats the bladder only; avoid it when creatinine clearance is low (the label cutoff is under 60 mL/min), and warn that rust-yellow to brown urine is expected and harmless."
+    },
+    "908624b570418078": {
+      "file": "908624b570418078.mp3",
+      "ms": 15975,
+      "text": "Administration. Orally with food or milk, which improves absorption and eases nausea; Macrobid is typically every 12 hours for 5-7 days. Avoid antacids containing magnesium trisilicate."
+    },
+    "aeebb16164601d5a": {
+      "file": "aeebb16164601d5a.mp3",
+      "ms": 11564,
+      "text": "Side effects. Nausea, Brown or rust-colored urine, Cough, chest pain, and dyspnea (lung reaction), Liver injury, Headache, Diarrhea."
+    },
+    "e81472f8436115e7": {
+      "file": "e81472f8436115e7.mp3",
+      "ms": 12632,
+      "text": "Mechanism of action. Bacterial enzymes convert it into reactive fragments that damage bacterial DNA and ribosomes; it concentrates in urine but barely reaches the blood."
+    },
+    "21b56b811b3992ae": {
+      "file": "21b56b811b3992ae.mp3",
+      "ms": 8034,
+      "text": "Simplified. A bladder-only drug that bacteria activate themselves, turning it into shrapnel that shreds their own DNA."
+    },
+    "dfaa6cc790213f8c": {
+      "file": "dfaa6cc790213f8c.mp3",
+      "ms": 45232,
+      "text": "Nursing considerations. Check creatinine clearance before starting; with poor kidney function it fails to reach the urine and builds up toward toxic levels; Teach to report fever, chills, cough, chest pain, or shortness of breath, which can appear within days; long-term use can cause lung fibrosis; Stop and report numbness or tingling in the hands or feet, which signals peripheral neuropathy; Not for kidney infections (pyelonephritis) because tissue levels are too low; Avoid at term pregnancy, during labor, and in infants under 1 month because of hemolytic anemia risk."
+    }
+  }
+}

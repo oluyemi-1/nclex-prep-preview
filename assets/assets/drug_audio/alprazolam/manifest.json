@@ -1,0 +1,53 @@
+{
+  "folder": "alprazolam",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "e4f15f7d0964486b": {
+      "file": "e4f15f7d0964486b.mp3",
+      "ms": 9195,
+      "text": "Alprazolam, brand Xanax or Xanax XR. Class: Short-acting benzodiazepine (Schedule IV)."
+    },
+    "ac109d3366e4fb01": {
+      "file": "ac109d3366e4fb01.mp3",
+      "ms": 4551,
+      "text": "Uses. Generalized anxiety disorder; Panic disorder."
+    },
+    "899611ea98ebe49f": {
+      "file": "899611ea98ebe49f.mp3",
+      "ms": 14303,
+      "text": "Quick tip. Its quick on-and-off action drives rebound anxiety between doses and high dependence risk; never stop it suddenly (withdrawal seizures) and never combine with opioids or alcohol."
+    },
+    "7a0c5e37c4a1520d": {
+      "file": "7a0c5e37c4a1520d.mp3",
+      "ms": 17229,
+      "text": "Administration. Immediate-release tablets usually 3 times daily; XR once daily, usually in the morning, swallowed whole. Discontinue only by a gradual taper, often no faster than 0.5 mg every 3 days."
+    },
+    "e0eca68cb9234377": {
+      "file": "e0eca68cb9234377.mp3",
+      "ms": 12074,
+      "text": "Side effects. Drowsiness, Dependence and misuse, Rebound anxiety between doses, Respiratory depression with opioids, Memory problems, Lightheadedness."
+    },
+    "ebba1b4b3a6dadbd": {
+      "file": "ebba1b4b3a6dadbd.mp3",
+      "ms": 12121,
+      "text": "Mechanism of action. Enhances GABA-A receptor response to GABA; it is absorbed fast and cleared fast, so the calming effect rises and falls within hours."
+    },
+    "19edeea34e1b56b6": {
+      "file": "19edeea34e1b56b6.mp3",
+      "ms": 8452,
+      "text": "Simplified. Fast on, fast off: quick relief for panic, but the quick drop-off feeds cravings and rebound."
+    },
+    "39db2ed4cc4250c6": {
+      "file": "39db2ed4cc4250c6.mp3",
+      "ms": 44443,
+      "text": "Nursing considerations. Assess for misuse, early refill requests, and use with alcohol or opioids; count and secure doses as a controlled substance; Watch for withdrawal during any taper: insomnia, tremor, rebound panic, and seizures; Ketoconazole and itraconazole are contraindicated; other CYP3A4 inhibitors such as clarithromycin and grapefruit also raise levels; Check RR and level of sedation; flumazenil is the reversal agent for overdose; Pair drug therapy with teaching on breathing techniques and counseling so the patient is not relying on the pill alone."
+    }
+  }
+}

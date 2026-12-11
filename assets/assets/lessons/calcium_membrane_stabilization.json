@@ -1,0 +1,255 @@
+{
+  "id": "calcium_membrane_stabilization",
+  "title": "IV calcium: protecting the heart",
+  "system": "Cardiovascular",
+  "category": "pharm",
+  "summary": "Why IV calcium gluconate steadies the heart in hyperkalemia without lowering the potassium level.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies",
+    "Physiological Adaptation"
+  ],
+  "terms": [
+    "calcium gluconate|calcium chloride|IV calcium",
+    "stabiliz\\w*",
+    "hyperkal\\w*"
+  ],
+  "topics": [
+    "hyperkalemia",
+    "potassium",
+    "calcium",
+    "electrolyte"
+  ],
+  "minutes": 4,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "IV calcium: a shield, not a cure",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "In severe hyperkalemia with ECG changes, one of the first drugs given is IV calcium gluconate. Let's see what it does, and just as important, what it does not do."
+    },
+    {
+      "action": "draw",
+      "id": "g1",
+      "asset": "potential_hyperkalemia",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "w": 0.56,
+      "narration": "Remember the problem. High potassium pushes the resting membrane potential up, closer to threshold. The safety gap is small, so the heart is unstable."
+    },
+    {
+      "action": "highlight",
+      "target": "g1",
+      "color": "red",
+      "narration": "This narrow gap is what makes dangerous rhythms likely."
+    },
+    {
+      "action": "erase",
+      "narration": "Now let's give calcium."
+    },
+    {
+      "action": "draw",
+      "id": "bag",
+      "asset": "iv_bag",
+      "at": [
+        0.13,
+        0.45
+      ],
+      "w": 0.17,
+      "narration": "Calcium gluconate is given IV, slowly, over several minutes, with the client on a cardiac monitor."
+    },
+    {
+      "action": "drawArrow",
+      "id": "a1",
+      "from": [
+        0.24,
+        0.45
+      ],
+      "to": [
+        0.38,
+        0.45
+      ],
+      "color": "blue",
+      "label": "Ca²⁺",
+      "bend": -0.3,
+      "narration": "Calcium reaches the heart muscle cells within minutes."
+    },
+    {
+      "action": "draw",
+      "id": "g2",
+      "asset": "potential_calcium",
+      "at": [
+        0.68,
+        0.42
+      ],
+      "w": 0.56,
+      "narration": "Calcium raises the threshold potential. The resting potential has not moved, but the threshold has moved away from it, so the safety gap is restored. The membrane is stabilized."
+    },
+    {
+      "action": "animate",
+      "target": "bag",
+      "narration": "That is why the ECG often improves soon after the dose."
+    },
+    {
+      "action": "write",
+      "id": "k",
+      "text": "Serum K⁺: unchanged",
+      "at": [
+        0.5,
+        0.84
+      ],
+      "size": 0.05,
+      "color": "red",
+      "narration": "Now notice what has not changed: the potassium level. Calcium does not lower serum potassium at all. It buys time."
+    },
+    {
+      "action": "write",
+      "id": "time",
+      "text": "Works in minutes · lasts about 30–60 min",
+      "at": [
+        0.5,
+        0.94
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "narration": "It works within minutes, but the effect lasts only about thirty to sixty minutes, so the dose may need to be repeated."
+    },
+    {
+      "action": "erase",
+      "narration": "So what else has to happen?"
+    },
+    {
+      "action": "write",
+      "id": "s1",
+      "text": "1. Protect the heart → IV calcium",
+      "at": [
+        0.05,
+        0.14
+      ],
+      "size": 0.045,
+      "color": "teal",
+      "align": "left",
+      "narration": "Think of hyperkalemia treatment as three moves. First, protect the heart, with calcium."
+    },
+    {
+      "action": "write",
+      "id": "s2",
+      "text": "2. Shift K⁺ into cells → insulin + dextrose, albuterol",
+      "at": [
+        0.05,
+        0.34
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "align": "left",
+      "narration": "Second, shift potassium into the cells, with regular insulin and dextrose, and inhaled albuterol."
+    },
+    {
+      "action": "write",
+      "id": "s3",
+      "text": "3. Remove K⁺ → binders, diuretics, dialysis",
+      "at": [
+        0.05,
+        0.54
+      ],
+      "size": 0.042,
+      "color": "green",
+      "align": "left",
+      "narration": "Third, actually remove potassium from the body: binders such as patiromer or sodium polystyrene sulfonate, loop diuretics if the kidneys respond, or dialysis."
+    },
+    {
+      "action": "highlight",
+      "target": "s1",
+      "color": "highlight",
+      "narration": "Calcium is only the first move. On its own, the danger returns as it wears off."
+    },
+    {
+      "action": "write",
+      "id": "s4",
+      "text": "Nursing: monitor ECG · check IV site · caution with digoxin",
+      "at": [
+        0.05,
+        0.78
+      ],
+      "size": 0.038,
+      "color": "orange",
+      "align": "left",
+      "narration": "Nursing points: keep the client on a monitor, check the IV site often because calcium irritates veins and tissue, and use caution in clients taking digoxin, because calcium can worsen digoxin toxicity."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Calcium raises the threshold → restores the safety gap",
+        "Stabilizes the membrane within minutes",
+        "Does NOT lower serum K⁺",
+        "Always follow with shift and remove"
+      ],
+      "narration": "Here are the key points."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with a potassium of 7.0 mEq/L and wide QRS complexes receives IV calcium gluconate. Thirty minutes later, which finding should the nurse expect?",
+        "options": [
+          {
+            "text": "The ECG improves while the potassium level stays about the same",
+            "correct": true,
+            "explanation": "Calcium stabilizes the heart muscle membrane, so the rhythm improves, but the potassium level is unchanged."
+          },
+          {
+            "text": "The potassium has fallen to about 5.0 mEq/L",
+            "correct": false,
+            "explanation": "Calcium does not move or remove potassium. A falling level comes from insulin, binders or dialysis."
+          },
+          {
+            "text": "No further treatment for hyperkalemia is needed",
+            "correct": false,
+            "explanation": "Calcium only buys time. Without shifting or removing potassium, the danger returns as the calcium wears off."
+          },
+          {
+            "text": "The client develops hypokalemia",
+            "correct": false,
+            "explanation": "Calcium cannot cause hypokalemia, because it does not change the potassium level."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Which statement about IV calcium gluconate for hyperkalemia is accurate?",
+        "options": [
+          {
+            "text": "It stabilizes the heart muscle membrane so abnormal firing is less likely",
+            "correct": true,
+            "explanation": "Correct. It raises the threshold potential and restores the gap between resting and threshold."
+          },
+          {
+            "text": "It binds potassium in the gut so it can be excreted",
+            "correct": false,
+            "explanation": "That describes potassium binders such as patiromer or sodium polystyrene sulfonate, not calcium."
+          },
+          {
+            "text": "It drives potassium into the cells",
+            "correct": false,
+            "explanation": "That is how insulin with dextrose, and albuterol, work. Calcium leaves potassium where it is."
+          },
+          {
+            "text": "It can be pushed rapidly through any IV line",
+            "correct": false,
+            "explanation": "Calcium is given slowly with cardiac monitoring. It irritates veins and tissue, and a rapid push can cause bradycardia and low blood pressure."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

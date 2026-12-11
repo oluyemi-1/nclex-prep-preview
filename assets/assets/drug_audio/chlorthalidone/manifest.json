@@ -1,0 +1,53 @@
+{
+  "folder": "chlorthalidone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "edab752765bee6b4": {
+      "file": "edab752765bee6b4.mp3",
+      "ms": 6548,
+      "text": "Chlorthalidone, brand Thalitone. Class: Thiazide-like diuretic (long-acting)."
+    },
+    "22fbac28dbe5c179": {
+      "file": "22fbac28dbe5c179.mp3",
+      "ms": 10170,
+      "text": "Uses. Hypertension; Edema from heart failure, cirrhosis or kidney disease; Calcium kidney stone prevention (off-label)."
+    },
+    "33e436f2ec72f7cc": {
+      "file": "33e436f2ec72f7cc.mp3",
+      "ms": 13839,
+      "text": "Quick tip. Acts for 48-72 hours - far longer than hydrochlorothiazide - so potassium loss is steadier and more pronounced; check K+ and take only one morning dose."
+    },
+    "e6ba4622ba672aa2": {
+      "file": "e6ba4622ba672aa2.mp3",
+      "ms": 10217,
+      "text": "Administration. Oral once daily in the morning with food or milk to limit stomach upset; some edema regimens use every-other-day dosing."
+    },
+    "b6b935e36e66045f": {
+      "file": "b6b935e36e66045f.mp3",
+      "ms": 11796,
+      "text": "Side effects. Hypokalemia, Hyponatremia, Gout flare from high uric acid, Higher blood glucose, Lightheadedness on standing, Sun sensitivity."
+    },
+    "29ac7c3ced89eb14": {
+      "file": "29ac7c3ced89eb14.mp3",
+      "ms": 14443,
+      "text": "Mechanism of action. Blocks the sodium-chloride cotransporter in the distal convoluted tubule so more sodium and water leave in the urine; over weeks it also lowers vascular resistance."
+    },
+    "6733f0899f433cc0": {
+      "file": "6733f0899f433cc0.mp3",
+      "ms": 7105,
+      "text": "Simplified. A slow, steady leak at the kidney's second salt checkpoint - one dose outlasts the day."
+    },
+    "21a75be4455362b0": {
+      "file": "21a75be4455362b0.mp3",
+      "ms": 48251,
+      "text": "Nursing considerations. Check potassium, sodium and magnesium at baseline and within a few weeks of starting; report K+ under 3.5 mEq/L, weakness or leg cramps; Track glucose in patients with diabetes and uric acid in patients with gout - both can climb; It reduces calcium excretion, so watch for high calcium with calcium or vitamin D supplements - the same effect helps prevent calcium stones; Lithium clearance falls on thiazides; monitor lithium levels and teach signs of toxicity such as coarse tremor and vomiting; Teach sunscreen and protective clothing, and to get up slowly from bed or a chair."
+    }
+  }
+}

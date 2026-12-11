@@ -1,0 +1,263 @@
+{
+  "folder": "peds_unit",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "e2440ca78a2b0cf0": {
+      "file": "e2440ca78a2b0cf0.mp3",
+      "ms": 4598,
+      "text": "Five children, five families. Pediatric unit · evening shift."
+    },
+    "683d9573352f8d26": {
+      "file": "683d9573352f8d26.mp3",
+      "ms": 13189,
+      "text": "Five children, five families. Pediatric unit · evening shift. From a drooling toddler to a cast check. Rank the children, then delegate with an LPN/LVN and a UAP."
+    },
+    "2496426d3ce00a3d": {
+      "file": "2496426d3ce00a3d.mp3",
+      "ms": 4458,
+      "text": "Starting Five children, five families again. Who do you see first?"
+    },
+    "7c031f300d7eb378": {
+      "file": "7c031f300d7eb378.mp3",
+      "ms": 1765,
+      "text": "Noah, 3 comes first."
+    },
+    "40fd3b924a577a04": {
+      "file": "40fd3b924a577a04.mp3",
+      "ms": 1161,
+      "text": "Noah, 3"
+    },
+    "71a2a205ac07e000": {
+      "file": "71a2a205ac07e000.mp3",
+      "ms": 22152,
+      "text": "Noah, 3, room 210. Admitted with a high fever and sore throat. T 103.6 degrees, HR 150, RR 32, oxygen saturation 94%. Drooling, sitting forward on his hands. Muffled voice; refuses to swallow."
+    },
+    "7aa7bd39125dd65a": {
+      "file": "7aa7bd39125dd65a.mp3",
+      "ms": 11331,
+      "text": "Drooling, tripod sitting and a muffled voice suggest epiglottitis: the airway can close. Keep him calm with his parent, nothing in his mouth, and call for airway help."
+    },
+    "680f3097219e42bf": {
+      "file": "680f3097219e42bf.mp3",
+      "ms": 1300,
+      "text": "Right: number 1."
+    },
+    "d4d38357f32fe322": {
+      "file": "d4d38357f32fe322.mp3",
+      "ms": 1753,
+      "text": "Noah belongs at number 1."
+    },
+    "f0e2b7ab0db68113": {
+      "file": "f0e2b7ab0db68113.mp3",
+      "ms": 1254,
+      "text": "1. Noah, 3."
+    },
+    "7017e5c40d4019c5": {
+      "file": "7017e5c40d4019c5.mp3",
+      "ms": 1347,
+      "text": "Ava, 7"
+    },
+    "29badfa878d1737c": {
+      "file": "29badfa878d1737c.mp3",
+      "ms": 19551,
+      "text": "Ava, 7, room 214. Asthma exacerbation. HR 132, RR 36, oxygen saturation 89% on room air. Wheezing and retractions after albuterol. Speaks in short phrases."
+    },
+    "aedda1f060a3dbed": {
+      "file": "aedda1f060a3dbed.mp3",
+      "ms": 10263,
+      "text": "She is not responding to albuterol and her saturation is 89%: breathing is failing. Her airway is open, so she follows Noah."
+    },
+    "e2b289aaf3b55068": {
+      "file": "e2b289aaf3b55068.mp3",
+      "ms": 1254,
+      "text": "Right: number 2."
+    },
+    "e4f9defd08dd40d5": {
+      "file": "e4f9defd08dd40d5.mp3",
+      "ms": 1759,
+      "text": "Ava belongs at number 2."
+    },
+    "d5545a0c298a30e6": {
+      "file": "d5545a0c298a30e6.mp3",
+      "ms": 1393,
+      "text": "2. Ava, 7."
+    },
+    "935bfdd29c731ae1": {
+      "file": "935bfdd29c731ae1.mp3",
+      "ms": 1625,
+      "text": "Mateo, 9 months"
+    },
+    "034dd8854eb5ad1c": {
+      "file": "034dd8854eb5ad1c.mp3",
+      "ms": 16672,
+      "text": "Mateo, 9 months, room 216. Gastroenteritis. HR 172, RR 40, cap refill 3 seconds. No wet diaper in 8 hours. Sunken fontanel; sleepy but rousable."
+    },
+    "54d441c0f34e2015": {
+      "file": "54d441c0f34e2015.mp3",
+      "ms": 10588,
+      "text": "A fast heart rate, slow refill and no urine are dehydration with early shock: circulation. He comes after the airway and breathing problems."
+    },
+    "6a7434daed5038ba": {
+      "file": "6a7434daed5038ba.mp3",
+      "ms": 1300,
+      "text": "Right: number 3."
+    },
+    "770b795fe5a359ad": {
+      "file": "770b795fe5a359ad.mp3",
+      "ms": 2136,
+      "text": "Mateo belongs at number 3."
+    },
+    "4c020a55df8a0fe3": {
+      "file": "4c020a55df8a0fe3.mp3",
+      "ms": 1765,
+      "text": "3. Mateo, 9 months."
+    },
+    "816bcb77f5c71134": {
+      "file": "816bcb77f5c71134.mp3",
+      "ms": 1115,
+      "text": "Jalen, 14"
+    },
+    "6aa7feee9c6321da": {
+      "file": "6aa7feee9c6321da.mp3",
+      "ms": 21409,
+      "text": "Jalen, 14, room 220. Sickle cell pain crisis. BP 118/70, HR 104, RR 18, oxygen saturation 97%. Leg pain 8 of 10 on IV morphine. Due for a pain reassessment."
+    },
+    "1f79e95660bb05d2": {
+      "file": "1f79e95660bb05d2.mp3",
+      "ms": 11285,
+      "text": "His pain is an actual problem to treat soon, but his breathing and saturation are normal. New chest pain or a falling SpO₂ would move him up (acute chest syndrome)."
+    },
+    "e3268f22db11daf0": {
+      "file": "e3268f22db11daf0.mp3",
+      "ms": 1579,
+      "text": "Right: number 4."
+    },
+    "928fbd1691238a4c": {
+      "file": "928fbd1691238a4c.mp3",
+      "ms": 1858,
+      "text": "Jalen belongs at number 4."
+    },
+    "71e2493e0177e6fc": {
+      "file": "71e2493e0177e6fc.mp3",
+      "ms": 1858,
+      "text": "4. Jalen, 14."
+    },
+    "2499a377e3c5a2e2": {
+      "file": "2499a377e3c5a2e2.mp3",
+      "ms": 1393,
+      "text": "Lily, 6"
+    },
+    "724f7355fc357504": {
+      "file": "724f7355fc357504.mp3",
+      "ms": 23081,
+      "text": "Lily, 6, room 222. Forearm fracture in a cast, going home. BP 102/64, HR 92, RR 20, oxygen saturation 99%. Fingers pink and warm, refill under 2 seconds. Parents ask about cast care."
+    },
+    "7add6b120b107505": {
+      "file": "7add6b120b107505.mp3",
+      "ms": 5573,
+      "text": "Her circulation checks are normal and she is stable. Cast-care teaching can wait."
+    },
+    "3ff13b225501fbc5": {
+      "file": "3ff13b225501fbc5.mp3",
+      "ms": 1486,
+      "text": "Right: number 5."
+    },
+    "12709ad0b4e6e8bf": {
+      "file": "12709ad0b4e6e8bf.mp3",
+      "ms": 1811,
+      "text": "Lily belongs at number 5."
+    },
+    "5b16c87ae907622b": {
+      "file": "5b16c87ae907622b.mp3",
+      "ms": 1904,
+      "text": "5. Lily, 6."
+    },
+    "d060aea27b49d8b2": {
+      "file": "d060aea27b49d8b2.mp3",
+      "ms": 3901,
+      "text": "Evaluate Ava's breathing after her next albuterol treatment:"
+    },
+    "febb199fdb411ccb": {
+      "file": "febb199fdb411ccb.mp3",
+      "ms": 1068,
+      "text": "Ava, 7."
+    },
+    "acc5e1be004505d7": {
+      "file": "acc5e1be004505d7.mp3",
+      "ms": 3483,
+      "text": "Judging the response to a treatment is evaluation."
+    },
+    "e809a5657b42641e": {
+      "file": "e809a5657b42641e.mp3",
+      "ms": 2926,
+      "text": "Weigh Mateo's diapers and record his intake:"
+    },
+    "ab15fb4328a45866": {
+      "file": "ab15fb4328a45866.mp3",
+      "ms": 1579,
+      "text": "Mateo, 9 months."
+    },
+    "b53fb13b4c0c1b4f": {
+      "file": "b53fb13b4c0c1b4f.mp3",
+      "ms": 4573,
+      "text": "One gram of diaper weight is 1 mL of urine; you interpret it."
+    },
+    "6decb76c0d34a452": {
+      "file": "6decb76c0d34a452.mp3",
+      "ms": 2833,
+      "text": "Take Lily's vital signs before discharge:"
+    },
+    "faf56c466050a8e8": {
+      "file": "faf56c466050a8e8.mp3",
+      "ms": 1161,
+      "text": "Lily, 6."
+    },
+    "0ae7a4bc7892eb9f": {
+      "file": "0ae7a4bc7892eb9f.mp3",
+      "ms": 2786,
+      "text": "Routine vital signs on a stable child."
+    },
+    "1929016ffab91888": {
+      "file": "1929016ffab91888.mp3",
+      "ms": 2879,
+      "text": "Give Lily her ordered oral acetaminophen:"
+    },
+    "6dbf85509c0a6cfe": {
+      "file": "6dbf85509c0a6cfe.mp3",
+      "ms": 2694,
+      "text": "An oral medication for a stable child."
+    },
+    "11e87f29c65fcdd5": {
+      "file": "11e87f29c65fcdd5.mp3",
+      "ms": 3390,
+      "text": "Teach Lily's parents cast care and when to call:"
+    },
+    "c2c734d414668e16": {
+      "file": "c2c734d414668e16.mp3",
+      "ms": 1486,
+      "text": "Discharge teaching."
+    },
+    "867f7f3f92a2351d": {
+      "file": "867f7f3f92a2351d.mp3",
+      "ms": 3529,
+      "text": "Reassess Jalen's pain after the morphine dose:"
+    },
+    "8ccd0f23ac12fb68": {
+      "file": "8ccd0f23ac12fb68.mp3",
+      "ms": 1440,
+      "text": "Jalen, 14."
+    },
+    "910235deab3e78c1": {
+      "file": "910235deab3e78c1.mp3",
+      "ms": 3622,
+      "text": "A pain reassessment after an opioid is an assessment."
+    }
+  }
+}

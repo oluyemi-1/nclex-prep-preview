@@ -1,0 +1,53 @@
+{
+  "folder": "metoclopramide",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "a5edf9c250508704": {
+      "file": "a5edf9c250508704.mp3",
+      "ms": 7941,
+      "text": "Metoclopramide, brand Reglan or Gimoti. Class: Dopamine antagonist prokinetic / antiemetic."
+    },
+    "6eee330dd21515af": {
+      "file": "6eee330dd21515af.mp3",
+      "ms": 9752,
+      "text": "Uses. Diabetic gastroparesis; Short-term treatment of refractory GERD; Prevention of chemotherapy and postoperative nausea."
+    },
+    "bc09448f613e8344": {
+      "file": "bc09448f613e8344.mp3",
+      "ms": 12399,
+      "text": "Quick tip. Black box warning: tardive dyskinesia, which can be permanent; avoid use longer than 12 weeks and stop at the first involuntary face, tongue, or limb movements."
+    },
+    "3db78b2f05c638a0": {
+      "file": "3db78b2f05c638a0.mp3",
+      "ms": 15697,
+      "text": "Administration. Orally 30 minutes before meals and at bedtime. IV doses of 10 mg or less are pushed slowly over 1-2 minutes; larger doses are diluted and infused over at least 15 minutes."
+    },
+    "7687fa7a7f4c83ff": {
+      "file": "7687fa7a7f4c83ff.mp3",
+      "ms": 14303,
+      "text": "Side effects. Tardive dyskinesia and dystonia, Restlessness (akathisia), Drowsiness and fatigue, Depression and suicidal thoughts, Diarrhea, Fever with rigidity (NMS)."
+    },
+    "356124ceab1ffe68": {
+      "file": "356124ceab1ffe68.mp3",
+      "ms": 13607,
+      "text": "Mechanism of action. Blocks dopamine D2 receptors in the vomiting center and makes gut muscle more responsive to acetylcholine, so the stomach empties faster without extra acid."
+    },
+    "15b95d84d6efcf28": {
+      "file": "15b95d84d6efcf28.mp3",
+      "ms": 8313,
+      "text": "Simplified. Blocks dopamine to push the stomach forward and settle nausea, but the brain's movement centers feel it too."
+    },
+    "d23d4f6a3405e7a1": {
+      "file": "d23d4f6a3405e7a1.mp3",
+      "ms": 46347,
+      "text": "Nursing considerations. Screen for abnormal movements at baseline and during therapy; older women and people with diabetes have the highest tardive dyskinesia risk; Contraindicated with GI obstruction, perforation, or bleeding, pheochromocytoma, and seizure disorders; Push IV doses slowly to prevent sudden anxiety and restlessness; keep diphenhydramine available for acute dystonia; In diabetes, faster stomach emptying changes when food is absorbed; monitor glucose and adjust insulin timing as ordered; Reduce the dose in kidney impairment and report new depression; avoid alcohol and other sedatives."
+    }
+  }
+}

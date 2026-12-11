@@ -1,0 +1,224 @@
+{
+  "id": "insulin_potassium_shift",
+  "title": "How insulin moves potassium into cells",
+  "system": "Renal and electrolytes",
+  "category": "pharm",
+  "summary": "Insulin and albuterol shift K⁺ into cells for a few hours; binders, diuretics and dialysis remove it. Watch the glucose.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies",
+    "Physiological Adaptation"
+  ],
+  "terms": [
+    "(?:regular )?insulin (?:and|with|plus) (?:dextrose|glucose|D50)|dextrose (?:and|with) (?:regular )?insulin|with dextrose",
+    "(?:shifts?|moves?|pulls?|drives?) (?:glucose and )?(?:potassium|K\\+)(?: back)? into (?:the )?cells|(?:potassium|K\\+) (?:shifts?|moves?) (?:back )?into (?:the )?cells",
+    "hyperkal\\w*"
+  ],
+  "topics": [
+    "hyperkalemia",
+    "potassium",
+    "insulin"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Insulin moves K⁺ into cells",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Insulin is one of the fastest ways to bring a high potassium level down. Here is how it works."
+    },
+    {
+      "action": "draw",
+      "id": "pump",
+      "asset": "k_shift_in",
+      "at": [
+        0.5,
+        0.44
+      ],
+      "w": 0.64,
+      "narration": "Every cell membrane has a sodium-potassium pump. It uses energy to push sodium out of the cell and pull potassium in."
+    },
+    {
+      "action": "animate",
+      "target": "pump",
+      "narration": "Insulin switches these pumps on. As they speed up, potassium moves out of the blood and into the cells, so the serum level falls, usually within about fifteen to thirty minutes."
+    },
+    {
+      "action": "write",
+      "id": "order",
+      "text": "Regular insulin IV + dextrose",
+      "at": [
+        0.5,
+        0.88
+      ],
+      "size": 0.05,
+      "color": "blue",
+      "narration": "The usual order is regular insulin, given IV, together with dextrose."
+    },
+    {
+      "action": "erase",
+      "narration": "Why the dextrose?"
+    },
+    {
+      "action": "draw",
+      "id": "glu",
+      "asset": "diagram:glucose:insulin",
+      "at": [
+        0.5,
+        0.4
+      ],
+      "w": 0.6,
+      "narration": "Insulin also opens the doors that let glucose into muscle and fat cells. In a client whose glucose is not high, that can drop the blood glucose quickly."
+    },
+    {
+      "action": "animate",
+      "target": "glu",
+      "narration": "Watch the glucose leave the bloodstream and enter the cell."
+    },
+    {
+      "action": "write",
+      "id": "hypo",
+      "text": "Check glucose often: hypoglycemia risk",
+      "at": [
+        0.5,
+        0.86
+      ],
+      "size": 0.05,
+      "color": "red",
+      "narration": "So dextrose is given with it, and the nurse checks the blood glucose frequently for several hours afterward, watching for hypoglycemia. Kidney failure makes insulin last longer, which raises that risk."
+    },
+    {
+      "action": "erase",
+      "narration": "Insulin is not the only drug that shifts potassium."
+    },
+    {
+      "action": "write",
+      "id": "alb",
+      "text": "Albuterol (beta-2 agonist) also shifts K⁺ in",
+      "at": [
+        0.05,
+        0.14
+      ],
+      "size": 0.044,
+      "color": "blue",
+      "align": "left",
+      "narration": "Nebulized albuterol, a beta-two agonist, also stimulates the pump and shifts potassium into cells. Expect a faster heart rate."
+    },
+    {
+      "action": "write",
+      "id": "temp",
+      "text": "Shifting is temporary",
+      "at": [
+        0.05,
+        0.32
+      ],
+      "size": 0.05,
+      "color": "orange",
+      "align": "left",
+      "narration": "But shifting is temporary. The potassium is still in the body, and it drifts back out over a few hours."
+    },
+    {
+      "action": "write",
+      "id": "rem",
+      "text": "To REMOVE K⁺: patiromer or sodium polystyrene sulfonate (Kayexalate) · loop diuretics · dialysis",
+      "at": [
+        0.05,
+        0.56
+      ],
+      "size": 0.042,
+      "color": "green",
+      "align": "left",
+      "narration": "To actually remove it, the body has to lose potassium: binders such as patiromer or sodium polystyrene sulfonate, known as Kayexalate, which carry it out in the stool; loop diuretics, if the kidneys still respond; or dialysis, the most reliable route in kidney failure."
+    },
+    {
+      "action": "highlight",
+      "target": "rem",
+      "color": "highlight",
+      "narration": "Shift buys hours. Removal fixes the problem."
+    },
+    {
+      "action": "draw",
+      "id": "kid",
+      "asset": "kidney",
+      "at": [
+        0.85,
+        0.82
+      ],
+      "w": 0.12,
+      "narration": "And when the kidneys have failed, dialysis is often the definitive treatment."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Insulin switches on the Na⁺/K⁺ pump → K⁺ into cells",
+        "Give dextrose and check glucose often",
+        "Albuterol also shifts K⁺ in",
+        "Shifting is temporary: binders, diuretics or dialysis remove K⁺"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "After IV regular insulin and dextrose for a potassium of 6.8 mEq/L, which assessment is the priority over the next few hours?",
+        "options": [
+          {
+            "text": "Frequent blood glucose checks",
+            "correct": true,
+            "explanation": "Insulin keeps lowering glucose after the dextrose is used up. Hypoglycemia is the main hazard, and kidney failure prolongs insulin's action."
+          },
+          {
+            "text": "Daily weight",
+            "correct": false,
+            "explanation": "Weight tracks fluid balance, which matters in kidney disease, but it will not catch the hypoglycemia insulin can cause within hours."
+          },
+          {
+            "text": "Stool test for occult blood",
+            "correct": false,
+            "explanation": "That is unrelated to insulin. Bowel concerns go with potassium binders, not with insulin."
+          },
+          {
+            "text": "Deep tendon reflexes",
+            "correct": false,
+            "explanation": "Reflexes are checked for magnesium toxicity, not during insulin therapy."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "An hour after insulin and dextrose, the potassium falls from 6.8 to 5.4 mEq/L. The client asks if the problem is fixed. What is the best response?",
+        "options": [
+          {
+            "text": "The potassium has moved into your cells for now; another treatment is still needed to remove it",
+            "correct": true,
+            "explanation": "Correct. Insulin shifts potassium; it does not remove it. A binder, a diuretic or dialysis is still needed."
+          },
+          {
+            "text": "Yes, the insulin removed the extra potassium",
+            "correct": false,
+            "explanation": "Insulin only shifts potassium into cells. Total body potassium is unchanged, and it will drift back out."
+          },
+          {
+            "text": "Yes, so the planned dialysis can be canceled",
+            "correct": false,
+            "explanation": "Shifting is temporary. Dialysis or a binder is still needed to remove potassium, especially in kidney failure."
+          },
+          {
+            "text": "The level dropped because the dextrose diluted your blood",
+            "correct": false,
+            "explanation": "Dilution plays almost no part. The fall comes from insulin driving potassium into the cells."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

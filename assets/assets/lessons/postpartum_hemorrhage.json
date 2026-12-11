@@ -1,0 +1,334 @@
+{
+  "id": "postpartum_hemorrhage",
+  "title": "Postpartum hemorrhage: tone first",
+  "system": "Maternity",
+  "category": "maternity",
+  "summary": "Uterine atony and the 4 Ts, fundal massage, oxytocin, weighing blood loss, and the late fall in BP.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "postpartum hemorrhage",
+    "postpartum bleed",
+    "atony",
+    "fundal",
+    "lochia"
+  ],
+  "terms": [
+    "postpartum hemorrhage|PPH",
+    "boggy|(uterine )?atony",
+    "(fundal|uterine) massage|massag\\w* (the )?(fundus|uterus)",
+    "methylergonovine|Methergine|carboprost|Hemabate"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Postpartum hemorrhage: tone first",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Postpartum hemorrhage is a cumulative blood loss of 1,000 milliliters or more, or any blood loss with signs of hypovolemia, within 24 hours of birth, vaginal or cesarean."
+    },
+    {
+      "action": "draw",
+      "id": "ut",
+      "asset": "uterus_postpartum",
+      "at": [
+        0.22,
+        0.53
+      ],
+      "w": 0.3,
+      "narration": "Once the placenta delivers, the uterus must clamp down. Its muscle fibers wrap around the open blood vessels at the placental site and squeeze them shut, like living stitches."
+    },
+    {
+      "action": "label",
+      "id": "firm",
+      "text": "Normal: firm, midline, at the umbilicus",
+      "at": [
+        0.66,
+        0.2
+      ],
+      "point": [
+        0.23,
+        0.44
+      ],
+      "size": 0.036,
+      "color": "green",
+      "narration": "A healthy fundus feels firm, like a grapefruit, in the midline at about the level of the umbilicus. It then descends about 1 centimeter, one fingerbreadth, each day."
+    },
+    {
+      "action": "animate",
+      "target": "ut",
+      "narration": "When the muscle stays soft, the vessels stay open and bleed. A soft, boggy uterus is uterine atony, the cause of most postpartum hemorrhages."
+    },
+    {
+      "action": "write",
+      "id": "tlist",
+      "text": "The 4 Ts:\nTone: atony (most common)\nTrauma: tears, hematoma\nTissue: retained placenta\nThrombin: clotting failure",
+      "at": [
+        0.45,
+        0.56
+      ],
+      "size": 0.034,
+      "color": "ink",
+      "align": "left",
+      "narration": "To find the cause, think of the four Ts. Tone: atony, by far the most common. Trauma: lacerations or a hematoma. Tissue: retained pieces of placenta. And thrombin: a clotting problem, such as disseminated intravascular coagulation."
+    },
+    {
+      "action": "write",
+      "id": "risk",
+      "text": "Atony risks: large baby, twins, long or fast labor, oxytocin, magnesium, infection, full bladder",
+      "at": [
+        0.5,
+        0.92
+      ],
+      "size": 0.032,
+      "color": "orange",
+      "narration": "Atony is more likely with an overstretched uterus from a large baby, twins or extra amniotic fluid; a very long or very fast labor; oxytocin or magnesium during labor; infection; and a full bladder."
+    },
+    {
+      "action": "erase",
+      "narration": "At the bedside you find a boggy fundus and heavy bleeding. Here is what to do, in order."
+    },
+    {
+      "action": "write",
+      "id": "a1",
+      "text": "1. Massage the fundus; support the lower uterus",
+      "at": [
+        0.05,
+        0.12
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "First, massage the fundus firmly until it contracts, while your other hand supports the lower uterus just above the symphysis so the uterus is not pushed down."
+    },
+    {
+      "action": "write",
+      "id": "a2",
+      "text": "2. Call for help and stay with her",
+      "at": [
+        0.05,
+        0.26
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "Call for help and stay with the client. Do not leave to fetch supplies."
+    },
+    {
+      "action": "write",
+      "id": "a3",
+      "text": "3. Empty the bladder",
+      "at": [
+        0.05,
+        0.4
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "A full bladder pushes the uterus up and to one side and stops it contracting. Help her void, or catheterize."
+    },
+    {
+      "action": "write",
+      "id": "a4",
+      "text": "4. Oxytocin IV as prescribed; then other uterotonics",
+      "at": [
+        0.05,
+        0.54
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "align": "left",
+      "narration": "Oxytocin is the first-line drug. If the uterus stays boggy, others follow: methylergonovine, but not with hypertension; carboprost, but not with asthma; or misoprostol. Tranexamic acid may be added within 3 hours of birth."
+    },
+    {
+      "action": "write",
+      "id": "a5",
+      "text": "5. Large-bore IV, labs, type and crossmatch, fluids or blood",
+      "at": [
+        0.05,
+        0.68
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "Start large-bore IV access, draw a blood count, clotting studies and a type and crossmatch, and give fluids or blood products as prescribed."
+    },
+    {
+      "action": "write",
+      "id": "a6",
+      "text": "6. Quantify the loss: weigh pads (1 g ≈ 1 mL)",
+      "at": [
+        0.05,
+        0.82
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "align": "left",
+      "narration": "Measure the blood loss quantitatively. Weigh pads and drapes: each gram of weight is about one milliliter of blood. Estimating by eye underestimates the loss."
+    },
+    {
+      "action": "erase",
+      "narration": "Why can the blood pressure fool you after birth?"
+    },
+    {
+      "action": "write",
+      "id": "s1",
+      "text": "Pregnancy adds about 40–50% to blood volume",
+      "at": [
+        0.5,
+        0.14
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "narration": "Pregnancy expands the blood volume by about 40 to 50 percent, so a healthy client can lose a lot of blood before the pressure falls."
+    },
+    {
+      "action": "write",
+      "id": "s2",
+      "text": "Early: pulse ↑ · anxious · pale, cool, clammy",
+      "at": [
+        0.5,
+        0.32
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "narration": "The early signs are a rising heart rate, anxiety or restlessness, pallor, and cool, clammy skin."
+    },
+    {
+      "action": "write",
+      "id": "s3",
+      "text": "Late: BP ↓ · urine ↓ · confused",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "size": 0.042,
+      "color": "red",
+      "narration": "A falling blood pressure, low urine output and confusion are late signs. By then she may have lost more than 1,500 milliliters."
+    },
+    {
+      "action": "write",
+      "id": "s4",
+      "text": "Firm fundus + steady bright red trickle → think trauma (laceration)",
+      "at": [
+        0.5,
+        0.72
+      ],
+      "size": 0.04,
+      "color": "purple",
+      "narration": "And if the fundus is firm but bright red blood keeps trickling, the uterus is not the problem. Think of a tear in the cervix, vagina or perineum, and report it."
+    },
+    {
+      "action": "showFigure",
+      "figure": "postpartum-hemorrhage",
+      "narration": "Here are the first actions for postpartum hemorrhage, in order."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "PPH: 1,000 mL or more, or hypovolemia, within 24 h",
+        "Boggy fundus = atony, the most common cause",
+        "Massage → help → empty bladder → oxytocin",
+        "Weigh pads: 1 g ≈ 1 mL",
+        "The pulse rises before the BP falls"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "One hour after a vaginal birth, the nurse finds the fundus boggy, midline and 1 cm above the umbilicus, with heavy lochia. What is the first action?",
+        "options": [
+          {
+            "text": "Give methylergonovine IM",
+            "correct": false,
+            "explanation": "Medication follows massage and needs a prescription, and oxytocin, not methylergonovine, is the first-line uterotonic."
+          },
+          {
+            "text": "Massage the fundus while supporting the lower uterine segment",
+            "correct": true,
+            "explanation": "A boggy fundus is atony. Massage makes the muscle contract and clamp the bleeding vessels, and it starts immediately."
+          },
+          {
+            "text": "Catheterize to empty the bladder",
+            "correct": false,
+            "explanation": "A full bladder displaces the fundus to one side. This fundus is midline, so the muscle is the problem: massage first."
+          },
+          {
+            "text": "Place the client in the Trendelenburg position",
+            "correct": false,
+            "explanation": "Trendelenburg does not stop bleeding and can impair breathing; it is no longer recommended for shock."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with postpartum hemorrhage had preeclampsia, and her BP is now 158/100 mm Hg. Which prescription should the nurse question?",
+        "options": [
+          {
+            "text": "Oxytocin 20 units in 1,000 mL IV",
+            "correct": false,
+            "explanation": "Oxytocin is the first-line uterotonic and is safe with hypertension."
+          },
+          {
+            "text": "Misoprostol 800 mcg rectally",
+            "correct": false,
+            "explanation": "Misoprostol is an option with hypertension. Its usual side effects are fever and shivering."
+          },
+          {
+            "text": "Methylergonovine 0.2 mg IM",
+            "correct": true,
+            "explanation": "Methylergonovine constricts blood vessels and can raise the BP sharply. It is contraindicated with hypertension and preeclampsia."
+          },
+          {
+            "text": "Tranexamic acid 1 g IV",
+            "correct": false,
+            "explanation": "Tranexamic acid slows the breakdown of clots when given within 3 hours of birth; hypertension does not rule it out."
+          }
+        ]
+      },
+      "narration": "Question two."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "The fundus is firm at the umbilicus, but a steady trickle of bright red blood continues. What does the nurse suspect?",
+        "options": [
+          {
+            "text": "Uterine atony",
+            "correct": false,
+            "explanation": "Atony means a boggy fundus. This one is firm."
+          },
+          {
+            "text": "Normal lochia rubra",
+            "correct": false,
+            "explanation": "Lochia rubra is dark red, may hold small clots and gushes on standing; it is not a continuous bright red trickle."
+          },
+          {
+            "text": "Retained placental fragments",
+            "correct": false,
+            "explanation": "Retained tissue usually stops the uterus from firming, so the fundus would be boggy, often with clots."
+          },
+          {
+            "text": "A laceration of the birth canal",
+            "correct": true,
+            "explanation": "A firm fundus means the uterus is contracting. Steady bright red bleeding despite that points to trauma, such as a cervical or vaginal tear."
+          }
+        ]
+      },
+      "narration": "Question three."
+    }
+  ]
+}

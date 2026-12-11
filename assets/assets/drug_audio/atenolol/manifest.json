@@ -1,0 +1,53 @@
+{
+  "folder": "atenolol",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "6e61f9001ccbff51": {
+      "file": "6e61f9001ccbff51.mp3",
+      "ms": 7895,
+      "text": "Atenolol, brand Tenormin. Class: Beta blocker (beta-1 selective, renally cleared)."
+    },
+    "3b62eaf03bf5cf7f": {
+      "file": "3b62eaf03bf5cf7f.mp3",
+      "ms": 6269,
+      "text": "Uses. Hypertension; Chronic stable angina; Heart protection after myocardial infarction."
+    },
+    "39244e36f1a8d2fa": {
+      "file": "39244e36f1a8d2fa.mp3",
+      "ms": 15464,
+      "text": "Quick tip. Unlike metoprolol, atenolol leaves the body through the kidneys, so it builds up when renal function falls - check creatinine clearance and expect a lower dose in kidney disease and older adults."
+    },
+    "d3133f6af6b9a857": {
+      "file": "d3133f6af6b9a857.mp3",
+      "ms": 15882,
+      "text": "Administration. Oral once daily (occasionally split into two doses) at the same time each day, with or without food. Hemodialysis removes it, so dialysis patients take their dose after the session."
+    },
+    "c664ab7ff39fed82": {
+      "file": "c664ab7ff39fed82.mp3",
+      "ms": 12817,
+      "text": "Side effects. Bradycardia, Orthostatic hypotension, Tiredness and reduced exercise tolerance, Dizziness, Erectile dysfunction, Hidden warning signs of low glucose."
+    },
+    "2b6d237d83924fd5": {
+      "file": "2b6d237d83924fd5.mp3",
+      "ms": 14675,
+      "text": "Mechanism of action. Selectively blocks beta-1 receptors on the SA node and heart muscle, lowering heart rate, contractility and renin release so blood pressure and cardiac oxygen demand fall."
+    },
+    "8b324d1bede83a74": {
+      "file": "8b324d1bede83a74.mp3",
+      "ms": 7012,
+      "text": "Simplified. A governor on the heart's engine that exits through the kidneys - weak kidneys, longer ride."
+    },
+    "e751c9f94552032d": {
+      "file": "e751c9f94552032d.mp3",
+      "ms": 54520,
+      "text": "Nursing considerations. Review creatinine clearance before starting; a reduced maximum dose is expected when CrCl is below 35 mL/min; Count the apical pulse and take BP before each dose; withhold for HR under 60 or SBP under 90 and notify the provider; Teach that stopping suddenly can provoke rebound angina, tachycardia or MI; the dose is tapered over about 2 weeks; It is water-soluble and enters the brain less than propranolol, so nightmares and depression are less common - still ask about mood and sleep; Teach patients with diabetes to confirm lows with a glucose meter, because the drug hides the racing pulse and shakiness of hypoglycemia."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "nifedipine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "033b80fd1bb3d71b": {
+      "file": "033b80fd1bb3d71b.mp3",
+      "ms": 9567,
+      "text": "Nifedipine, brand Procardia XL or Adalat CC. Class: Calcium channel blocker (dihydropyridine)."
+    },
+    "5ed9381cd63f0dd9": {
+      "file": "5ed9381cd63f0dd9.mp3",
+      "ms": 11749,
+      "text": "Uses. Hypertension (extended-release); Chronic stable and vasospastic angina; Severe hypertension in pregnancy (per obstetric protocol)."
+    },
+    "4483b89d2a601f0e": {
+      "file": "4483b89d2a601f0e.mp3",
+      "ms": 15418,
+      "text": "Quick tip. Do not give immediate-release nifedipine (bitten, sublingual or swallowed) to rapidly lower blood pressure in general adult patients - the sudden plunge can cause stroke, MI or death."
+    },
+    "22011e134130c149": {
+      "file": "22011e134130c149.mp3",
+      "ms": 11656,
+      "text": "Administration. Extended-release tablets once daily, swallowed whole - never crushed, chewed or split. The empty tablet shell may show up in stool and is harmless."
+    },
+    "8269fd70f8701893": {
+      "file": "8269fd70f8701893.mp3",
+      "ms": 9613,
+      "text": "Side effects. Reflex tachycardia, Flushing and warmth, Headache, Ankle and foot swelling, Hypotension, Gum overgrowth."
+    },
+    "c8e4795d1e1c133f": {
+      "file": "c8e4795d1e1c133f.mp3",
+      "ms": 15047,
+      "text": "Mechanism of action. Blocks L-type calcium channels mainly in arterial smooth muscle, so arterioles relax and resistance falls; it has little direct effect on heart rate or AV conduction."
+    },
+    "e712467685d28e8a": {
+      "file": "e712467685d28e8a.mp3",
+      "ms": 6353,
+      "text": "Simplified. Opens the pipes and leaves the pump alone - so the heart may race to keep up."
+    },
+    "7d0627163caa76f7": {
+      "file": "7d0627163caa76f7.mp3",
+      "ms": 57168,
+      "text": "Nursing considerations. Check BP and pulse before each dose; hold per parameters (often SBP under 90) and report a resting pulse above 100; Teach to avoid grapefruit and grapefruit juice, which slow its breakdown and raise blood levels; Ankle edema comes from vessel dilation, not fluid overload, so diuretics help little; teach leg elevation and report swelling that does not resolve; Encourage thorough brushing, flossing and regular dental visits to limit gum overgrowth; Obstetric exception: oral immediate-release nifedipine is an accepted protocol option for severe hypertension in pregnancy - recheck BP 20 minutes after each dose with fetal monitoring."
+    }
+  }
+}

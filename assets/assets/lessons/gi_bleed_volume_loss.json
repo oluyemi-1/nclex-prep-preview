@@ -1,0 +1,316 @@
+{
+  "id": "gi_bleed_volume_loss",
+  "title": "GI bleeding: reading the shock before the BP",
+  "system": "Gastrointestinal",
+  "category": "medsurg",
+  "summary": "Upper versus lower bleeding, why the heart rate rises before the BP or hemoglobin falls, and why NPO, a PPI and blood come next.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "gi bleed",
+    "melena",
+    "upper gi",
+    "lower gi"
+  ],
+  "terms": [
+    "(?:upper |lower )?GI (?:bleed\\w*|hemorrhage)|gastrointestinal (?:bleed\\w*|hemorrhage)",
+    "hematemesis|coffee[- ]ground\\w*|vomit\\w* (?:bright red )?blood",
+    "melena|black,? tarry|tarry stools?|hematochezia|maroon stools?",
+    "bleeding (?:peptic |duodenal |gastric )?ulcers?|(?:esophageal )?varices|variceal"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "GI bleeding: where, and how much?",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "A gastrointestinal bleed is blood lost anywhere from the esophagus to the rectum. Two questions guide care: where is it coming from, and how much has been lost?"
+    },
+    {
+      "action": "write",
+      "id": "upper",
+      "text": "UPPER: esophagus, stomach, duodenum",
+      "at": [
+        0.5,
+        0.2
+      ],
+      "size": 0.04,
+      "color": "red",
+      "narration": "An upper bleed starts above the end of the duodenum. Common causes are a peptic ulcer, often from NSAIDs or H. pylori, and esophageal varices in cirrhosis."
+    },
+    {
+      "action": "write",
+      "id": "ul",
+      "text": "Hematemesis: bright red or coffee-ground\nMelena: black, tarry, sticky stool\nBUN ↑ (digested blood protein)",
+      "at": [
+        0.08,
+        0.38
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Upper bleeding may be vomited bright red, or look like coffee grounds once stomach acid has acted on it. Blood that travels the whole gut is digested into black, tarry stool called melena. Digested blood is protein, so the BUN rises while the creatinine stays normal."
+    },
+    {
+      "action": "write",
+      "id": "lower",
+      "text": "LOWER: colon, rectum",
+      "at": [
+        0.5,
+        0.6
+      ],
+      "size": 0.04,
+      "color": "purple",
+      "narration": "A lower bleed comes from the colon or rectum, from diverticula, polyps, cancer or hemorrhoids."
+    },
+    {
+      "action": "write",
+      "id": "ll",
+      "text": "Hematochezia: bright red or maroon stool\n(a brisk upper bleed can do this too)",
+      "at": [
+        0.08,
+        0.74
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "It shows as bright red or maroon blood from the rectum, called hematochezia. A very fast upper bleed can also pass red blood, because it moves through too quickly to be digested."
+    },
+    {
+      "action": "erase",
+      "narration": "Now, how much has been lost? The body hides it at first."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "Compensation hides the loss",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "When blood volume falls, the body fights to keep the pressure up. That fight shows first in the heart rate and the skin."
+    },
+    {
+      "action": "write",
+      "id": "comp",
+      "text": "HR ↑: the earliest sign\nDizzy on sitting or standing\nCool, pale, clammy skin\nRestless, anxious\nNarrow pulse pressure\nUrine < 0.5 mL/kg/h\nBP ↓: LATE",
+      "at": [
+        0.05,
+        0.5
+      ],
+      "size": 0.034,
+      "align": "left",
+      "narration": "The heart rate rises first. Next comes dizziness on sitting up, an orthostatic drop. The skin turns cool, pale and clammy, the client grows restless, the pulse pressure narrows and the urine output drops. The blood pressure falls late, after a large loss."
+    },
+    {
+      "action": "highlight",
+      "target": "comp",
+      "color": "highlight",
+      "narration": "So a climbing heart rate with a normal pressure is not reassuring. It is the warning."
+    },
+    {
+      "action": "write",
+      "id": "hgb",
+      "text": "Hemoglobin lags:\nwhole blood is lost, so\nthe ratio looks normal\nuntil fluid refills\nthe vessels",
+      "at": [
+        0.55,
+        0.45
+      ],
+      "size": 0.034,
+      "color": "blue",
+      "align": "left",
+      "narration": "Why not trust the hemoglobin? A bleed loses whole blood: cells and plasma together. The concentration stays near normal at first. It falls only hours later, when fluid moves in from the tissues or IV fluids are given."
+    },
+    {
+      "action": "showFigure",
+      "figure": "shock-types",
+      "narration": "This table compares hypovolemic shock with the other kinds. A GI bleed is hypovolemic: flat neck veins, cool skin and a fast pulse."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the actions, and the reason for each."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "First actions",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Circulation and airway come before finding the source."
+    },
+    {
+      "action": "write",
+      "id": "acts",
+      "text": "1. Airway: side-lying, suction ready\n2. Two large-bore IVs (18 g or larger)\n3. Type and crossmatch, CBC, coags\n4. Isotonic fluids, then blood\n5. NPO for endoscopy\n6. IV PPI as prescribed",
+      "at": [
+        0.05,
+        0.42
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Turn a vomiting client to the side to prevent aspiration. Start two large-bore IVs and send a type and crossmatch, a blood count and clotting studies. Give isotonic fluid, then packed red cells as prescribed. Keep the client NPO, because endoscopy within 24 hours finds and treats the source."
+    },
+    {
+      "action": "draw",
+      "id": "ppi",
+      "asset": "diagram:parietal:ppi",
+      "at": [
+        0.75,
+        0.76
+      ],
+      "w": 0.28,
+      "narration": "Why a proton pump inhibitor? Acid and pepsin dissolve a fresh clot over an ulcer. Raising the stomach pH lets the clot hold, so rebleeding is less likely."
+    },
+    {
+      "action": "write",
+      "id": "var",
+      "text": "Varices: + octreotide, banding",
+      "at": [
+        0.27,
+        0.78
+      ],
+      "size": 0.034,
+      "color": "purple",
+      "narration": "For bleeding varices, octreotide lowers the blood flow into the portal system, and the endoscopist bands the veins."
+    },
+    {
+      "action": "erase",
+      "narration": "Last, the blood itself."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "Transfusing packed red cells",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Packed red cells are usually given when the hemoglobin falls below 7 grams per deciliter, or below 8 with heart disease, or for an active large bleed."
+    },
+    {
+      "action": "write",
+      "id": "tx",
+      "text": "Two-person ID and product check\n0.9% saline only, filtered tubing\nVitals; stay for the first 15 min\nFinish within 4 hours\nReaction: STOP, saline, notify",
+      "at": [
+        0.08,
+        0.5
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "Check the client and the unit with a second nurse. Use only 0.9 percent sodium chloride in the line. Take vital signs, and stay with the client for the first 15 minutes, when most severe reactions occur. Finish each unit within 4 hours. For any reaction, stop the blood, keep the vein open with saline and notify the provider."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Upper: hematemesis, coffee grounds, melena, BUN ↑",
+        "Lower: bright red or maroon stool",
+        "HR rises first; BP falls late; hemoglobin lags",
+        "Airway, two large-bore IVs, fluids, then blood",
+        "NPO for endoscopy; PPI keeps the clot in place"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client vomited about 500 mL of bright red blood 30 minutes ago. Heart rate is 124/min, up from 82/min, and BP is 112/70 mm Hg. Hemoglobin is 12.8 g/dL. How should the nurse interpret these data?",
+        "options": [
+          {
+            "text": "The heart rate shows significant loss; the hemoglobin has not yet fallen",
+            "correct": true,
+            "explanation": "In an acute bleed, whole blood is lost, so the hemoglobin stays near normal at first. The rising heart rate is the earliest and most reliable sign of volume loss."
+          },
+          {
+            "text": "The bleed is minor, because the hemoglobin and BP are normal",
+            "correct": false,
+            "explanation": "A normal pressure reflects compensation, and the hemoglobin lags behind acute loss. Both can look normal while the client is losing a large volume."
+          },
+          {
+            "text": "The fast heart rate is most likely from anxiety about vomiting blood",
+            "correct": false,
+            "explanation": "Anxiety is common, but a jump of over 40 beats after a large bleed must be treated as volume loss until proven otherwise."
+          },
+          {
+            "text": "Fluids should wait until a repeat hemoglobin confirms the loss",
+            "correct": false,
+            "explanation": "Waiting for the hemoglobin to fall delays treatment by hours. Volume is replaced based on the clinical signs."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client with a bleeding duodenal ulcer is receiving IV pantoprazole. Which statement best explains its purpose?",
+        "options": [
+          {
+            "text": "It raises the gastric pH so the clot over the ulcer stays stable",
+            "correct": true,
+            "explanation": "Acid and pepsin break down fresh clots. Suppressing acid lets the clot hold, which lowers the risk of rebleeding."
+          },
+          {
+            "text": "It constricts the bleeding vessels in the stomach wall",
+            "correct": false,
+            "explanation": "Proton pump inhibitors do not act on blood vessels. Octreotide, used for varices, is the drug that reduces blood flow."
+          },
+          {
+            "text": "It coats the ulcer crater with a protective barrier",
+            "correct": false,
+            "explanation": "Coating the ulcer describes sucralfate, not a proton pump inhibitor."
+          },
+          {
+            "text": "It neutralizes the acid already in the stomach on contact",
+            "correct": false,
+            "explanation": "That describes an antacid. A proton pump inhibitor stops the parietal cells from making new acid."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "Ten minutes into a unit of packed red cells, a client with a GI bleed reports chills and low back pain. Temperature has risen from 98.8 to 100.9°F. What is the nurse's first action?",
+        "options": [
+          {
+            "text": "Stop the transfusion",
+            "correct": true,
+            "explanation": "Chills, fever and back pain early in a transfusion suggest a hemolytic reaction. Stop the blood first, then keep the vein open with saline and notify the provider."
+          },
+          {
+            "text": "Slow the transfusion and recheck in 15 minutes",
+            "correct": false,
+            "explanation": "Any more of an incompatible unit worsens the reaction. The transfusion must stop, not slow."
+          },
+          {
+            "text": "Give acetaminophen and continue the transfusion",
+            "correct": false,
+            "explanation": "Treating the fever hides the reaction without stopping its cause."
+          },
+          {
+            "text": "Notify the provider and wait for orders",
+            "correct": false,
+            "explanation": "Notifying is right, but it comes after stopping the blood, which the nurse can do immediately."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "nitroglycerin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "50181854c95470a5": {
+      "file": "50181854c95470a5.mp3",
+      "ms": 7338,
+      "text": "Nitroglycerin, brand Nitrostat or Nitro-Dur or Nitro-Bid. Class: Nitrate vasodilator."
+    },
+    "684d50df2bc63a68": {
+      "file": "684d50df2bc63a68.mp3",
+      "ms": 6362,
+      "text": "Uses. Acute angina; Angina prevention; Acute MI; Hypertensive emergency (IV)."
+    },
+    "96f12b50c9ae6e65": {
+      "file": "96f12b50c9ae6e65.mp3",
+      "ms": 12771,
+      "text": "Quick tip. Sublingual: one tablet every 5 minutes, up to 3 doses. Call 911 if pain is not relieved after the first dose. Never with sildenafil or similar drugs."
+    },
+    "f49a91b61eabd4f3": {
+      "file": "f49a91b61eabd4f3.mp3",
+      "ms": 19412,
+      "text": "Administration. Sublingual tablet dissolved under the tongue, not swallowed; sit down first. Patch on hairless skin, rotated daily with a 10-12 hour nitrate-free interval. IV via glass bottle and non-PVC tubing, titrated to BP."
+    },
+    "14f7ed78742d84cd": {
+      "file": "14f7ed78742d84cd.mp3",
+      "ms": 6130,
+      "text": "Side effects. Headache, Hypotension, Dizziness, Flushing, Reflex tachycardia."
+    },
+    "480da976fe67d525": {
+      "file": "480da976fe67d525.mp3",
+      "ms": 11146,
+      "text": "Mechanism of action. Converts to nitric oxide, which relaxes vein and artery walls, lowering the heart's workload and opening coronary vessels."
+    },
+    "b3503da3bf353339": {
+      "file": "b3503da3bf353339.mp3",
+      "ms": 3855,
+      "text": "Simplified. Opens the pipes so the heart works less."
+    },
+    "57ca8b541805fb45": {
+      "file": "57ca8b541805fb45.mp3",
+      "ms": 39427,
+      "text": "Nursing considerations. Check BP before and after each dose; hold for SBP under 90 and notify; Headache is expected and means the drug is working; acetaminophen may help; Contraindicated within 24-48 hours of PDE-5 inhibitors (sildenafil, tadalafil) - severe hypotension; Store tablets in the original dark glass bottle; replace every 6 months; a tingle under the tongue means it is active; Remove the old patch before applying a new one; wear gloves to avoid absorbing the drug."
+    }
+  }
+}

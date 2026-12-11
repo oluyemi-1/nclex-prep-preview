@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_synapse_serotoninBlock",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "ceb3a79a8430d23e": {
+      "file": "ceb3a79a8430d23e.mp3",
+      "ms": 10820,
+      "text": "Chemotherapy and anesthesia trigger serotonin release that fires the vomiting center. The drug caps the 5-HT3 receptors so the signal dies."
+    },
+    "d5d686a0507d9c17": {
+      "file": "d5d686a0507d9c17.mp3",
+      "ms": 5062,
+      "text": "Presynaptic neuron. What does the sending neuron release into the gap?"
+    },
+    "44cc22159c7aa377": {
+      "file": "44cc22159c7aa377.mp3",
+      "ms": 5248,
+      "text": "serotonin. It is packaged in vesicles and released when the neuron fires."
+    },
+    "6402e8a6b4880013": {
+      "file": "6402e8a6b4880013.mp3",
+      "ms": 5387,
+      "text": "Synaptic cleft. What happens to serotonin in the gap with this drug on board?"
+    },
+    "dcbde0d6a053cea8": {
+      "file": "dcbde0d6a053cea8.mp3",
+      "ms": 2926,
+      "text": "Serotonin is still released but cannot bind."
+    },
+    "8854b7c347f6df95": {
+      "file": "8854b7c347f6df95.mp3",
+      "ms": 8266,
+      "text": "5-HT3 receptors (vomiting center). What does the drug do at 5-ht3 receptors (vomiting center)?"
+    },
+    "008fe456c2789316": {
+      "file": "008fe456c2789316.mp3",
+      "ms": 3251,
+      "text": "Blocked — the vomiting reflex is not triggered."
+    },
+    "3c7d7a13450849b5": {
+      "file": "3c7d7a13450849b5.mp3",
+      "ms": 5283,
+      "text": "The drug. Where does the drug act — and what should the nurse watch for?"
+    },
+    "65767ca74070c285": {
+      "file": "65767ca74070c285.mp3",
+      "ms": 9938,
+      "text": "At 5-HT3 receptors in the gut and brainstem. Give before the trigger; watch for headache, constipation and QT prolongation."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "phenytoin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "d7c0c07ce572302d": {
+      "file": "d7c0c07ce572302d.mp3",
+      "ms": 6641,
+      "text": "Phenytoin, brand Dilantin or Phenytek. Class: Hydantoin anticonvulsant."
+    },
+    "0fdce4bdf599234d": {
+      "file": "0fdce4bdf599234d.mp3",
+      "ms": 11006,
+      "text": "Uses. Tonic-clonic and focal seizures; Status epilepticus (IV, after a benzodiazepine); Seizure prevention after neurosurgery."
+    },
+    "109fc0650ec72072": {
+      "file": "109fc0650ec72072.mp3",
+      "ms": 11238,
+      "text": "Quick tip. Therapeutic level 10-20 mcg/mL. Toxicity shows as nystagmus first, then ataxia, slurred speech, and confusion."
+    },
+    "8f53446caa2e02d6": {
+      "file": "8f53446caa2e02d6.mp3",
+      "ms": 16904,
+      "text": "Administration. IV only in normal saline through a filter at no more than 50 mg/min; use a large vein and never give IM. Oral doses with food; hold tube feeds 1-2 hr before and after."
+    },
+    "06cad465486049b5": {
+      "file": "06cad465486049b5.mp3",
+      "ms": 12678,
+      "text": "Side effects. Gum overgrowth, Excess hair growth, Rash (possible Stevens-Johnson), Unsteady gait, Drowsiness, Bone softening with long-term use."
+    },
+    "7845807c39a25b75": {
+      "file": "7845807c39a25b75.mp3",
+      "ms": 9567,
+      "text": "Mechanism of action. Keeps sodium channels in their inactive state longer, so neurons that fire too rapidly cannot sustain a seizure."
+    },
+    "dea3f25f753d73f0": {
+      "file": "dea3f25f753d73f0.mp3",
+      "ms": 5526,
+      "text": "Simplified. Slows the sodium gates so a spark cannot spread into a seizure storm."
+    },
+    "38e0027a097cca58": {
+      "file": "38e0027a097cca58.mp3",
+      "ms": 39567,
+      "text": "Nursing considerations. Watch the IV site: purple discoloration and pain signal extravasation (purple glove syndrome); it is also a vesicant; Monitor BP and ECG during IV loading; fast infusion causes hypotension and arrhythmias; Teach meticulous oral hygiene and regular dental visits for gum overgrowth; Reduces effectiveness of oral contraceptives and warfarin control; teratogenic; Never stop abruptly; check levels with any change in dose, illness, or interacting drug."
+    }
+  }
+}

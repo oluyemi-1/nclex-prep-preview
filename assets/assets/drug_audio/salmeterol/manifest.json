@@ -1,0 +1,53 @@
+{
+  "folder": "salmeterol",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "85d8bab715c2b336": {
+      "file": "85d8bab715c2b336.mp3",
+      "ms": 6873,
+      "text": "Salmeterol, brand Serevent Diskus. Class: Long-acting beta-2 agonist (LABA)."
+    },
+    "dc5ce6d5c3175124": {
+      "file": "dc5ce6d5c3175124.mp3",
+      "ms": 9985,
+      "text": "Uses. Asthma maintenance, only with an inhaled corticosteroid; COPD maintenance; Preventing exercise-induced bronchospasm."
+    },
+    "7c9ef8898a3ead69": {
+      "file": "7c9ef8898a3ead69.mp3",
+      "ms": 14303,
+      "text": "Quick tip. Never a rescue inhaler - it takes 30 minutes or more to start working - and in asthma it is never used alone, because LABA monotherapy raises the risk of asthma-related death."
+    },
+    "d286fbfb79fe753a": {
+      "file": "d286fbfb79fe753a.mp3",
+      "ms": 23684,
+      "text": "Administration. One inhalation twice daily about 12 hours apart. Exhale away from the Diskus, seal the lips and breathe in quickly and deeply; no spacer, and never blow into the device. For exercise, one inhalation at least 30 minutes beforehand, but not in patients already on twice-daily doses."
+    },
+    "48e446d9c59d7edc": {
+      "file": "48e446d9c59d7edc.mp3",
+      "ms": 8731,
+      "text": "Side effects. Headache, Tremor, Tachycardia, Nervousness, Low potassium, Paradoxical bronchospasm."
+    },
+    "6d8072690a759cf8": {
+      "file": "6d8072690a759cf8.mp3",
+      "ms": 13978,
+      "text": "Mechanism of action. Stimulates beta-2 receptors on bronchial smooth muscle; a long side chain anchors the molecule next to the receptor, so the airways stay relaxed for about 12 hours."
+    },
+    "fb5c54c0b761f75a": {
+      "file": "fb5c54c0b761f75a.mp3",
+      "ms": 7198,
+      "text": "Simplified. The overnight bodyguard that keeps airways open - not the ambulance that arrives in a crisis."
+    },
+    "b10d8dde378c3228": {
+      "file": "b10d8dde378c3228.mp3",
+      "ms": 50527,
+      "text": "Nursing considerations. Verify the patient also has a short-acting rescue inhaler such as albuterol and can tell the two apart; For asthma, confirm an inhaled corticosteroid is prescribed with it, often as a single combination inhaler; Teach not to add extra doses when symptoms worsen - more than twice daily risks arrhythmias - and to report needing the rescue inhaler more often; Stop and seek care if breathing gets worse right after a dose (paradoxical bronchospasm); Use cautiously in heart disease; monitor HR and BP and avoid strong CYP3A4 inhibitors such as ketoconazole or ritonavir."
+    }
+  }
+}

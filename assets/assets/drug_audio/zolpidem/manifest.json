@@ -1,0 +1,53 @@
+{
+  "folder": "zolpidem",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "93ab42d6370ddcdb": {
+      "file": "93ab42d6370ddcdb.mp3",
+      "ms": 10031,
+      "text": "Zolpidem, brand Ambien or Ambien CR or Edluar. Class: Nonbenzodiazepine sedative-hypnotic (Schedule IV)."
+    },
+    "6634b65923e76c5e": {
+      "file": "6634b65923e76c5e.mp3",
+      "ms": 7430,
+      "text": "Uses. Short-term insomnia with trouble falling asleep; Trouble staying asleep (extended-release)."
+    },
+    "0eb6dcc7cd242558": {
+      "file": "0eb6dcc7cd242558.mp3",
+      "ms": 15557,
+      "text": "Quick tip. Black box warning: complex sleep behaviors (sleepwalking, sleep-driving) can injure or kill; take it right before bed with 7-8 hours left for sleep, and stop it after any episode."
+    },
+    "14126e29b9cb4ec7": {
+      "file": "14126e29b9cb4ec7.mp3",
+      "ms": 20944,
+      "text": "Administration. Orally immediately before bed, not with or right after a meal, which delays the effect. Starting dose is lower for women and older adults (5 mg immediate-release, 6.25 mg extended-release); swallow CR tablets whole."
+    },
+    "865c998459c13173": {
+      "file": "865c998459c13173.mp3",
+      "ms": 10170,
+      "text": "Side effects. Next-morning drowsiness, Dizziness, Sleep-driving and memory gaps, Headache, Diarrhea, Dependence with long-term use."
+    },
+    "b61ff2b34f75bd63": {
+      "file": "b61ff2b34f75bd63.mp3",
+      "ms": 16347,
+      "text": "Mechanism of action. Binds selectively to the benzodiazepine site on GABA-A receptors that contain the alpha-1 subunit, producing sleep with little anti-anxiety, muscle-relaxing, or anticonvulsant effect."
+    },
+    "e19b5ed3257e3a77": {
+      "file": "e19b5ed3257e3a77.mp3",
+      "ms": 8406,
+      "text": "Simplified. A sleep-only GABA booster: it flips the brain into sleep mode but does nothing for anxiety or seizures."
+    },
+    "8add40cbf1b0e201": {
+      "file": "8add40cbf1b0e201.mp3",
+      "ms": 42818,
+      "text": "Nursing considerations. Give only when the patient is in bed and ready to sleep; no driving or tasks needing full alertness the next morning; Women clear it more slowly, so they and older adults get the lower dose; use night-time fall precautions; Ask patients and bed partners about eating, driving, or walking with no memory of it; stop the drug if it happens; No alcohol or other sedatives; flumazenil can reverse an overdose; Intended for short-term use; reassess if insomnia persists beyond 7-10 days and warn of rebound insomnia when stopping."
+    }
+  }
+}

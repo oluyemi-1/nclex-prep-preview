@@ -1,0 +1,313 @@
+{
+  "id": "anticoagulants_labs_antidotes",
+  "title": "Anticoagulants: which lab, which antidote",
+  "system": "Hematology",
+  "category": "pharm",
+  "summary": "Where heparin, warfarin and the DOACs act on clotting explains their labs (aPTT, INR, none), their antidotes and the bleeding precautions.",
+  "clientNeeds": [
+    "Pharmacological and Parenteral Therapies",
+    "Reduction of Risk Potential",
+    "Safety and Infection Control"
+  ],
+  "topics": [
+    "anticoag",
+    "heparin",
+    "warfarin",
+    "bleeding risk"
+  ],
+  "terms": [
+    "heparin|enoxaparin|Lovenox|LMWH|low[- ]molecular[- ]weight heparin|aPTT|activated partial thromboplastin time|protamine( sulfate)?",
+    "warfarin|Coumadin|INR|international normalized ratio|vitamin K|phytonadione",
+    "apixaban|Eliquis|rivaroxaban|Xarelto|dabigatran|Pradaxa|edoxaban|DOACs?|direct oral anticoagulants?|idarucizumab|Praxbind|andexanet( alfa)?",
+    "heparin-induced thrombocytopenia|HIT|prothrombin complex concentrate|PCC|reversal agent|antidote",
+    "anticoagulant therapy|anticoagulants?|anticoagulated"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Anticoagulants: lab and antidote",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Anticoagulants do not dissolve clots that already exist. They stop new clots forming and old ones growing, while the body breaks them down."
+    },
+    {
+      "action": "write",
+      "id": "cascade",
+      "text": "Clotting factors (II, VII, IX, X)\n  ↓\nFactor Xa\n  ↓\nThrombin (IIa)\n  ↓\nFibrin mesh = clot",
+      "at": [
+        0.05,
+        0.5
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "Here is the clotting chain, simplified. Clotting factors made in the liver activate one another in a cascade. Factor ten-A turns prothrombin into thrombin, and thrombin turns fibrinogen into the fibrin mesh of a clot."
+    },
+    {
+      "action": "write",
+      "id": "point",
+      "text": "Each drug blocks a different link",
+      "at": [
+        0.5,
+        0.88
+      ],
+      "size": 0.036,
+      "color": "teal",
+      "narration": "Each anticoagulant blocks a different link in this chain. Knowing the link tells you the lab test and the antidote."
+    },
+    {
+      "action": "draw",
+      "id": "clot",
+      "asset": "diagram:clot:heparin",
+      "at": [
+        0.74,
+        0.5
+      ],
+      "w": 0.42,
+      "narration": "Heparin first. It boosts antithrombin, the body's natural brake, which then switches off thrombin and factor ten-A. It works within minutes when given IV."
+    },
+    {
+      "action": "erase",
+      "narration": "Let's take the three groups one at a time."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "Heparin: aPTT and protamine",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Unfractionated heparin is given IV as an infusion or by subcutaneous injection."
+    },
+    {
+      "action": "write",
+      "id": "hep",
+      "text": "Lab: aPTT, 1.5 to 2.5 × control\nAntidote: protamine sulfate (slow IV)\nWatch platelets: HIT\nEnoxaparin (LMWH): no routine aPTT;\n  protamine reverses it only partly",
+      "at": [
+        0.05,
+        0.42
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Its lab is the aPTT, kept at about 1.5 to 2.5 times the control value. Its antidote is protamine sulfate, given slowly IV, which binds heparin and neutralizes it. Enoxaparin, a low molecular weight heparin, mostly blocks factor ten-A and needs no routine aPTT."
+    },
+    {
+      "action": "write",
+      "id": "hit",
+      "text": "Platelets fall by half or more after 5 to 10 days → stop ALL heparin",
+      "at": [
+        0.5,
+        0.82
+      ],
+      "size": 0.03,
+      "color": "red",
+      "narration": "Watch the platelet count. A fall of half or more, usually 5 to 10 days into therapy, suggests heparin-induced thrombocytopenia. Stop every source of heparin, including flushes, and report it."
+    },
+    {
+      "action": "erase",
+      "narration": "Next, warfarin, which works in a completely different place."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "Warfarin: INR and vitamin K",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Warfarin is an oral drug that works in the liver, not in the blood."
+    },
+    {
+      "action": "draw",
+      "id": "warf",
+      "asset": "diagram:clot:warfarin",
+      "at": [
+        0.79,
+        0.45
+      ],
+      "w": 0.36,
+      "narration": "Here it is blocking vitamin K, which the liver needs to build clotting factors two, seven, nine and ten. Factors already in the blood keep working until they wear out."
+    },
+    {
+      "action": "write",
+      "id": "war",
+      "text": "Lab: PT/INR, goal 2 to 3\n  (mech. valve 2.5 to 3.5)\nTakes 3 to 5 days\nAntidote: vitamin K;\n  4-factor PCC if bleeding\nKeep vitamin K intake steady",
+      "at": [
+        0.04,
+        0.5
+      ],
+      "size": 0.034,
+      "align": "left",
+      "narration": "That is why it takes 3 to 5 days to work, and why heparin often bridges the gap. Its lab is the INR, usually kept between 2 and 3. Its antidote is vitamin K, which lets the liver make new factors over hours. For major bleeding, prothrombin complex concentrate replaces the factors at once. Teach the client to keep vitamin K foods, such as leafy greens, steady from day to day."
+    },
+    {
+      "action": "showFigure",
+      "figure": "inr-range",
+      "narration": "Here is the INR scale on warfarin, and what to do at each level."
+    },
+    {
+      "action": "erase",
+      "narration": "Last, the direct oral anticoagulants, called DOACs."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "DOACs: no routine lab",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "These drugs block one link directly, with a predictable effect. That is why they need no routine monitoring."
+    },
+    {
+      "action": "draw",
+      "id": "xa",
+      "asset": "diagram:clot:factorXa",
+      "at": [
+        0.73,
+        0.4
+      ],
+      "w": 0.4,
+      "narration": "Apixaban and rivaroxaban block factor ten-A directly. Dabigatran blocks thrombin directly."
+    },
+    {
+      "action": "write",
+      "id": "doac",
+      "text": "Apixaban, rivaroxaban\n  (Xa) → andexanet alfa\nDabigatran (thrombin)\n  → idarucizumab\nCheck kidney function",
+      "at": [
+        0.05,
+        0.42
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Each has its own reversal agent. Andexanet alfa reverses the factor ten-A blockers, and idarucizumab reverses dabigatran. Prothrombin complex concentrate is an alternative. Most are cleared partly by the kidneys, so check the creatinine."
+    },
+    {
+      "action": "write",
+      "id": "bp",
+      "text": "All: soft brush, electric razor, no IM shots,\nno NSAIDs or aspirin, hold pressure on sticks,\nreport black stools, bloody urine, headache",
+      "at": [
+        0.5,
+        0.82
+      ],
+      "size": 0.03,
+      "color": "orange",
+      "narration": "Bleeding precautions apply to every anticoagulant. Use a soft toothbrush and an electric razor. Avoid IM injections, and avoid NSAIDs and aspirin unless prescribed. Hold pressure longer on puncture sites. Report black stools, blood in the urine, bleeding gums or a sudden severe headache."
+    },
+    {
+      "action": "showFigure",
+      "figure": "anticoagulant-monitoring",
+      "narration": "This table puts each drug with its lab and its reversal agent."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Heparin: aPTT 1.5 to 2.5 × control; protamine",
+        "Warfarin: INR 2 to 3; vitamin K, PCC for major bleeding",
+        "Xa blockers: andexanet; dabigatran: idarucizumab",
+        "Platelets fall by half on heparin: think HIT",
+        "Soft brush, electric razor, no NSAIDs or IM shots"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client on a heparin infusion has an aPTT of 112 seconds (control 30 seconds) and is oozing blood from the gums. The infusion has been stopped. Which medication should the nurse prepare?",
+        "options": [
+          {
+            "text": "Protamine sulfate",
+            "correct": true,
+            "explanation": "Protamine binds heparin and neutralizes it within minutes. The aPTT is nearly 4 times the control, well above the 1.5 to 2.5 target."
+          },
+          {
+            "text": "Vitamin K (phytonadione)",
+            "correct": false,
+            "explanation": "Vitamin K reverses warfarin by helping the liver make new clotting factors. It does not neutralize heparin, which acts through antithrombin."
+          },
+          {
+            "text": "Idarucizumab",
+            "correct": false,
+            "explanation": "Idarucizumab is an antibody made to bind dabigatran only. It has no effect on heparin."
+          },
+          {
+            "text": "Andexanet alfa",
+            "correct": false,
+            "explanation": "Andexanet reverses the oral factor ten-A blockers such as apixaban. Heparin's antidote is protamine."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client with atrial fibrillation takes warfarin, and today's INR is 2.4. The client asks about eating salads. Which response by the nurse is best?",
+        "options": [
+          {
+            "text": "\"Keep the amount of leafy greens you eat about the same each day.\"",
+            "correct": true,
+            "explanation": "Leafy greens are rich in vitamin K. A steady intake keeps the INR steady, and the warfarin dose is set around the usual diet."
+          },
+          {
+            "text": "\"Stop eating all green leafy vegetables while on warfarin.\"",
+            "correct": false,
+            "explanation": "Strict avoidance is not needed, and stopping suddenly would raise the INR. Consistency is the goal."
+          },
+          {
+            "text": "\"Eat extra spinach on days you feel you are bruising.\"",
+            "correct": false,
+            "explanation": "Changing vitamin K intake to treat bruising makes the INR swing. Unusual bruising should be reported."
+          },
+          {
+            "text": "\"Your INR is high, so skip today's dose and eat a salad.\"",
+            "correct": false,
+            "explanation": "An INR of 2.4 is within the usual goal of 2 to 3. The dose is given as prescribed."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "The nurse teaches a client starting apixaban. Which statement shows that more teaching is needed?",
+        "options": [
+          {
+            "text": "\"I will take ibuprofen when my arthritis flares up.\"",
+            "correct": true,
+            "explanation": "NSAIDs such as ibuprofen impair platelets and irritate the stomach, so they raise the bleeding risk. The client should ask the provider about a safer pain reliever."
+          },
+          {
+            "text": "\"I will switch to an electric razor.\"",
+            "correct": false,
+            "explanation": "This is correct teaching. An electric razor reduces cuts."
+          },
+          {
+            "text": "\"I will tell my dentist that I take a blood thinner.\"",
+            "correct": false,
+            "explanation": "This is correct. Dental procedures may need planning around the drug."
+          },
+          {
+            "text": "\"I will report black or tarry stools right away.\"",
+            "correct": false,
+            "explanation": "This is correct. Black stools can mean bleeding in the upper GI tract."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "id": "pe_vq_mismatch",
+  "title": "Pulmonary embolism: air without blood",
+  "system": "Respiratory",
+  "category": "medsurg",
+  "summary": "A clot blocks perfusion and creates dead space: the signs, the early ABG, first actions and prevention.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Reduction of Risk Potential",
+    "Pharmacological and Parenteral Therapies"
+  ],
+  "topics": [
+    "pulmonary embol",
+    "deep vein",
+    "dvt",
+    "venous thrombo"
+  ],
+  "terms": [
+    "pulmonary embol(ism|us|i)|PE",
+    "V/Q|ventilation[- ]perfusion",
+    "dead space",
+    "CT pulmonary angiogra\\w*"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Pulmonary embolism: air without blood",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "A pulmonary embolism blocks a pulmonary artery, usually with a blood clot that broke off from a deep vein in the leg or pelvis."
+    },
+    {
+      "action": "write",
+      "id": "v",
+      "text": "Clots form with stasis · vessel injury · hypercoagulability",
+      "at": [
+        0.5,
+        0.19
+      ],
+      "size": 0.038,
+      "color": "purple",
+      "narration": "Clots form under three conditions: slow blood flow, as with immobility or long travel; damage to the vessel wall, as after surgery or trauma; and blood that clots too easily, as with cancer, pregnancy, estrogen or an inherited disorder."
+    },
+    {
+      "action": "write",
+      "id": "path",
+      "text": "Leg DVT → vena cava → right heart → pulmonary artery",
+      "at": [
+        0.5,
+        0.31
+      ],
+      "size": 0.038,
+      "color": "red",
+      "narration": "The clot travels up the vena cava, through the right side of the heart, and lodges in the pulmonary arteries."
+    },
+    {
+      "action": "draw",
+      "id": "alv",
+      "asset": "alveolus_vq",
+      "at": [
+        0.5,
+        0.68
+      ],
+      "w": 0.6,
+      "narration": "Here are two air sacs. On the left, air comes in and blood flows past, so oxygen crosses into the blood."
+    },
+    {
+      "action": "animate",
+      "target": "alv",
+      "narration": "On the right, a clot blocks the capillary. Air still comes in, but no blood flows past to collect the oxygen. That air is wasted: dead space. Ventilation without perfusion is a V/Q mismatch."
+    },
+    {
+      "action": "erase",
+      "narration": "What does the client show?"
+    },
+    {
+      "action": "write",
+      "id": "s1",
+      "text": "Sudden dyspnea and tachypnea (most common)",
+      "at": [
+        0.05,
+        0.12
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "Sudden shortness of breath and fast breathing are the most common findings."
+    },
+    {
+      "action": "write",
+      "id": "s2",
+      "text": "Pleuritic chest pain · tachycardia · anxiety",
+      "at": [
+        0.05,
+        0.26
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "Sharp chest pain that worsens on breathing in, a fast heart rate, and anxiety or a sense of doom."
+    },
+    {
+      "action": "write",
+      "id": "s3",
+      "text": "SpO₂ ↓ · cough, hemoptysis · crackles",
+      "at": [
+        0.05,
+        0.4
+      ],
+      "size": 0.042,
+      "color": "ink",
+      "align": "left",
+      "narration": "A low oxygen saturation, sometimes a cough with blood-streaked sputum, crackles and a low-grade fever."
+    },
+    {
+      "action": "write",
+      "id": "s4",
+      "text": "Early ABG: PaO₂ ↓ and PaCO₂ ↓ → respiratory alkalosis",
+      "at": [
+        0.05,
+        0.54
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "align": "left",
+      "narration": "Early on, the client breathes fast and blows off carbon dioxide, so the ABG shows hypoxemia with a respiratory alkalosis."
+    },
+    {
+      "action": "write",
+      "id": "s5",
+      "text": "Massive PE: hypotension, JVD, right heart strain",
+      "at": [
+        0.05,
+        0.68
+      ],
+      "size": 0.042,
+      "color": "red",
+      "align": "left",
+      "narration": "A large clot strains the right ventricle: distended neck veins, hypotension and shock, which can end in cardiac arrest."
+    },
+    {
+      "action": "write",
+      "id": "s6",
+      "text": "Diagnosis: CT pulmonary angiography (V/Q scan if no contrast)",
+      "at": [
+        0.05,
+        0.84
+      ],
+      "size": 0.038,
+      "color": "teal",
+      "align": "left",
+      "narration": "The usual test is CT pulmonary angiography. A ventilation-perfusion scan is used when contrast dye cannot be given, as in kidney failure or a contrast allergy. A normal D-dimer helps rule out a clot when the risk is low."
+    },
+    {
+      "action": "erase",
+      "narration": "The nurse's actions, in order."
+    },
+    {
+      "action": "write",
+      "id": "n1",
+      "text": "Stay · raise the head of the bed · oxygen · call for help",
+      "at": [
+        0.05,
+        0.14
+      ],
+      "size": 0.042,
+      "color": "red",
+      "align": "left",
+      "narration": "Stay with the client, raise the head of the bed, apply oxygen, and call the rapid response team or the provider."
+    },
+    {
+      "action": "write",
+      "id": "n2",
+      "text": "IV access; anticoagulant, often heparin (aPTT or anti-Xa)",
+      "at": [
+        0.05,
+        0.32
+      ],
+      "size": 0.042,
+      "color": "blue",
+      "align": "left",
+      "narration": "Establish IV access. An anticoagulant, often a heparin infusion, stops the clot from growing while the body breaks it down. Heparin does not dissolve the clot itself."
+    },
+    {
+      "action": "write",
+      "id": "n3",
+      "text": "Massive PE with hypotension: thrombolytic or clot removal",
+      "at": [
+        0.05,
+        0.5
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "align": "left",
+      "narration": "For a massive embolism with hypotension, a thrombolytic such as alteplase, or a catheter procedure, removes the clot, followed by strict bleeding precautions."
+    },
+    {
+      "action": "write",
+      "id": "n4",
+      "text": "Prevent: early walking, SCDs, prophylactic LMWH, fluids, leg exercises",
+      "at": [
+        0.05,
+        0.68
+      ],
+      "size": 0.042,
+      "color": "green",
+      "align": "left",
+      "narration": "Prevention is the best treatment: early walking after surgery, sequential compression devices, prophylactic low molecular weight heparin, hydration and leg exercises."
+    },
+    {
+      "action": "write",
+      "id": "n5",
+      "text": "Never massage a leg that may hold a clot",
+      "at": [
+        0.05,
+        0.84
+      ],
+      "size": 0.042,
+      "color": "orange",
+      "align": "left",
+      "narration": "And never massage a leg that may hold a clot: that can send it to the lungs."
+    },
+    {
+      "action": "showFigure",
+      "figure": "anticoagulant-monitoring",
+      "narration": "This figure pairs each anticoagulant with its lab and reversal agent."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Clot blocks perfusion: air without blood (dead space)",
+        "Sudden dyspnea, tachypnea, pleuritic pain, SpO₂ ↓",
+        "Early ABG: respiratory alkalosis + hypoxemia",
+        "Raise the head of the bed, oxygen, stay, call for help",
+        "Heparin stops growth; thrombolytics for massive PE"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "On the second day after a hip replacement, a client suddenly reports sharp chest pain on inspiration and shortness of breath. HR 124/min, RR 30/min, SpO₂ 86%. What is the nurse's first action?",
+        "options": [
+          {
+            "text": "Obtain a 12-lead ECG",
+            "correct": false,
+            "explanation": "An ECG may be part of the workup, but it does not treat the hypoxemia, which is the immediate threat."
+          },
+          {
+            "text": "Raise the head of the bed and apply oxygen",
+            "correct": true,
+            "explanation": "These are classic signs of pulmonary embolism. Treat the hypoxemia and ease breathing first, while staying with the client and calling for help."
+          },
+          {
+            "text": "Give the PRN morphine for chest pain",
+            "correct": false,
+            "explanation": "Pain relief follows oxygenation, and an opioid can depress breathing in a client who is already hypoxemic."
+          },
+          {
+            "text": "Check the calves for redness and warmth",
+            "correct": false,
+            "explanation": "A DVT finding would support the diagnosis, but examining the leg does not come before a saturation of 86%."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Which arterial blood gas fits an early pulmonary embolism?",
+        "options": [
+          {
+            "text": "pH 7.30, PaCO₂ 55 mm Hg, HCO₃⁻ 25 mEq/L, PaO₂ 70 mm Hg",
+            "correct": false,
+            "explanation": "Respiratory acidosis comes from hypoventilation, as with COPD or opioids. In PE it appears only late, when the client tires."
+          },
+          {
+            "text": "pH 7.29, PaCO₂ 38 mm Hg, HCO₃⁻ 17 mEq/L, PaO₂ 95 mm Hg",
+            "correct": false,
+            "explanation": "This is a metabolic acidosis with normal oxygen, as in DKA, not the hypoxemia of PE."
+          },
+          {
+            "text": "pH 7.48, PaCO₂ 40 mm Hg, HCO₃⁻ 31 mEq/L, PaO₂ 92 mm Hg",
+            "correct": false,
+            "explanation": "This is a metabolic alkalosis, as from vomiting or gastric suction."
+          },
+          {
+            "text": "pH 7.49, PaCO₂ 30 mm Hg, HCO₃⁻ 24 mEq/L, PaO₂ 62 mm Hg",
+            "correct": true,
+            "explanation": "Fast breathing blows off CO₂, giving a respiratory alkalosis, while the dead space lowers the oxygen."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

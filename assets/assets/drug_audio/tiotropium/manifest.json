@@ -1,0 +1,53 @@
+{
+  "folder": "tiotropium",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "600fe4e2f784e92b": {
+      "file": "600fe4e2f784e92b.mp3",
+      "ms": 9009,
+      "text": "Tiotropium, brand Spiriva HandiHaler or Spiriva Respimat. Class: Long-acting muscarinic antagonist (LAMA)."
+    },
+    "6f94acec345be997": {
+      "file": "6f94acec345be997.mp3",
+      "ms": 6966,
+      "text": "Uses. COPD maintenance and exacerbation prevention; Add-on asthma maintenance (Respimat)."
+    },
+    "bfc2762355b61e7e": {
+      "file": "bfc2762355b61e7e.mp3",
+      "ms": 10495,
+      "text": "Quick tip. A once-daily maintenance bronchodilator that is not for acute symptoms - and HandiHaler capsules go into the device, never down the throat."
+    },
+    "5f94e832b407678b": {
+      "file": "5f94e832b407678b.mp3",
+      "ms": 23684,
+      "text": "Administration. Once daily at the same time. HandiHaler: place one capsule in the chamber, press the piercing button once, then breathe in slowly and deeply until the capsule rattles - inhale twice from the same capsule. Respimat: two puffs once daily, priming before first use."
+    },
+    "68eaa15e58c2de4c": {
+      "file": "68eaa15e58c2de4c.mp3",
+      "ms": 14861,
+      "text": "Side effects. Dry mouth, Constipation, Urinary retention, Eye pain or blurred vision (narrow-angle glaucoma), Sinus and upper respiratory infections, Paradoxical bronchospasm."
+    },
+    "444721416ca92101": {
+      "file": "444721416ca92101.mp3",
+      "ms": 12725,
+      "text": "Mechanism of action. Blocks M3 muscarinic receptors on airway smooth muscle for about 24 hours, so acetylcholine can no longer tighten the bronchioles or stimulate mucus."
+    },
+    "758759b3cc9956fe": {
+      "file": "758759b3cc9956fe.mp3",
+      "ms": 7384,
+      "text": "Simplified. Unplugs the nerve signal that squeezes the airways - all day long from one dose."
+    },
+    "50301341b475b303": {
+      "file": "50301341b475b303.mp3",
+      "ms": 47554,
+      "text": "Nursing considerations. Make sure a rescue inhaler is available; tiotropium prevents breathlessness but is not used for sudden attacks; Teach to keep the powder or mist out of the eyes and to report eye pain, halos or blurry vision right away; Ask about an enlarged prostate or trouble urinating before starting, and report difficulty passing urine; Keep capsules sealed in the blister until the moment of use - a capsule exposed to air loses potency and should be discarded; Ease dry mouth with water, sugar-free candy and oral care, and do not combine it with ipratropium or another anticholinergic inhaler."
+    }
+  }
+}

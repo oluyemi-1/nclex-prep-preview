@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_gland_replace",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "c207780e3ca99865": {
+      "file": "c207780e3ca99865.mp3",
+      "ms": 21269,
+      "text": "An underactive thyroid makes too little T4, so the whole body runs slow — cold, tired, constipated, gaining weight. Levothyroxine IS T4: it tops the tank back up to normal speed. Too much and the speedometer overshoots into palpitations and insomnia."
+    },
+    "270483b83b4c7cbf": {
+      "file": "270483b83b4c7cbf.mp3",
+      "ms": 4737,
+      "text": "Thyroid gland. What does the gland fail to make in hypothyroidism?"
+    },
+    "5d78b4e83b62c4df": {
+      "file": "5d78b4e83b62c4df.mp3",
+      "ms": 9845,
+      "text": "Thyroxine (T4). Levothyroxine replaces it exactly. Take on an empty stomach at the same time each morning; it is lifelong."
+    },
+    "de926d913703733e": {
+      "file": "de926d913703733e.mp3",
+      "ms": 5526,
+      "text": "Thyroid hormone (T3/T4). Which lab tells you the dose is right?"
+    },
+    "ec90de4e9016de08": {
+      "file": "ec90de4e9016de08.mp3",
+      "ms": 13793,
+      "text": "TSH. In hypothyroidism a high TSH means more hormone is needed; once replaced, TSH normalizes. Recheck 6-8 weeks after any dose change."
+    },
+    "3b1a48bcfe5b4137": {
+      "file": "3b1a48bcfe5b4137.mp3",
+      "ms": 4040,
+      "text": "Metabolism speedometer. What signs mean the dose is too high?"
+    },
+    "6caaea35db455577": {
+      "file": "6caaea35db455577.mp3",
+      "ms": 11564,
+      "text": "Signs of hyperthyroidism: palpitations, chest pain, heat intolerance, insomnia, weight loss. Hold and report a resting pulse over 100."
+    }
+  }
+}

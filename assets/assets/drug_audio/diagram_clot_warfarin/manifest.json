@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_clot_warfarin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "973c2d77f1987042": {
+      "file": "973c2d77f1987042.mp3",
+      "ms": 16811,
+      "text": "The liver builds clotting factors from vitamin K. Warfarin starves that factory, so new factors are not made — it takes days to work and days to wear off. Monitored with INR; vitamin K reverses it."
+    },
+    "fd9c52b60e863597": {
+      "file": "fd9c52b60e863597.mp3",
+      "ms": 3065,
+      "text": "Platelets. What do platelets do at an injury?"
+    },
+    "4c824f0d2a6bac4f": {
+      "file": "4c824f0d2a6bac4f.mp3",
+      "ms": 9474,
+      "text": "They rush to the damaged wall and clump into a plug — the first, fast step of clotting. Anticoagulants act on the later fibrin step."
+    },
+    "172d8f45a3f0c7d6": {
+      "file": "172d8f45a3f0c7d6.mp3",
+      "ms": 4365,
+      "text": "Fibrin mesh. Does the drug dissolve a clot that is already there?"
+    },
+    "e5ec2fa7c68f1d76": {
+      "file": "e5ec2fa7c68f1d76.mp3",
+      "ms": 7802,
+      "text": "No — anticoagulants prevent new clot and stop an existing clot from growing; the body slowly clears it."
+    },
+    "5da102662434a263": {
+      "file": "5da102662434a263.mp3",
+      "ms": 5944,
+      "text": "Liver (clotting factory). What lab or reversal agent goes with this drug?"
+    },
+    "5ae1fbafaf2ac023": {
+      "file": "5ae1fbafaf2ac023.mp3",
+      "ms": 11053,
+      "text": "INR (goal 2-3 for most). Reversal: vitamin K. Keep vitamin K intake steady (leafy greens), many drug interactions."
+    }
+  }
+}

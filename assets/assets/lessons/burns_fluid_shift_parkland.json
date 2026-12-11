@@ -1,0 +1,320 @@
+{
+  "id": "burns_fluid_shift_parkland",
+  "title": "Burns: rule of nines and the Parkland formula",
+  "system": "Integumentary",
+  "category": "medsurg",
+  "summary": "Why a major burn empties the vessels, how to size it with the rule of nines, a worked Parkland calculation in mL, the airway threat and the fluid shift phases.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "burns"
+  ],
+  "terms": [
+    "(?:partial|full|superficial)[- ]thickness|(?:major|severe|extensive|thermal|circumferential|electrical) burns?|burn (?:injury|injuries|unit|center|wounds?)",
+    "Parkland",
+    "burns? (?:over|covering|to|of) (?:about |approximately )?\\d+ ?(?:%|percent)",
+    "TBSA|(?:total )?body surface area|rule of nines",
+    "inhalation injury|singed|soot|carboxyhemoglobin|carbon monoxide",
+    "escharotomy|eschar",
+    "(?:emergent|resuscitative|acute) phase|fluid (?:shift|remobilization)|diuretic phase"
+  ],
+  "minutes": 8,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Burns: why the vessels empty",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "A major burn is not only a skin injury. Within minutes, it sets off an inflammatory response that affects the whole circulation."
+    },
+    {
+      "action": "draw",
+      "id": "leak",
+      "asset": "capillary_leak",
+      "at": [
+        0.26,
+        0.45
+      ],
+      "w": 0.42,
+      "narration": "Here is a capillary near the burn. Inflammatory mediators open gaps in its wall, just as in sepsis."
+    },
+    {
+      "action": "animate",
+      "target": "leak",
+      "narration": "Plasma, protein and sodium pour out into the tissues. The more skin burned, the larger the leak, and it peaks in the first 24 hours."
+    },
+    {
+      "action": "write",
+      "id": "em",
+      "text": "Emergent (0 to 48 h)\nFluid: vessels → tissues\nHypovolemia, edema\nUrine output ↓\nHct ↑ (concentrated)\nK⁺ ↑ (damaged cells)\nNa⁺ ↓",
+      "at": [
+        0.52,
+        0.48
+      ],
+      "size": 0.032,
+      "color": "red",
+      "align": "left",
+      "narration": "This is the emergent, or resuscitative, phase, roughly the first 48 hours. The vessels empty while the tissues swell. Urine output falls, and the hematocrit rises because the blood is concentrated. Potassium rises as damaged cells release it, and sodium falls as it leaks into the tissues. Without enough fluid, this becomes burn shock, and the kidneys fail."
+    },
+    {
+      "action": "erase",
+      "narration": "How big is the burn?"
+    },
+    {
+      "action": "draw",
+      "id": "body",
+      "asset": "rule_of_nines",
+      "at": [
+        0.22,
+        0.52
+      ],
+      "w": 0.3,
+      "narration": "For an adult, the rule of nines divides the body into areas of 9 percent. The head is 9, and each arm is 9."
+    },
+    {
+      "action": "write",
+      "id": "nines",
+      "text": "Head 9% · each arm 9%\nFront trunk 18% · back 18%\nEach leg 18% · perineum 1%\nClient's palm ≈ 1%",
+      "at": [
+        0.45,
+        0.4
+      ],
+      "size": 0.032,
+      "align": "left",
+      "narration": "The front of the trunk is 18, the back is 18, each leg is 18, and the perineum is 1. That adds up to 100. For scattered patches, the client's own palm, with the fingers, is about 1 percent."
+    },
+    {
+      "action": "write",
+      "id": "depth",
+      "text": "Count partial + full\nthickness only (not\nsuperficial redness)\nChildren: use a chart",
+      "at": [
+        0.45,
+        0.72
+      ],
+      "size": 0.03,
+      "color": "purple",
+      "align": "left",
+      "narration": "Count only partial thickness burns, which blister and hurt, and full thickness burns, which look leathery and may be painless. Superficial redness like a sunburn is not counted. Children have larger heads and smaller legs, so they are sized with a separate chart."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the fluid. This is the Parkland formula."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "Parkland: 4 mL × kg × %TBSA",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "The Parkland formula gives the lactated Ringer's solution for the first 24 hours: 4 milliliters, times the weight in kilograms, times the percent of the body burned."
+    },
+    {
+      "action": "write",
+      "id": "ex",
+      "text": "70 kg, 30% TBSA:\n4 × 70 × 30 = 8,400 mL in 24 h\nFirst 8 h: half = 4,200 mL → 525 mL/h\nNext 16 h: 4,200 mL → about 263 mL/h",
+      "at": [
+        0.06,
+        0.4
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "Let's work one. A 70 kilogram client has burns over 30 percent. Four times 70 times 30 is 8,400 milliliters for the day. Half, 4,200 milliliters, goes in the first 8 hours: 525 milliliters an hour. The other 4,200 goes over the next 16 hours, about 263 an hour. Half goes in up front because the leak is fastest early."
+    },
+    {
+      "action": "write",
+      "id": "clock",
+      "text": "First 8 h count from the BURN, not arrival",
+      "at": [
+        0.5,
+        0.75
+      ],
+      "size": 0.036,
+      "color": "red",
+      "narration": "Here is a common trap. The first 8 hours count from the time of the burn. If the client arrives 2 hours later, the 4,200 milliliters must go in over 6 hours: 700 an hour."
+    },
+    {
+      "action": "write",
+      "id": "uo",
+      "text": "Titrate: urine 0.5 mL/kg/h (30 to 50 mL/h)",
+      "at": [
+        0.5,
+        0.87
+      ],
+      "size": 0.034,
+      "color": "teal",
+      "narration": "The formula is only a starting point. The rate is adjusted to the urine output, aiming for half a milliliter per kilogram per hour, about 30 to 50 milliliters an hour in an adult."
+    },
+    {
+      "action": "erase",
+      "narration": "Before any of that, the airway."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "Airway before fluids",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Heat and smoke injure the airway, and it keeps swelling for hours. An airway that is open now can close later."
+    },
+    {
+      "action": "write",
+      "id": "air",
+      "text": "Fire in an enclosed space\nSinged nasal hair, facial burns\nSoot in mouth or sputum\nHoarse voice, stridor\n→ 100% O₂, prepare to intubate early",
+      "at": [
+        0.06,
+        0.44
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "Suspect inhalation injury after a fire in an enclosed space, or with singed nasal hair, facial burns, soot in the mouth or sputum, a hoarse voice or stridor. Give 100 percent oxygen and prepare for early intubation, before swelling makes it impossible."
+    },
+    {
+      "action": "write",
+      "id": "co",
+      "text": "CO: SpO₂ falsely normal → check COHb",
+      "at": [
+        0.5,
+        0.82
+      ],
+      "size": 0.034,
+      "color": "red",
+      "narration": "Carbon monoxide binds hemoglobin tightly, and the pulse oximeter cannot tell it from oxygen. So a normal oxygen saturation does not rule it out. Check the carboxyhemoglobin and keep 100 percent oxygen on."
+    },
+    {
+      "action": "showFigure",
+      "figure": "burns-first-24-hours",
+      "narration": "Here are the first 24 hours of burn care in order."
+    },
+    {
+      "action": "erase",
+      "narration": "And what happens after the leak ends?"
+    },
+    {
+      "action": "write",
+      "id": "acute",
+      "text": "Acute phase (about 48 to 72 h on)\nCapillaries seal; fluid returns\nto the vessels → diuresis\nWatch: fluid overload, K⁺ ↓",
+      "at": [
+        0.06,
+        0.4
+      ],
+      "size": 0.04,
+      "color": "blue",
+      "align": "left",
+      "narration": "After about 48 to 72 hours, the capillaries seal and the fluid in the tissues moves back into the vessels. Urine output rises sharply. Now the risks reverse: fluid overload, and low potassium as it is lost in the urine."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Capillary leak: fluid leaves the vessels for 24 to 48 h",
+        "Rule of nines: head 9, arm 9, trunk 18 + 18, leg 18",
+        "Parkland: 4 × kg × %TBSA; half in 8 h from the burn",
+        "Titrate to urine 0.5 mL/kg/h",
+        "Airway first: soot, singed hair, hoarseness"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client who weighs 60 kg has partial and full thickness burns over 45 percent of the body. Using the Parkland formula, how much lactated Ringer's should the client receive in the first 8 hours after the burn?",
+        "options": [
+          {
+            "text": "5,400 mL",
+            "correct": true,
+            "explanation": "Four times 60 times 45 is 10,800 milliliters for 24 hours. Half of that, 5,400 milliliters, is given in the first 8 hours from the time of the burn."
+          },
+          {
+            "text": "10,800 mL",
+            "correct": false,
+            "explanation": "That is the total for the whole 24 hours. Only half of it is due in the first 8 hours."
+          },
+          {
+            "text": "3,600 mL",
+            "correct": false,
+            "explanation": "This divides the 24-hour total evenly into three 8-hour blocks. Parkland front-loads half in the first 8 hours, because the leak is fastest then."
+          },
+          {
+            "text": "2,700 mL",
+            "correct": false,
+            "explanation": "This is a quarter of the 24-hour total, which would leave the client under-resuscitated during the fastest leak."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client rescued from a house fire has singed nasal hair, soot around the mouth and a hoarse voice. SpO2 is 98 percent. What is the nurse's priority?",
+        "options": [
+          {
+            "text": "Give 100 percent oxygen and prepare for early intubation",
+            "correct": true,
+            "explanation": "These are signs of inhalation injury. The airway can swell shut over hours, so it is secured early. High-flow oxygen also treats carbon monoxide."
+          },
+          {
+            "text": "Start the Parkland fluid calculation first",
+            "correct": false,
+            "explanation": "Fluids matter, but the airway comes first. A swollen airway kills faster than burn shock."
+          },
+          {
+            "text": "Document the SpO2 of 98 percent as reassuring",
+            "correct": false,
+            "explanation": "Carbon monoxide makes the pulse oximeter read falsely normal. A normal reading does not exclude poisoning or airway injury."
+          },
+          {
+            "text": "Give IM morphine for pain",
+            "correct": false,
+            "explanation": "Pain control is needed, but not before the airway. In major burns, IM drugs absorb poorly because of the fluid shift, so opioids are given IV."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "On the third day after a major burn, a client's urine output rises to 160 mL/h. Which complication should the nurse monitor for now?",
+        "options": [
+          {
+            "text": "Fluid overload and hypokalemia",
+            "correct": true,
+            "explanation": "As the capillaries seal, fluid returns to the vessels and is excreted. The heart may be overloaded, and potassium is lost in the urine."
+          },
+          {
+            "text": "Hyperkalemia from damaged cells",
+            "correct": false,
+            "explanation": "High potassium belongs to the first 48 hours, when injured cells release it. By day 3 the risk shifts to low potassium."
+          },
+          {
+            "text": "Burn shock from ongoing capillary leak",
+            "correct": false,
+            "explanation": "Burn shock is the danger of the emergent phase. A large urine output on day 3 shows fluid moving back into the vessels."
+          },
+          {
+            "text": "Acute kidney injury from low perfusion",
+            "correct": false,
+            "explanation": "Kidney injury from low perfusion shows as a falling urine output. Here the kidneys are clearing the returning fluid."
+          }
+        ]
+      }
+    }
+  ]
+}

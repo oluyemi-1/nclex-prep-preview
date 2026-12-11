@@ -1,0 +1,53 @@
+{
+  "folder": "carbidopa_levodopa",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "32390b9b7df51799": {
+      "file": "32390b9b7df51799.mp3",
+      "ms": 9985,
+      "text": "Carbidopa-levodopa, brand Sinemet or Rytary or Duopa. Class: Dopamine precursor with decarboxylase inhibitor."
+    },
+    "34aa7fec4fcf7fcb": {
+      "file": "34aa7fec4fcf7fcb.mp3",
+      "ms": 5991,
+      "text": "Uses. Parkinson disease; Parkinsonism after encephalitis or toxin exposure."
+    },
+    "6774069352543a11": {
+      "file": "6774069352543a11.mp3",
+      "ms": 11146,
+      "text": "Quick tip. Improvement can take weeks; later, doses wear off early or switch on and off suddenly. High-protein meals compete with absorption."
+    },
+    "99945df1fb4a7d53": {
+      "file": "99945df1fb4a7d53.mp3",
+      "ms": 11378,
+      "text": "Administration. Orally on an empty stomach or with a light snack; keep protein-heavy meals away from doses. Do not crush extended-release forms."
+    },
+    "35944afabd4be98a": {
+      "file": "35944afabd4be98a.mp3",
+      "ms": 11935,
+      "text": "Side effects. Nausea, Orthostatic hypotension, Dizziness, Sudden sleep attacks, Hallucinations and confusion, Dark urine, sweat, and saliva."
+    },
+    "42fdf2470928c135": {
+      "file": "42fdf2470928c135.mp3",
+      "ms": 13282,
+      "text": "Mechanism of action. Levodopa crosses into the brain and is converted to dopamine; carbidopa stops that conversion in the body so more drug reaches the brain with less nausea."
+    },
+    "b44e195a96b25394": {
+      "file": "b44e195a96b25394.mp3",
+      "ms": 7523,
+      "text": "Simplified. Refills the brain's dopamine tank, with a bodyguard that keeps the fuel from spilling before it arrives."
+    },
+    "3bc114f9fd2cd4d8": {
+      "file": "3bc114f9fd2cd4d8.mp3",
+      "ms": 31579,
+      "text": "Nursing considerations. Never stop abruptly; sudden withdrawal can cause a syndrome like NMS; Rise slowly and use fall precautions; report involuntary jerky movements (dyskinesia); Dark body fluids are harmless; warn the patient in advance; Ask about new gambling, shopping, or sexual urges (impulse control changes); Not given with nonselective MAOIs; use caution in glaucoma."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "insulin_aspart",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "4e9fcb1b74637a2e": {
+      "file": "4e9fcb1b74637a2e.mp3",
+      "ms": 6687,
+      "text": "Insulin aspart, brand NovoLog or Fiasp. Class: Rapid-acting insulin analog."
+    },
+    "491fc919d2b77ad1": {
+      "file": "491fc919d2b77ad1.mp3",
+      "ms": 11285,
+      "text": "Uses. Mealtime (bolus) insulin in type 1 and type 2 diabetes; Correction doses for high glucose; Continuous subcutaneous insulin pumps."
+    },
+    "c6d7c8b5e0a71eda": {
+      "file": "c6d7c8b5e0a71eda.mp3",
+      "ms": 14954,
+      "text": "Quick tip. Onset about 15 minutes, peak 1-3 hours, duration 3-5 hours: inject within 5-10 minutes before eating, and only once you have confirmed the patient has the meal and can eat it."
+    },
+    "47fea5c3991c2d26": {
+      "file": "47fea5c3991c2d26.mp3",
+      "ms": 24845,
+      "text": "Administration. Subcut into the abdomen, thigh, upper arm or buttock, rotating sites, 5-10 minutes before a meal (Fiasp at the start of the meal or within 20 minutes of starting). It can be drawn into a syringe with NPH (aspart first) and injected right away, used in pumps, or given IV under close monitoring."
+    },
+    "f218a8bc6183eafa": {
+      "file": "f218a8bc6183eafa.mp3",
+      "ms": 9427,
+      "text": "Side effects. Hypoglycemia, Hypokalemia, Weight gain, Lumpy fatty tissue at overused sites, Fluid retention."
+    },
+    "73ea34cd343532ab": {
+      "file": "73ea34cd343532ab.mp3",
+      "ms": 15279,
+      "text": "Mechanism of action. A slightly modified human insulin that stays as single molecules rather than clumping, so it is absorbed quickly and moves glucose into muscle and fat cells just as the meal is digested."
+    },
+    "02e2cb148ec4b5f5": {
+      "file": "02e2cb148ec4b5f5.mp3",
+      "ms": 6455,
+      "text": "Simplified. The mealtime sprinter - arrives with the food and is gone a few hours later."
+    },
+    "0815c65e3591b440": {
+      "file": "0815c65e3591b440.mp3",
+      "ms": 48669,
+      "text": "Nursing considerations. Check glucose before the dose; hold and notify if the patient is nauseated, NPO or the tray is delayed; The low-glucose danger window is 1-3 hours after injection - keep juice or glucose tablets at the bedside and watch for sweating, shakiness and confusion; Refrigerate unopened pens and vials; in-use ones stay at room temperature and are discarded after 28 days; never freeze; Pump users get no background insulin if the catheter kinks or disconnects - DKA can develop within hours, so check ketones for unexplained highs; Never share an insulin pen between patients, even with a fresh needle."
+    }
+  }
+}

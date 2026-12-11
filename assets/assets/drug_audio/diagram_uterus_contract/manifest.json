@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_uterus_contract",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "683ca05b92a9462c": {
+      "file": "683ca05b92a9462c.mp3",
+      "ms": 24009,
+      "text": "Oxytocin binds receptors on uterine muscle and makes it contract in waves — inducing labor or clamping down a bleeding uterus after birth. More than five contractions in 10 minutes (tachysystole) starves the baby of oxygen: stop the infusion, turn her on her side, give oxygen, and call the provider."
+    },
+    "d2c1c27cc7eb9d8b": {
+      "file": "d2c1c27cc7eb9d8b.mp3",
+      "ms": 4412,
+      "text": "Uterine muscle. What two jobs does oxytocin do for this muscle?"
+    },
+    "2d677f2ee1ae691e": {
+      "file": "2d677f2ee1ae691e.mp3",
+      "ms": 12539,
+      "text": "Starts or strengthens labor contractions, and after delivery squeezes the uterus firm so bleeding vessels close — the first-line drug for postpartum hemorrhage after fundal massage."
+    },
+    "d495ee20cb97e085": {
+      "file": "d495ee20cb97e085.mp3",
+      "ms": 4180,
+      "text": "Oxytocin receptors. How is the drug given during induction?"
+    },
+    "de93eabe8be492b9": {
+      "file": "de93eabe8be492b9.mp3",
+      "ms": 16997,
+      "text": "IV by infusion pump, piggybacked into a primary line, titrated up slowly to a pattern of contractions every 2-3 minutes lasting 60-90 seconds. Never push; one nurse per patient at the bedside."
+    },
+    "2034a8d4912094dd": {
+      "file": "2034a8d4912094dd.mp3",
+      "ms": 3901,
+      "text": "Contraction strip. What pattern means STOP the infusion?"
+    },
+    "912300fc8a57e769": {
+      "file": "912300fc8a57e769.mp3",
+      "ms": 17229,
+      "text": "Tachysystole — more than 5 contractions in 10 minutes, or contractions lasting over 2 minutes, or late decelerations. Stop oxytocin, side-lying, oxygen by mask, IV bolus, notify; terbutaline may be ordered."
+    }
+  }
+}

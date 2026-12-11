@@ -1,0 +1,188 @@
+{
+  "lesson": "stroke_clot_or_bleed",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "a4b44620fd52fd17": {
+      "file": "a4b44620fd52fd17.mp3",
+      "ms": 12699,
+      "text": "A stroke is a sudden loss of blood flow to part of the brain. Every minute without flow, millions of brain cells die. So the first question is always: is it a clot or a bleed?"
+    },
+    "bea9ba7abbcb9998": {
+      "file": "bea9ba7abbcb9998.mp3",
+      "ms": 13468,
+      "text": "On the left, a clot blocks an artery. That is an ischemic stroke, and it causes about 87 percent of strokes. On the right, a weakened artery bursts. That is a hemorrhagic stroke."
+    },
+    "7ec4d96a7fea32e9": {
+      "file": "7ec4d96a7fea32e9.mp3",
+      "ms": 13653,
+      "text": "Watch the flow. Behind the clot, the blood cannot reach the tissue, so the brain beyond it starves of oxygen. In the bleed, blood pours into the brain, and the pressure inside the skull climbs."
+    },
+    "ca9caeb22c5450df": {
+      "file": "ca9caeb22c5450df.mp3",
+      "ms": 15929,
+      "text": "So the treatments are opposites. An ischemic stroke needs the clot dissolved or removed. A hemorrhagic stroke needs the bleeding stopped, and a clot-dissolving drug would make it worse. The trap is that the two look the same at the bedside."
+    },
+    "b879964f38a2e12b": {
+      "file": "b879964f38a2e12b.mp3",
+      "ms": 3523,
+      "text": "So what does the nurse see, and what happens first?"
+    },
+    "f567ec432f6e2bc0": {
+      "file": "f567ec432f6e2bc0.mp3",
+      "ms": 7059,
+      "text": "A stroke strikes suddenly. The deficit appears on the side of the body opposite the damaged part of the brain."
+    },
+    "53b4e5c9bf6d094e": {
+      "file": "53b4e5c9bf6d094e.mp3",
+      "ms": 15464,
+      "text": "Look for a sudden facial droop, arm drift or weakness, and slurred or lost speech. Sudden vision loss or loss of balance count too. A sudden, explosive headache, with vomiting, points toward a bleed."
+    },
+    "ad916ba3347a629f": {
+      "file": "ad916ba3347a629f.mp3",
+      "ms": 20898,
+      "text": "Then act fast. Call the stroke alert. Find the last known well time: when the client was last seen normal, not when they were found. Check the glucose, because low glucose can mimic a stroke. Keep the client NPO, and get a noncontrast CT of the head."
+    },
+    "518f212d23bc2fce": {
+      "file": "518f212d23bc2fce.mp3",
+      "ms": 12353,
+      "text": "The CT comes before any clot-dissolving drug. Its job is to rule out bleeding. Blood shows up white on a noncontrast CT, while an early clot often does not show at all."
+    },
+    "7970ea4fc10afcdc": {
+      "file": "7970ea4fc10afcdc.mp3",
+      "ms": 3871,
+      "text": "Here is the first hour of stroke care, step by step."
+    },
+    "e78703cb9d3e63b1": {
+      "file": "e78703cb9d3e63b1.mp3",
+      "ms": 3669,
+      "text": "Now the clot-dissolving drug, and who must not get it."
+    },
+    "2ec00929b04b291b": {
+      "file": "2ec00929b04b291b.mp3",
+      "ms": 9381,
+      "text": "Alteplase, also called tPA, is a thrombolytic. It turns on the body's own clot-dissolving system, so blood can flow again."
+    },
+    "d75716166b7b5171": {
+      "file": "d75716166b7b5171.mp3",
+      "ms": 10586,
+      "text": "Here is the drug breaking up the fibrin mesh that holds a clot together. It does not choose which clot. It loosens every clot, including the ones sealing a bleed."
+    },
+    "bf9c2e6d3c69bb94": {
+      "file": "bf9c2e6d3c69bb94.mp3",
+      "ms": 30186,
+      "text": "The window is 3 hours from last known well, extended to 4.5 hours for most eligible clients. It is not given with bleeding on the CT, or a blood pressure that stays above 185 over 110. Recent head injury, stroke, brain surgery or internal bleeding exclude it too. So do low platelets, or a high INR from warfarin. Each exclusion is a place where dissolving clots could start a bleed."
+    },
+    "5f3fd1d3990d365d": {
+      "file": "5f3fd1d3990d365d.mp3",
+      "ms": 17740,
+      "text": "After the infusion, check neuro status and vital signs every 15 minutes for 2 hours, then every 30 minutes for 6 hours, then hourly. Avoid punctures and tubes, and give no anticoagulant or antiplatelet drug for 24 hours."
+    },
+    "35e11641d1e5da51": {
+      "file": "35e11641d1e5da51.mp3",
+      "ms": 3875,
+      "text": "The blood pressure targets also depend on the type of stroke."
+    },
+    "028b116c8d075f97": {
+      "file": "028b116c8d075f97.mp3",
+      "ms": 9567,
+      "text": "In an ischemic stroke, the brain tissue around the clot survives on pressure. It is called the penumbra, and it is still saveable."
+    },
+    "a592964f467064ad": {
+      "file": "a592964f467064ad.mp3",
+      "ms": 29954,
+      "text": "So with no alteplase, a high pressure is usually allowed: treat it only above 220 over 120. Before alteplase it must be below 185 over 110, and below 180 over 105 for the next 24 hours. In a hemorrhagic stroke the goal is lower, a systolic near 140, to slow the bleeding. A common trap is lowering every high reading fast: in an ischemic stroke, that can starve the penumbra."
+    },
+    "6bd7fc12cbb4b2f2": {
+      "file": "6bd7fc12cbb4b2f2.mp3",
+      "ms": 18297,
+      "text": "Last, the swallow. Stroke often weakens the swallowing muscles, and a client may aspirate silently. Keep the client NPO, including oral medications, until a bedside swallow screen is passed. Sit the client upright for the screen."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "bc6728a43591b678": {
+      "file": "bc6728a43591b678.mp3",
+      "ms": 18065,
+      "text": "Question one. A client was last known well 2 hours ago. The CT shows no bleeding, and the provider plans alteplase. BP is 196/114 mm Hg. Which action does the nurse anticipate first?"
+    },
+    "a6318d417df668b4": {
+      "file": "a6318d417df668b4.mp3",
+      "ms": 12214,
+      "text": "Correct. Alteplase is not started until the pressure is below 185 over 110. A higher pressure raises the risk that the drug causes bleeding in the brain."
+    },
+    "222cf02a3d2f5830": {
+      "file": "222cf02a3d2f5830.mp3",
+      "ms": 13514,
+      "text": "Not quite. Being inside the window is necessary but not enough. With the pressure above 185 over 110, the bleeding risk is too high until it is lowered. Try another option."
+    },
+    "e2d2d2c83cfee9b9": {
+      "file": "e2d2d2c83cfee9b9.mp3",
+      "ms": 14675,
+      "text": "Not quite. Allowing up to 220 over 120 applies to ischemic strokes that are not getting alteplase. A client about to receive alteplase needs a lower pressure. Try another option."
+    },
+    "1804c994b813727e": {
+      "file": "1804c994b813727e.mp3",
+      "ms": 14768,
+      "text": "Not quite. Antiplatelet drugs are avoided for 24 hours after alteplase because they add to the bleeding risk. The client is also NPO until a swallow screen is passed. Try another option."
+    },
+    "747c328bbe95a14e": {
+      "file": "747c328bbe95a14e.mp3",
+      "ms": 12399,
+      "text": "Question two. A client admitted 3 hours ago with an ischemic stroke is alert and asks for a drink of water. The swallow screen has not been done. What should the nurse do?"
+    },
+    "ab2b05ac517e7d11": {
+      "file": "ab2b05ac517e7d11.mp3",
+      "ms": 11564,
+      "text": "Correct. Stroke can weaken swallowing without obvious signs, so aspiration can be silent. Nothing goes by mouth, not even pills, until the screen is passed."
+    },
+    "ab6f38e0bfa6e38b": {
+      "file": "ab6f38e0bfa6e38b.mp3",
+      "ms": 13142,
+      "text": "Not quite. Being alert does not show that the swallow is safe. A straw also delivers liquid fast to the back of the throat, which raises the aspiration risk. Try another option."
+    },
+    "56d80220c7e74233": {
+      "file": "56d80220c7e74233.mp3",
+      "ms": 10170,
+      "text": "Not quite. Thickened liquids are chosen after a swallow evaluation shows they are needed. They are not a way to skip the screen. Try another option."
+    },
+    "31e2f561cf9d7cd7": {
+      "file": "31e2f561cf9d7cd7.mp3",
+      "ms": 10728,
+      "text": "Not quite. Ice chips melt into water, so they carry the same aspiration risk. Any oral intake waits for the screen. Try another option."
+    },
+    "620b5ba11432ca0d": {
+      "file": "620b5ba11432ca0d.mp3",
+      "ms": 10867,
+      "text": "Question three. Forty minutes into an alteplase infusion, a client reports a sudden severe headache and vomits. What is the nurse's first action?"
+    },
+    "e040e488aed5a185": {
+      "file": "e040e488aed5a185.mp3",
+      "ms": 13793,
+      "text": "Correct. A sudden headache, vomiting or a drop in neuro status during alteplase suggests bleeding in the brain. Stop the infusion first, then notify the provider and expect an emergency CT."
+    },
+    "b7fd4dea089864e3": {
+      "file": "b7fd4dea089864e3.mp3",
+      "ms": 10124,
+      "text": "Not quite. Treating the headache as ordinary pain misses its meaning. Here it is a warning sign of brain bleeding. Try another option."
+    },
+    "c47920985f30490f": {
+      "file": "c47920985f30490f.mp3",
+      "ms": 11146,
+      "text": "Not quite. Any amount of drug still running keeps dissolving clots. If a bleed is suspected, the infusion must stop completely. Try another option."
+    },
+    "301b8f3a5654fed1": {
+      "file": "301b8f3a5654fed1.mp3",
+      "ms": 11146,
+      "text": "Not quite. Waiting lets a possible bleed grow. The neuro check is part of the response, but stopping the drug comes first. Try another option."
+    }
+  }
+}

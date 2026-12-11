@@ -1,0 +1,183 @@
+{
+  "lesson": "suicide_risk_safety",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "6d04af1b5e1eddc3": {
+      "file": "6d04af1b5e1eddc3.mp3",
+      "ms": 11053,
+      "text": "Suicide risk questions test one sequence. Notice the warning sign, ask about it directly, judge how imminent the danger is, and make the client safe."
+    },
+    "65b95d651bcc4d74": {
+      "file": "65b95d651bcc4d74.mp3",
+      "ms": 10403,
+      "text": "Warning signs are often indirect. Talk of being a burden or of not being around. Giving away treasured things and saying goodbye. Putting affairs in order."
+    },
+    "9f6d6e32ea0e1ad8": {
+      "file": "9f6d6e32ea0e1ad8.mp3",
+      "ms": 13189,
+      "text": "One sign fools people: sudden calm or cheerfulness after a deep depression. It can mean the client has made a decision and feels relief. Treat it as a warning, not as recovery."
+    },
+    "7d0d56e96dfd1bf5": {
+      "file": "7d0d56e96dfd1bf5.mp3",
+      "ms": 13468,
+      "text": "Risk also rises as energy returns. In the first weeks of antidepressant treatment, energy can improve before mood does. The days around discharge are another high-risk time."
+    },
+    "67e4a4da05892066": {
+      "file": "67e4a4da05892066.mp3",
+      "ms": 5944,
+      "text": "When you notice a warning sign, the next step is the one students hesitate over. Ask."
+    },
+    "b8c074d05fed000b": {
+      "file": "b8c074d05fed000b.mp3",
+      "ms": 10403,
+      "text": "Ask in plain words. Are you thinking about killing yourself? Vague wording, like are you going to do something silly, invites a vague answer."
+    },
+    "0ed25054441d352a": {
+      "file": "0ed25054441d352a.mp3",
+      "ms": 10263,
+      "text": "Asking does not put the idea in someone's head. Most clients feel relief that someone finally named it. Avoiding the question leaves the risk unknown."
+    },
+    "9a7ddf7e076fd1c6": {
+      "file": "9a7ddf7e076fd1c6.mp3",
+      "ms": 10635,
+      "text": "If the answer is yes, keep going. Is there a plan? Does the client have access to the means? When? Has the client attempted before?"
+    },
+    "c54bc0049c744f2d": {
+      "file": "c54bc0049c744f2d.mp3",
+      "ms": 4574,
+      "text": "Those answers set the level of risk. Think of it as a ladder."
+    },
+    "4a706efb0d8d8789": {
+      "file": "4a706efb0d8d8789.mp3",
+      "ms": 5991,
+      "text": "Thoughts of death with no plan are serious and need follow-up, but they are the lowest rung."
+    },
+    "fdfe2fd8acaffcc5": {
+      "file": "fdfe2fd8acaffcc5.mp3",
+      "ms": 8452,
+      "text": "A specific plan raises the risk, especially a lethal method, such as a firearm, hanging or a large supply of pills."
+    },
+    "3bf7c947089b883f": {
+      "file": "3bf7c947089b883f.mp3",
+      "ms": 12260,
+      "text": "A specific, lethal plan, with access to the means and a time set, is the highest risk. So is a recent attempt. Prior attempts are the strongest single predictor."
+    },
+    "839179943727b435": {
+      "file": "839179943727b435.mp3",
+      "ms": 12214,
+      "text": "Other factors push the risk up: hopelessness, alcohol or drug use, recent loss, chronic pain or illness, isolation, and being an older man."
+    },
+    "1c285dba54313287": {
+      "file": "1c285dba54313287.mp3",
+      "ms": 8815,
+      "text": "Now protection. If a client tells you about a plan right now, stay with the client and call for help. Never leave to get help."
+    },
+    "b9219a98fc240984": {
+      "file": "b9219a98fc240984.mp3",
+      "ms": 15325,
+      "text": "A client at high risk is placed on one-to-one observation. A staff member stays within arm's length at all times, including in the bathroom and while sleeping. Checks every 15 minutes are not enough for high risk."
+    },
+    "96554dd6ee935c2f": {
+      "file": "96554dd6ee935c2f.mp3",
+      "ms": 14954,
+      "text": "Remove the means. Belts, shoelaces, cords, plastic bags, glass and razors leave the room. Search belongings and visitors' items, and watch that oral medications are swallowed, not hoarded."
+    },
+    "e17c9b56fe803b9a": {
+      "file": "e17c9b56fe803b9a.mp3",
+      "ms": 14025,
+      "text": "Before discharge, the client writes a safety plan: warning signs, coping steps, people to call, a crisis line, and making the home safe. A no-suicide contract alone does not keep anyone safe."
+    },
+    "840de6a6f0f2a822": {
+      "file": "840de6a6f0f2a822.mp3",
+      "ms": 3876,
+      "text": "This chart pairs each level of risk with the nursing actions."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "8293a7335a993371": {
+      "file": "8293a7335a993371.mp3",
+      "ms": 14536,
+      "text": "Question one. A client who has been withdrawn and tearful for 2 weeks is suddenly cheerful and tells the nurse, \"I finally have everything figured out.\" Which action should the nurse take first?"
+    },
+    "13c8260c8d2e9b09": {
+      "file": "13c8260c8d2e9b09.mp3",
+      "ms": 12260,
+      "text": "Correct. Sudden calm after a deep depression can mean the client has decided on suicide. The nurse asks in plain words so the risk can be judged and the client protected."
+    },
+    "8b02a4a3a5103f16": {
+      "file": "8b02a4a3a5103f16.mp3",
+      "ms": 10263,
+      "text": "Not quite. It is tempting to treat this as recovery, but praise closes the conversation and misses one of the classic warning signs. Try another option."
+    },
+    "687d377b37f5fbf6": {
+      "file": "687d377b37f5fbf6.mp3",
+      "ms": 10588,
+      "text": "Not quite. Reducing observation at the moment of a warning sign is exactly backward. Risk must be assessed before any change. Try another option."
+    },
+    "d1ff40866259f75c": {
+      "file": "d1ff40866259f75c.mp3",
+      "ms": 9613,
+      "text": "Not quite. Activity can help depression later, but it skips the safety assessment this statement calls for. Try another option."
+    },
+    "ff9db956c1b0158e": {
+      "file": "ff9db956c1b0158e.mp3",
+      "ms": 11796,
+      "text": "Question two. A client says, \"I have pills saved up at home, and I plan to take them all this weekend.\" Which statement best describes this client's risk?"
+    },
+    "873a1888a936497f": {
+      "file": "873a1888a936497f.mp3",
+      "ms": 11053,
+      "text": "Correct. A specific method, the means at hand and a set time are the features of the highest risk. The client needs immediate protection, not routine follow-up."
+    },
+    "933c24c884bf3ea8": {
+      "file": "933c24c884bf3ea8.mp3",
+      "ms": 10820,
+      "text": "Not quite. A common myth says people who talk about suicide won't act. Many people who die by suicide told someone first. Try another option."
+    },
+    "dba5d299294f341e": {
+      "file": "dba5d299294f341e.mp3",
+      "ms": 11285,
+      "text": "Not quite. A prior attempt raises risk, but its absence does not lower it when there is a plan, means and a date. Try another option."
+    },
+    "8b11cb6e1e4b9b47": {
+      "file": "8b11cb6e1e4b9b47.mp3",
+      "ms": 12074,
+      "text": "Not quite. Family can add information, but the client's own statement already shows high risk. Waiting to judge it delays protection. Try another option."
+    },
+    "009209c8859e1eac": {
+      "file": "009209c8859e1eac.mp3",
+      "ms": 8777,
+      "text": "Question three. A client at high risk for suicide is admitted to the mental health unit. Which intervention is most appropriate?"
+    },
+    "f43886aedc744be6": {
+      "file": "f43886aedc744be6.mp3",
+      "ms": 9056,
+      "text": "Correct. One-to-one observation within arm's length is the standard for high risk. It continues in the bathroom and while the client sleeps."
+    },
+    "accefe2b5cfb4ec5": {
+      "file": "accefe2b5cfb4ec5.mp3",
+      "ms": 9985,
+      "text": "Not quite. Fifteen-minute checks suit lower risk. A client at high risk can make a lethal attempt in less time than that. Try another option."
+    },
+    "e320e0196c524e7b": {
+      "file": "e320e0196c524e7b.mp3",
+      "ms": 11053,
+      "text": "Not quite. A signed contract can feel reassuring, but it does not prevent suicide and cannot replace observation and a safe environment. Try another option."
+    },
+    "da74aec8b54bb5f5": {
+      "file": "da74aec8b54bb5f5.mp3",
+      "ms": 12028,
+      "text": "Not quite. Bathrooms hold many means, such as cords, hooks and sharp edges. Observation continues there for a client at high risk. Try another option."
+    }
+  }
+}

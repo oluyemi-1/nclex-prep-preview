@@ -1,0 +1,53 @@
+{
+  "folder": "losartan",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "abfcfc9559c6ac61": {
+      "file": "abfcfc9559c6ac61.mp3",
+      "ms": 6873,
+      "text": "Losartan, brand Cozaar. Class: Angiotensin II receptor blocker (ARB)."
+    },
+    "794a371b3b3c4374": {
+      "file": "794a371b3b3c4374.mp3",
+      "ms": 6548,
+      "text": "Uses. Hypertension; Heart failure; Diabetic nephropathy; Stroke risk reduction."
+    },
+    "d18e889ff0dc7bce": {
+      "file": "d18e889ff0dc7bce.mp3",
+      "ms": 10077,
+      "text": "Quick tip. Same benefits and precautions as ACE inhibitors but without the cough - it is the go-to switch when a patient cannot tolerate lisinopril."
+    },
+    "c319e53d65860255": {
+      "file": "c319e53d65860255.mp3",
+      "ms": 7802,
+      "text": "Administration. Once daily with or without food; may be split into two doses if BP control is uneven."
+    },
+    "763a2925b425c3f4": {
+      "file": "763a2925b425c3f4.mp3",
+      "ms": 6594,
+      "text": "Side effects. Dizziness, Hypotension, Hyperkalemia, Kidney injury, Fatigue."
+    },
+    "82e1531c27c2a057": {
+      "file": "82e1531c27c2a057.mp3",
+      "ms": 10588,
+      "text": "Mechanism of action. Blocks angiotensin II from binding to its receptors, so vessels cannot constrict and aldosterone release drops."
+    },
+    "82f3594784d75ad1": {
+      "file": "82f3594784d75ad1.mp3",
+      "ms": 4598,
+      "text": "Simplified. Plugs the keyhole so angiotensin cannot turn the lock."
+    },
+    "53cc7f350ffccaea": {
+      "file": "53cc7f350ffccaea.mp3",
+      "ms": 31579,
+      "text": "Nursing considerations. Monitor BP, potassium, and renal function; hold for K+ above 5.0 or rising creatinine; Contraindicated in pregnancy - stop as soon as pregnancy is detected; Avoid salt substitutes containing potassium and routine NSAID use; Full effect takes 3-6 weeks; do not adjust the dose early; Angioedema is rare but possible even without prior ACE inhibitor reaction."
+    }
+  }
+}

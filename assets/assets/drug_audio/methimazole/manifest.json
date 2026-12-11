@@ -1,0 +1,53 @@
+{
+  "folder": "methimazole",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5888cdf51aafad69": {
+      "file": "5888cdf51aafad69.mp3",
+      "ms": 5619,
+      "text": "Methimazole, brand Tapazole. Class: Thionamide antithyroid agent."
+    },
+    "cb1a9b643f26a539": {
+      "file": "cb1a9b643f26a539.mp3",
+      "ms": 11796,
+      "text": "Uses. Hyperthyroidism and Graves disease; Preparation before thyroidectomy or radioactive iodine; Thyroid storm (with beta-blocker and iodine)."
+    },
+    "d9a7919dfa4cb225": {
+      "file": "d9a7919dfa4cb225.mp3",
+      "ms": 10217,
+      "text": "Quick tip. Report sore throat, fever, or mouth sores at once: agranulocytosis. Avoided in the first trimester; PTU is used instead."
+    },
+    "68a23e6813280442": {
+      "file": "68a23e6813280442.mp3",
+      "ms": 9520,
+      "text": "Administration. Orally at the same time each day, with or without food; divided doses at first, then usually once daily."
+    },
+    "3f2977e1937d14f0": {
+      "file": "3f2977e1937d14f0.mp3",
+      "ms": 8777,
+      "text": "Side effects. Rash and itching, Fever, Infection from low white cells, Liver injury, Joint pain, Taste changes."
+    },
+    "b9390aa06ffa9bc4": {
+      "file": "b9390aa06ffa9bc4.mp3",
+      "ms": 9242,
+      "text": "Mechanism of action. Blocks the enzyme that attaches iodine to thyroglobulin, so the gland cannot build new T3 and T4."
+    },
+    "9a765f535292fb09": {
+      "file": "9a765f535292fb09.mp3",
+      "ms": 7848,
+      "text": "Simplified. Shuts down the thyroid's assembly line; stored hormone still runs out first, so effect takes weeks."
+    },
+    "9634db1da207a29b": {
+      "file": "9634db1da207a29b.mp3",
+      "ms": 37941,
+      "text": "Nursing considerations. Baseline and periodic CBC and liver enzymes; hold and notify for fever or sore throat pending WBC count; Full effect takes 4-8 weeks; a beta-blocker often bridges the gap for palpitations; Teach signs of too much drug: weight gain, cold intolerance, fatigue (hypothyroidism); Use reliable contraception; teratogenic early in pregnancy; Avoid iodine-rich foods and OTC products that contain iodine."
+    }
+  }
+}

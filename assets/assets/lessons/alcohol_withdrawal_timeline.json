@@ -1,0 +1,320 @@
+{
+  "id": "alcohol_withdrawal_timeline",
+  "title": "Alcohol withdrawal: the timeline and thiamine",
+  "system": "Mental health",
+  "category": "mental",
+  "summary": "Why stopping alcohol leaves the brain overexcited, the hour-by-hour withdrawal timeline to delirium tremens, CIWA-guided benzodiazepines, and why thiamine comes before glucose.",
+  "clientNeeds": [
+    "Psychosocial Integrity",
+    "Physiological Adaptation"
+  ],
+  "topics": [
+    "alcohol withdrawal",
+    "delirium tremens",
+    "alcohol use disorder",
+    "wernicke",
+    "thiamine",
+    "ciwa"
+  ],
+  "terms": [
+    "alcohol withdrawal|withdrawal from alcohol|delirium tremens|DTs|alcoholic hallucinosis",
+    "CIWA(?:-Ar)?",
+    "thiamine|Wernicke\\w*|Korsakoff\\w*",
+    "chlordiazepoxide|lorazepam|diazepam|benzodiazepines?",
+    "last (?:alcoholic )?drink|(?:drinks?|drinking) (?:a (?:fifth|pint|bottle)|\\d+ (?:beers|drinks))|heavy (?:daily )?drinking|alcohol use disorder"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Alcohol withdrawal",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Alcohol withdrawal can kill. To predict it and treat it, start with what alcohol does to the brain."
+    },
+    {
+      "action": "draw",
+      "id": "syn",
+      "asset": "diagram:synapse:gabaBoost",
+      "at": [
+        0.3,
+        0.45
+      ],
+      "w": 0.48,
+      "narration": "Here is a synapse. Alcohol strengthens GABA, the brain's main calming messenger. It also blocks glutamate, the main exciting one."
+    },
+    {
+      "action": "animate",
+      "target": "syn",
+      "narration": "With heavy daily drinking, the brain adapts to keep working. It turns down its GABA response and turns up glutamate, to push back against the constant sedation."
+    },
+    {
+      "action": "write",
+      "id": "rebound",
+      "text": "Stop drinking:\nbrakes weakened\naccelerator stuck down\n→ overexcited brain",
+      "at": [
+        0.58,
+        0.45
+      ],
+      "size": 0.034,
+      "align": "left",
+      "color": "red",
+      "narration": "Now take the alcohol away suddenly. The brakes are weak and the accelerator is stuck down. The result is an overexcited nervous system: shaking, a racing heart, seizures and, at worst, delirium."
+    },
+    {
+      "action": "erase",
+      "narration": "Withdrawal unfolds on a timeline counted from the last drink. Knowing it tells you what is coming next."
+    },
+    {
+      "action": "write",
+      "id": "t1",
+      "text": "6 to 24 h: tremor, anxiety, sweating,\nnausea, HR ↑, BP ↑, insomnia",
+      "at": [
+        0.05,
+        0.25
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "orange",
+      "narration": "Within about 6 to 24 hours, early withdrawal begins. Shaky hands, anxiety, sweating, nausea, a fast heart rate, high blood pressure and poor sleep."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "12 to 48 h: hallucinations (often seeing or\nfeeling bugs), client still oriented",
+      "at": [
+        0.05,
+        0.43
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "orange",
+      "narration": "From about 12 to 48 hours, some clients hallucinate, often seeing or feeling insects. The client is still oriented and knows where they are."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "24 to 48 h: seizures (generalized)",
+      "at": [
+        0.05,
+        0.6
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "red",
+      "narration": "Between about 24 and 48 hours, generalized tonic-clonic seizures can occur. Put seizure precautions in place early."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "48 to 96 h: DELIRIUM TREMENS\nconfused, disoriented, fever,\nsevere HR and BP ↑, drenching sweat",
+      "at": [
+        0.05,
+        0.8
+      ],
+      "size": 0.037,
+      "align": "left",
+      "color": "red",
+      "narration": "Delirium tremens usually starts 48 to 96 hours after the last drink. The client becomes confused and disoriented, with fever, severe tachycardia, high blood pressure and heavy sweating. It is a medical emergency."
+    },
+    {
+      "action": "highlight",
+      "target": "t4",
+      "color": "highlight",
+      "narration": "The key difference: early hallucinations come with a clear mind. Delirium tremens brings confusion and disorientation, plus a body in overdrive. That client needs intensive monitoring."
+    },
+    {
+      "action": "showFigure",
+      "figure": "alcohol-withdrawal-timeline",
+      "narration": "This timeline puts the stages side by side."
+    },
+    {
+      "action": "erase",
+      "narration": "Treatment replaces the missing brake."
+    },
+    {
+      "action": "write",
+      "id": "benzo",
+      "text": "Benzodiazepines act on GABA, like alcohol:\nchlordiazepoxide, lorazepam, diazepam",
+      "at": [
+        0.5,
+        0.24
+      ],
+      "size": 0.04,
+      "color": "teal",
+      "narration": "Benzodiazepines act on the same GABA receptor as alcohol. They calm the overexcited brain and prevent seizures and delirium tremens. Chlordiazepoxide, lorazepam and diazepam are common choices."
+    },
+    {
+      "action": "write",
+      "id": "ciwa",
+      "text": "CIWA-Ar score guides each dose\nhigher score → more medication",
+      "at": [
+        0.5,
+        0.48
+      ],
+      "size": 0.042,
+      "narration": "The nurse scores withdrawal with the CIWA-Ar scale, which rates items such as tremor, sweating, anxiety, agitation, nausea and hallucinations. Agency protocols set the score that triggers each dose. A rising score means withdrawal is getting worse."
+    },
+    {
+      "action": "write",
+      "id": "care",
+      "text": "Seizure precautions · quiet, well-lit room\nVital signs often · fluids, K⁺ and Mg²⁺",
+      "at": [
+        0.5,
+        0.74
+      ],
+      "size": 0.038,
+      "color": "teal",
+      "narration": "Supportive care matters too. Seizure precautions, a quiet and well-lit room to reduce frightening misperceptions, frequent vital signs, and replacement of fluids, potassium and magnesium."
+    },
+    {
+      "action": "erase",
+      "narration": "Last, the rule that surprises students: thiamine before glucose."
+    },
+    {
+      "action": "write",
+      "id": "thia",
+      "text": "Heavy drinking → thiamine (vitamin B1) ↓",
+      "at": [
+        0.5,
+        0.22
+      ],
+      "size": 0.042,
+      "narration": "People who drink heavily are often low in thiamine, vitamin B1, from poor diet and poor absorption."
+    },
+    {
+      "action": "drawArrow",
+      "id": "glu",
+      "from": [
+        0.25,
+        0.38
+      ],
+      "to": [
+        0.25,
+        0.6
+      ],
+      "label": "glucose alone",
+      "color": "red",
+      "narration": "Brain cells need thiamine to burn glucose. Give a large glucose load first, and the cells use up the last of their thiamine."
+    },
+    {
+      "action": "write",
+      "id": "wern",
+      "text": "Wernicke encephalopathy:\nconfusion, unsteady gait,\nabnormal eye movements",
+      "at": [
+        0.06,
+        0.78
+      ],
+      "size": 0.036,
+      "align": "left",
+      "color": "red",
+      "narration": "That can trigger Wernicke encephalopathy: confusion, an unsteady gait and abnormal eye movements. Untreated, it can become Korsakoff syndrome, with lasting memory loss."
+    },
+    {
+      "action": "write",
+      "id": "rule",
+      "text": "Give THIAMINE\nfirst, then glucose",
+      "at": [
+        0.74,
+        0.5
+      ],
+      "size": 0.05,
+      "color": "green",
+      "narration": "So thiamine is given before or with any glucose-containing fluid. A thiamine-protected brain can safely use the glucose."
+    },
+    {
+      "action": "recap",
+      "narration": "Let's recap.",
+      "points": [
+        "Alcohol boosts GABA; stopping leaves the brain overexcited",
+        "Tremor 6 to 24 h; seizures 24 to 48 h",
+        "Delirium tremens 48 to 96 h: confused, febrile, emergency",
+        "Benzodiazepines dosed by CIWA-Ar score",
+        "Thiamine before glucose to prevent Wernicke"
+      ]
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client who drinks heavily every day had the last drink 30 hours ago. The client is tremulous and sweating, with HR 122/min, BP 172/100 mm Hg, and a rising CIWA-Ar score. Which action should the nurse take?",
+        "options": [
+          {
+            "text": "Give the prescribed benzodiazepine and maintain seizure precautions",
+            "correct": true,
+            "explanation": "The client is in worsening withdrawal and entering the seizure window. A benzodiazepine replaces the missing GABA effect, and seizure precautions protect the client meanwhile."
+          },
+          {
+            "text": "Give the prescribed PRN haloperidol for agitation",
+            "explanation": "An antipsychotic may seem to fit agitation, but it does not treat the cause and can lower the seizure threshold. Benzodiazepines are the treatment for withdrawal."
+          },
+          {
+            "text": "Recheck the CIWA-Ar score in 4 hours before medicating",
+            "explanation": "A rising score with these vital signs calls for treatment now. Waiting lets withdrawal progress toward seizures or delirium tremens."
+          },
+          {
+            "text": "Encourage oral fluids and reassess at the next routine vital signs",
+            "explanation": "Fluids help, but they do not calm the overexcited nervous system. This client needs medication under the protocol now."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A malnourished client with alcohol use disorder has prescriptions for IV dextrose 5% in water and IV thiamine. Which action should the nurse take?",
+        "options": [
+          {
+            "text": "Give the thiamine before starting the dextrose infusion",
+            "correct": true,
+            "explanation": "Brain cells need thiamine to use glucose. Giving it first prevents a glucose load from triggering Wernicke encephalopathy."
+          },
+          {
+            "text": "Start the dextrose first to correct low blood glucose",
+            "explanation": "Correcting glucose seems urgent, but in a thiamine-deficient client glucose alone can precipitate Wernicke encephalopathy. Thiamine goes first or with it."
+          },
+          {
+            "text": "Give both at the same time through the same line without regard to order",
+            "explanation": "Order matters here. The safe practice is to give thiamine before or with the glucose so the brain is protected first."
+          },
+          {
+            "text": "Hold the thiamine until the client is eating",
+            "explanation": "Waiting leaves the brain unprotected. Clients with heavy alcohol use need thiamine replaced now, especially before glucose."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "Three days after admission, a client in alcohol withdrawal is disoriented to place and time, picking at the air, with a temperature of 101.8°F and HR 134/min. What does the nurse recognize?",
+        "options": [
+          {
+            "text": "Delirium tremens, a medical emergency",
+            "correct": true,
+            "explanation": "Confusion and disorientation with fever and severe tachycardia, 2 to 4 days after the last drink, is the picture of delirium tremens."
+          },
+          {
+            "text": "Early, minor withdrawal that will resolve on its own",
+            "explanation": "Minor withdrawal comes in the first day and the client stays oriented. Disorientation, fever and a heart rate this high are far more serious."
+          },
+          {
+            "text": "Alcoholic hallucinosis with a clear sensorium",
+            "explanation": "Alcoholic hallucinosis can involve seeing things, but the client stays oriented. This client is disoriented and febrile, which points to delirium tremens."
+          },
+          {
+            "text": "A sign that the withdrawal is over and the client is sleep-deprived",
+            "explanation": "Day 3 is the peak time for delirium tremens, not the end of withdrawal. Calling it sleep loss delays emergency treatment."
+          }
+        ]
+      }
+    }
+  ]
+}

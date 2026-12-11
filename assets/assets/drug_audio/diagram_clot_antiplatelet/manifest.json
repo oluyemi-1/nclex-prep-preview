@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_clot_antiplatelet",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "8dba3fcd94359eb5": {
+      "file": "8dba3fcd94359eb5.mp3",
+      "ms": 10774,
+      "text": "Platelets are the first responders that stick to an injured wall. Antiplatelets make them slippery so the plug never forms — the reason for bruising and GI bleeding."
+    },
+    "0ed0cd93e24dbf5a": {
+      "file": "0ed0cd93e24dbf5a.mp3",
+      "ms": 2972,
+      "text": "Platelets. What does the drug do to platelets?"
+    },
+    "bd618fb906b015ee": {
+      "file": "bd618fb906b015ee.mp3",
+      "ms": 11146,
+      "text": "Stops them sticking together. Teach bleeding precautions: soft toothbrush, electric razor, report black stools; hold before surgery as instructed."
+    },
+    "2d226e5ee8aad2b6": {
+      "file": "2d226e5ee8aad2b6.mp3",
+      "ms": 2879,
+      "text": "Fibrin mesh. What is the fibrin mesh?"
+    },
+    "b14d2e3c87ef772f": {
+      "file": "b14d2e3c87ef772f.mp3",
+      "ms": 6700,
+      "text": "The net of fibrin strands that locks the platelet plug into a stable clot; it is built by thrombin."
+    },
+    "937e5996a6d11b22": {
+      "file": "937e5996a6d11b22.mp3",
+      "ms": 4830,
+      "text": "Platelet receptor. What lab or reversal agent goes with this drug?"
+    },
+    "e007f0d4f9394ea1": {
+      "file": "e007f0d4f9394ea1.mp3",
+      "ms": 7755,
+      "text": "No routine lab. Bleeding time is prolonged; aspirin effect lasts the life of the platelet (about a week)."
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "id": "dka_mechanism",
+  "title": "DKA: no insulin, no fuel",
+  "system": "Endocrine",
+  "category": "medsurg",
+  "summary": "Why missing insulin causes hyperglycemia, ketones, acidosis and Kussmaul breathing, why K⁺ misleads, and the treatment order.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies"
+  ],
+  "terms": [
+    "DKA|(?:diabetic )?ketoacidosis",
+    "ketones?|ketonuria|ketonemia",
+    "Kussmaul\\w*",
+    "fruity",
+    "anion gap"
+  ],
+  "topics": [
+    "dka",
+    "ketoacidosis",
+    "hyperglyc",
+    "hhs"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "DKA: no insulin, no fuel",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Diabetic ketoacidosis happens when there is too little insulin, most often in type 1 diabetes, during an illness or infection, or after missed insulin doses."
+    },
+    {
+      "action": "draw",
+      "id": "glu",
+      "asset": "diagram:glucose:insulin",
+      "at": [
+        0.27,
+        0.46
+      ],
+      "w": 0.48,
+      "narration": "Normally, insulin opens the door for glucose to enter the cells. Without it, glucose piles up in the blood. Hyperglycemia in DKA is usually above 250 milligrams per deciliter."
+    },
+    {
+      "action": "write",
+      "id": "w1",
+      "text": "Glucose ↑ → osmotic diuresis → dehydration",
+      "at": [
+        0.54,
+        0.24
+      ],
+      "size": 0.036,
+      "color": "ink",
+      "align": "left",
+      "narration": "So much glucose spills into the urine that it drags water with it. Polyuria, thirst, and severe dehydration follow."
+    },
+    {
+      "action": "write",
+      "id": "w2",
+      "text": "Cells starve → burn fat → ketones (acids)",
+      "at": [
+        0.54,
+        0.46
+      ],
+      "size": 0.036,
+      "color": "red",
+      "align": "left",
+      "narration": "The starving cells turn to fat for fuel. The liver converts the fatty acids into ketones, which are acids."
+    },
+    {
+      "action": "write",
+      "id": "w3",
+      "text": "pH < 7.30 · HCO₃⁻ < 18",
+      "at": [
+        0.54,
+        0.68
+      ],
+      "size": 0.042,
+      "color": "purple",
+      "align": "left",
+      "narration": "The acids use up bicarbonate. The arterial pH falls below 7.30 and the bicarbonate below about 18. That is a metabolic acidosis."
+    },
+    {
+      "action": "erase",
+      "narration": "Now watch what the acidosis does to breathing and to potassium."
+    },
+    {
+      "action": "write",
+      "id": "kus",
+      "text": "Kussmaul: deep, rapid breaths blow off CO₂",
+      "at": [
+        0.5,
+        0.1
+      ],
+      "size": 0.045,
+      "color": "blue",
+      "narration": "The lungs compensate by blowing off carbon dioxide: deep, rapid Kussmaul respirations, often with a fruity, acetone smell on the breath."
+    },
+    {
+      "action": "draw",
+      "id": "shift",
+      "asset": "k_shift_out",
+      "at": [
+        0.5,
+        0.5
+      ],
+      "w": 0.58,
+      "narration": "In the cells, hydrogen ions move in, and potassium moves out into the blood in exchange. The missing insulin also leaves the pumps that would pull potassium back in switched off."
+    },
+    {
+      "action": "animate",
+      "target": "shift",
+      "narration": "Watch the hydrogen ions move in and the potassium move out."
+    },
+    {
+      "action": "write",
+      "id": "k",
+      "text": "Serum K⁺ may look normal or high, but total body K⁺ is low",
+      "at": [
+        0.5,
+        0.9
+      ],
+      "size": 0.038,
+      "color": "orange",
+      "narration": "So the serum potassium may look normal or even high, even though the body has lost a great deal of potassium in the urine."
+    },
+    {
+      "action": "erase",
+      "narration": "Now let's treat it, in order."
+    },
+    {
+      "action": "write",
+      "id": "t1",
+      "text": "1. Fluids: 0.9% sodium chloride first",
+      "at": [
+        0.05,
+        0.12
+      ],
+      "size": 0.044,
+      "color": "blue",
+      "align": "left",
+      "narration": "First, fluids. Isotonic saline restores the circulating volume."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "2. Check K⁺ before insulin (at least 3.3 mEq/L)",
+      "at": [
+        0.05,
+        0.3
+      ],
+      "size": 0.044,
+      "color": "red",
+      "align": "left",
+      "narration": "Second, check the potassium before starting insulin. Insulin drives potassium back into the cells, so if it is below 3.3, potassium is replaced first."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "3. Regular insulin as an IV infusion",
+      "at": [
+        0.05,
+        0.48
+      ],
+      "size": 0.044,
+      "color": "ink",
+      "align": "left",
+      "narration": "Third, a continuous IV infusion of regular insulin, the insulin that is given intravenously."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "4. Add dextrose when glucose reaches ~200–250",
+      "at": [
+        0.05,
+        0.66
+      ],
+      "size": 0.044,
+      "color": "green",
+      "align": "left",
+      "narration": "When the glucose falls to about 200 to 250, dextrose is added to the fluids, so the insulin can keep clearing the ketones without causing hypoglycemia."
+    },
+    {
+      "action": "write",
+      "id": "t5",
+      "text": "Monitor: glucose hourly · K⁺ · ECG · anion gap",
+      "at": [
+        0.05,
+        0.84
+      ],
+      "size": 0.044,
+      "color": "teal",
+      "align": "left",
+      "narration": "Monitor the glucose every hour, the potassium every few hours with a cardiac monitor, and the anion gap, to confirm the acidosis is closing."
+    },
+    {
+      "action": "highlight",
+      "target": "t2",
+      "color": "highlight",
+      "narration": "This step is where clients get hurt. Insulin with a low potassium can cause a deadly dysrhythmia."
+    },
+    {
+      "action": "showFigure",
+      "figure": "dka-vs-hhs",
+      "narration": "Here is the figure comparing DKA with the hyperosmolar hyperglycemic state."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "No insulin → glucose ↑, fat burned → ketones → acidosis",
+        "Kussmaul breathing blows off CO₂",
+        "K⁺ shifts out: serum may be high, total body K⁺ low",
+        "Fluids → check K⁺ → insulin drip → dextrose at ~250"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client in DKA had a potassium of 5.4 mEq/L on admission. After 4 hours of an insulin infusion, which finding concerns the nurse most?",
+        "options": [
+          {
+            "text": "Potassium 3.1 mEq/L with flattened T waves",
+            "correct": true,
+            "explanation": "Insulin and correcting the acidosis drive potassium back into the cells. With depleted body stores, hypokalemia and dysrhythmias are the danger."
+          },
+          {
+            "text": "Glucose fell from 520 to 380 mg/dL",
+            "correct": false,
+            "explanation": "A steady fall of about 50 to 75 mg/dL an hour is the goal. This is expected progress."
+          },
+          {
+            "text": "Respirations slowed from 32 to 22 per minute",
+            "correct": false,
+            "explanation": "Kussmaul breathing eases as the acidosis resolves. This is an improving sign."
+          },
+          {
+            "text": "Urine output 60 mL per hour",
+            "correct": false,
+            "explanation": "Adequate output shows the fluids are restoring perfusion, and it means potassium can be replaced safely."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "Why does the client in DKA breathe deeply and rapidly?",
+        "options": [
+          {
+            "text": "To blow off carbon dioxide and offset the metabolic acidosis",
+            "correct": true,
+            "explanation": "Correct. The lungs remove acid as carbon dioxide to raise the pH back toward normal."
+          },
+          {
+            "text": "Because high glucose irritates the airways",
+            "correct": false,
+            "explanation": "Glucose does not affect the airways. The breathing pattern is compensation for acid."
+          },
+          {
+            "text": "To take in more oxygen for starving cells",
+            "correct": false,
+            "explanation": "Oxygenation is usually normal. The drive is removing carbon dioxide, not gaining oxygen."
+          },
+          {
+            "text": "Because ketones cause bronchospasm",
+            "correct": false,
+            "explanation": "Ketones do not cause bronchospasm. They cause acidosis, which the lungs compensate for."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

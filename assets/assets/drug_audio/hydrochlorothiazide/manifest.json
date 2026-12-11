@@ -1,0 +1,53 @@
+{
+  "folder": "hydrochlorothiazide",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "55a4589dcd746e39": {
+      "file": "55a4589dcd746e39.mp3",
+      "ms": 7245,
+      "text": "Hydrochlorothiazide, brand Microzide or HydroDIURIL. Class: Thiazide diuretic."
+    },
+    "54011472eca662e0": {
+      "file": "54011472eca662e0.mp3",
+      "ms": 5851,
+      "text": "Uses. Hypertension; Mild edema; Kidney stone prevention (calcium)."
+    },
+    "d0374aab8aba61cd": {
+      "file": "d0374aab8aba61cd.mp3",
+      "ms": 10170,
+      "text": "Quick tip. First-line for hypertension but loses potassium and raises glucose, uric acid, and calcium - ask about gout and diabetes."
+    },
+    "8c16a99032b230da": {
+      "file": "8c16a99032b230da.mp3",
+      "ms": 5712,
+      "text": "Administration. Once daily in the morning with food to reduce nocturia and GI upset."
+    },
+    "50a0a951898aabed": {
+      "file": "50a0a951898aabed.mp3",
+      "ms": 9242,
+      "text": "Side effects. Hypokalemia, Hyponatremia, Hyperglycemia, Gout flare, Photosensitivity, Dizziness."
+    },
+    "3b3ac5d7d51b4854": {
+      "file": "3b3ac5d7d51b4854.mp3",
+      "ms": 10728,
+      "text": "Mechanism of action. Blocks sodium reabsorption in the distal tubule so the kidney excretes more salt and water, gently lowering blood volume."
+    },
+    "52b897c4d27c289d": {
+      "file": "52b897c4d27c289d.mp3",
+      "ms": 4040,
+      "text": "Simplified. A slow leak that eases pressure in the pipes."
+    },
+    "9253e1a612a659b3": {
+      "file": "9253e1a612a659b3.mp3",
+      "ms": 31440,
+      "text": "Nursing considerations. Monitor potassium, sodium, glucose, uric acid, and BP; Hold for K+ under 3.5 or SBP under 90 and notify; Teach sunscreen and protective clothing; the drug increases sun sensitivity; Not effective once GFR falls below about 30 mL/min - loop diuretics are used instead; Sulfa-based - screen for sulfonamide allergy."
+    }
+  }
+}

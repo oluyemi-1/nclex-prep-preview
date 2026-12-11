@@ -1,0 +1,53 @@
+{
+  "folder": "glipizide",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5934bcb1623af134": {
+      "file": "5934bcb1623af134.mp3",
+      "ms": 7895,
+      "text": "Glipizide, brand Glucotrol or Glucotrol XL. Class: Sulfonylurea (second generation)."
+    },
+    "badbbadc66156244": {
+      "file": "badbbadc66156244.mp3",
+      "ms": 8452,
+      "text": "Uses. Type 2 diabetes with diet and exercise; Add-on when metformin alone is not controlling glucose."
+    },
+    "2b9118b65bc56549": {
+      "file": "2b9118b65bc56549.mp3",
+      "ms": 11749,
+      "text": "Quick tip. It forces insulin release whether or not the patient eats, so skipped meals, alcohol, kidney disease and older age all set up serious hypoglycemia."
+    },
+    "8efaa024cabea514": {
+      "file": "8efaa024cabea514.mp3",
+      "ms": 15464,
+      "text": "Administration. Immediate-release about 30 minutes before breakfast (and before the evening meal if twice daily); Glucotrol XL once daily with breakfast, swallowed whole. Not used in type 1 diabetes or DKA."
+    },
+    "c8cf881cc52648cb": {
+      "file": "c8cf881cc52648cb.mp3",
+      "ms": 9056,
+      "text": "Side effects. Hypoglycemia, Weight gain, Nausea, Sun sensitivity, Flushing with alcohol, Skin rash."
+    },
+    "90ccc0cd1b5d7956": {
+      "file": "90ccc0cd1b5d7956.mp3",
+      "ms": 13514,
+      "text": "Mechanism of action. Closes ATP-sensitive potassium channels on pancreatic beta cells, which opens calcium channels and triggers insulin release regardless of the blood glucose level."
+    },
+    "c5458f94293eca63": {
+      "file": "c5458f94293eca63.mp3",
+      "ms": 7152,
+      "text": "Simplified. Squeezes the pancreas to release insulin on command - even when the tank is already low."
+    },
+    "b1e477ee0c3e6d97": {
+      "file": "b1e477ee0c3e6d97.mp3",
+      "ms": 50294,
+      "text": "Nursing considerations. Check capillary glucose before meals; a reading under 70 mg/dL gets 15 g of fast-acting carbohydrate and a recheck in 15 minutes; Hold and notify when the patient is NPO or not eating - the pancreas keeps releasing insulin anyway; Beta blockers hide the shakiness and fast pulse of a low; fluconazole, sulfonamide antibiotics and alcohol make lows more likely; It needs working beta cells, so it fails in type 1 diabetes; surgery, infection or severe illness may call for temporary insulin; Teach sunscreen use and to limit alcohol, which can cause flushing and prolonged low blood sugar."
+    }
+  }
+}

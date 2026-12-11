@@ -1,0 +1,183 @@
+{
+  "lesson": "pain_assessment_comfort",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "7d30d6321dbf0a5e": {
+      "file": "7d30d6321dbf0a5e.mp3",
+      "ms": 7988,
+      "text": "Pain is a private experience. Only the client feels it, and everything about assessing pain follows from that idea."
+    },
+    "6caff8795cc6e381": {
+      "file": "6caff8795cc6e381.mp3",
+      "ms": 9892,
+      "text": "The most reliable measure of pain is the client's self-report. Not the nurse's impression, not a family member's guess, and not the vital signs."
+    },
+    "74f6e5303c7d5e93": {
+      "file": "74f6e5303c7d5e93.mp3",
+      "ms": 12214,
+      "text": "Heart rate and blood pressure may rise with sudden pain, but the body adapts. A client with chronic pain can have normal vital signs and a calm face while hurting a great deal."
+    },
+    "47c40cc792c42c86": {
+      "file": "47c40cc792c42c86.mp3",
+      "ms": 10728,
+      "text": "A full assessment covers location, quality and severity. Ask when it started and how long it lasts. Ask what makes it better or worse."
+    },
+    "fe05dff065dd4254": {
+      "file": "fe05dff065dd4254.mp3",
+      "ms": 9381,
+      "text": "Then reassess after every intervention, at the time the drug or measure should be working. Pain that has not changed means the plan needs changing."
+    },
+    "1b6e4a8cecda498b": {
+      "file": "1b6e4a8cecda498b.mp3",
+      "ms": 4935,
+      "text": "When a client cannot give a number, choose a scale that fits the client."
+    },
+    "1367de3f3ab7abb3": {
+      "file": "1367de3f3ab7abb3.mp3",
+      "ms": 26378,
+      "text": "An adult who can communicate uses the 0 to 10 numeric scale. Young children, from about age 3, point to a face on the FACES scale. Infants and nonverbal children are scored by behavior with FLACC: face, legs, activity, cry and consolability. Clients with advanced dementia use PAINAD, and intubated clients a behavioral tool such as CPOT."
+    },
+    "98b690df929b6868": {
+      "file": "98b690df929b6868.mp3",
+      "ms": 14954,
+      "text": "Behavior scales watch for grimacing, guarding, moaning, restlessness and resisting care. A client with dementia who suddenly strikes out during care may be in pain, not simply agitated."
+    },
+    "32d897d9d5f8b7c1": {
+      "file": "32d897d9d5f8b7c1.mp3",
+      "ms": 7941,
+      "text": "Now comfort beyond medication. Why does rubbing a bumped elbow help? The answer is the gate control theory."
+    },
+    "d3d477ea502d8f01": {
+      "file": "d3d477ea502d8f01.mp3",
+      "ms": 8455,
+      "text": "Pain signals travel from the body up the spinal cord to the brain. In the spinal cord, they pass through a kind of gate."
+    },
+    "7c6e13a1e91024b4": {
+      "file": "7c6e13a1e91024b4.mp3",
+      "ms": 10960,
+      "text": "Touch, pressure, warmth and cold travel on faster nerve fibers. They reach the gate first and partly close it, so fewer pain signals get through."
+    },
+    "35fe37a4a10a182d": {
+      "file": "35fe37a4a10a182d.mp3",
+      "ms": 8870,
+      "text": "The brain can close the gate from above, too. Calm breathing, distraction, music and guided imagery all turn down the signal."
+    },
+    "5540e713d353a542": {
+      "file": "5540e713d353a542.mp3",
+      "ms": 18855,
+      "text": "That explains the whole toolbox. Massage, repositioning, a TENS unit, heat or cold, distraction, music, guided imagery and slow breathing. They add to analgesics; they do not replace a prescribed medication the client needs."
+    },
+    "ab11b0ca29b9f791": {
+      "file": "ab11b0ca29b9f791.mp3",
+      "ms": 6177,
+      "text": "Heat and cold are the measures most often asked about, because choosing wrong causes harm."
+    },
+    "89f6cdf039997468": {
+      "file": "89f6cdf039997468.mp3",
+      "ms": 12492,
+      "text": "Cold constricts blood vessels. That limits swelling and bleeding and numbs nerve endings, so cold is used for a fresh injury, in roughly the first 24 to 48 hours."
+    },
+    "6aac1f195f1dbc1c": {
+      "file": "6aac1f195f1dbc1c.mp3",
+      "ms": 18483,
+      "text": "Heat dilates blood vessels and relaxes muscles. It helps stiffness, muscle spasm and chronic aches. On a fresh sprain it would increase swelling. A warm sitz bath soothes perineal soreness the same way; stay close, because warmth can cause dizziness."
+    },
+    "a64b30d591f40db0": {
+      "file": "a64b30d591f40db0.mp3",
+      "ms": 24799,
+      "text": "For either, put a cloth between the pack and the skin, limit it to about 20 minutes, and check the skin often. Longer use backfires: prolonged cold causes rebound vasodilation, and prolonged heat causes rebound vasoconstriction. Older adults, clients with diabetes and anyone with reduced sensation burn or freeze easily."
+    },
+    "a3c4ee52a8a047ee": {
+      "file": "a3c4ee52a8a047ee.mp3",
+      "ms": 9009,
+      "text": "Never let a client lie on a heating pad, and never apply heat over a new injury, active bleeding or an area with poor sensation."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "db7498ec553c56b9": {
+      "file": "db7498ec553c56b9.mp3",
+      "ms": 15047,
+      "text": "Question one. A postoperative client rates pain as 8 on a 0 to 10 scale but is watching television, laughing, and has a heart rate of 78/min. Which conclusion by the nurse is best?"
+    },
+    "7506788999878609": {
+      "file": "7506788999878609.mp3",
+      "ms": 12446,
+      "text": "Correct. Pain is what the client says it is. Distraction, coping styles and the body's adaptation can hide pain from observers, so the nurse acts on the reported score."
+    },
+    "d764e4b59aec1b8e": {
+      "file": "d764e4b59aec1b8e.mp3",
+      "ms": 12399,
+      "text": "Not quite. Vital signs rise with sudden pain but often return to normal as the body adapts. A normal heart rate does not rule out severe pain. Try another option."
+    },
+    "39d860a15c1a1569": {
+      "file": "39d860a15c1a1569.mp3",
+      "ms": 12678,
+      "text": "Not quite. Television and laughter are forms of distraction, which some clients use to cope. Behavior that looks comfortable does not cancel the client's report. Try another option."
+    },
+    "de2609fa430ef020": {
+      "file": "de2609fa430ef020.mp3",
+      "ms": 9520,
+      "text": "Not quite. A family member's estimate is less reliable than the client's own report when the client can communicate. Try another option."
+    },
+    "cbe1252bfdc77d05": {
+      "file": "cbe1252bfdc77d05.mp3",
+      "ms": 12074,
+      "text": "Question two. A client twisted an ankle 2 hours ago, and the ankle is swollen and painful. The client asks for a heating pad. Which response by the nurse is best?"
+    },
+    "459c54c2da0ae25b": {
+      "file": "459c54c2da0ae25b.mp3",
+      "ms": 9752,
+      "text": "Correct. A fresh injury needs cold for the first 24 to 48 hours. Vasoconstriction limits swelling and bleeding and numbs the pain."
+    },
+    "ac67f7cdf336acf1": {
+      "file": "ac67f7cdf336acf1.mp3",
+      "ms": 11889,
+      "text": "Not quite. Heat does increase blood flow, which is exactly why it worsens swelling in a fresh injury. It is for later stiffness, not the first day. Try another option."
+    },
+    "9070b554aa8f7690": {
+      "file": "9070b554aa8f7690.mp3",
+      "ms": 10310,
+      "text": "Not quite. Alternating sends heat to a fresh injury half the time, adding to the swelling. Cold alone is used at first. Try another option."
+    },
+    "ac568911ee6c3801": {
+      "file": "ac568911ee6c3801.mp3",
+      "ms": 9985,
+      "text": "Not quite. Heat is wrong for a fresh injury, and leaving any heat source on overnight risks burns and rebound effects. Try another option."
+    },
+    "29661c55d0b8885f": {
+      "file": "29661c55d0b8885f.mp3",
+      "ms": 12167,
+      "text": "Question three. A client with advanced dementia cannot rate pain and has begun moaning, grimacing and pushing staff away during turning. Which action should the nurse take?"
+    },
+    "4ccfa0a9bf0f93cc": {
+      "file": "4ccfa0a9bf0f93cc.mp3",
+      "ms": 11192,
+      "text": "Correct. Moaning, grimacing and resisting care are pain behaviors. A behavioral scale built for dementia turns them into a score the team can treat and reassess."
+    },
+    "b162d0e2a7791542": {
+      "file": "b162d0e2a7791542.mp3",
+      "ms": 10403,
+      "text": "Not quite. Labeling pain behavior as agitation is a common trap that leaves pain untreated. Pain should be ruled out first. Try another option."
+    },
+    "3ce54b3cdaa6b230": {
+      "file": "3ce54b3cdaa6b230.mp3",
+      "ms": 14675,
+      "text": "Not quite. A numeric scale needs the client to understand numbers and report them. A client with advanced dementia usually cannot, so the result is not valid. Try another option."
+    },
+    "54599eef326ae6d8": {
+      "file": "54599eef326ae6d8.mp3",
+      "ms": 10263,
+      "text": "Not quite. Sedation hides the signs of pain without treating it, and it raises the risk of falls and aspiration. Try another option."
+    }
+  }
+}

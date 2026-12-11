@@ -1,0 +1,298 @@
+{
+  "folder": "delegation_charge",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "cd0182575dc96938": {
+      "file": "cd0182575dc96938.mp3",
+      "ms": 7477,
+      "text": "Charge nurse: who does what. Medical unit · RN, LPN/LVN and UAP."
+    },
+    "e8cd1126ceb45b79": {
+      "file": "e8cd1126ceb45b79.mp3",
+      "ms": 18019,
+      "text": "Charge nurse: who does what. Medical unit · RN, LPN/LVN and UAP. A delegation workout: five clients and nine tasks. Match every task to the right person under US scope-of-practice rules."
+    },
+    "cceb3681511ceb03": {
+      "file": "cceb3681511ceb03.mp3",
+      "ms": 4412,
+      "text": "Starting Charge nurse: who does what again. Who do you see first?"
+    },
+    "c2d7f9f5e520c37b": {
+      "file": "c2d7f9f5e520c37b.mp3",
+      "ms": 2322,
+      "text": "Mr. Grant, 66 comes first."
+    },
+    "869b4d41d3f3f3eb": {
+      "file": "869b4d41d3f3f3eb.mp3",
+      "ms": 1718,
+      "text": "Mr. Grant, 66"
+    },
+    "e0f8a4342be1af8d": {
+      "file": "e0f8a4342be1af8d.mp3",
+      "ms": 22802,
+      "text": "Mr. Grant, 66, room 512. Day 2 after a knee replacement. BP 132/84, HR 118, RR 28, oxygen saturation 88%. Sudden shortness of breath, anxious. Sharp chest pain when he breathes in."
+    },
+    "caa3e523b2c3c0bd": {
+      "file": "caa3e523b2c3c0bd.mp3",
+      "ms": 15557,
+      "text": "Sudden breathlessness, pleuritic pain and an SpO₂ of 88% after joint surgery suggest a pulmonary embolism. Raise the head of the bed, give oxygen and call the rapid response team."
+    },
+    "680f3097219e42bf": {
+      "file": "680f3097219e42bf.mp3",
+      "ms": 1300,
+      "text": "Right: number 1."
+    },
+    "aadd4f9d275325d5": {
+      "file": "aadd4f9d275325d5.mp3",
+      "ms": 2108,
+      "text": "Mr. Grant belongs at number 1."
+    },
+    "d002a27bef332932": {
+      "file": "d002a27bef332932.mp3",
+      "ms": 2229,
+      "text": "1. Mr. Grant, 66."
+    },
+    "c71e36ba5232f9a9": {
+      "file": "c71e36ba5232f9a9.mp3",
+      "ms": 2276,
+      "text": "Ms. Ortiz, 74"
+    },
+    "901cc5f0a121e662": {
+      "file": "901cc5f0a121e662.mp3",
+      "ms": 22245,
+      "text": "Ms. Ortiz, 74, room 514. Heart failure. BP 146/88, HR 96, RR 22, oxygen saturation 93%. Up 2.5 lb (1.1 kg) since yesterday. New crackles at both lung bases."
+    },
+    "43ee4cca92f84f80": {
+      "file": "43ee4cca92f84f80.mp3",
+      "ms": 10495,
+      "text": "Overnight weight gain with new crackles is worsening fluid overload: an acute change, but she is oxygenating and talking in full sentences."
+    },
+    "e2b289aaf3b55068": {
+      "file": "e2b289aaf3b55068.mp3",
+      "ms": 1254,
+      "text": "Right: number 2."
+    },
+    "50fac57bfa33a202": {
+      "file": "50fac57bfa33a202.mp3",
+      "ms": 2229,
+      "text": "Ms. Ortiz belongs at number 2."
+    },
+    "aad228caad1e9788": {
+      "file": "aad228caad1e9788.mp3",
+      "ms": 2276,
+      "text": "2. Ms. Ortiz, 74."
+    },
+    "670bc2e030dd4350": {
+      "file": "670bc2e030dd4350.mp3",
+      "ms": 1672,
+      "text": "Mr. Sato, 70"
+    },
+    "468d557ce7962846": {
+      "file": "468d557ce7962846.mp3",
+      "ms": 21827,
+      "text": "Mr. Sato, 70, room 516. Parkinson disease, admitted for a fall. BP 128/76, HR 74, RR 16, oxygen saturation 97%. Carbidopa-levodopa due at 08:00. Stiff and slow when doses are late."
+    },
+    "d86ae9177f069791": {
+      "file": "d86ae9177f069791.mp3",
+      "ms": 8731,
+      "text": "Stable, but his medication is time-critical: a late dose brings back rigidity and raises his fall and aspiration risk."
+    },
+    "6a7434daed5038ba": {
+      "file": "6a7434daed5038ba.mp3",
+      "ms": 1300,
+      "text": "Right: number 3."
+    },
+    "b39b86ac4181c1af": {
+      "file": "b39b86ac4181c1af.mp3",
+      "ms": 2183,
+      "text": "Mr. Sato belongs at number 3."
+    },
+    "000b7f36bb25ca60": {
+      "file": "000b7f36bb25ca60.mp3",
+      "ms": 2229,
+      "text": "3. Mr. Sato, 70."
+    },
+    "f53cc7bc02790054": {
+      "file": "f53cc7bc02790054.mp3",
+      "ms": 1672,
+      "text": "Ms. Wallace, 81"
+    },
+    "815ea7154de5299c": {
+      "file": "815ea7154de5299c.mp3",
+      "ms": 21595,
+      "text": "Ms. Wallace, 81, room 518. Ischemic stroke 5 days ago. BP 136/82, HR 78, RR 16, oxygen saturation 96%. Right-sided weakness; passed swallow study. Needs help to eat and turn."
+    },
+    "4b5d4d2ee0352d7f": {
+      "file": "4b5d4d2ee0352d7f.mp3",
+      "ms": 8452,
+      "text": "Her deficits are actual problems in a stable client: care she needs today, after the unstable and time-critical clients."
+    },
+    "e3268f22db11daf0": {
+      "file": "e3268f22db11daf0.mp3",
+      "ms": 1579,
+      "text": "Right: number 4."
+    },
+    "5c48696aaac3a274": {
+      "file": "5c48696aaac3a274.mp3",
+      "ms": 2229,
+      "text": "Ms. Wallace belongs at number 4."
+    },
+    "5781806f0ed13cf3": {
+      "file": "5781806f0ed13cf3.mp3",
+      "ms": 2183,
+      "text": "4. Ms. Wallace, 81."
+    },
+    "f4482cf654673eb5": {
+      "file": "f4482cf654673eb5.mp3",
+      "ms": 1904,
+      "text": "Mr. Fofana, 58"
+    },
+    "d1518726359a03c8": {
+      "file": "d1518726359a03c8.mp3",
+      "ms": 23684,
+      "text": "Mr. Fofana, 58, room 520. Type 2 diabetes, new insulin, home today. BP 130/80, HR 72, RR 14, oxygen saturation 98%. Glucose 142 mg/dL this morning. Has not yet drawn up insulin himself."
+    },
+    "8e10cade11cc6779": {
+      "file": "8e10cade11cc6779.mp3",
+      "ms": 6827,
+      "text": "Stable, with a normal-range morning glucose. His teaching is essential before he leaves, but he can wait."
+    },
+    "3ff13b225501fbc5": {
+      "file": "3ff13b225501fbc5.mp3",
+      "ms": 1486,
+      "text": "Right: number 5."
+    },
+    "5eb240ffaefd69ce": {
+      "file": "5eb240ffaefd69ce.mp3",
+      "ms": 2368,
+      "text": "Mr. Fofana belongs at number 5."
+    },
+    "721a138816035805": {
+      "file": "721a138816035805.mp3",
+      "ms": 2136,
+      "text": "5. Mr. Fofana, 58."
+    },
+    "3acbf5dd7d19a767": {
+      "file": "3acbf5dd7d19a767.mp3",
+      "ms": 3994,
+      "text": "Evaluate whether Mr. Grant's breathing improves on oxygen:"
+    },
+    "1acba3341bc38dc9": {
+      "file": "1acba3341bc38dc9.mp3",
+      "ms": 1858,
+      "text": "Mr. Grant, 66."
+    },
+    "751f494f863b0206": {
+      "file": "751f494f863b0206.mp3",
+      "ms": 2740,
+      "text": "He is unstable and this is evaluation."
+    },
+    "b5025a965b56f73b": {
+      "file": "b5025a965b56f73b.mp3",
+      "ms": 3483,
+      "text": "Listen to Ms. Ortiz's lungs and check her edema:"
+    },
+    "78d271f051d9f242": {
+      "file": "78d271f051d9f242.mp3",
+      "ms": 1858,
+      "text": "Ms. Ortiz, 74."
+    },
+    "479906f57928cb1a": {
+      "file": "479906f57928cb1a.mp3",
+      "ms": 3437,
+      "text": "Lung sounds and edema are assessment findings."
+    },
+    "129085846b083b60": {
+      "file": "129085846b083b60.mp3",
+      "ms": 3762,
+      "text": "Give Ms. Ortiz furosemide 40 mg IV push:"
+    },
+    "01a4dda3363fb5bd": {
+      "file": "01a4dda3363fb5bd.mp3",
+      "ms": 4365,
+      "text": "An IV push diuretic for a client whose condition is changing."
+    },
+    "95a7b12709ee1149": {
+      "file": "95a7b12709ee1149.mp3",
+      "ms": 3529,
+      "text": "Weigh Ms. Ortiz before breakfast on the same scale:"
+    },
+    "85982844976664be": {
+      "file": "85982844976664be.mp3",
+      "ms": 4644,
+      "text": "A daily weight is a routine measurement; you interpret the change."
+    },
+    "44cf6b8b6370667e": {
+      "file": "44cf6b8b6370667e.mp3",
+      "ms": 3669,
+      "text": "Give Mr. Sato his carbidopa-levodopa at 08:00:"
+    },
+    "e1d5d79ed1bea8b7": {
+      "file": "e1d5d79ed1bea8b7.mp3",
+      "ms": 1765,
+      "text": "Mr. Sato, 70."
+    },
+    "e5be021bec8a8fe5": {
+      "file": "e5be021bec8a8fe5.mp3",
+      "ms": 3901,
+      "text": "An oral medication for a stable client, given on time."
+    },
+    "8d1838dc3526978b": {
+      "file": "8d1838dc3526978b.mp3",
+      "ms": 3715,
+      "text": "Insert the ordered urinary catheter for Ms. Wallace:"
+    },
+    "61b6437bd18737dc": {
+      "file": "61b6437bd18737dc.mp3",
+      "ms": 1718,
+      "text": "Ms. Wallace, 81."
+    },
+    "7e2c45bc60165f6e": {
+      "file": "7e2c45bc60165f6e.mp3",
+      "ms": 3251,
+      "text": "A routine sterile procedure on a stable client."
+    },
+    "df969a2a12d43b2c": {
+      "file": "df969a2a12d43b2c.mp3",
+      "ms": 3204,
+      "text": "Turn and reposition Ms. Wallace every 2 hours:"
+    },
+    "b9e1b192cbc9ddb5": {
+      "file": "b9e1b192cbc9ddb5.mp3",
+      "ms": 1858,
+      "text": "Positioning a stable client."
+    },
+    "2b830f4a9f46101e": {
+      "file": "2b830f4a9f46101e.mp3",
+      "ms": 4133,
+      "text": "Help Ms. Wallace eat breakfast using her care-plan precautions:"
+    },
+    "9f71f8a4ea1534ef": {
+      "file": "9f71f8a4ea1534ef.mp3",
+      "ms": 3514,
+      "text": "She passed her swallow study, so feeding is an ADL."
+    },
+    "c2aa734888aa38a1": {
+      "file": "c2aa734888aa38a1.mp3",
+      "ms": 3762,
+      "text": "Teach Mr. Fofana to draw up and inject his insulin:"
+    },
+    "70a3dfdd7931f0e1": {
+      "file": "70a3dfdd7931f0e1.mp3",
+      "ms": 1765,
+      "text": "Mr. Fofana, 58."
+    },
+    "276a6f3b2705468c": {
+      "file": "276a6f3b2705468c.mp3",
+      "ms": 2415,
+      "text": "New-skill teaching before discharge."
+    }
+  }
+}

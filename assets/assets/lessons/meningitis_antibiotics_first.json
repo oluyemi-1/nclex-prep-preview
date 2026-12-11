@@ -1,0 +1,319 @@
+{
+  "id": "meningitis_antibiotics_first",
+  "title": "Meningitis: why antibiotics cannot wait",
+  "system": "Neurological",
+  "category": "medsurg",
+  "summary": "Inflamed meninges explain the stiff neck and the signs; droplet precautions, a safe lumbar puncture and antibiotics within the hour.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Safety and Infection Control",
+    "Reduction of Risk Potential"
+  ],
+  "topics": [
+    "meningitis"
+  ],
+  "terms": [
+    "meningit\\w*|meningococc\\w*|Neisseria meningitidis",
+    "nuchal rigidity|stiff neck|neck stiffness",
+    "Kernig'?s?|Brudzinski'?s?",
+    "(?:cerebrospinal fluid|CSF) (?:analysis|results?|glucose|protein|is cloudy|appears cloudy)|cloudy (?:cerebrospinal fluid|CSF)"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Meningitis: the brain's lining on fire",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "The meninges are the thin layers that wrap the brain and spinal cord. Meningitis is inflammation of those layers, most often from an infection."
+    },
+    {
+      "action": "draw",
+      "id": "skull",
+      "asset": "skull_compartments",
+      "at": [
+        0.27,
+        0.52
+      ],
+      "w": 0.4,
+      "narration": "Here is the skull, a closed box. The cerebrospinal fluid bathes the brain inside the meninges. Bacteria that reach this fluid multiply quickly, because it has few defenses."
+    },
+    {
+      "action": "write",
+      "id": "bv",
+      "text": "Bacterial: emergency, can kill in hours\nViral: usually milder, supportive care",
+      "at": [
+        0.73,
+        0.4
+      ],
+      "size": 0.03,
+      "narration": "Bacterial meningitis is a medical emergency. It can kill or leave lasting brain damage within hours. Viral meningitis is more common and usually milder, and it is treated with supportive care."
+    },
+    {
+      "action": "write",
+      "id": "icp",
+      "text": "Swelling + pus → ICP ↑",
+      "at": [
+        0.73,
+        0.68
+      ],
+      "size": 0.038,
+      "color": "red",
+      "narration": "Inflammation thickens the fluid with white cells and protein, and the brain swells. In the closed skull, that raises the intracranial pressure."
+    },
+    {
+      "action": "animate",
+      "target": "skull",
+      "narration": "As pressure builds, there is less room for blood, so brain perfusion falls. That is why a falling level of consciousness is an ominous sign."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the signs, and why each one happens."
+    },
+    {
+      "action": "write",
+      "id": "t2",
+      "text": "Signs: stretch the inflamed lining",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Most signs come from moving or stretching the inflamed meninges, which hurts."
+    },
+    {
+      "action": "write",
+      "id": "signs",
+      "text": "Fever, severe headache\nNuchal rigidity (stiff neck)\nPhotophobia\nConfusion, ↓ LOC, seizures\nPetechial or purple rash:\n  meningococcal",
+      "at": [
+        0.04,
+        0.5
+      ],
+      "size": 0.034,
+      "align": "left",
+      "narration": "Expect fever, a severe headache and a stiff neck, called nuchal rigidity. Bright light hurts, called photophobia. Confusion, a falling level of consciousness and seizures follow as pressure rises. A spreading petechial or purple rash suggests meningococcal infection, which can bring septic shock."
+    },
+    {
+      "action": "write",
+      "id": "signs2",
+      "text": "Kernig: hip flexed, knee won't\n  straighten without pain\nBrudzinski: bend the neck →\n  hips and knees flex",
+      "at": [
+        0.52,
+        0.42
+      ],
+      "size": 0.034,
+      "color": "purple",
+      "align": "left",
+      "narration": "Two bedside signs test the stretch. In Kernig's sign, with the hip flexed, straightening the knee causes pain and resistance. In Brudzinski's sign, bending the neck forward makes the hips and knees flex on their own."
+    },
+    {
+      "action": "write",
+      "id": "infant",
+      "text": "Infants: bulging fontanel,\npoor feeding, high-pitched cry",
+      "at": [
+        0.52,
+        0.72
+      ],
+      "size": 0.034,
+      "color": "orange",
+      "align": "left",
+      "narration": "Infants may not show a stiff neck. Look instead for a bulging fontanel, poor feeding, irritability and a high-pitched cry."
+    },
+    {
+      "action": "erase",
+      "narration": "Before we treat, we protect everyone else."
+    },
+    {
+      "action": "write",
+      "id": "t3",
+      "text": "Droplet precautions",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "The bacteria that cause most adult meningitis, such as meningococcus, spread in large respiratory droplets."
+    },
+    {
+      "action": "write",
+      "id": "drop",
+      "text": "Private room\nSurgical mask within 3 to 6 feet\nClient wears a mask in transport\nUntil 24 h of effective antibiotics",
+      "at": [
+        0.08,
+        0.42
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "So suspected bacterial meningitis goes on droplet precautions. Use a private room, and wear a surgical mask when within 3 to 6 feet. The client wears a mask outside the room. Precautions continue until the client has had 24 hours of effective antibiotics."
+    },
+    {
+      "action": "write",
+      "id": "contacts",
+      "text": "Close contacts of meningococcal disease: prophylactic antibiotics",
+      "at": [
+        0.5,
+        0.82
+      ],
+      "size": 0.03,
+      "color": "teal",
+      "narration": "Close contacts of a client with meningococcal disease, such as family members, are offered preventive antibiotics."
+    },
+    {
+      "action": "showFigure",
+      "figure": "transmission-precautions",
+      "narration": "This table compares droplet with airborne and contact precautions. Notice that bacterial meningitis is droplet, not airborne."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the order of care, which is where the clinical judgment lies."
+    },
+    {
+      "action": "write",
+      "id": "t4",
+      "text": "Antibiotics first, within the hour",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Bacteria double quickly in the spinal fluid. Each hour of delay raises the risk of death and of hearing loss and brain damage."
+    },
+    {
+      "action": "write",
+      "id": "order",
+      "text": "1. Blood cultures\n2. Antibiotics + dexamethasone, now\n3. CT first only if ICP signs\n4. Lumbar puncture: CSF",
+      "at": [
+        0.05,
+        0.4
+      ],
+      "size": 0.04,
+      "align": "left",
+      "narration": "Draw blood cultures, then give the first antibiotic dose, often with dexamethasone to limit brain swelling. A CT comes before the lumbar puncture only if there are signs of high pressure, such as papilledema, seizures, focal deficits or a falling level of consciousness. Antibiotics are not held for the scan or the tap."
+    },
+    {
+      "action": "highlight",
+      "target": "order",
+      "color": "highlight",
+      "narration": "Why a CT first in those clients? If the pressure is very high, removing fluid from the spine can let the brain shift downward. That is herniation."
+    },
+    {
+      "action": "write",
+      "id": "csf",
+      "text": "Bacterial CSF: cloudy, WBC ↑ (neutrophils),\nprotein ↑, glucose ↓\nViral CSF: clear, lymphocytes, glucose normal",
+      "at": [
+        0.05,
+        0.78
+      ],
+      "size": 0.03,
+      "color": "blue",
+      "align": "left",
+      "narration": "In bacterial meningitis the fluid is cloudy, with many white cells, high protein and low glucose, because the bacteria consume the glucose. In viral meningitis it is usually clear, with lymphocytes and a normal glucose."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Inflamed meninges → stiff neck, Kernig, Brudzinski",
+        "Swelling in a closed skull → ICP ↑, LOC ↓",
+        "Droplet precautions until 24 h of antibiotics",
+        "Cultures, then antibiotics: never wait for CT or LP",
+        "Bacterial CSF: cloudy, protein ↑, glucose ↓"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client is admitted with suspected bacterial meningitis. Which precautions should the nurse implement?",
+        "options": [
+          {
+            "text": "Droplet precautions: private room and a surgical mask within 3 to 6 feet",
+            "correct": true,
+            "explanation": "The usual bacterial causes spread in large respiratory droplets. Droplet precautions continue until the client has had 24 hours of effective antibiotics."
+          },
+          {
+            "text": "Airborne precautions with an N95 respirator and a negative-pressure room",
+            "correct": false,
+            "explanation": "Airborne precautions are for organisms that hang in the air, such as tuberculosis, measles and chickenpox. Meningitis bacteria travel in droplets that fall within a few feet."
+          },
+          {
+            "text": "Contact precautions with a gown and gloves only",
+            "correct": false,
+            "explanation": "Gown and gloves do not stop droplets reaching the nose and mouth. The mask is the key barrier here."
+          },
+          {
+            "text": "Standard precautions only, since meningitis is not contagious",
+            "correct": false,
+            "explanation": "Viral meningitis needs only standard precautions, but bacterial meningitis, especially meningococcal, spreads to close contacts. Until the cause is known, treat it as bacterial."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "A client with suspected bacterial meningitis is confused. Blood cultures have been drawn, and the CT scanner will be free in 2 hours. What should the nurse do next?",
+        "options": [
+          {
+            "text": "Give the first dose of the prescribed antibiotics now",
+            "correct": true,
+            "explanation": "Antibiotics are given within the hour, after blood cultures. They are never held for imaging or the lumbar puncture, because each hour of delay worsens the outcome."
+          },
+          {
+            "text": "Hold the antibiotics until the lumbar puncture is done",
+            "correct": false,
+            "explanation": "Getting spinal fluid before antibiotics helps identify the organism, but not at the cost of hours. Blood cultures are already drawn, so the antibiotic should start now."
+          },
+          {
+            "text": "Wait for the CT result, then give the antibiotics",
+            "correct": false,
+            "explanation": "The CT is needed before the lumbar puncture because of the confusion, but it should not delay treatment. Bacteria keep multiplying during the wait."
+          },
+          {
+            "text": "Give acetaminophen and recheck the client in 1 hour",
+            "correct": false,
+            "explanation": "Treating the fever can be part of care, but waiting an hour delays the treatment that saves lives."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "Which cerebrospinal fluid result is most consistent with bacterial meningitis?",
+        "options": [
+          {
+            "text": "Cloudy fluid with high protein and low glucose",
+            "correct": true,
+            "explanation": "White cells and protein make the fluid cloudy, and bacteria consume glucose, so the glucose falls."
+          },
+          {
+            "text": "Clear fluid with lymphocytes and a normal glucose",
+            "correct": false,
+            "explanation": "This pattern fits viral meningitis. Viruses do not consume glucose the way bacteria do."
+          },
+          {
+            "text": "Clear fluid with normal protein and normal glucose",
+            "correct": false,
+            "explanation": "These are normal spinal fluid findings. They make bacterial meningitis unlikely."
+          },
+          {
+            "text": "Low protein with a high glucose",
+            "correct": false,
+            "explanation": "Inflammation raises protein, not lowers it. A high glucose would point away from a bacterial infection."
+          }
+        ]
+      }
+    }
+  ]
+}

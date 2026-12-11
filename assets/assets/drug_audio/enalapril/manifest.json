@@ -1,0 +1,53 @@
+{
+  "folder": "enalapril",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "f4dd0f430e1731f7": {
+      "file": "f4dd0f430e1731f7.mp3",
+      "ms": 4969,
+      "text": "Enalapril, brand Vasotec or Epaned. Class: ACE inhibitor."
+    },
+    "9e03ddf04690baaf": {
+      "file": "9e03ddf04690baaf.mp3",
+      "ms": 5991,
+      "text": "Uses. Hypertension; Heart failure; Asymptomatic left ventricular dysfunction."
+    },
+    "1b3925efd79c02ec": {
+      "file": "1b3925efd79c02ec.mp3",
+      "ms": 19923,
+      "text": "Quick tip. Airway first: swelling of the lips, tongue or throat can appear even after years on the drug - stop it, call a rapid response, and never give any ACE inhibitor again. A tickling dry cough is common and not dangerous but may force a switch to an ARB."
+    },
+    "7ee369df3f010004": {
+      "file": "7ee369df3f010004.mp3",
+      "ms": 18669,
+      "text": "Administration. Oral once or twice daily with or without food; an oral solution (Epaned) suits children and patients who cannot swallow tablets. The IV form, enalaprilat, is given slowly over 5 minutes with close BP monitoring."
+    },
+    "7224a50e45ea19c7": {
+      "file": "7224a50e45ea19c7.mp3",
+      "ms": 9334,
+      "text": "Side effects. Persistent dry cough, Angioedema, Hyperkalemia, First-dose hypotension, Rising creatinine, Dizziness."
+    },
+    "ac47e3fe328391c9": {
+      "file": "ac47e3fe328391c9.mp3",
+      "ms": 23684,
+      "text": "Mechanism of action. The liver converts it to enalaprilat, which blocks angiotensin-converting enzyme so less angiotensin II is made; vessels relax and aldosterone falls, reducing sodium and water retention. The same enzyme normally breaks down bradykinin, and its buildup causes the cough."
+    },
+    "f86e5a3f554e9237": {
+      "file": "f86e5a3f554e9237.mp3",
+      "ms": 5155,
+      "text": "Simplified. Cuts the wire before angiotensin I can become the squeeze signal."
+    },
+    "850336b90f6344a3": {
+      "file": "850336b90f6344a3.mp3",
+      "ms": 61301,
+      "text": "Nursing considerations. The first dose can drop BP sharply, especially with diuretics or dehydration - monitor BP for at least 2 hours and keep the patient in bed if dizzy; Check potassium and creatinine at baseline and 1-2 weeks after starting; report K+ above 5.0 mEq/L and avoid salt substitutes and potassium supplements unless ordered; Boxed warning for fetal toxicity: confirm effective contraception and stop the drug as soon as pregnancy is detected; Angioedema risk is higher in Black patients and with sacubitril, which must not be started until 36 hours after the last enalapril dose; Teach that the cough does not respond to cough medicine and fades within 1-4 weeks of stopping; report it rather than quitting on their own."
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "id": "sepsis_vasodilation_shock",
+  "title": "Sepsis: why the pressure falls",
+  "system": "Sepsis and shock",
+  "category": "medsurg",
+  "summary": "Inflammatory mediators dilate the vessels and open the capillaries: distributive shock, warm then cold.",
+  "clientNeeds": [
+    "Physiological Adaptation",
+    "Safety and Infection Control",
+    "Management of Care"
+  ],
+  "topics": [
+    "sepsis",
+    "septic",
+    "distributive",
+    "systemic inflammatory"
+  ],
+  "terms": [
+    "sepsis|septic( shock)?|urosepsis",
+    "distributive shock",
+    "(warm|cold|hyperdynamic) (phase|shock)",
+    "systemic inflammatory response|SIRS"
+  ],
+  "minutes": 6,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Sepsis: why the pressure falls",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Sepsis is life-threatening organ dysfunction caused by the body's own response to an infection. The germ starts it, but the host response is what drops the blood pressure."
+    },
+    {
+      "action": "write",
+      "id": "chain",
+      "text": "Infection → immune alarm → cytokines + nitric oxide",
+      "at": [
+        0.5,
+        0.19
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "narration": "Bacteria or their toxins set off immune cells, which release inflammatory mediators such as cytokines, and large amounts of nitric oxide. Around a local infection that helps. Spread through the whole body, it harms the circulation."
+    },
+    {
+      "action": "draw",
+      "id": "vd",
+      "asset": "diagram:vessel:dilate",
+      "at": [
+        0.26,
+        0.53
+      ],
+      "w": 0.42,
+      "narration": "Nitric oxide relaxes the smooth muscle in the artery walls. Arteries all over the body dilate, the systemic vascular resistance falls, and the blood pressure falls with it."
+    },
+    {
+      "action": "write",
+      "id": "p1",
+      "text": "Problem 1: dilation (SVR ↓)",
+      "at": [
+        0.26,
+        0.88
+      ],
+      "size": 0.034,
+      "color": "red",
+      "narration": "That is problem one. The container gets bigger, so the same blood volume no longer fills it."
+    },
+    {
+      "action": "draw",
+      "id": "leak",
+      "asset": "capillary_leak",
+      "at": [
+        0.74,
+        0.52
+      ],
+      "w": 0.46,
+      "narration": "Problem two. The same mediators damage the lining of the capillaries, and gaps open between the cells."
+    },
+    {
+      "action": "animate",
+      "target": "leak",
+      "narration": "Plasma and protein leak out through the gaps into the tissues. The client may look swollen and still be dry inside the vessels."
+    },
+    {
+      "action": "write",
+      "id": "p2",
+      "text": "Problem 2: leak (volume ↓)",
+      "at": [
+        0.74,
+        0.88
+      ],
+      "size": 0.034,
+      "color": "blue",
+      "narration": "So the vessels hold less fluid just as they have grown wider. This is distributive shock: the blood is in the wrong place, not lost from the body."
+    },
+    {
+      "action": "erase",
+      "narration": "What does that look like at the bedside? Septic shock often moves through two phases."
+    },
+    {
+      "action": "write",
+      "id": "warm",
+      "text": "Warm (early) shock",
+      "at": [
+        0.26,
+        0.1
+      ],
+      "size": 0.05,
+      "color": "orange",
+      "narration": "Early on, the heart races to fill the wide vessels, and cardiac output is high. This is warm, or hyperdynamic, shock."
+    },
+    {
+      "action": "write",
+      "id": "warmlist",
+      "text": "Warm, flushed skin\nBounding pulses\nHR ↑ and RR ↑\nFever, or a low temp\nWide pulse pressure\nBrisk capillary refill",
+      "at": [
+        0.05,
+        0.45
+      ],
+      "size": 0.034,
+      "color": "ink",
+      "align": "left",
+      "narration": "The skin is warm and flushed, the pulses bound, the heart and breathing rates are fast, and capillary refill is quick. The pulse pressure widens because the diastolic pressure falls. The temperature may be high, or low in an older adult, and new confusion may be the first clue."
+    },
+    {
+      "action": "write",
+      "id": "cold",
+      "text": "Cold (late) shock",
+      "at": [
+        0.75,
+        0.1
+      ],
+      "size": 0.05,
+      "color": "blue",
+      "narration": "Later, the heart tires and the body clamps down its vessels to protect the core organs. This is cold, or hypodynamic, shock."
+    },
+    {
+      "action": "write",
+      "id": "coldlist",
+      "text": "Cool, mottled skin\nWeak, thready pulses\nBP ↓, narrow pulse pressure\nRefill over 3 seconds\nUrine < 0.5 mL/kg/h\nConfused; lactate ↑",
+      "at": [
+        0.53,
+        0.45
+      ],
+      "size": 0.034,
+      "color": "ink",
+      "align": "left",
+      "narration": "The skin turns cool and mottled, often first over the knees. Pulses become weak and thready, the blood pressure falls and the pulse pressure narrows, capillary refill slows, urine output drops below half a milliliter per kilogram per hour, and the client grows more confused."
+    },
+    {
+      "action": "highlight",
+      "target": "coldlist",
+      "color": "highlight",
+      "narration": "Do not wait for cold shock. Recognizing sepsis while the client is still warm, and acting within the first hour, is what saves lives."
+    },
+    {
+      "action": "write",
+      "id": "act",
+      "text": "Act now: report · lactate · cultures → antibiotics · fluids",
+      "at": [
+        0.5,
+        0.88
+      ],
+      "size": 0.036,
+      "color": "teal",
+      "narration": "Report the findings to the provider or call the rapid response team, then start the sepsis bundle: measure the lactate, draw blood cultures before antibiotics, start broad-spectrum antibiotics within the hour, and give fluids for hypotension or a high lactate."
+    },
+    {
+      "action": "showFigure",
+      "figure": "shock-types",
+      "narration": "This table compares distributive shock with hypovolemic and cardiogenic shock."
+    },
+    {
+      "action": "showFigure",
+      "figure": "sepsis-first-hour",
+      "narration": "And here is the first hour of sepsis care, step by step."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Infection → cytokines + nitric oxide",
+        "Vessels dilate (SVR ↓) and capillaries leak",
+        "Distributive shock: blood in the wrong place",
+        "Warm early: flushed, bounding, wide pulse pressure",
+        "Cold late: mottled, thready, oliguria, confused"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client with pneumonia had a temperature of 102.6°F, warm flushed skin and bounding pulses. Four hours later, which finding best shows the shock is progressing?",
+        "options": [
+          {
+            "text": "Cool, mottled knees with a capillary refill of 4 seconds",
+            "correct": true,
+            "explanation": "Mottling and slow refill mean the body is clamping down its vessels: the move from warm to cold shock, a late and dangerous sign."
+          },
+          {
+            "text": "Heart rate 112/min with warm, dry skin",
+            "correct": false,
+            "explanation": "A fast pulse with warm skin is still the early, warm phase. It needs attention, but it does not show the shock is getting worse."
+          },
+          {
+            "text": "Blood pressure 118/62 mm Hg",
+            "correct": false,
+            "explanation": "That pressure is adequate, and its wide pulse pressure fits the early warm phase."
+          },
+          {
+            "text": "Temperature now 101.1°F",
+            "correct": false,
+            "explanation": "A lower fever says little about perfusion. The skin, pulses, refill and urine output show which way the shock is going."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "An 82-year-old client with a urinary tract infection is newly confused. Temperature 96.5°F, heart rate 108/min, respirations 24/min, BP 98/58 mm Hg. What should the nurse do first?",
+        "options": [
+          {
+            "text": "Report the findings to the provider as possible sepsis",
+            "correct": true,
+            "explanation": "Infection with a fast pulse and breathing, a low temperature, a low BP and new confusion are sepsis cues. Older adults are often cold rather than febrile. Escalate now so the first-hour bundle can start."
+          },
+          {
+            "text": "Reorient the client and turn on the bed alarm",
+            "correct": false,
+            "explanation": "Safety matters, but new confusion here signals poor brain perfusion. It is a cue to escalate, not a behavior to manage on its own."
+          },
+          {
+            "text": "Recheck the temperature in 1 hour, since there is no fever",
+            "correct": false,
+            "explanation": "A low temperature in sepsis is a worse sign, not a reassuring one. Waiting an hour delays antibiotics, and every hour of delay raises the risk of death."
+          },
+          {
+            "text": "Encourage 240 mL (8 oz) of oral fluid every hour",
+            "correct": false,
+            "explanation": "A confused, hypotensive client needs IV resuscitation ordered by the provider, and oral fluids risk aspiration."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

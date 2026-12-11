@@ -1,0 +1,53 @@
+{
+  "folder": "morphine",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "78d06bddd20d8c65": {
+      "file": "78d06bddd20d8c65.mp3",
+      "ms": 6827,
+      "text": "Morphine, brand MS Contin or Duramorph or Kadian. Class: Opioid agonist."
+    },
+    "b1f996cfa06c50b7": {
+      "file": "b1f996cfa06c50b7.mp3",
+      "ms": 10774,
+      "text": "Uses. Moderate to severe acute pain; Chronic cancer pain; Chest pain and pulmonary edema in acute MI; Dyspnea at end of life."
+    },
+    "1317422ead8c9f7d": {
+      "file": "1317422ead8c9f7d.mp3",
+      "ms": 10217,
+      "text": "Quick tip. Hold and notify the provider if respirations are under 12/min or the patient is hard to arouse. Naloxone stays at the bedside."
+    },
+    "33d6911a8780fd62": {
+      "file": "33d6911a8780fd62.mp3",
+      "ms": 10403,
+      "text": "Administration. IV push slowly over 4-5 minutes; extended-release tablets are swallowed whole, never crushed, chewed, or split."
+    },
+    "4583344aa72219ac": {
+      "file": "4583344aa72219ac.mp3",
+      "ms": 8638,
+      "text": "Side effects. Respiratory depression, Sedation, Constipation, Hypotension, Urinary retention, Nausea and vomiting."
+    },
+    "d3aa9c4b1676c2f6": {
+      "file": "d3aa9c4b1676c2f6.mp3",
+      "ms": 11935,
+      "text": "Mechanism of action. Binds mu-opioid receptors in the spinal cord and brain, blocking pain signals from being passed along and changing how the brain experiences them."
+    },
+    "0e04b14a47d7df9b": {
+      "file": "0e04b14a47d7df9b.mp3",
+      "ms": 4830,
+      "text": "Simplified. Turns the pain signal's volume down before the brain hears it."
+    },
+    "d6c1bd454522b898": {
+      "file": "d6c1bd454522b898.mp3",
+      "ms": 41239,
+      "text": "Nursing considerations. Assess pain, respiratory rate, and sedation level before every dose; sedation shows up before respiratory depression; Start a bowel regimen (stool softener plus stimulant) from day one - tolerance to constipation never develops; Check BP and use fall precautions; orthostatic drops are common early on; No alcohol, benzodiazepines, or other CNS depressants; Expect tolerance and physical dependence with long-term use; taper rather than stop abruptly."
+    }
+  }
+}

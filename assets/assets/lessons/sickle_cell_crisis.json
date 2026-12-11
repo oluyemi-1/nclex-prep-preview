@@ -1,0 +1,303 @@
+{
+  "id": "sickle_cell_crisis",
+  "title": "Sickle cell crisis: why it hurts",
+  "system": "Hematology",
+  "category": "medsurg",
+  "summary": "How sickled cells block vessels, crisis triggers, pain-first care, and complications that kill.",
+  "clientNeeds": [
+    "Basic Care and Comfort",
+    "Physiological Adaptation",
+    "Pharmacological and Parenteral Therapies"
+  ],
+  "topics": [
+    "sickle",
+    "vaso-occlusive",
+    "acute chest"
+  ],
+  "terms": [
+    "sickle( cell)?",
+    "vaso-?occlusive",
+    "acute chest syndrome",
+    "splenic sequestration",
+    "hydroxyurea"
+  ],
+  "minutes": 5,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Sickle cell crisis: why it hurts",
+      "at": [
+        0.5,
+        0.07
+      ],
+      "size": 0.05,
+      "color": "teal",
+      "narration": "Sickle cell disease is an inherited disorder of hemoglobin. The red cells carry hemoglobin S instead of normal adult hemoglobin."
+    },
+    {
+      "action": "write",
+      "id": "h1",
+      "text": "Hemoglobin S + low O₂ → stiff chains → sickle shape",
+      "at": [
+        0.5,
+        0.18
+      ],
+      "size": 0.04,
+      "color": "purple",
+      "narration": "When hemoglobin S gives up its oxygen, its molecules stick together in long, stiff chains that bend the red cell into a crescent, or sickle."
+    },
+    {
+      "action": "draw",
+      "id": "sv",
+      "asset": "sickle_vessel",
+      "at": [
+        0.5,
+        0.56
+      ],
+      "w": 0.62,
+      "narration": "Normal red cells are soft discs that fold to squeeze through tiny capillaries."
+    },
+    {
+      "action": "animate",
+      "target": "sv",
+      "narration": "Sickled cells are rigid and sticky. They jam in small vessels and block the flow. The tissue beyond the block becomes ischemic, and ischemia is intensely painful. This is a vaso-occlusive crisis."
+    },
+    {
+      "action": "write",
+      "id": "h2",
+      "text": "Sickled cells die in 10–20 days, not 120 → anemia, jaundice",
+      "at": [
+        0.5,
+        0.92
+      ],
+      "size": 0.036,
+      "color": "red",
+      "narration": "Sickled cells also break down in 10 to 20 days instead of 120, so the client has a chronic hemolytic anemia and may look jaundiced."
+    },
+    {
+      "action": "erase",
+      "narration": "What sets off a crisis? Anything that lowers oxygen, thickens the blood, or narrows the vessels."
+    },
+    {
+      "action": "write",
+      "id": "t",
+      "text": "Triggers: dehydration · hypoxia · infection · cold · stress · altitude · hard exercise",
+      "at": [
+        0.5,
+        0.12
+      ],
+      "size": 0.036,
+      "color": "blue",
+      "narration": "Dehydration, low oxygen, infection, cold, stress, high altitude and strenuous exercise can all start a crisis."
+    },
+    {
+      "action": "write",
+      "id": "c1",
+      "text": "1. Pain: IV opioid within 60 min, then scheduled or PCA",
+      "at": [
+        0.05,
+        0.3
+      ],
+      "size": 0.04,
+      "color": "red",
+      "align": "left",
+      "narration": "Pain relief is the priority, and it is urgent. Give an IV opioid within an hour of arrival, then on a schedule or by patient-controlled analgesia, not only as needed. Believe the client's pain rating: undertreating sickle cell pain out of fear of addiction is a real and harmful bias."
+    },
+    {
+      "action": "write",
+      "id": "c2",
+      "text": "2. Hydrate: IV and oral fluids",
+      "at": [
+        0.05,
+        0.44
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "align": "left",
+      "narration": "Hydrate with IV and oral fluids to ease sickling, and listen to the lungs, because too much fluid can bring on acute chest syndrome."
+    },
+    {
+      "action": "write",
+      "id": "c3",
+      "text": "3. Oxygen if SpO₂ is below 95%",
+      "at": [
+        0.05,
+        0.58
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "align": "left",
+      "narration": "Give oxygen when the saturation is low. Oxygen for a normal saturation does not end a crisis."
+    },
+    {
+      "action": "write",
+      "id": "c4",
+      "text": "4. Warm packs; never ice",
+      "at": [
+        0.05,
+        0.72
+      ],
+      "size": 0.04,
+      "color": "ink",
+      "align": "left",
+      "narration": "Use warmth: warm packs and a warm room. Cold narrows the vessels and worsens sickling, so never apply ice."
+    },
+    {
+      "action": "write",
+      "id": "c5",
+      "text": "5. Incentive spirometer every 2 h while awake",
+      "at": [
+        0.05,
+        0.86
+      ],
+      "size": 0.04,
+      "color": "teal",
+      "align": "left",
+      "narration": "Encourage the incentive spirometer every 2 hours while awake to keep the lungs expanded and help prevent acute chest syndrome."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the complications that kill."
+    },
+    {
+      "action": "write",
+      "id": "k1",
+      "text": "Acute chest syndrome: chest pain, fever, cough, SpO₂ ↓, new infiltrate",
+      "at": [
+        0.05,
+        0.14
+      ],
+      "size": 0.038,
+      "color": "red",
+      "align": "left",
+      "narration": "Acute chest syndrome is sickling in the lungs: new chest pain, fever, cough, shortness of breath and a falling saturation, with a new infiltrate on the chest x-ray. It is a leading cause of death. Report it at once."
+    },
+    {
+      "action": "write",
+      "id": "k2",
+      "text": "Stroke: sudden weakness, speech or vision change",
+      "at": [
+        0.05,
+        0.32
+      ],
+      "size": 0.038,
+      "color": "purple",
+      "align": "left",
+      "narration": "Sickled cells can block a brain artery. Sudden weakness, slurred speech or a change in vision is a stroke until proven otherwise."
+    },
+    {
+      "action": "write",
+      "id": "k3",
+      "text": "Child: spleen enlarging fast + Hgb ↓ = sequestration (shock)",
+      "at": [
+        0.05,
+        0.5
+      ],
+      "size": 0.038,
+      "color": "orange",
+      "align": "left",
+      "narration": "In a child, a rapidly enlarging spleen with a falling hemoglobin and signs of shock is splenic sequestration: blood is pooling in the spleen."
+    },
+    {
+      "action": "write",
+      "id": "k4",
+      "text": "Fever of 101.3°F or more = emergency: the spleen no longer protects",
+      "at": [
+        0.05,
+        0.68
+      ],
+      "size": 0.038,
+      "color": "blue",
+      "align": "left",
+      "narration": "Repeated infarcts destroy the spleen's function, so infection is a constant danger. A fever of 101.3 degrees Fahrenheit, 38.5 Celsius, or more is an emergency. Children take penicillin prophylaxis and receive every recommended vaccine."
+    },
+    {
+      "action": "write",
+      "id": "k5",
+      "text": "Hydroxyurea raises fetal Hgb → fewer crises; check blood counts",
+      "at": [
+        0.05,
+        0.86
+      ],
+      "size": 0.038,
+      "color": "green",
+      "align": "left",
+      "narration": "Long term, hydroxyurea raises fetal hemoglobin, which does not sickle, so crises come less often. It suppresses the bone marrow, so blood counts are monitored."
+    },
+    {
+      "action": "showFigure",
+      "figure": "sickle-cell-crisis",
+      "narration": "Here is crisis care, step by step."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Hgb S + low O₂ → sickling → blocked vessels → pain",
+        "Triggers: dehydration, hypoxia, infection, cold",
+        "Pain first: IV opioid fast, then on a schedule",
+        "Fluids, warmth, O₂ if low, incentive spirometer",
+        "Chest pain + fever + SpO₂ ↓ = acute chest syndrome"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "A client in vaso-occlusive crisis rates pain 9 out of 10 on arrival in the emergency department. Which action is the priority?",
+        "options": [
+          {
+            "text": "Give the prescribed IV opioid promptly",
+            "correct": true,
+            "explanation": "Severe crisis pain needs an IV opioid within an hour of arrival. Fast, adequate analgesia is the core of crisis care."
+          },
+          {
+            "text": "Apply ice packs to the painful joints",
+            "correct": false,
+            "explanation": "Cold narrows the vessels and increases sickling. Use warmth instead."
+          },
+          {
+            "text": "Try distraction before giving medication",
+            "correct": false,
+            "explanation": "Distraction can support, but not replace, an opioid for pain this severe. Delaying analgesia is undertreatment."
+          },
+          {
+            "text": "Ask about drug-seeking, since the client visits often",
+            "correct": false,
+            "explanation": "Frequent visits reflect a painful chronic disease. Treat the pain the client reports; suspicion delays care."
+          }
+        ]
+      },
+      "narration": "Question one."
+    },
+    {
+      "action": "askQuestion",
+      "question": {
+        "stem": "On day 2 of a sickle cell crisis, which finding should the nurse report immediately?",
+        "options": [
+          {
+            "text": "Yellow sclerae",
+            "correct": false,
+            "explanation": "Jaundice from ongoing hemolysis is common in sickle cell disease. Note it, but on its own it is not an emergency."
+          },
+          {
+            "text": "Pain 5 out of 10, down from 9",
+            "correct": false,
+            "explanation": "Falling pain shows the analgesia is working."
+          },
+          {
+            "text": "New chest pain, temperature 101.8°F and SpO₂ 89%",
+            "correct": true,
+            "explanation": "Chest pain, fever and hypoxemia suggest acute chest syndrome, a leading cause of death in sickle cell disease."
+          },
+          {
+            "text": "Hemoglobin 8.4 g/dL; the client's baseline is 8.6 g/dL",
+            "correct": false,
+            "explanation": "Chronic anemia is expected, and this small change from baseline is not alarming."
+          }
+        ]
+      },
+      "narration": "Question two."
+    }
+  ]
+}

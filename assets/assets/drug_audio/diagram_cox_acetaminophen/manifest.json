@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_cox_acetaminophen",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "f5b69ad9d3ae0cff": {
+      "file": "f5b69ad9d3ae0cff.mp3",
+      "ms": 21873,
+      "text": "Acetaminophen blocks prostaglandin production mainly in the brain, so it treats pain and fever without stomach or platelet effects. It has no anti-inflammatory action, and the liver clears it — overdose or more than 4 g a day (3 g in older adults) destroys liver cells."
+    },
+    "ff00b0fe84c33dcd": {
+      "file": "ff00b0fe84c33dcd.mp3",
+      "ms": 3168,
+      "text": "COX enzymes. What does the drug block, and where?"
+    },
+    "3569aafc924dcf5c": {
+      "file": "3569aafc924dcf5c.mp3",
+      "ms": 7750,
+      "text": "Prostaglandin synthesis in the central nervous system mainly — that is why it does not upset the stomach or thin the blood."
+    },
+    "518c13635d0034fa": {
+      "file": "518c13635d0034fa.mp3",
+      "ms": 5433,
+      "text": "Prostaglandins → pain, fever, swelling. Which symptoms improve?"
+    },
+    "02921c8edd408ebc": {
+      "file": "02921c8edd408ebc.mp3",
+      "ms": 4180,
+      "text": "Pain and fever only — there is no anti-inflammatory effect."
+    },
+    "3dded015d995591a": {
+      "file": "3dded015d995591a.mp3",
+      "ms": 3715,
+      "text": "Liver. What is the antidote for acetaminophen overdose?"
+    },
+    "049071e6cadb74c0": {
+      "file": "049071e6cadb74c0.mp3",
+      "ms": 10077,
+      "text": "Acetylcysteine, ideally within 8 hours. Teach to count hidden acetaminophen in combination cold and pain products; avoid alcohol."
+    }
+  }
+}

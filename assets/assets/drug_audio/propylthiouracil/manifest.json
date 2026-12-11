@@ -1,0 +1,53 @@
+{
+  "folder": "propylthiouracil",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "e3de9c9e0612ade0": {
+      "file": "e3de9c9e0612ade0.mp3",
+      "ms": 6177,
+      "text": "Propylthiouracil (PTU). Class: Thionamide antithyroid agent."
+    },
+    "1e67b85768989eff": {
+      "file": "1e67b85768989eff.mp3",
+      "ms": 10263,
+      "text": "Uses. Hyperthyroidism in the first trimester of pregnancy; Thyroid storm; Hyperthyroidism when methimazole cannot be used."
+    },
+    "e050f6d8bbea926f": {
+      "file": "e050f6d8bbea926f.mp3",
+      "ms": 17554,
+      "text": "Quick tip. Boxed warning for severe, sometimes fatal liver injury - report dark urine, yellow skin or eyes, right upper abdominal pain or appetite loss at once. It is reserved mainly for the first trimester and thyroid storm."
+    },
+    "b46e931f5aa9814e": {
+      "file": "b46e931f5aa9814e.mp3",
+      "ms": 11796,
+      "text": "Administration. Oral three times daily, roughly every 8 hours, because its short half-life needs even spacing; take consistently with or without food."
+    },
+    "d1132583a462643b": {
+      "file": "d1132583a462643b.mp3",
+      "ms": 13653,
+      "text": "Side effects. Severe liver injury (boxed warning), Agranulocytosis: sore throat and fever, Rash and itching, Joint pain, Nausea, Hypothyroidism from overtreatment."
+    },
+    "889399c0c5b0a031": {
+      "file": "889399c0c5b0a031.mp3",
+      "ms": 17229,
+      "text": "Mechanism of action. Blocks thyroid peroxidase so the gland cannot make new hormone, and also blocks conversion of T4 into the more active T3 in the tissues - the reason it is favored in thyroid storm."
+    },
+    "7cf75bd66efe8133": {
+      "file": "7cf75bd66efe8133.mp3",
+      "ms": 6780,
+      "text": "Simplified. Shuts the thyroid factory and also stops finished T4 from being upgraded to T3."
+    },
+    "37be28b13359b454": {
+      "file": "37be28b13359b454.mp3",
+      "ms": 55867,
+      "text": "Nursing considerations. Obtain baseline and periodic liver enzymes; stop the dose and notify for jaundice, dark urine or right upper quadrant pain; Treat sore throat, fever or mouth ulcers as agranulocytosis until proven otherwise: hold the next dose and get a CBC with differential; Pregnancy: used in the first trimester, then usually switched to methimazole from the second trimester to spare the mother's liver; Thyroid storm: give PTU at least 1 hour before iodine so the gland cannot use the iodine to build more hormone; a beta blocker and steroid are given too; Track TSH and free T4, and teach signs of too much effect - cold intolerance, lethargy, weight gain and constipation."
+    }
+  }
+}

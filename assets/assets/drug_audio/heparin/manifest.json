@@ -1,0 +1,53 @@
+{
+  "folder": "heparin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "cf6216a881e6b2a6": {
+      "file": "cf6216a881e6b2a6.mp3",
+      "ms": 6687,
+      "text": "Heparin, brand Heparin sodium. Class: Unfractionated heparin anticoagulant."
+    },
+    "c999fc20d9117404": {
+      "file": "c999fc20d9117404.mp3",
+      "ms": 9892,
+      "text": "Uses. DVT / PE treatment; Acute coronary syndrome; Clot prevention in dialysis and surgery; Line patency (flush)."
+    },
+    "32e741bcfb60c747": {
+      "file": "32e741bcfb60c747.mp3",
+      "ms": 13421,
+      "text": "Quick tip. Monitor aPTT - therapeutic is 1.5-2.5 times control (about 60-80 seconds). Antidote is protamine sulfate. Watch platelets for HIT."
+    },
+    "32e25ea35cc4bd3f": {
+      "file": "32e25ea35cc4bd3f.mp3",
+      "ms": 17461,
+      "text": "Administration. Subcutaneous in the abdomen, 2 inches from the umbilicus, 90-degree angle, no aspiration, no massage. IV infusion by weight-based protocol on a pump; always double-check dose with a second nurse."
+    },
+    "28c49c9ccdd99a05": {
+      "file": "28c49c9ccdd99a05.mp3",
+      "ms": 8870,
+      "text": "Side effects. Bleeding, Bruising at injection site, Low platelets (HIT), Hyperkalemia, Osteoporosis (long-term)."
+    },
+    "af5a704328976dab": {
+      "file": "af5a704328976dab.mp3",
+      "ms": 12028,
+      "text": "Mechanism of action. Boosts antithrombin III, which quickly inactivates thrombin and factor Xa so new clots cannot form and existing ones cannot grow."
+    },
+    "943cb1492ff1fafc": {
+      "file": "943cb1492ff1fafc.mp3",
+      "ms": 3808,
+      "text": "Simplified. Supercharges the body's own clot-stopper."
+    },
+    "a4dadbdd3c4bd944": {
+      "file": "a4dadbdd3c4bd944.mp3",
+      "ms": 31951,
+      "text": "Nursing considerations. Monitor aPTT every 6 hours during IV therapy until stable; check platelets every 2-3 days; Platelet drop over 50% or below 100,000 suggests HIT - stop heparin and notify immediately; Protamine sulfate reverses it; keep it available on the unit; Rotate abdominal SubQ sites; do not aspirate or rub; Does not cross the placenta - safe anticoagulant choice in pregnancy."
+    }
+  }
+}

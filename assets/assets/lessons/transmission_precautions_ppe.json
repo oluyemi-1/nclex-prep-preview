@@ -1,0 +1,310 @@
+{
+  "id": "transmission_precautions_ppe",
+  "title": "Precautions: match the germ's route",
+  "system": "Infection control",
+  "category": "safety",
+  "summary": "Standard precautions for everyone, then contact, droplet or airborne by how the germ travels, PPE order on and off, and why C. diff needs soap.",
+  "clientNeeds": [
+    "Safety and Infection Control"
+  ],
+  "topics": [
+    "transmission",
+    "airborne",
+    "droplet",
+    "contact precautions",
+    "standard precautions",
+    "influenza precautions",
+    "zoster precautions",
+    "isolation",
+    "protective equipment",
+    "multidrug",
+    "clostridioides"
+  ],
+  "terms": [
+    "airborne|N95|(?:negative|positive)[- ]pressure|respirator",
+    "droplet",
+    "contact (?:precautions|isolation)",
+    "PPE|personal protective equipment|donning|doffing|gown and gloves",
+    "C\\.? ?diff(?:icile)?|Clostridioides|Clostridium difficile",
+    "standard precautions"
+  ],
+  "minutes": 7,
+  "steps": [
+    {
+      "action": "write",
+      "id": "title",
+      "text": "Precautions: match the germ's route",
+      "at": [
+        0.5,
+        0.08
+      ],
+      "size": 0.055,
+      "color": "teal",
+      "narration": "Every isolation question asks one thing: how does this germ travel? Match the precautions to the route."
+    },
+    {
+      "action": "write",
+      "id": "std",
+      "text": "Standard precautions: every client, every time",
+      "at": [
+        0.5,
+        0.24
+      ],
+      "size": 0.045,
+      "narration": "Standard precautions come first and apply to everyone, infected or not. Treat all blood, body fluids, broken skin and mucous membranes as possibly infectious."
+    },
+    {
+      "action": "write",
+      "id": "stdl",
+      "text": "Hand hygiene before and after contact\nGloves for blood and body fluids\nMask and eye protection if splashing\nSafe sharps; clean shared equipment",
+      "at": [
+        0.08,
+        0.55
+      ],
+      "size": 0.038,
+      "align": "left",
+      "narration": "That means hand hygiene before and after every contact. Gloves for any contact with blood or body fluids. A mask and goggles when splashing is likely. And safe handling of sharps and shared equipment."
+    },
+    {
+      "action": "highlight",
+      "target": "stdl",
+      "color": "highlight",
+      "narration": "Alcohol rub is the usual choice for hand hygiene. Wash with soap and water instead when hands are visibly soiled. Transmission-based precautions are added on top of these, never instead of them."
+    },
+    {
+      "action": "erase",
+      "narration": "Now the three routes. Watch a client cough."
+    },
+    {
+      "action": "draw",
+      "id": "cough",
+      "asset": "droplet_airborne",
+      "at": [
+        0.5,
+        0.42
+      ],
+      "w": 0.7,
+      "narration": "Here is a client coughing. Two kinds of particles leave the mouth."
+    },
+    {
+      "action": "animate",
+      "target": "cough",
+      "narration": "The large droplets, in red, are heavy. They fall to the floor within about 6 feet. The tiny airborne particles, in purple, dry out and float, and they drift through the whole room and beyond."
+    },
+    {
+      "action": "write",
+      "id": "drop",
+      "text": "Droplet → surgical mask",
+      "at": [
+        0.5,
+        0.79
+      ],
+      "size": 0.038,
+      "color": "red",
+      "narration": "Droplet germs only reach someone close by, so a surgical mask is enough. Think influenza, pertussis, mumps, rubella, meningococcal meningitis and strep throat."
+    },
+    {
+      "action": "write",
+      "id": "air",
+      "text": "Airborne → N95 + negative-pressure room",
+      "at": [
+        0.5,
+        0.89
+      ],
+      "size": 0.038,
+      "color": "purple",
+      "narration": "Airborne germs hang in the air, so they need a fit-tested N95 respirator and a private negative-pressure room with the door closed. Remember tuberculosis, measles, chickenpox and disseminated shingles."
+    },
+    {
+      "action": "highlight",
+      "target": "air",
+      "color": "highlight",
+      "narration": "When an airborne client must leave the room, the client wears a surgical mask, not an N95. The mask catches what the client breathes out."
+    },
+    {
+      "action": "erase",
+      "narration": "The third route needs no air at all: touch."
+    },
+    {
+      "action": "write",
+      "id": "con",
+      "text": "Contact → gown + gloves",
+      "at": [
+        0.5,
+        0.17
+      ],
+      "size": 0.05,
+      "color": "orange",
+      "narration": "Contact germs spread by touching the client or anything the client touched: the bed rails, the call light, the stethoscope."
+    },
+    {
+      "action": "write",
+      "id": "conl",
+      "text": "MRSA, VRE, C. diff, scabies, lice, impetigo\nRSV, heavily draining wounds\nStethoscope and BP cuff stay in the room\nPrivate room, or share with the same germ",
+      "at": [
+        0.08,
+        0.45
+      ],
+      "size": 0.036,
+      "align": "left",
+      "narration": "Contact germs include MRSA, VRE and C. diff, scabies and lice, impetigo, RSV and heavily draining wounds. Wear a gown and gloves to enter. Leave a dedicated stethoscope and blood pressure cuff in the room. Use a private room, or share only with a client who has the same germ."
+    },
+    {
+      "action": "write",
+      "id": "cdiff",
+      "text": "C. diff spores survive alcohol rub\n→ wash with soap and water; bleach surfaces",
+      "at": [
+        0.5,
+        0.8
+      ],
+      "size": 0.036,
+      "color": "red",
+      "narration": "C. diff needs one extra step. It forms spores that alcohol rub cannot kill. Washing with soap and running water scrubs the spores off and rinses them away. Rooms are cleaned with a bleach product."
+    },
+    {
+      "action": "highlight",
+      "target": "cdiff",
+      "color": "highlight",
+      "narration": "So after a C. diff room, the alcohol rub by the door is not enough. Remove the gloves and gown, then wash at a sink."
+    },
+    {
+      "action": "erase",
+      "narration": "Finally, the order of putting PPE on and taking it off."
+    },
+    {
+      "action": "write",
+      "id": "on",
+      "text": "ON (donning)\n1. Hand hygiene\n2. Gown\n3. Mask or N95\n4. Goggles or shield\n5. Gloves",
+      "at": [
+        0.08,
+        0.5
+      ],
+      "size": 0.04,
+      "color": "green",
+      "align": "left",
+      "narration": "Putting on runs from the body outward. Hand hygiene, gown, mask or respirator, goggles, and gloves last, pulled over the gown cuffs."
+    },
+    {
+      "action": "write",
+      "id": "off",
+      "text": "OFF (doffing)\n1. Gloves\n2. Goggles or shield\n3. Gown\n4. Mask or N95\n5. Hand hygiene",
+      "at": [
+        0.54,
+        0.5
+      ],
+      "size": 0.04,
+      "color": "red",
+      "align": "left",
+      "narration": "Taking off starts with the dirtiest item. Gloves first, then goggles by the headband, then the gown rolled inside out. The mask comes off last by its ties, and an N95 is removed after leaving the room. Then hand hygiene right away."
+    },
+    {
+      "action": "highlight",
+      "target": "off",
+      "color": "highlight",
+      "narration": "The logic is simple: the gloves are the most contaminated, and the mask is handled only by its clean ties. Touch only the inside and the ties."
+    },
+    {
+      "action": "showFigure",
+      "figure": "transmission-precautions",
+      "narration": "This table sorts the common diseases into the three routes."
+    },
+    {
+      "action": "recap",
+      "points": [
+        "Standard precautions for every client",
+        "Droplet: within 6 ft → surgical mask",
+        "Airborne: TB, measles, chickenpox → N95 + negative pressure",
+        "Contact: gown + gloves; C. diff → soap and water",
+        "Off: gloves → goggles → gown → mask → hand hygiene"
+      ],
+      "narration": "Let's recap."
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question one.",
+      "question": {
+        "stem": "A client is admitted with suspected pulmonary tuberculosis. Which action should the nurse take?",
+        "options": [
+          {
+            "text": "Place the client in a negative-pressure room and wear a fit-tested N95 respirator",
+            "correct": true,
+            "explanation": "TB travels on tiny airborne particles that float through a room. Negative pressure keeps them from escaping, and an N95 filters them."
+          },
+          {
+            "text": "Place the client in a private room and wear a surgical mask",
+            "correct": false,
+            "explanation": "A surgical mask is right for droplets, which fall within about 6 feet. It does not filter airborne TB particles."
+          },
+          {
+            "text": "Wear a gown and gloves when entering the room",
+            "correct": false,
+            "explanation": "Gown and gloves block germs spread by touch. TB is breathed in, so these alone do not protect the nurse."
+          },
+          {
+            "text": "Share a room with another client who has pneumonia",
+            "correct": false,
+            "explanation": "Clients are grouped only when they have the same confirmed germ. Pneumonia has many causes, and TB needs its own negative-pressure room."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question two.",
+      "question": {
+        "stem": "The nurse is leaving the room of a client on contact precautions, wearing gloves, a gown, a mask and goggles. Which item is removed first?",
+        "options": [
+          {
+            "text": "Gloves",
+            "correct": true,
+            "explanation": "The gloves are the most contaminated item, so they come off first. Then goggles, gown and mask, followed by hand hygiene."
+          },
+          {
+            "text": "Mask",
+            "correct": false,
+            "explanation": "The mask is handled only by its ties and comes off last. Removing it first means touching the face with soiled gloves."
+          },
+          {
+            "text": "Goggles",
+            "correct": false,
+            "explanation": "Goggles come off second. Taking them off with soiled gloves on would contaminate the headband and the face."
+          },
+          {
+            "text": "Gown",
+            "correct": false,
+            "explanation": "In the standard order, the gown comes after the gloves and goggles. Pulling it off with soiled gloves still on spreads contamination, unless gown and gloves are peeled off together as one bundle."
+          }
+        ]
+      }
+    },
+    {
+      "action": "askQuestion",
+      "narration": "Question three.",
+      "question": {
+        "stem": "After caring for a client with Clostridioides difficile diarrhea, how should the nurse perform hand hygiene?",
+        "options": [
+          {
+            "text": "Wash with soap and running water after removing gloves",
+            "correct": true,
+            "explanation": "C. diff spores resist alcohol. Scrubbing with soap and rinsing under running water physically removes them."
+          },
+          {
+            "text": "Use the alcohol-based rub at the doorway",
+            "correct": false,
+            "explanation": "Alcohol rub is usually best, but it does not kill C. diff spores. They stay on the hands and spread to the next client."
+          },
+          {
+            "text": "No hand hygiene is needed because gloves were worn",
+            "correct": false,
+            "explanation": "Gloves can tear and hands are contaminated while removing them. Hand hygiene is always needed after taking gloves off."
+          },
+          {
+            "text": "Use an alcohol rub, then put on a new pair of gloves",
+            "correct": false,
+            "explanation": "Fresh gloves over unwashed hands carry the spores along. The spores need to be washed off first."
+          }
+        ]
+      }
+    }
+  ]
+}

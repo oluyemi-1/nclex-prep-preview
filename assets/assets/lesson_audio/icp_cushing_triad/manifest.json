@@ -1,0 +1,188 @@
+{
+  "lesson": "icp_cushing_triad",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "21b07181df11be8c": {
+      "file": "21b07181df11be8c.mp3",
+      "ms": 6316,
+      "text": "In an adult, the skull is a rigid box. Once the fontanels close, it cannot stretch."
+    },
+    "ab3bb8219ed5702d": {
+      "file": "ab3bb8219ed5702d.mp3",
+      "ms": 9567,
+      "text": "It holds three things: brain tissue, about 80 percent of the space, plus blood and cerebrospinal fluid, about 10 percent each."
+    },
+    "4132abcdc69dea7e": {
+      "file": "4132abcdc69dea7e.mp3",
+      "ms": 16254,
+      "text": "If one grows, from a bleed, a tumor or swelling, the others must make room: CSF moves into the spinal canal and less venous blood stays in the skull. When that room runs out, the pressure climbs steeply."
+    },
+    "631f21f6661714aa": {
+      "file": "631f21f6661714aa.mp3",
+      "ms": 5155,
+      "text": "Normal intracranial pressure is about 5 to 15 millimeters of mercury."
+    },
+    "46936fce13cc4519": {
+      "file": "46936fce13cc4519.mp3",
+      "ms": 13096,
+      "text": "Blood must be pushed into the brain against that pressure. The cerebral perfusion pressure is the mean arterial pressure minus the intracranial pressure, and it should stay at 60 or higher."
+    },
+    "6465adea12ba7994": {
+      "file": "6465adea12ba7994.mp3",
+      "ms": 11935,
+      "text": "For example, a MAP of 80 with an ICP of 30 leaves a perfusion pressure of only 50. The brain is ischemic. A rising ICP, or a falling MAP, starves it."
+    },
+    "fa63b6fc1c6331c0": {
+      "file": "fa63b6fc1c6331c0.mp3",
+      "ms": 3866,
+      "text": "How do you spot rising pressure before it is too late?"
+    },
+    "30f4048b85601d92": {
+      "file": "30f4048b85601d92.mp3",
+      "ms": 1533,
+      "text": "First, the early signs."
+    },
+    "96c090202873c27d": {
+      "file": "96c090202873c27d.mp3",
+      "ms": 17508,
+      "text": "A change in level of consciousness is the earliest and most sensitive sign: new restlessness, irritability or confusion. Headache and vomiting, a pupil that reacts sluggishly, and new weakness on one side follow."
+    },
+    "51d6d5b523eebb75": {
+      "file": "51d6d5b523eebb75.mp3",
+      "ms": 1486,
+      "text": "Then the late signs."
+    },
+    "839c0bf035ed0189": {
+      "file": "839c0bf035ed0189.mp3",
+      "ms": 21362,
+      "text": "Late signs mean the brainstem is being squeezed. Cushing's triad: a rising systolic pressure with a widening pulse pressure, a slowing heart rate, and an irregular breathing pattern. Add a fixed, dilated pupil and abnormal posturing, and herniation is close."
+    },
+    "5439ba9ae4e905be": {
+      "file": "5439ba9ae4e905be.mp3",
+      "ms": 10542,
+      "text": "Cushing's triad is an emergency. The body is forcing blood into a compressed brain. Call the rapid response team or the provider at once."
+    },
+    "ccf6687c02a58950": {
+      "file": "ccf6687c02a58950.mp3",
+      "ms": 3522,
+      "text": "Nursing care keeps the pressure down and the perfusion up."
+    },
+    "f861863ab922db40": {
+      "file": "f861863ab922db40.mp3",
+      "ms": 11099,
+      "text": "Raise the head of the bed to 30 degrees and keep the head and neck midline, so venous blood drains freely from the brain. Avoid sharp hip flexion."
+    },
+    "51ee805bea41ae71": {
+      "file": "51ee805bea41ae71.mp3",
+      "ms": 18622,
+      "text": "Avoid anything that raises pressure in the chest or abdomen: straining at stool, so give stool softeners; coughing; and suctioning for more than about 10 seconds. Space out nursing care so the pressure settles between activities, and keep the room calm."
+    },
+    "ae80968961797a9d": {
+      "file": "ae80968961797a9d.mp3",
+      "ms": 13235,
+      "text": "Keep the carbon dioxide normal, because a high PaCO₂ dilates brain vessels and raises the pressure. Prevent hypoxia, and treat fever, which raises the brain's oxygen demand."
+    },
+    "8274379fef4c969c": {
+      "file": "8274379fef4c969c.mp3",
+      "ms": 8916,
+      "text": "Mannitol or hypertonic saline draws water out of the brain. Monitor the serum sodium, osmolality and urine output."
+    },
+    "4eca92ff1731499e": {
+      "file": "4eca92ff1731499e.mp3",
+      "ms": 9613,
+      "text": "Use seizure precautions, and check the Glasgow Coma Scale and pupils often. A drop of 2 points or more is significant: report it."
+    },
+    "4822cfb7383d9789": {
+      "file": "4822cfb7383d9789.mp3",
+      "ms": 3994,
+      "text": "This table sets the early and late signs side by side."
+    },
+    "2bd717744c90f70f": {
+      "file": "2bd717744c90f70f.mp3",
+      "ms": 1207,
+      "text": "Let's recap."
+    },
+    "6116eaccfb3ce0f9": {
+      "file": "6116eaccfb3ce0f9.mp3",
+      "ms": 15882,
+      "text": "Question one. A client with a head injury was alert and oriented at 0800. At 1000, the client is restless and keeps asking the same question. Vital signs are unchanged. What should the nurse do?"
+    },
+    "66b30f0687805943": {
+      "file": "66b30f0687805943.mp3",
+      "ms": 8591,
+      "text": "Not quite. Waiting risks missing the window before herniation. A new change needs escalation now. Try another option."
+    },
+    "566e9a8dac261123": {
+      "file": "566e9a8dac261123.mp3",
+      "ms": 8870,
+      "text": "Correct. A change in LOC is the earliest sign of rising ICP, often before the vital signs change. Report it promptly."
+    },
+    "f55e12f177e7e7a7": {
+      "file": "f55e12f177e7e7a7.mp3",
+      "ms": 9520,
+      "text": "Not quite. Restraints increase agitation and straining, which raise ICP, and do nothing about the cause. Try another option."
+    },
+    "9c2e60c34e7905d1": {
+      "file": "9c2e60c34e7905d1.mp3",
+      "ms": 8545,
+      "text": "Not quite. Sedation masks the neurological exam, which is how rising ICP is detected. Try another option."
+    },
+    "7e7cd944ee821dc8": {
+      "file": "7e7cd944ee821dc8.mp3",
+      "ms": 6548,
+      "text": "Question two. Which set of findings in a client with a brain injury requires immediate action?"
+    },
+    "6ab3717d1ffde543": {
+      "file": "6ab3717d1ffde543.mp3",
+      "ms": 5016,
+      "text": "Not quite. These are within expected limits. Try another option."
+    },
+    "d976b9b2df05c2a0": {
+      "file": "d976b9b2df05c2a0.mp3",
+      "ms": 12260,
+      "text": "Not quite. Slightly raised values that fit pain or stress. Keep monitoring and treat any fever, but this is not the herniation pattern. Try another option."
+    },
+    "caa8b10f8f90c0f2": {
+      "file": "caa8b10f8f90c0f2.mp3",
+      "ms": 12399,
+      "text": "Correct. A rising systolic pressure with a wide pulse pressure, a slow pulse and irregular breathing is Cushing's triad: the brainstem is compressed and herniation is near."
+    },
+    "9d8a69aa9a50009e": {
+      "file": "9d8a69aa9a50009e.mp3",
+      "ms": 8452,
+      "text": "Not quite. A slower pulse during sleep with a normal BP and regular breathing is expected. Try another option."
+    },
+    "b9b25da063d21530": {
+      "file": "b9b25da063d21530.mp3",
+      "ms": 6223,
+      "text": "Question three. Which action should the nurse avoid for a client with increased ICP?"
+    },
+    "3a4b295bcc1ba650": {
+      "file": "3a4b295bcc1ba650.mp3",
+      "ms": 8870,
+      "text": "Correct. Sharp hip flexion raises abdominal and chest pressure and slows venous drainage from the brain, which raises ICP."
+    },
+    "db93037b1d6136f1": {
+      "file": "db93037b1d6136f1.mp3",
+      "ms": 5573,
+      "text": "Not quite. This helps venous drainage and is recommended. Try another option."
+    },
+    "ae04a886dbc27e7f": {
+      "file": "ae04a886dbc27e7f.mp3",
+      "ms": 7477,
+      "text": "Not quite. Preventing straining stops ICP from spiking, so this is appropriate. Try another option."
+    },
+    "70e73df43586782e": {
+      "file": "70e73df43586782e.mp3",
+      "ms": 7338,
+      "text": "Not quite. A midline neck keeps the jugular veins open. This is correct care. Try another option."
+    }
+  }
+}

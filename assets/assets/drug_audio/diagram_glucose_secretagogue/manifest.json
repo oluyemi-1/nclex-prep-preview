@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_glucose_secretagogue",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "75c9178569265e0b": {
+      "file": "75c9178569265e0b.mp3",
+      "ms": 19505,
+      "text": "Glipizide squeezes more insulin out of the pancreas. It closes potassium channels on the beta cells, which triggers insulin release — so it only works while beta cells still work (type 2 diabetes). Extra insulin without food means hypoglycemia."
+    },
+    "006c07aabde16e57": {
+      "file": "006c07aabde16e57.mp3",
+      "ms": 4226,
+      "text": "Blood glucose. What blood glucose values call for action?"
+    },
+    "ebe3d26f9de2dace": {
+      "file": "ebe3d26f9de2dace.mp3",
+      "ms": 17694,
+      "text": "Below 70 mg/dL: treat with 15 g fast carbs (or glucagon/IV dextrose if unable to swallow), recheck in 15 minutes. Fasting goal is roughly 70-130 for most diabetics."
+    },
+    "153e6f4e885d23a3": {
+      "file": "153e6f4e885d23a3.mp3",
+      "ms": 6548,
+      "text": "Glucose door (GLUT-4). What happens at the door once the pancreas releases more insulin?"
+    },
+    "eddb1bcf609f9abd": {
+      "file": "eddb1bcf609f9abd.mp3",
+      "ms": 14443,
+      "text": "Insulin unlocks it and glucose moves into muscle and fat cells, so blood glucose falls. The same insulin stores fat, so weight gain is common — pair the drug with diet and activity teaching."
+    },
+    "6c835a35644bf17c": {
+      "file": "6c835a35644bf17c.mp3",
+      "ms": 5805,
+      "text": "Pancreas (beta cells). How does glipizide trigger insulin release, and who can use it?"
+    },
+    "91a8821cc264e345": {
+      "file": "91a8821cc264e345.mp3",
+      "ms": 13700,
+      "text": "It closes ATP-sensitive potassium channels on the beta cells, which sets off insulin release. It needs working beta cells, so it treats type 2 diabetes only — never type 1."
+    },
+    "275ab257421b6ed5": {
+      "file": "275ab257421b6ed5.mp3",
+      "ms": 5016,
+      "text": "When to take it. When is glipizide taken, and when should it be held?"
+    },
+    "ed6478cd1692ff95": {
+      "file": "ed6478cd1692ff95.mp3",
+      "ms": 19273,
+      "text": "30 minutes before breakfast, so the insulin surge meets the meal. Hold it if the patient is not eating or is NPO. Hypoglycemia is the major risk, highest in older adults and with kidney impairment — teach its signs and to carry fast-acting sugar."
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "folder": "diagram_heart_betaBlock",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "47febd56a03e0996": {
+      "file": "47febd56a03e0996.mp3",
+      "ms": 13142,
+      "text": "Adrenaline normally presses the heart's accelerator through beta-1 receptors. The drug shields those receptors, so the heart beats slower and with less force — lower workload and blood pressure."
+    },
+    "36a720bdf86d15d2": {
+      "file": "36a720bdf86d15d2.mp3",
+      "ms": 4598,
+      "text": "Heart muscle. What happens to the heart's rate and force with this drug?"
+    },
+    "ec26a09f775616a3": {
+      "file": "ec26a09f775616a3.mp3",
+      "ms": 9752,
+      "text": "Both drop: slower rate, gentler squeeze, lower oxygen demand. Check the apical pulse for a full minute; hold if under 60."
+    },
+    "0ec7b253b21555e1": {
+      "file": "0ec7b253b21555e1.mp3",
+      "ms": 4737,
+      "text": "Beta-1 receptors. What do beta-1 receptors normally respond to?"
+    },
+    "bf2691380346bbf6": {
+      "file": "bf2691380346bbf6.mp3",
+      "ms": 12678,
+      "text": "Adrenaline and noradrenaline — the fight-or-flight accelerator. Shielding them also masks hypoglycemia symptoms and can tighten airways in asthma (non-selective drugs)."
+    },
+    "b18c24429cd12aae": {
+      "file": "b18c24429cd12aae.mp3",
+      "ms": 3525,
+      "text": "Result. What should the nurse check before giving the dose?"
+    },
+    "f4aca1ae95c7d3fb": {
+      "file": "f4aca1ae95c7d3fb.mp3",
+      "ms": 14071,
+      "text": "Apical pulse and blood pressure. Hold for HR under 60 or SBP under 90-100 per parameters. Never stop abruptly — rebound tachycardia and angina."
+    }
+  }
+}

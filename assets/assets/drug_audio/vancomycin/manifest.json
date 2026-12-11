@@ -1,0 +1,53 @@
+{
+  "folder": "vancomycin",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "1d179a35c3a68d97": {
+      "file": "1d179a35c3a68d97.mp3",
+      "ms": 5944,
+      "text": "Vancomycin, brand Vancocin or Firvanq. Class: Glycopeptide antibiotic."
+    },
+    "dd7c4cf00ca680d6": {
+      "file": "dd7c4cf00ca680d6.mp3",
+      "ms": 10635,
+      "text": "Uses. MRSA infections; Serious gram-positive sepsis, endocarditis, osteomyelitis; C. diff colitis (oral route only)."
+    },
+    "a12ac6acabfd54ac": {
+      "file": "a12ac6acabfd54ac.mp3",
+      "ms": 11981,
+      "text": "Quick tip. Draw the trough right before the 4th dose (goal 10-20 mcg/mL) and infuse over at least 60 minutes to prevent red man syndrome."
+    },
+    "f7c9f0e1244793ed": {
+      "file": "f7c9f0e1244793ed.mp3",
+      "ms": 10728,
+      "text": "Administration. IV over 60 minutes or longer for bigger doses; oral capsules are only for C. diff because the drug is not absorbed from the gut."
+    },
+    "6a92a1b1be45de31": {
+      "file": "6a92a1b1be45de31.mp3",
+      "ms": 9288,
+      "text": "Side effects. Red man syndrome, Nephrotoxicity, Ototoxicity, Hypotension (rapid infusion), Rash."
+    },
+    "7769b1099788052d": {
+      "file": "7769b1099788052d.mp3",
+      "ms": 8731,
+      "text": "Mechanism of action. Binds the building blocks of the gram-positive cell wall so they can't be assembled, and the bacterium dies."
+    },
+    "80b550766be37b8c": {
+      "file": "80b550766be37b8c.mp3",
+      "ms": 4923,
+      "text": "Simplified. Grabs the bricks so the bacterial wall never gets built."
+    },
+    "dbc1157fb86f683c": {
+      "file": "dbc1157fb86f683c.mp3",
+      "ms": 39938,
+      "text": "Nursing considerations. Monitor BUN, creatinine, and urine output; avoid pairing with aminoglycosides, NSAIDs, loop diuretics, or contrast; Ask about tinnitus or hearing loss at each shift; ototoxicity can be permanent; Flushing and itching of the face, neck, and chest during infusion: slow or pause the drip, give diphenhydramine, then restart slower; Assess the IV site - vancomycin is irritating and causes phlebitis; IV vancomycin does not treat C. diff; the oral form does."
+    }
+  }
+}

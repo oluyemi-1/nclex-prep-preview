@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_synapse_gabaBoost",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "7a6dd0ba9f0fa625": {
+      "file": "7a6dd0ba9f0fa625.mp3",
+      "ms": 9334,
+      "text": "The drug sits beside GABA on its receptor and makes GABA's calming effect stronger — more chloride enters and the neuron quiets."
+    },
+    "d5d686a0507d9c17": {
+      "file": "d5d686a0507d9c17.mp3",
+      "ms": 5062,
+      "text": "Presynaptic neuron. What does the sending neuron release into the gap?"
+    },
+    "9797906bc8a573fe": {
+      "file": "9797906bc8a573fe.mp3",
+      "ms": 6269,
+      "text": "GABA (the brain's brake). It is packaged in vesicles and released when the neuron fires."
+    },
+    "1fc6548609f195f8": {
+      "file": "1fc6548609f195f8.mp3",
+      "ms": 6594,
+      "text": "Synaptic cleft. What happens to GABA (the brain's brake) in the gap with this drug on board?"
+    },
+    "3f78aa51eb9683d1": {
+      "file": "3f78aa51eb9683d1.mp3",
+      "ms": 8116,
+      "text": "The same amount of GABA crosses — the drug does not add GABA, it makes each GABA molecule more effective at the receptor."
+    },
+    "9d8dd42cbc866bef": {
+      "file": "9d8dd42cbc866bef.mp3",
+      "ms": 4319,
+      "text": "GABA-A receptors. What does the drug do at gaba-a receptors?"
+    },
+    "76ecbca57f0ebb8e": {
+      "file": "76ecbca57f0ebb8e.mp3",
+      "ms": 9288,
+      "text": "It boosts GABA's effect: chloride floods in, the neuron is harder to excite → sedation, anxiolysis, seizure control."
+    },
+    "3c7d7a13450849b5": {
+      "file": "3c7d7a13450849b5.mp3",
+      "ms": 5283,
+      "text": "The drug. Where does the drug act — and what should the nurse watch for?"
+    },
+    "b879187cc1aa75fd": {
+      "file": "b879187cc1aa75fd.mp3",
+      "ms": 10356,
+      "text": "At the GABA-A receptor. Watch respirations and sedation, avoid alcohol/opioids, fall precautions; flumazenil reverses overdose."
+    }
+  }
+}

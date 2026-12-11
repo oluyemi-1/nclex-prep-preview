@@ -1,0 +1,58 @@
+{
+  "folder": "diagram_vessel_constrict",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "973d1f07c9cb482f": {
+      "file": "973d1f07c9cb482f.mp3",
+      "ms": 19365,
+      "text": "Vasopressors work the other way. Norepinephrine and epinephrine stimulate alpha-1 receptors (vasopressin uses V1) on the smooth muscle, the wall squeezes, the vessel narrows and blood pressure climbs — titrate to a MAP of 65 or higher."
+    },
+    "3a2de4e272f2aad6": {
+      "file": "3a2de4e272f2aad6.mp3",
+      "ms": 4222,
+      "text": "Smooth muscle wall. What does the vessel wall do with this drug?"
+    },
+    "1c39b72a409201e3": {
+      "file": "1c39b72a409201e3.mp3",
+      "ms": 16486,
+      "text": "It contracts, narrowing the vessel. The same squeeze reaches fingers, toes and kidneys — check color, warmth, pulses and capillary refill in the extremities, and urine output (at least 30 mL/h)."
+    },
+    "6ca3da05738c1207": {
+      "file": "6ca3da05738c1207.mp3",
+      "ms": 3994,
+      "text": "Blood flow. What happens to blood pressure and to blood flow?"
+    },
+    "4b814e87c40fe46d": {
+      "file": "4b814e87c40fe46d.mp3",
+      "ms": 18483,
+      "text": "Pressure rises. Titrate the infusion on a pump to a MAP of 65 mmHg or higher, checking BP every few minutes (often by arterial line). MAP ≈ (systolic + 2 × diastolic) ÷ 3."
+    },
+    "a69694ace34dca82": {
+      "file": "a69694ace34dca82.mp3",
+      "ms": 5805,
+      "text": "Alpha-1 / V1 receptor. Which receptor does each vasopressor stimulate?"
+    },
+    "0c28322abc6b1ed9": {
+      "file": "0c28322abc6b1ed9.mp3",
+      "ms": 17276,
+      "text": "Norepinephrine and epinephrine stimulate alpha-1 (plus beta-1, so the heart can race — watch for arrhythmias); vasopressin acts on V1 receptors. Correct low fluid volume too: squeezing empty vessels does not restore perfusion."
+    },
+    "a6270407cb9f2ce6": {
+      "file": "a6270407cb9f2ce6.mp3",
+      "ms": 5666,
+      "text": "IV site. Why a central line, and what if norepinephrine leaks into the tissue?"
+    },
+    "d22e696110b85c13": {
+      "file": "d22e696110b85c13.mp3",
+      "ms": 18112,
+      "text": "Leaked drug clamps the local vessels shut and the tissue dies. Infuse through a central line when possible and check any peripheral site often. If it extravasates: stop the infusion, notify the provider and inject phentolamine around the site as ordered."
+    }
+  }
+}

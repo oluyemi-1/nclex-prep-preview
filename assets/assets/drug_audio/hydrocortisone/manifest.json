@@ -1,0 +1,53 @@
+{
+  "folder": "hydrocortisone",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "2452af27580e2a53": {
+      "file": "2452af27580e2a53.mp3",
+      "ms": 9892,
+      "text": "Hydrocortisone, brand Solu-Cortef or Cortef. Class: Corticosteroid (glucocorticoid with mineralocorticoid activity)."
+    },
+    "ad78ec9082d69392": {
+      "file": "ad78ec9082d69392.mp3",
+      "ms": 15790,
+      "text": "Uses. Adrenal insufficiency replacement (Addison disease); Adrenal crisis; Stress dosing for steroid-dependent patients during surgery or illness; Septic shock unresponsive to fluids and vasopressors."
+    },
+    "25a805fefdfe9410": {
+      "file": "25a805fefdfe9410.mp3",
+      "ms": 17694,
+      "text": "Quick tip. Adrenal crisis is treated with IV hydrocortisone right away (commonly a 100 mg bolus) plus normal saline and glucose - and patients on replacement double or triple their oral dose during fever or illness per their sick-day plan."
+    },
+    "c993ee5c37e30b91": {
+      "file": "c993ee5c37e30b91.mp3",
+      "ms": 17879,
+      "text": "Administration. Oral replacement in divided doses with food, the largest dose on waking to mimic the body's morning cortisol peak. Solu-Cortef IV as a slow push over 30 seconds or longer, or as an infusion, mixed just before use."
+    },
+    "e1eec8261b8c7e6a": {
+      "file": "e1eec8261b8c7e6a.mp3",
+      "ms": 13096,
+      "text": "Side effects. Hyperglycemia, Infection with muted fever, Sodium and fluid retention, Hypokalemia, Mood swings and poor sleep, Bone loss with long-term use."
+    },
+    "9471aa9cc7892535": {
+      "file": "9471aa9cc7892535.mp3",
+      "ms": 20387,
+      "text": "Mechanism of action. Binds glucocorticoid receptors to switch off inflammatory mediators and immune activity and to raise blood glucose; at higher doses it also acts like aldosterone to hold sodium and water, replacing what failing adrenal glands no longer make."
+    },
+    "0a29d45f9756eccc": {
+      "file": "0a29d45f9756eccc.mp3",
+      "ms": 8963,
+      "text": "Simplified. A stand-in for cortisol, the body's stress hormone - when the adrenals cannot answer a crisis, it answers for them."
+    },
+    "eb9a10ab261cc6d4": {
+      "file": "eb9a10ab261cc6d4.mp3",
+      "ms": 47880,
+      "text": "Nursing considerations. Recognize adrenal crisis: profound weakness, vomiting, abdominal pain, hypotension, low sodium, high potassium and low glucose - it is an emergency; During high doses, check glucose before meals and at bedtime; correction insulin is often needed; Teach patients with adrenal insufficiency to wear medical ID, carry an emergency injection kit and never miss a dose; After long-term use, taper as ordered - suppressed adrenal glands take weeks to months to recover; Monitor daily weight, BP and potassium, since its salt-retaining effect causes edema and potassium loss."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "folder": "lorazepam",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "speed": 0.88
+  },
+  "clips": {
+    "5bd0281431e0077c": {
+      "file": "5bd0281431e0077c.mp3",
+      "ms": 6223,
+      "text": "Lorazepam, brand Ativan. Class: Benzodiazepine (Schedule IV)."
+    },
+    "784fb8cfb73d5fb4": {
+      "file": "784fb8cfb73d5fb4.mp3",
+      "ms": 9474,
+      "text": "Uses. Acute anxiety and panic; Status epilepticus (first-line IV); Alcohol withdrawal; Pre-procedure sedation."
+    },
+    "8fc58ec16b2bb75d": {
+      "file": "8fc58ec16b2bb75d.mp3",
+      "ms": 11285,
+      "text": "Quick tip. Antidote is flumazenil. Combining with opioids or alcohol can stop breathing; dependence develops, so taper rather than stop."
+    },
+    "fbc9eed7c7003fc9": {
+      "file": "fbc9eed7c7003fc9.mp3",
+      "ms": 14582,
+      "text": "Administration. IV slowly, no faster than 2 mg/min, with resuscitation equipment nearby; IM deep into a large muscle; oral doses at bedtime or divided through the day."
+    },
+    "b6aba3d99d715755": {
+      "file": "b6aba3d99d715755.mp3",
+      "ms": 11331,
+      "text": "Side effects. Drowsiness, Respiratory depression, Dizziness, Confusion, especially in older adults, Physical dependence, Unsteady gait."
+    },
+    "d44ee48159c49b33": {
+      "file": "d44ee48159c49b33.mp3",
+      "ms": 7802,
+      "text": "Mechanism of action. Enhances GABA, the brain's main calming chemical, so neurons become harder to excite."
+    },
+    "7a950fbaae034b4a": {
+      "file": "7a950fbaae034b4a.mp3",
+      "ms": 3994,
+      "text": "Simplified. Turns up the volume on the brain's own off switch."
+    },
+    "2d0ea3408bbf5ff1": {
+      "file": "2d0ea3408bbf5ff1.mp3",
+      "ms": 31161,
+      "text": "Nursing considerations. Monitor respiratory rate, oxygen saturation, and sedation level after each IV dose; Fall precautions; keep the bed low and call light within reach; Abrupt withdrawal after regular use can cause rebound anxiety and seizures; Watch for paradoxical agitation in children and older adults; No alcohol, driving, or other sedatives; count doses as a controlled substance."
+    }
+  }
+}
