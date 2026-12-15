@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "batches": [
     {
       "file": "batch_a1.json",
@@ -28,6 +28,13 @@
       "label": "Authored wave 4 (unfolding case studies)",
       "items": 60,
       "cases": 10
+    },
+    {
+      "file": "batch_a5.json",
+      "batch": "a5",
+      "label": "Cardiac Sim Lab cases",
+      "items": 67,
+      "cases": 6
     },
     {
       "file": "batch_b1.json",

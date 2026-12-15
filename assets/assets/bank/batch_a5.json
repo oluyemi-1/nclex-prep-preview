@@ -1,0 +1,2316 @@
+{
+  "version": 1,
+  "batch": "a5",
+  "label": "Cardiac Sim Lab cases",
+  "cases": [
+    {
+      "id": "case_a5_metoprolol",
+      "title": "Metoprolol, Bradycardia and a Hidden Low Glucose",
+      "category": "pharm",
+      "tabs": {
+        "Nurses' Notes": "Day 1 1400: 67-year-old client admitted with right lower lobe community-acquired pneumonia. History of myocardial infarction 2 years ago, hypertension and type 2 diabetes. Alert and oriented x4. Productive cough with yellow sputum; crackles in the right lower lobe.\nDay 1 2100: Ate about 20% of dinner, stating 'I'm just not hungry.' Metoprolol tartrate 50 mg PO and insulin glargine 24 units subcutaneously given as scheduled.\nDay 2 0745: Client awake and reports feeling sweaty and a little lightheaded when sitting up on the side of the bed. Skin cool and damp. Hands steady; denies palpitations or shakiness. Apical pulse 52/min and regular. Point-of-care glucose 58 mg/dL. Crackles in the right lower lobe unchanged. Productive cough continues.",
+        "Vital Signs": "Day 1 1400: T 38.4 C (101.1 F), HR 88/min, BP 134/82 mm Hg, RR 22/min, SpO2 93% on 2 L/min nasal cannula.\nDay 1 2000: T 37.9 C (100.2 F), HR 74/min, BP 132/80 mm Hg, RR 20/min, SpO2 94% on 2 L/min.\nDay 2 0745: T 37.6 C (99.7 F), apical HR 52/min regular, BP 96/58 mm Hg, RR 18/min, SpO2 95% on 2 L/min.",
+        "Medication Record": "Metoprolol tartrate 50 mg PO every 12 hours (0900, 2100). Hold for apical pulse less than 55/min or systolic BP less than 90 mm Hg and notify the provider.\nInsulin glargine 24 units subcutaneously daily at 2100.\nInsulin lispro subcutaneously before meals per correction scale.\nCeftriaxone 1 g IV every 24 hours and azithromycin 500 mg IV every 24 hours.\nHypoglycemia protocol: for glucose less than 70 mg/dL in a client who is alert and able to swallow, give 15 g of fast-acting carbohydrate, recheck glucose in 15 minutes and repeat until 70 mg/dL or higher, then give a snack or meal; notify the provider.",
+        "Labs": "Day 1 1300: WBC 16,800/mm3, sodium 137 mEq/L, potassium 4.3 mEq/L, BUN 18 mg/dL, creatinine 1.0 mg/dL, glucose 186 mg/dL, hemoglobin A1C 7.4%, lactate 1.6 mmol/L. Chest x-ray: right lower lobe consolidation."
+      }
+    },
+    {
+      "id": "case_a5_diltiazem",
+      "title": "IV Diltiazem for Atrial Fibrillation in Heart Failure",
+      "category": "pharm",
+      "tabs": {
+        "Nurses' Notes": "0900: 76-year-old client arrives in the emergency department with palpitations that started about 6 hours ago. Monitor shows atrial fibrillation with a ventricular rate of 140s to 150s. Weight 80 kg. Client took the usual morning medications at 0700, including metoprolol succinate 100 mg.\n0915: Diltiazem 20 mg IV given over 2 minutes per protocol.\n0930: Diltiazem infusion started at 10 mg/hr.\n1045: Client reports being more short of breath than on arrival. Fine crackles heard in both lung bases that were not present at 0900. Skin cool. Alert and oriented x4.",
+        "Vital Signs": "0900: HR 148/min irregular, BP 118/76 mm Hg, RR 20/min, SpO2 97% on room air, T 37.0 C (98.6 F).\n1000: HR 92/min irregular, BP 102/64 mm Hg, RR 20/min, SpO2 95% on room air.\n1045: HR 64/min irregular, BP 92/58 mm Hg, RR 24/min, SpO2 92% on room air.",
+        "History and Physical": "Heart failure with reduced ejection fraction; echocardiogram 3 months ago showed an ejection fraction of 30%. Hypertension. Chronic kidney disease stage 2. Home medications: metoprolol succinate 100 mg daily, sacubitril-valsartan, furosemide 20 mg daily, apixaban 5 mg twice daily. Labs on arrival: potassium 4.2 mEq/L, creatinine 0.9 mg/dL, TSH normal, troponin below the 99th percentile.",
+        "Provider Orders": "Diltiazem infusion 125 mg in 125 mL: titrate 5 to 15 mg/hr to a heart rate of 60 to 110/min. Stop the infusion and notify the provider for systolic BP less than 90 mm Hg or heart rate less than 60/min. Continuous cardiac monitoring. Oxygen to keep SpO2 at 92% or higher. Vital signs every 15 minutes during titration."
+      }
+    },
+    {
+      "id": "case_a5_lisinopril",
+      "title": "Tongue Swelling Three Weeks Into Lisinopril",
+      "category": "pharm",
+      "tabs": {
+        "Nurses' Notes": "0610: 61-year-old client walks into the emergency department with a partner. Woke at 0500 with a swollen lower lip; the tongue is now swollen and the client speaks in a muffled voice. Client is leaning forward and spitting saliva into a cup, stating 'it is hard to swallow.' No hives, rash or itching. No new foods, insect stings or new soaps. Reports a dry, tickling cough for the past 2 weeks. Lungs clear without wheezing.",
+        "Vital Signs": "0610: T 36.9 C (98.4 F), HR 104/min, BP 158/94 mm Hg, RR 24/min, SpO2 95% on room air.",
+        "History and Physical": "Hypertension and type 2 diabetes with moderately increased albuminuria. Lisinopril 20 mg daily started 3 weeks ago, replacing amlodipine. Also takes metformin and atorvastatin. Last lisinopril dose yesterday at 0800. No history of angioedema or food allergy. Allergy: sulfa (rash).",
+        "Labs": "0620: Sodium 138 mEq/L, potassium 5.1 mEq/L, BUN 19 mg/dL, creatinine 1.2 mg/dL (baseline 1.0 mg/dL), glucose 152 mg/dL. Tryptase pending."
+      }
+    },
+    {
+      "id": "case_a5_digoxin",
+      "title": "Digoxin Toxicity After a Furosemide Increase",
+      "category": "pharm",
+      "tabs": {
+        "Nurses' Notes": "1400: 81-year-old client admitted from the clinic with 3 days of nausea, poor appetite and fatigue. Daughter reports new confusion at night. Client states, 'Everything looks yellowish, and the lights have halos around them.' Reports leg cramps and weakness when climbing stairs. Apical pulse 48/min, irregular. Trace ankle edema. Lungs clear. Monitor shows atrial fibrillation with a slow ventricular response and frequent premature ventricular contractions.",
+        "Vital Signs": "1400: T 36.6 C (97.9 F), apical HR 48/min irregular, BP 104/62 mm Hg, RR 18/min, SpO2 95% on room air. Weight 61.2 kg (clinic weight 2 weeks ago 63.4 kg).",
+        "Labs": "Admission (1400; last digoxin dose 30 hours earlier): sodium 136 mEq/L, potassium 2.9 mEq/L, magnesium 1.5 mg/dL, BUN 38 mg/dL, creatinine 1.9 mg/dL, glucose 108 mg/dL, digoxin 2.6 ng/mL.\nClinic 3 months ago: sodium 139 mEq/L, potassium 4.2 mEq/L, magnesium 2.0 mg/dL, BUN 20 mg/dL, creatinine 1.1 mg/dL, glucose 112 mg/dL, digoxin 0.8 ng/mL.\nECG: atrial fibrillation, ventricular rate 48/min, frequent PVCs, scooped ST segments, prominent U waves.",
+        "Medication Record": "Home: digoxin 0.125 mg PO daily (heart failure with reduced ejection fraction and atrial fibrillation); furosemide 40 mg PO twice daily (increased from once daily 2 weeks ago for edema); metoprolol succinate 25 mg daily; apixaban 2.5 mg twice daily; sacubitril-valsartan. No potassium supplement prescribed. Last digoxin dose: yesterday at 0800."
+      }
+    },
+    {
+      "id": "case_a5_nitrates",
+      "title": "Chest Pain, Nitroglycerin and a PDE-5 Inhibitor",
+      "category": "pharm",
+      "tabs": {
+        "Nurses' Notes": "1015: 64-year-old client arrives in the emergency department by car with substernal pressure that began 30 minutes ago while carrying groceries, rated 7/10 and radiating to the left jaw. Diaphoretic. Allergic to penicillin (rash). Lives with a spouse. Last meal 0730.\n1022: While the nurse reviews the pharmacy medication list, the client mentions taking tadalafil 5 mg every morning, prescribed by a urologist for urinary symptoms from an enlarged prostate. Last dose today at 0700. The client had not listed it because 'it is just a prostate pill.'",
+        "Vital Signs": "1015: HR 98/min regular, BP 148/88 mm Hg, RR 20/min, SpO2 96% on room air, T 36.8 C (98.2 F). Pain 7/10.\n1025: HR 96/min, BP 144/86 mm Hg, SpO2 96% on room air. Pain 7/10.",
+        "Diagnostic Results": "1020 12-lead ECG: sinus rhythm, 1 mm horizontal ST depression in leads V4 to V6, no ST elevation. Troponin drawn at 1018, pending. Chest x-ray pending.",
+        "Provider Orders": "Emergency department chest pain protocol: aspirin 324 mg chewed once unless allergic. Nitroglycerin 0.4 mg sublingual every 5 minutes for chest pain, up to 3 doses, if systolic BP is 90 mm Hg or higher. 12-lead ECG within 10 minutes of arrival and repeat every 15 to 30 minutes while pain continues. Oxygen only if SpO2 is less than 90%. IV access. Troponin now and in 2 hours. Home isosorbide mononitrate is not on the client's list."
+      }
+    },
+    {
+      "id": "case_a5_furosemide",
+      "title": "Fluid Overload Then Over-Diuresis",
+      "category": "pharm",
+      "tabs": {
+        "Nurses' Notes": "Day 1 0800: 74-year-old client admitted with worsening shortness of breath for 5 days. Sleeps on 3 pillows and wakes at night gasping. Crackles to the mid-lung fields bilaterally. Jugular venous distention at 45 degrees. 3+ pitting edema of both lower legs. Home dry weight 84.0 kg per the client's heart failure diary.\nDay 1 0900: Furosemide 80 mg IV given. Client in high Fowler's position.",
+        "Vital Signs": "Day 1 0800: T 36.8 C (98.2 F), HR 104/min, BP 156/92 mm Hg, RR 26/min, SpO2 89% on room air (93% on 2 L/min). Weight 88.6 kg.",
+        "Labs": "Day 1 0700: BNP 1,480 pg/mL, sodium 136 mEq/L, potassium 4.2 mEq/L, BUN 20 mg/dL, creatinine 1.1 mg/dL, magnesium 2.0 mg/dL, glucose 118 mg/dL. Chest x-ray: cardiomegaly, bilateral pleural effusions and vascular congestion.",
+        "Provider Orders": "Furosemide 80 mg IV every 12 hours; hold and notify the provider if systolic BP is less than 90 mm Hg. Lisinopril 10 mg PO daily; hold if systolic BP is less than 95 mm Hg. Carvedilol 6.25 mg PO twice daily. Potassium chloride 20 mEq PO daily. Daily weight before breakfast on the same scale. Strict intake and output. 2 g sodium diet; fluid restriction 1.5 L/day. Basic metabolic panel daily. Oxygen to keep SpO2 at 92% or higher."
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "case_a5_metoprolol_1",
+      "batch": "a5",
+      "type": "highlight",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Recognize Cues",
+      "difficulty": 2,
+      "caseId": "case_a5_metoprolol",
+      "caseStep": 1,
+      "stem": "Click to highlight the findings in the Day 2 0745 nurses' note that require follow-up.",
+      "highlightSegments": [
+        {
+          "text": "0745: Day 2 of admission for right lower lobe pneumonia.",
+          "correct": false
+        },
+        {
+          "text": "Client reports feeling sweaty; skin cool and damp.",
+          "correct": true
+        },
+        {
+          "text": "Lightheaded when moving from lying to sitting on the side of the bed.",
+          "correct": true
+        },
+        {
+          "text": "Hands steady; denies palpitations or shakiness.",
+          "correct": false
+        },
+        {
+          "text": "Apical pulse 52/min and regular.",
+          "correct": true
+        },
+        {
+          "text": "BP 96/58 mm Hg, down from 132/80 mm Hg last evening.",
+          "correct": true
+        },
+        {
+          "text": "Point-of-care glucose 58 mg/dL.",
+          "correct": true
+        },
+        {
+          "text": "Crackles in the right lower lobe, unchanged from admission.",
+          "correct": false
+        },
+        {
+          "text": "Productive cough with yellow sputum.",
+          "correct": false
+        },
+        {
+          "text": "Temperature 37.6 C (99.7 F), down from 38.4 C (101.1 F).",
+          "correct": false
+        }
+      ],
+      "rationale": "Diaphoresis with cool, damp skin and a glucose of 58 mg/dL signal hypoglycemia, and an apical pulse of 52/min (below the written hold parameter of 55/min), a BP that has fallen 36 mm Hg overnight and lightheadedness on sitting up signal excess beta-blocker effect; all five need follow-up. Steady hands and no palpitations are not reassuring here: metoprolol blunts tremor and tachycardia, so their absence is why this low glucose could be missed. The admission number, unchanged crackles and productive cough are expected with treated pneumonia, and the falling temperature shows the infection is responding."
+    },
+    {
+      "id": "case_a5_metoprolol_2",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "caseId": "case_a5_metoprolol",
+      "caseStep": 2,
+      "stem": "For each finding, specify the condition it is most consistent with.",
+      "matrixRows": [
+        "Apical pulse 52/min",
+        "Diaphoresis with cool, damp skin",
+        "No tremor or palpitations despite a glucose of 58 mg/dL",
+        "Right lower lobe crackles with yellow sputum",
+        "Lightheaded on sitting up with BP 96/58 mm Hg"
+      ],
+      "matrixColumns": [
+        "Beta-blocker effect",
+        "Hypoglycemia",
+        "Pneumonia"
+      ],
+      "matrixCorrect": [
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "rationale": "Metoprolol slows the SA node and lowers cardiac output, so the pulse of 52/min and lightheadedness with a soft BP are beta-blocker effects, made worse by poor intake. Sweating during hypoglycemia is driven by sympathetic cholinergic fibers that beta blockers do not block, so diaphoresis remains the most reliable warning sign of a low glucose. Tremor and palpitations are beta-adrenergic responses, so their absence at 58 mg/dL is the masking effect of the beta blocker rather than evidence that the glucose is safe. Localized crackles with purulent sputum belong to the pneumonia."
+    },
+    {
+      "id": "case_a5_metoprolol_3",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Beta Blockers",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 2,
+      "caseId": "case_a5_metoprolol",
+      "caseStep": 3,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "The nurse determines that the client's most urgent problem is {{1}}, because {{2}}. The 0900 metoprolol dose {{3}}.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "worsening pneumonia",
+            "metoprolol overdose",
+            "hypoglycemia",
+            "dehydration"
+          ],
+          "correct": 2
+        },
+        {
+          "options": [
+            "a pulse of 52/min always requires atropine",
+            "the client ate only 20% of dinner",
+            "a glucose of 58 mg/dL can progress to seizures or loss of consciousness and metoprolol is blunting the usual warning signs",
+            "the temperature is still above normal"
+          ],
+          "correct": 2
+        },
+        {
+          "options": [
+            "should be given with breakfast once the glucose is corrected",
+            "should be given because the BP is above 90 mm Hg",
+            "meets the written hold parameter, so it should be held and the provider notified",
+            "should be given at half the dose"
+          ],
+          "correct": 2
+        }
+      ],
+      "rationale": "Untreated hypoglycemia can deteriorate within minutes to confusion, seizures and unconsciousness, and the beta blocker has removed the adrenergic warning signs, so it is the first problem to correct. The temperature is improving, a pulse of 52/min in an alert client is not an automatic indication for atropine, and poor intake explains the low glucose rather than being the urgent problem itself. The written order says to hold for an apical pulse below 55/min or a systolic BP below 90 mm Hg; the pulse alone meets it, so the dose is held and reported. The nurse cannot halve a dose without a new prescription, and a BP above 90 does not override the pulse criterion."
+    },
+    {
+      "id": "case_a5_metoprolol_4",
+      "batch": "a5",
+      "type": "bowtie",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 2,
+      "caseId": "case_a5_metoprolol",
+      "caseStep": 4,
+      "stem": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take, and 2 parameters the nurse should monitor to assess progress.",
+      "bowtieConditions": [
+        "Hypoglycemia with beta-blocker-related bradycardia",
+        "Sepsis from worsening pneumonia",
+        "Hypovolemic shock",
+        "Third-degree heart block"
+      ],
+      "bowtieConditionCorrect": 0,
+      "bowtieActions": [
+        "Give glucagon 1 mg IM",
+        "Give atropine 0.5 mg IV",
+        "Give 15 g of fast-acting carbohydrate by mouth",
+        "Give the 0900 metoprolol with breakfast",
+        "Hold the 0900 metoprolol and notify the provider"
+      ],
+      "bowtieActionsCorrect": [
+        2,
+        4
+      ],
+      "bowtieParams": [
+        "Apical pulse and BP before each metoprolol dose",
+        "Sputum culture result",
+        "Daily weight",
+        "Point-of-care glucose 15 minutes after treatment",
+        "Serum sodium"
+      ],
+      "bowtieParamsCorrect": [
+        0,
+        3
+      ],
+      "rationale": "The low glucose with blunted adrenergic signs and a slow but regular pulse in an alert client fit hypoglycemia with beta-blocker bradycardia; there is no fever spike or lactate rise for sepsis, the rhythm is regular for complete heart block to be unlikely, and there is no volume loss for hypovolemic shock. The client is alert and can swallow, so oral carbohydrate per protocol is right and IM glucagon is reserved for a client who cannot take anything by mouth. The pulse meets the written hold parameter, so the dose is held and reported rather than given, and atropine is not indicated for a stable, alert client. The glucose recheck at 15 minutes and the pulse and BP before each dose show whether treatment is working; the culture, sodium and weight do not track this problem."
+    },
+    {
+      "id": "case_a5_metoprolol_5",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "caseId": "case_a5_metoprolol",
+      "caseStep": 5,
+      "update": "0750: The client is alert, follows commands and is able to swallow. Breakfast trays arrive at 0830.",
+      "stem": "Which actions should the nurse take now? Select all that apply.",
+      "options": [
+        "Give 4 oz (120 mL) of fruit juice",
+        "Recheck the capillary glucose in 15 minutes",
+        "Report the pulse, BP, glucose and poor intake to the provider and ask for review of the glargine dose",
+        "Have the client stand at the bedside without help to check for orthostatic symptoms",
+        "Hold the 0900 metoprolol and document the reason",
+        "Teach the client that shakiness and a pounding heart are reliable early signs of low glucose",
+        "Give the 0900 metoprolol once the glucose is above 70 mg/dL"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "rationale": "Four ounces of juice provides about 15 g of fast-acting carbohydrate, and the protocol requires a recheck in 15 minutes. The pulse of 52/min meets the written hold parameter, so the dose is held, documented and reported along with the glucose and poor intake, since the bedtime glargine dose may need adjustment while the client is eating little. Standing a lightheaded client alone invites a fall; orthostatic checks are done with assistance. Correcting the glucose does not change the pulse, so the metoprolol stays held until the provider responds. Beta blockers mask shakiness and palpitations, so the client should be taught to watch for sweating, hunger, confusion or unusual tiredness instead."
+    },
+    {
+      "id": "case_a5_metoprolol_6",
+      "batch": "a5",
+      "type": "trend",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "caseId": "case_a5_metoprolol",
+      "caseStep": 6,
+      "update": "1200: The provider reduced metoprolol tartrate to 25 mg every 12 hours starting at 2100 and reduced the glargine dose. The client ate 80% of breakfast and 60% of lunch.",
+      "stem": "Which findings in the trend indicate the nurse's interventions were effective? Select all that apply.",
+      "options": [
+        "No lightheadedness when sitting up at 1200",
+        "The client being less sweaty while the glucose was still 58 mg/dL",
+        "Glucose of 142 mg/dL at 1200 proving the original glargine dose was correct",
+        "BP returning to 124/74 mm Hg by 1200",
+        "Glucose of 94 mg/dL 15 minutes after the juice",
+        "Apical HR of 52/min at 0745"
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ],
+      "trendHeaders": [
+        "Time",
+        "Glucose (mg/dL)",
+        "Apical HR (/min)",
+        "BP (mm Hg)",
+        "Client report"
+      ],
+      "trendRows": [
+        [
+          "0745",
+          "58",
+          "52",
+          "96/58",
+          "Sweaty, lightheaded sitting up"
+        ],
+        [
+          "0805",
+          "94",
+          "54",
+          "100/60",
+          "Less sweaty"
+        ],
+        [
+          "0900",
+          "118",
+          "58",
+          "108/64",
+          "Metoprolol held"
+        ],
+        [
+          "1200",
+          "142",
+          "64",
+          "124/74",
+          "No lightheadedness when sitting up"
+        ]
+      ],
+      "rationale": "A glucose above 70 mg/dL on the 15-minute recheck shows the carbohydrate worked, and the BP back near baseline with no lightheadedness shows that holding the dose relieved the excess beta-blocker effect. The pulse of 52/min at 0745 is the original problem, not an outcome. The 1200 glucose reflects breakfast and lunch after treatment; it says nothing about whether the bedtime glargine dose was safe with poor intake, which is why the provider reduced it. The client was not less sweaty at 58 mg/dL; that improvement came at 0805, after treatment."
+    },
+    {
+      "id": "case_a5_diltiazem_1",
+      "batch": "a5",
+      "type": "extendedMultipleResponse",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Recognize Cues",
+      "difficulty": 3,
+      "caseId": "case_a5_diltiazem",
+      "caseStep": 1,
+      "stem": "Which findings in the chart increase the client's risk of an adverse response to IV diltiazem or show that one is developing? Select all that apply.",
+      "options": [
+        "Palpitations that started about 6 hours ago",
+        "Metoprolol succinate 100 mg taken at 0700",
+        "SpO2 falling from 97% to 92% with RR 24/min",
+        "New fine crackles in both lung bases at 1045",
+        "Ejection fraction of 30% on the echocardiogram 3 months ago",
+        "Potassium 4.2 mEq/L",
+        "BP falling from 118/76 to 92/58 mm Hg since 0900",
+        "Temperature 37.0 C (98.6 F)"
+      ],
+      "correct": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "rationale": "Diltiazem is a non-dihydropyridine calcium channel blocker with negative inotropic effects, so an ejection fraction of 30% makes acute decompensation likely, and the beta blocker taken that morning adds AV-node and contractility suppression. The falling BP, new bibasilar crackles, rising respiratory rate and falling SpO2 show that decompensation is already developing. A normal potassium, the timing of the palpitations (relevant to anticoagulation decisions, not to diltiazem toxicity) and a normal temperature do not add risk."
+    },
+    {
+      "id": "case_a5_diltiazem_2",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "caseId": "case_a5_diltiazem",
+      "caseStep": 2,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "Diltiazem is a {{1}} calcium channel blocker that slows conduction through the AV node and {{2}}. In this client, the falling BP and new crackles are most consistent with {{3}}.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "potassium-sparing",
+            "dihydropyridine",
+            "non-dihydropyridine",
+            "loop-acting"
+          ],
+          "correct": 2
+        },
+        {
+          "options": [
+            "decreases myocardial contractility",
+            "increases myocardial contractility",
+            "blocks beta-2 receptors in the airway",
+            "increases renal sodium excretion"
+          ],
+          "correct": 0
+        },
+        {
+          "options": [
+            "an expected, harmless response to rate control",
+            "pneumonia acquired in the emergency department",
+            "an allergic reaction to diltiazem",
+            "worsening heart failure from additive negative inotropy with the morning beta blocker"
+          ],
+          "correct": 3
+        }
+      ],
+      "rationale": "Diltiazem and verapamil are non-dihydropyridines: they act on the heart, slowing the SA and AV nodes and reducing contractility, unlike dihydropyridines such as amlodipine that act mainly on arterial smooth muscle; loop and potassium-sparing describe diuretics. Reduced contractility in a ventricle with an ejection fraction of 30%, on top of a full dose of metoprolol, lowers cardiac output, so the BP falls and fluid backs into the lungs. That is not a harmless response to rate control, crackles appearing within 2 hours with a falling BP do not fit a new pneumonia, and there is no rash, wheeze or angioedema to suggest allergy."
+    },
+    {
+      "id": "case_a5_diltiazem_3",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 2,
+      "caseId": "case_a5_diltiazem",
+      "caseStep": 3,
+      "stem": "Which complication is the client at greatest immediate risk for?",
+      "options": [
+        "Progression to symptomatic bradycardia, hypotension and acute pulmonary edema",
+        "Ischemic stroke from the atrial fibrillation",
+        "Bleeding from apixaban",
+        "Hypokalemia from the home furosemide"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "The diltiazem infusion is still running while the heart rate, BP and SpO2 are all falling, so worsening bradycardia, hypotension and pulmonary edema can follow within minutes. Stroke is a real long-term risk of atrial fibrillation, but the client is anticoagulated and it is not the immediate threat. The potassium is 4.2 mEq/L, and nothing suggests bleeding from apixaban."
+    },
+    {
+      "id": "case_a5_diltiazem_4",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 3,
+      "caseId": "case_a5_diltiazem",
+      "caseStep": 4,
+      "stem": "For each potential nursing action at 1045, specify whether it is indicated, contraindicated or non-essential.",
+      "matrixRows": [
+        "Increase the diltiazem infusion to slow the heart rate further",
+        "Notify the provider of the BP trend and the new crackles",
+        "Assess lung sounds, SpO2 and BP every 15 minutes",
+        "Give a rapid 1-liter normal saline bolus",
+        "Obtain a 12-lead ECG",
+        "Request a dietitian referral for potassium-rich foods"
+      ],
+      "matrixColumns": [
+        "Indicated",
+        "Contraindicated",
+        "Non-essential"
+      ],
+      "matrixCorrect": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "rationale": "A heart rate of 64/min is already inside the target of 60 to 110/min, so increasing the infusion would deepen bradycardia and hypotension. The written stop parameters have not been met yet, but a falling BP with new crackles is a change the provider needs to hear now, and close reassessment tells the nurse when the parameters are reached. A rapid liter of saline would worsen pulmonary congestion in a client with an ejection fraction of 30%. A 12-lead ECG shows AV conduction and any block from the combined AV-nodal blockers. Diet teaching about potassium has no bearing on this emergency."
+    },
+    {
+      "id": "case_a5_diltiazem_5",
+      "batch": "a5",
+      "type": "ordering",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "caseId": "case_a5_diltiazem",
+      "caseStep": 5,
+      "update": "1100: HR 56/min irregular, BP 86/52 mm Hg, RR 26/min, SpO2 89% on room air. The client says, 'I feel weak and I can't get my breath.'",
+      "stem": "Place the steps in the correct order.",
+      "options": [
+        "Apply oxygen to keep the SpO2 at 92% or higher per the order",
+        "Document the held infusion, the vital signs and the client's response",
+        "Stop the diltiazem infusion",
+        "Call the provider with an SBAR report"
+      ],
+      "correct": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "rationale": "The heart rate below 60/min and systolic BP below 90 mm Hg now meet the written stop parameters, so the infusion is stopped first: it is the ongoing cause and takes seconds to stop. Oxygen is applied next for the SpO2 of 89% under the existing order. The provider is then called with the situation, the vital signs and the stopped infusion so that a different rate-control or support plan can be ordered. Documentation comes last, after the client is safe and the provider has been informed."
+    },
+    {
+      "id": "case_a5_diltiazem_6",
+      "batch": "a5",
+      "type": "trend",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "caseId": "case_a5_diltiazem",
+      "caseStep": 6,
+      "update": "1110: The provider came to the bedside, kept the infusion off and ordered furosemide 40 mg IV, which was given at 1120.",
+      "stem": "Based on the trended data, which conclusion should the nurse draw?",
+      "options": [
+        "The client remains in cardiogenic shock and needs a fluid bolus",
+        "The client is developing rapid ventricular response again and the diltiazem should be restarted at 15 mg/hr",
+        "The client is recovering: the rate is controlled within the target range and the hypotension and congestion are resolving",
+        "The improving SpO2 shows the oxygen can be removed and monitoring stopped"
+      ],
+      "correct": [
+        2
+      ],
+      "trendHeaders": [
+        "Time",
+        "HR (/min)",
+        "BP (mm Hg)",
+        "SpO2",
+        "Lung sounds"
+      ],
+      "trendRows": [
+        [
+          "1100",
+          "56",
+          "86/52",
+          "89% room air",
+          "Crackles in both bases"
+        ],
+        [
+          "1130",
+          "72",
+          "98/60",
+          "93% on 2 L/min",
+          "Crackles in both bases"
+        ],
+        [
+          "1230",
+          "84",
+          "112/70",
+          "95% on 2 L/min",
+          "Few crackles at the right base"
+        ],
+        [
+          "1330",
+          "88",
+          "116/72",
+          "96% on 2 L/min",
+          "Clear"
+        ]
+      ],
+      "rationale": "Once the diltiazem was stopped, the heart rate settled at 84 to 88/min, inside the 60 to 110/min target, the BP recovered and the crackles cleared with diuresis, so the plan is working. A rate under 110/min is not rapid ventricular response, and restarting diltiazem at a higher dose would repeat the decompensation. A systolic BP of 116 mm Hg with clear lungs is not shock, and a bolus would undo the diuresis. The client still needs oxygen weaning by protocol and continuous monitoring while the provider chooses a safer rate-control plan."
+    },
+    {
+      "id": "case_a5_lisinopril_1",
+      "batch": "a5",
+      "type": "highlight",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "ACE Inhibitors",
+      "cjStep": "Recognize Cues",
+      "difficulty": 2,
+      "caseId": "case_a5_lisinopril",
+      "caseStep": 1,
+      "stem": "Click to highlight the rows of the triage record that require immediate follow-up.",
+      "highlightSegments": [
+        {
+          "text": "Lips | Lower lip swollen since 0500",
+          "correct": false
+        },
+        {
+          "text": "Tongue | Swollen; voice muffled",
+          "correct": true
+        },
+        {
+          "text": "Swallowing | Leaning forward and spitting saliva into a cup",
+          "correct": true
+        },
+        {
+          "text": "Skin | No hives, rash or itching",
+          "correct": false
+        },
+        {
+          "text": "Respirations | 24/min",
+          "correct": true
+        },
+        {
+          "text": "Blood pressure | 158/94 mm Hg",
+          "correct": false
+        },
+        {
+          "text": "Cough | Dry, tickling cough for 2 weeks",
+          "correct": false
+        },
+        {
+          "text": "Lungs | Clear, no wheezing",
+          "correct": false
+        },
+        {
+          "text": "Potassium | 5.1 mEq/L",
+          "correct": false
+        },
+        {
+          "text": "SpO2 | 95% on room air",
+          "correct": false
+        }
+      ],
+      "rationale": "A swollen tongue with a muffled voice, inability to swallow saliva and a rising respiratory rate mean the swelling has reached the tongue and pharynx, where it can obstruct the airway; these need action now. Lip swelling alone is less dangerous than involvement of the tongue and pharynx. The absence of hives, the dry cough and the clear lungs are useful clues to the cause but do not need emergency action. The BP and a mildly raised potassium need follow-up later, and an SpO2 of 95% is reassuring only until the airway narrows; oxygen saturation falls late in upper-airway obstruction."
+    },
+    {
+      "id": "case_a5_lisinopril_2",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "ACE Inhibitors",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "caseId": "case_a5_lisinopril",
+      "caseStep": 2,
+      "stem": "For each finding, specify whether it supports ACE-inhibitor angioedema or suggests a different cause of facial swelling.",
+      "matrixRows": [
+        "Started lisinopril 3 weeks ago",
+        "Swelling without hives or itching",
+        "Dry, nonproductive cough since starting the medication",
+        "Generalized hives with intense itching after eating shellfish",
+        "Fever with a warm, tender swelling under the jaw"
+      ],
+      "matrixColumns": [
+        "Supports ACE-inhibitor angioedema",
+        "Suggests a different cause"
+      ],
+      "matrixCorrect": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "rationale": "ACE inhibitors block the breakdown of bradykinin, which causes both the dry cough and angioedema; angioedema can appear in the first weeks or after years of use. Bradykinin-mediated swelling is typically non-itchy and without hives, which separates it from histamine-mediated allergy. Hives and intense itching after a food point to an allergic or anaphylactic reaction instead. Fever with a warm, tender swelling under the jaw suggests a deep neck infection such as Ludwig angina rather than a drug effect."
+    },
+    {
+      "id": "case_a5_lisinopril_3",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "ACE Inhibitors",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 2,
+      "caseId": "case_a5_lisinopril",
+      "caseStep": 3,
+      "stem": "Which complication is the nurse's priority concern for this client?",
+      "options": [
+        "A dysrhythmia from the potassium of 5.1 mEq/L",
+        "Acute kidney injury from the rise in creatinine",
+        "Hypertensive emergency",
+        "Upper-airway obstruction from progressing angioedema"
+      ],
+      "correct": [
+        3
+      ],
+      "rationale": "The swelling has spread from the lip to the tongue with voice change and drooling, so the airway can close; airway comes first. A potassium of 5.1 mEq/L is only mildly raised and will be addressed when the ACE inhibitor is stopped. A BP of 158/94 mm Hg without signs of target-organ damage is not a hypertensive emergency and is partly driven by distress. The creatinine rise from 1.0 to 1.2 mg/dL is expected with ACE-inhibitor therapy and needs monitoring, not emergency action."
+    },
+    {
+      "id": "case_a5_lisinopril_4",
+      "batch": "a5",
+      "type": "bowtie",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "ACE Inhibitors",
+      "cjStep": "Generate Solutions",
+      "difficulty": 2,
+      "caseId": "case_a5_lisinopril",
+      "caseStep": 4,
+      "stem": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take, and 2 parameters the nurse should monitor to assess progress.",
+      "bowtieConditions": [
+        "Deep neck infection",
+        "ACE-inhibitor angioedema",
+        "Food anaphylaxis",
+        "Hypertensive emergency"
+      ],
+      "bowtieConditionCorrect": 1,
+      "bowtieActions": [
+        "Hold the lisinopril and alert the provider immediately",
+        "Lay the client flat with the legs raised",
+        "Keep the client upright with difficult-airway equipment and the airway team ready",
+        "Offer sips of cold water to ease swallowing",
+        "Give the morning lisinopril to control the BP"
+      ],
+      "bowtieActionsCorrect": [
+        0,
+        2
+      ],
+      "bowtieParams": [
+        "Voice quality, stridor and ability to handle secretions",
+        "Respiratory rate and SpO2",
+        "Daily weight",
+        "Serum creatinine trend",
+        "Blood glucose"
+      ],
+      "bowtieParamsCorrect": [
+        0,
+        1
+      ],
+      "rationale": "Non-itchy swelling of the lip and tongue 3 weeks after starting lisinopril, with no food trigger, hives or fever, is ACE-inhibitor angioedema rather than anaphylaxis, infection or a hypertensive emergency. The drug is held and reported at once, and the client stays upright, which keeps the airway most open, with airway equipment and skilled help ready in case intubation is needed. Another lisinopril dose would worsen the swelling, lying flat narrows the airway further, and oral fluids risk aspiration in a client who cannot swallow saliva. Voice change, stridor and drooling show progression early; respiratory rate and SpO2 confirm it. Creatinine, glucose and weight do not track the airway."
+    },
+    {
+      "id": "case_a5_lisinopril_5",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "ACE Inhibitors",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "caseId": "case_a5_lisinopril",
+      "caseStep": 5,
+      "update": "0640: The client's voice is more muffled and a faint inspiratory stridor is heard. The emergency provider is at the bedside and anesthesia has been paged.",
+      "stem": "Which actions should the nurse take? Select all that apply.",
+      "options": [
+        "Stay with the client and keep the head of the bed upright",
+        "Encourage the client to lie flat and rest",
+        "Bring the difficult-airway cart and a cricothyrotomy kit to the bedside",
+        "Give losartan this morning in place of the lisinopril",
+        "Give lorazepam to ease the client's anxiety",
+        "Keep the client NPO",
+        "Leave the client briefly to collect intubation supplies from the supply room"
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "rationale": "New stridor means the airway is narrowing, so the nurse stays with the client, keeps them upright, keeps them NPO and has difficult-airway equipment, including a surgical airway kit, at the bedside because swelling can make intubation difficult. A sedative could depress breathing and remove the client's ability to protect the airway. Switching to an ARB is a later decision for the provider, made with caution, and is never given during an acute episode. The nurse does not leave a client with stridor; others bring the supplies. Lying flat worsens airway obstruction."
+    },
+    {
+      "id": "case_a5_lisinopril_6",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "ACE Inhibitors",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "caseId": "case_a5_lisinopril",
+      "caseStep": 6,
+      "update": "Day 2: The swelling resolved after observation in the intensive care unit without intubation. Lisinopril is listed as an allergy and the provider has started a different class of antihypertensive. The nurse evaluates discharge teaching.",
+      "stem": "For each client statement, specify whether it indicates understanding of the teaching or a need for further teaching.",
+      "matrixRows": [
+        "\"I should not take lisinopril or any other medicine ending in -pril again.\"",
+        "\"I will tell every provider and pharmacist that lisinopril made my tongue swell.\"",
+        "\"If my lips or tongue swell again, I will call 911 instead of waiting.\"",
+        "\"An antihistamine at home will stop the swelling if it happens again.\"",
+        "\"Since it took 3 weeks to happen, I could restart lisinopril safely later.\""
+      ],
+      "matrixColumns": [
+        "Indicates understanding",
+        "Needs further teaching"
+      ],
+      "matrixCorrect": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "rationale": "ACE-inhibitor angioedema is a class effect, so every ACE inhibitor is avoided and the reaction is reported to all providers and pharmacists. Recurrent swelling of the lips or tongue is an emergency that needs 911, not watchful waiting. Bradykinin-mediated swelling responds poorly to antihistamines, so relying on one at home is unsafe. A reaction that appears weeks into therapy can recur at any time, and re-exposure can be more severe, so restarting the drug is never appropriate."
+    },
+    {
+      "id": "case_a5_digoxin_1",
+      "batch": "a5",
+      "type": "trend",
+      "category": "pharm",
+      "clientNeeds": "Reduction of Risk Potential",
+      "topic": "Digoxin Toxicity",
+      "cjStep": "Recognize Cues",
+      "difficulty": 2,
+      "caseId": "case_a5_digoxin",
+      "caseStep": 1,
+      "stem": "Which trends increase the client's risk of digoxin toxicity or confirm it? Select all that apply.",
+      "options": [
+        "Digoxin level rising from 0.8 to 2.6 ng/mL",
+        "Sodium changing from 139 to 136 mEq/L",
+        "Creatinine rising from 1.1 to 1.9 mg/dL",
+        "Potassium falling from 4.2 to 2.9 mEq/L",
+        "Magnesium falling from 2.0 to 1.5 mg/dL",
+        "Glucose changing from 112 to 108 mg/dL"
+      ],
+      "correct": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "trendHeaders": [
+        "Lab",
+        "Clinic 3 months ago",
+        "Admission today"
+      ],
+      "trendRows": [
+        [
+          "Potassium (mEq/L)",
+          "4.2",
+          "2.9"
+        ],
+        [
+          "Magnesium (mg/dL)",
+          "2.0",
+          "1.5"
+        ],
+        [
+          "Creatinine (mg/dL)",
+          "1.1",
+          "1.9"
+        ],
+        [
+          "Sodium (mEq/L)",
+          "139",
+          "136"
+        ],
+        [
+          "Glucose (mg/dL)",
+          "112",
+          "108"
+        ],
+        [
+          "Digoxin (ng/mL)",
+          "0.8",
+          "2.6"
+        ]
+      ],
+      "rationale": "Digoxin competes with potassium at the sodium-potassium pump, so hypokalemia lets more digoxin bind and increases toxicity even at a given level; low magnesium has the same effect. Digoxin is cleared by the kidneys, so a creatinine that has nearly doubled means the drug is accumulating. A level of 2.6 ng/mL, drawn well after the last dose, is far above the 0.5 to 0.9 ng/mL target used in heart failure. Sodium of 136 mEq/L and glucose of 108 mg/dL are within normal limits and do not affect digoxin toxicity."
+    },
+    {
+      "id": "case_a5_digoxin_2",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Digoxin Toxicity",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "caseId": "case_a5_digoxin",
+      "caseStep": 2,
+      "stem": "For each finding, specify the cause it is most consistent with.",
+      "matrixRows": [
+        "Yellow-tinted vision with halos around lights",
+        "Nausea and loss of appetite for 3 days",
+        "Leg cramps and weakness climbing stairs",
+        "Prominent U waves on the ECG",
+        "Apical pulse 48/min with frequent PVCs",
+        "Trace ankle edema"
+      ],
+      "matrixColumns": [
+        "Digoxin toxicity",
+        "Hypokalemia",
+        "Chronic heart failure"
+      ],
+      "matrixCorrect": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "rationale": "Visual changes (yellow-green tint, halos) and anorexia with nausea are classic early signs of digoxin toxicity, and a slow ventricular rate with ectopy reflects digoxin's AV-node slowing and increased automaticity. Muscle cramps and weakness are the neuromuscular effects of low potassium, and U waves are its ECG signature. Trace ankle edema in a client with heart failure who has lost 2.2 kg on a higher diuretic dose reflects the chronic disease, not toxicity."
+    },
+    {
+      "id": "case_a5_digoxin_3",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Digoxin Toxicity",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 3,
+      "caseId": "case_a5_digoxin",
+      "caseStep": 3,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "The digoxin level of 2.6 ng/mL is {{1}}. Toxicity most likely developed now because of {{2}}, and the client's greatest immediate risk is {{3}}.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "within the therapeutic range for heart failure",
+            "uninterpretable because it was drawn too soon after a dose",
+            "low, which explains the atrial fibrillation",
+            "well above the 0.5 to 0.9 ng/mL target used for heart failure"
+          ],
+          "correct": 3
+        },
+        {
+          "options": [
+            "hypokalemia from the doubled furosemide dose plus reduced kidney clearance of digoxin",
+            "the apixaban dose",
+            "the metoprolol dose being too low",
+            "a high-sodium diet"
+          ],
+          "correct": 0
+        },
+        {
+          "options": [
+            "a gastrointestinal bleed",
+            "stroke from the atrial fibrillation",
+            "a life-threatening dysrhythmia",
+            "dehydration from vomiting"
+          ],
+          "correct": 2
+        }
+      ],
+      "rationale": "In heart failure the target digoxin concentration is about 0.5 to 0.9 ng/mL, because higher levels add risk without added benefit, so 2.6 ng/mL is toxic; the level was drawn 30 hours after the last dose, so it is interpretable. Doubling the furosemide dose without a potassium supplement dropped the potassium to 2.9 mEq/L, and the creatinine rise means the kidneys are clearing less digoxin; apixaban, sodium intake and the metoprolol dose did not cause this. With a heart rate of 48/min, frequent PVCs and hypokalemia, the immediate danger is heart block or a ventricular dysrhythmia, ahead of bleeding, stroke or dehydration."
+    },
+    {
+      "id": "case_a5_digoxin_4",
+      "batch": "a5",
+      "type": "bowtie",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Digoxin Toxicity",
+      "cjStep": "Generate Solutions",
+      "difficulty": 2,
+      "caseId": "case_a5_digoxin",
+      "caseStep": 4,
+      "stem": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take, and 2 parameters the nurse should monitor to assess progress.",
+      "bowtieConditions": [
+        "Digoxin toxicity worsened by hypokalemia",
+        "Viral gastroenteritis",
+        "Hyperkalemia from sacubitril-valsartan",
+        "Acute decompensated heart failure"
+      ],
+      "bowtieConditionCorrect": 0,
+      "bowtieActions": [
+        "Hold the digoxin and notify the provider",
+        "Encourage the client to increase sodium intake",
+        "Give the scheduled furosemide 40 mg",
+        "Give the digoxin with food to reduce nausea",
+        "Maintain continuous cardiac monitoring"
+      ],
+      "bowtieActionsCorrect": [
+        0,
+        4
+      ],
+      "bowtieParams": [
+        "Heart rate and rhythm",
+        "Serum potassium and magnesium",
+        "Serum digoxin level 1 hour after each dose",
+        "Blood glucose",
+        "Urine specific gravity"
+      ],
+      "bowtieParamsCorrect": [
+        0,
+        1
+      ],
+      "rationale": "A toxic digoxin level with low potassium, visual changes, nausea and bradycardia is digoxin toxicity worsened by hypokalemia; the lungs are clear, there is no fever or diarrhea, and the potassium is low rather than high. Digoxin is held and the provider notified, and the client needs continuous monitoring because the dysrhythmias of toxicity can change quickly. Another furosemide dose would drive the potassium lower, giving digoxin with food does nothing for toxicity, and extra sodium is harmful in heart failure. Potassium, magnesium and the heart rhythm show whether the risk is falling. A level drawn 1 hour after a dose reflects distribution, not steady state, and glucose and urine specific gravity do not track this problem."
+    },
+    {
+      "id": "case_a5_digoxin_5",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Digoxin Toxicity",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "caseId": "case_a5_digoxin",
+      "caseStep": 5,
+      "update": "1530: The ventricular rate falls to 40/min and the client feels lightheaded. The provider orders digoxin immune fab IV now per pharmacy dosing and potassium chloride 10 mEq in 100 mL IV over 1 hour for 4 doses, with potassium rechecked after the second dose.",
+      "stem": "Which actions should the nurse take? Select all that apply.",
+      "options": [
+        "Continue continuous cardiac monitoring",
+        "Give 20 mEq of potassium chloride IV push to correct the level faster",
+        "Give each potassium chloride dose on an infusion pump over 1 hour",
+        "Give the morning digoxin dose once the potassium is replaced",
+        "Recheck potassium after the digoxin immune fab and as ordered",
+        "Keep atropine and transcutaneous pacing available at the bedside",
+        "Use a serum digoxin level drawn 2 hours after the immune fab to decide whether more is needed"
+      ],
+      "correct": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "rationale": "Potassium chloride is always diluted and given by infusion pump, here at 10 mEq/hr; IV push potassium can cause cardiac arrest. Atropine and pacing must be ready for symptomatic bradycardia while the antidote works. Digoxin immune fab frees the sodium-potassium pump, so potassium moves back into cells and can fall further, which is why it is rechecked. Continuous monitoring continues throughout. Most laboratory assays measure total digoxin, including the drug bound to the fab fragments, so levels rise falsely after the antidote and must not guide further dosing. Digoxin stays held until the provider decides whether to resume it."
+    },
+    {
+      "id": "case_a5_digoxin_6",
+      "batch": "a5",
+      "type": "highlight",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Digoxin Toxicity",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "caseId": "case_a5_digoxin",
+      "caseStep": 6,
+      "update": "Day 2: The client received digoxin immune fab and all 4 potassium chloride doses. Digoxin and furosemide remain on hold.",
+      "stem": "Click to highlight the findings in the Day 2 nurses' note that indicate the client's condition is improving.",
+      "highlightSegments": [
+        {
+          "text": "Day 2 0800: Client slept through the night.",
+          "correct": false
+        },
+        {
+          "text": "Apical pulse 78/min; monitor shows atrial fibrillation without PVCs.",
+          "correct": true
+        },
+        {
+          "text": "Nausea resolved; ate 75% of breakfast.",
+          "correct": true
+        },
+        {
+          "text": "States, 'The yellow color is gone.'",
+          "correct": true
+        },
+        {
+          "text": "Potassium 4.0 mEq/L at 0600.",
+          "correct": true
+        },
+        {
+          "text": "Total serum digoxin level reported at 4.8 ng/mL.",
+          "correct": false
+        },
+        {
+          "text": "Daughter asks when the digoxin will be restarted.",
+          "correct": false
+        },
+        {
+          "text": "Trace ankle edema, unchanged.",
+          "correct": false
+        },
+        {
+          "text": "Will review the medication plan with the provider on rounds.",
+          "correct": false
+        }
+      ],
+      "rationale": "A heart rate of 78/min without ectopy, resolution of nausea and visual changes, and a potassium back in the normal range show that the toxicity and its precipitating factor have been reversed. The total digoxin level is expected to rise after the immune fab because the assay counts the bound, inactive drug, so it is neither improvement nor worsening and should not be acted on. The daughter's question is a teaching need, unchanged trace edema is baseline, and the plan to review medications is routine."
+    },
+    {
+      "id": "case_a5_nitrates_1",
+      "batch": "a5",
+      "type": "highlight",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Nitrates",
+      "cjStep": "Recognize Cues",
+      "difficulty": 2,
+      "caseId": "case_a5_nitrates",
+      "caseStep": 1,
+      "stem": "Click to highlight the findings that the nurse must act on before carrying out the chest pain protocol.",
+      "highlightSegments": [
+        {
+          "text": "Substernal pressure for 30 minutes, 7/10, radiating to the left jaw.",
+          "correct": true
+        },
+        {
+          "text": "Diaphoretic.",
+          "correct": true
+        },
+        {
+          "text": "Allergic to penicillin (rash).",
+          "correct": false
+        },
+        {
+          "text": "Takes tadalafil 5 mg every morning; last dose today at 0700.",
+          "correct": true
+        },
+        {
+          "text": "BP 148/88 mm Hg.",
+          "correct": false
+        },
+        {
+          "text": "SpO2 96% on room air.",
+          "correct": false
+        },
+        {
+          "text": "ECG: 1 mm ST depression in V4 to V6.",
+          "correct": true
+        },
+        {
+          "text": "Lives with a spouse.",
+          "correct": false
+        },
+        {
+          "text": "Last meal at 0730.",
+          "correct": false
+        }
+      ],
+      "rationale": "Ongoing substernal pressure radiating to the jaw with diaphoresis and new ST depression point to acute coronary syndrome and need action now. Tadalafil taken 3 hours ago changes the protocol, because nitrates are contraindicated within 48 hours of tadalafil. A penicillin allergy does not affect aspirin or nitroglycerin, the BP is adequate, an SpO2 of 96% means oxygen is not indicated by the protocol, and the social history and last meal are not urgent."
+    },
+    {
+      "id": "case_a5_nitrates_2",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Nitrates",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "caseId": "case_a5_nitrates",
+      "caseStep": 2,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "The chest pressure with ST depression is most consistent with {{1}}. Nitroglycerin releases nitric oxide, which raises cGMP in vascular smooth muscle, while tadalafil {{2}}; together they can cause {{3}}.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "a panic attack",
+            "esophageal spasm",
+            "myocardial ischemia from acute coronary syndrome",
+            "acute pericarditis"
+          ],
+          "correct": 2
+        },
+        {
+          "options": [
+            "blocks the PDE-5 enzyme that breaks cGMP down",
+            "blocks calcium channels in the heart",
+            "stimulates alpha-1 receptors",
+            "blocks beta-1 receptors"
+          ],
+          "correct": 0
+        },
+        {
+          "options": [
+            "hyperkalemia",
+            "bronchospasm",
+            "rebound hypertension",
+            "profound, prolonged hypotension"
+          ],
+          "correct": 3
+        }
+      ],
+      "rationale": "Exertional substernal pressure radiating to the jaw with diaphoresis and horizontal ST depression fits ischemia; pericarditis gives diffuse ST elevation and positional pain, and esophageal spasm or panic would not explain the ECG change. Nitroglycerin increases cGMP production and PDE-5 inhibitors stop its breakdown, so the vasodilation is amplified and can drop the BP severely enough to cause syncope, myocardial infarction or death. Tadalafil does not act on calcium channels or adrenergic receptors, and the interaction does not cause rebound hypertension, hyperkalemia or bronchospasm."
+    },
+    {
+      "id": "case_a5_nitrates_3",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Nitrates",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 2,
+      "caseId": "case_a5_nitrates",
+      "caseStep": 3,
+      "stem": "If the chest pain protocol is carried out exactly as written, which outcome is the client at greatest risk for?",
+      "options": [
+        "Severe hypotension from nitroglycerin given within 48 hours of tadalafil",
+        "Hypoxemia from withholding oxygen at an SpO2 of 96%",
+        "Gastrointestinal bleeding from a single dose of chewed aspirin",
+        "An allergic reaction to aspirin because of the penicillin allergy"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "The protocol's only safety check for nitroglycerin is a systolic BP of 90 mm Hg or higher, which this client meets, so the nurse could give it despite the tadalafil and cause profound hypotension that worsens coronary perfusion. One dose of aspirin carries little bleeding risk and is strongly indicated. Oxygen is not indicated at an SpO2 of 96% and withholding it causes no harm. A penicillin allergy does not cross-react with aspirin."
+    },
+    {
+      "id": "case_a5_nitrates_4",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Nitrates",
+      "cjStep": "Generate Solutions",
+      "difficulty": 3,
+      "caseId": "case_a5_nitrates",
+      "caseStep": 4,
+      "stem": "For each item in the chest pain protocol, specify whether it is indicated, contraindicated or non-essential for this client now.",
+      "matrixRows": [
+        "Aspirin 324 mg chewed",
+        "Nitroglycerin 0.4 mg sublingual",
+        "Repeat 12-lead ECG while pain continues",
+        "Oxygen by nasal cannula",
+        "Troponin now and in 2 hours",
+        "Isosorbide mononitrate 30 mg PO"
+      ],
+      "matrixColumns": [
+        "Indicated",
+        "Contraindicated",
+        "Non-essential"
+      ],
+      "matrixCorrect": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "rationale": "Chewed aspirin is indicated in suspected acute coronary syndrome and the client has no aspirin allergy. Every nitrate, sublingual or oral, is contraindicated within 48 hours of tadalafil (24 hours for sildenafil), so the nurse withholds nitroglycerin and tells the provider about the tadalafil so other ways of relieving the pain can be ordered. Serial ECGs and troponins are needed to detect evolving infarction. Oxygen is not indicated at an SpO2 of 96% because routine oxygen does not benefit clients who are not hypoxemic."
+    },
+    {
+      "id": "case_a5_nitrates_5",
+      "batch": "a5",
+      "type": "ordering",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Nitrates",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "caseId": "case_a5_nitrates",
+      "caseStep": 5,
+      "update": "Day 3: The client had a stent placed in the left anterior descending artery. The cardiologist and urologist have stopped tadalafil, and the client will go home with nitroglycerin 0.4 mg sublingual tablets as needed for chest pain.",
+      "stem": "The nurse teaches the client how to use sublingual nitroglycerin at home. Place the steps in the correct order.",
+      "options": [
+        "While waiting for emergency help, take another tablet every 5 minutes if pain continues, up to 3 tablets in total, as your provider instructed",
+        "Place one tablet under the tongue and let it dissolve",
+        "Call 911 if the pain is not better, or is worse, 5 minutes after the first tablet",
+        "Stop what you are doing and sit or lie down"
+      ],
+      "correct": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "rationale": "Resting first lowers myocardial oxygen demand and, because nitroglycerin can cause dizziness, sitting prevents a fall. One tablet is dissolved under the tongue. If the pain is not improved or is worse 5 minutes after that first tablet, the client calls 911 then, without waiting to take more tablets, because delay costs heart muscle. Further tablets every 5 minutes, up to 3 in total, are taken only while waiting for emergency help, as the provider has instructed."
+    },
+    {
+      "id": "case_a5_nitrates_6",
+      "batch": "a5",
+      "type": "extendedMultipleResponse",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Nitrates",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "caseId": "case_a5_nitrates",
+      "caseStep": 6,
+      "stem": "Which statements by the client indicate the discharge teaching was effective? Select all that apply.",
+      "options": [
+        "\"If the tablet doesn't tingle under my tongue, it means it isn't working.\"",
+        "\"I'll keep the tablets in their original glass bottle with the cap on tight.\"",
+        "\"A headache after a tablet means I'm allergic and should stop using them.\"",
+        "\"I'll tell the paramedics and emergency staff about every prostate or erection medicine I take.\"",
+        "\"I won't restart tadalafil or take sildenafil without asking my cardiologist, because they can't be combined with nitroglycerin.\"",
+        "\"I'll call 911 if my chest pain isn't better 5 minutes after the first tablet.\"",
+        "\"I'll carry a few loose tablets in my pocket so they are always handy.\"",
+        "\"I'll wait until I've taken all three tablets before calling for help.\""
+      ],
+      "correct": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "rationale": "The client understands the PDE-5 interaction, will disclose these drugs, which people often leave off medication lists, knows to call 911 at 5 minutes, and knows light, heat and moisture degrade the tablets. Waiting for three tablets before calling delays treatment of a possible heart attack. Many current tablets cause little or no tingling, so its absence does not mean the tablet has failed. Loose tablets in a pocket lose potency from body heat and moisture. Headache is a common, expected effect of vasodilation, not an allergy."
+    },
+    {
+      "id": "case_a5_furosemide_1",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Loop Diuretics",
+      "cjStep": "Recognize Cues",
+      "difficulty": 1,
+      "caseId": "case_a5_furosemide",
+      "caseStep": 1,
+      "stem": "Which admission findings indicate fluid volume excess? Select all that apply.",
+      "options": [
+        "Jugular venous distention at 45 degrees",
+        "Creatinine 1.1 mg/dL",
+        "Temperature 36.8 C (98.2 F)",
+        "Crackles to the mid-lung fields bilaterally",
+        "Weight 88.6 kg with a dry weight of 84.0 kg",
+        "3+ pitting edema of both lower legs",
+        "Sleeps on 3 pillows and wakes gasping at night",
+        "Potassium 4.2 mEq/L"
+      ],
+      "correct": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rationale": "A 4.6 kg gain over dry weight, pulmonary crackles, jugular venous distention, pitting edema and orthopnea with paroxysmal nocturnal dyspnea are all signs of excess fluid in the vascular and interstitial spaces. A normal potassium, temperature and creatinine do not indicate fluid excess, although potassium and creatinine become important baselines once diuresis starts."
+    },
+    {
+      "id": "case_a5_furosemide_2",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Loop Diuretics",
+      "cjStep": "Analyze Cues",
+      "difficulty": 2,
+      "caseId": "case_a5_furosemide",
+      "caseStep": 2,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "The client's weight is 4.6 kg above dry weight, which represents about {{1}} of retained fluid. The crackles and SpO2 of 89% on room air indicate {{2}}.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "4.6 L",
+            "9.2 L",
+            "460 mL",
+            "1 L"
+          ],
+          "correct": 0
+        },
+        {
+          "options": [
+            "an asthma exacerbation",
+            "pneumonia",
+            "pulmonary congestion from left-sided heart failure",
+            "a pulmonary embolism"
+          ],
+          "correct": 2
+        }
+      ],
+      "rationale": "One kilogram of acute weight gain is about 1 liter of fluid, so 4.6 kg is about 4.6 L, which is why daily weight is the best bedside measure of fluid status. Bilateral crackles with orthopnea, a high BNP and vascular congestion on x-ray show fluid backing up from a failing left ventricle into the lungs. The client has no fever or productive cough for pneumonia, no sudden pleuritic pain for embolism, and no wheezing for asthma."
+    },
+    {
+      "id": "case_a5_furosemide_3",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Loop Diuretics",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 2,
+      "caseId": "case_a5_furosemide",
+      "caseStep": 3,
+      "stem": "Which problem should the nurse address first?",
+      "options": [
+        "Knowledge deficit about the low-sodium diet",
+        "Impaired gas exchange from pulmonary congestion",
+        "Activity intolerance",
+        "Risk for impaired skin integrity from leg edema"
+      ],
+      "correct": [
+        1
+      ],
+      "rationale": "An SpO2 of 89% on room air with crackles to the mid-lungs is a breathing problem and comes first. Edematous skin needs protection and the client is fatigued, but neither threatens life now. Teaching about sodium matters for preventing readmission and is done once the client can breathe comfortably and absorb it."
+    },
+    {
+      "id": "case_a5_furosemide_4",
+      "batch": "a5",
+      "type": "bowtie",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Loop Diuretics",
+      "cjStep": "Generate Solutions",
+      "difficulty": 2,
+      "caseId": "case_a5_furosemide",
+      "caseStep": 4,
+      "stem": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take, and 2 parameters the nurse should monitor to assess progress.",
+      "bowtieConditions": [
+        "Hypovolemia",
+        "Acute decompensated heart failure with fluid overload",
+        "Community-acquired pneumonia",
+        "Acute kidney injury"
+      ],
+      "bowtieConditionCorrect": 1,
+      "bowtieActions": [
+        "Hold the furosemide until the potassium result returns",
+        "Infuse a 500 mL normal saline bolus",
+        "Encourage 3 L of oral fluid daily",
+        "Keep the client in high Fowler's position",
+        "Give furosemide 80 mg IV as prescribed"
+      ],
+      "bowtieActionsCorrect": [
+        3,
+        4
+      ],
+      "bowtieParams": [
+        "Serum calcium",
+        "Hemoglobin A1C",
+        "Daily weight on the same scale before breakfast",
+        "Blood glucose",
+        "Lung sounds and SpO2"
+      ],
+      "bowtieParamsCorrect": [
+        2,
+        4
+      ],
+      "rationale": "Weight gain, edema, crackles, jugular venous distention, a BNP of 1,480 pg/mL and congestion on x-ray describe decompensated heart failure; there is no fever for pneumonia, the creatinine is normal, and the client is overloaded, not volume depleted. IV furosemide removes the excess fluid and high Fowler's position eases breathing. Saline boluses and 3 L of oral fluid would worsen the overload against a 1.5 L restriction, and the admission potassium of 4.2 mEq/L is normal, so there is no reason to delay. Daily weight and lung sounds with SpO2 track fluid removal; glucose, calcium and A1C do not."
+    },
+    {
+      "id": "case_a5_furosemide_5",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Loop Diuretics",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "caseId": "case_a5_furosemide",
+      "caseStep": 5,
+      "update": "Day 3 0800: Weight 82.1 kg. Output exceeded intake by 6.1 L over 48 hours. The client is dizzy on standing and the mucous membranes are dry. Lungs clear. Sitting BP 88/54 mm Hg, HR 112/min; standing BP 76/46 mm Hg. Potassium 3.0 mEq/L, sodium 133 mEq/L, BUN 44 mg/dL, creatinine 1.8 mg/dL.",
+      "stem": "For each 0900 order, specify whether the nurse should implement it or hold it and contact the provider.",
+      "matrixRows": [
+        "Furosemide 80 mg IV",
+        "Lisinopril 10 mg PO",
+        "Potassium chloride 20 mEq PO",
+        "Fall precautions with assistance for every transfer",
+        "Daily weight and strict intake and output"
+      ],
+      "matrixColumns": [
+        "Implement",
+        "Hold and contact the provider"
+      ],
+      "matrixCorrect": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "rationale": "The client is now below dry weight with orthostatic hypotension, tachycardia, dry mucous membranes and a rising BUN and creatinine: over-diuresis with prerenal kidney injury. A sitting systolic BP of 88 mm Hg meets the written hold parameters for both furosemide (below 90) and lisinopril (below 95), so both are held and the provider is called. The potassium of 3.0 mEq/L needs the ordered supplement, and the provider should hear the value because more replacement is likely. Fall precautions protect a dizzy, hypotensive client, and weights with intake and output show how the volume recovers."
+    },
+    {
+      "id": "case_a5_furosemide_6",
+      "batch": "a5",
+      "type": "trend",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Loop Diuretics",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "caseId": "case_a5_furosemide",
+      "caseStep": 6,
+      "update": "The provider held furosemide and lisinopril, added potassium replacement and liberalized the fluid restriction. On Day 5, oral furosemide 40 mg daily is planned for discharge.",
+      "stem": "Based on the trended data, which conclusion should the nurse draw?",
+      "options": [
+        "The kidney injury is worsening",
+        "The potassium is still low and needs an IV potassium bolus",
+        "Fluid overload is returning and furosemide 80 mg IV should be restarted",
+        "The client is recovering from over-diuresis without signs of renewed fluid overload"
+      ],
+      "correct": [
+        3
+      ],
+      "trendHeaders": [
+        "Day",
+        "Weight (kg)",
+        "Sitting BP (mm Hg)",
+        "Creatinine (mg/dL)",
+        "Potassium (mEq/L)",
+        "Orthostatic dizziness"
+      ],
+      "trendRows": [
+        [
+          "3",
+          "82.1",
+          "88/54",
+          "1.8",
+          "3.0",
+          "Yes"
+        ],
+        [
+          "4",
+          "82.9",
+          "104/64",
+          "1.5",
+          "3.6",
+          "Mild"
+        ],
+        [
+          "5",
+          "83.4",
+          "114/70",
+          "1.2",
+          "4.1",
+          "No"
+        ]
+      ],
+      "rationale": "The BP and creatinine have returned toward baseline, potassium is normal, the dizziness has resolved, and the weight has risen only 1.3 kg to just below the 84.0 kg dry weight, so volume has been restored without overload. Regaining weight that was lost below dry weight is not recurrent overload, and the lungs were clear. The creatinine is falling, not rising. A potassium of 4.1 mEq/L is normal, and potassium is never given as an IV bolus."
+    },
+    {
+      "id": "a5_bb_001",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 2,
+      "stem": "A client with moderate persistent asthma is prescribed propranolol for essential tremor. Which reason should the nurse give the provider when clarifying the prescription?",
+      "options": [
+        "Propranolol stimulates beta-2 receptors and causes tachycardia",
+        "Propranolol is not effective for tremor",
+        "Propranolol interacts with all inhaled corticosteroids",
+        "Propranolol blocks beta-2 receptors in the airways and can trigger bronchospasm"
+      ],
+      "correct": [
+        3
+      ],
+      "rationale": "Propranolol is nonselective, so it blocks beta-2 receptors in bronchial smooth muscle as well as beta-1 receptors in the heart, which can cause bronchospasm and blunt the response to albuterol. It blocks rather than stimulates beta receptors and slows the heart. It has no specific interaction with inhaled corticosteroids. Propranolol is in fact a first-line drug for essential tremor, which is why the concern is safety, not effectiveness."
+    },
+    {
+      "id": "a5_bb_002",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "The nurse is teaching a client who has been prescribed metoprolol succinate for hypertension after a myocardial infarction. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Take two tablets the next day if you miss a dose",
+        "Change position slowly, especially when getting out of bed",
+        "Do not stop taking the medication suddenly",
+        "Stop the medication if you feel tired during the first week",
+        "Avoid all foods that contain potassium",
+        "Report new shortness of breath, swelling of the ankles or a weight gain of more than 1 kg in a day",
+        "If you have diabetes, check your glucose when you feel sweaty, confused or unusually tired"
+      ],
+      "correct": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "rationale": "Stopping a beta blocker suddenly can cause rebound tachycardia, hypertension and angina, so it is tapered under the provider's direction. Orthostatic dizziness is common, so slow position changes prevent falls. New dyspnea, edema or rapid weight gain can signal heart failure. Beta blockers mask tremor and palpitations, so sweating, confusion and fatigue are the cues to check glucose. Missed doses are never doubled, early fatigue usually improves and should be reported rather than acted on alone, and metoprolol does not require potassium restriction."
+    },
+    {
+      "id": "a5_bb_003",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Beta Blockers",
+      "cjStep": "Prioritize Hypotheses",
+      "difficulty": 2,
+      "stem": "A client with coronary artery disease ran out of metoprolol tartrate 3 days ago. The client now reports chest tightness at rest. HR 118/min, BP 168/98 mm Hg. Which explanation is most likely?",
+      "options": [
+        "An allergic reaction to the last dose of metoprolol",
+        "Rebound sympathetic activity from abrupt beta-blocker withdrawal",
+        "Expected anxiety about running out of medication",
+        "Hypoglycemia unmasked by stopping the beta blocker"
+      ],
+      "correct": [
+        1
+      ],
+      "rationale": "Long-term beta blockade up-regulates beta receptors, so stopping suddenly exposes the heart to an exaggerated catecholamine response: tachycardia, hypertension and angina, sometimes infarction. Allergy would not appear 3 days after the last dose. Attributing chest tightness to anxiety would delay care for possible ischemia. Stopping a beta blocker does not cause hypoglycemia; the drug only masks its warning signs."
+    },
+    {
+      "id": "a5_bb_004",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 1,
+      "stem": "A client is prescribed atenolol 50 mg PO daily, with the written instruction 'Hold for apical pulse less than 60/min and notify the provider.' The nurse counts an apical pulse of 56/min for 1 full minute. BP is 122/74 mm Hg and the client has no symptoms. Which action should the nurse take?",
+      "options": [
+        "Hold the dose, document the reason and notify the provider",
+        "Give half the dose and recheck the pulse in 1 hour",
+        "Recheck the pulse in 2 hours and give the dose if it is above 50/min",
+        "Give the dose because the client has no symptoms"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "The prescription contains its own hold parameter, and a pulse of 56/min meets it, so the nurse holds the dose, documents the pulse and reason, and notifies the provider as written. The absence of symptoms does not override a written hold order. The nurse cannot change the dose without a new prescription, and inventing a new threshold of 50/min replaces the provider's parameter with the nurse's own."
+    },
+    {
+      "id": "a5_bb_005",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "Metoprolol tartrate 25 mg PO is prescribed every 12 hours: 'Hold for apical pulse less than 60/min or systolic BP less than 100 mm Hg.' For each set of findings, specify the nurse's action.",
+      "matrixRows": [
+        "Apical pulse 72/min, BP 124/78 mm Hg",
+        "Apical pulse 56/min, BP 130/80 mm Hg",
+        "Apical pulse 88/min, BP 96/60 mm Hg",
+        "Apical pulse 61/min, BP 102/64 mm Hg"
+      ],
+      "matrixColumns": [
+        "Give the dose",
+        "Hold and notify the provider"
+      ],
+      "matrixCorrect": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "rationale": "The written parameters are the rule: hold when the pulse is below 60/min or the systolic BP is below 100 mm Hg. A pulse of 72/min with a systolic of 124 meets neither, so the dose is given. A pulse of 56/min meets the heart-rate criterion even though the BP is fine, and a systolic of 96 meets the BP criterion even though the pulse is fine, so both are held and reported. A pulse of 61/min with a systolic of 102 is close to the limits but above both, so the dose is given and the trend is watched."
+    },
+    {
+      "id": "a5_bb_006",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Beta Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 3,
+      "stem": "A client is brought to the emergency department after taking a large number of propranolol tablets. HR 38/min, BP 72/40 mm Hg, glucose 52 mg/dL. Atropine has had little effect. Which medication should the nurse anticipate as a specific treatment for beta-blocker overdose?",
+      "options": [
+        "Glucagon IV",
+        "Protamine sulfate IV",
+        "Flumazenil IV",
+        "Naloxone IV"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "Glucagon raises intracellular cAMP through its own receptor, bypassing the blocked beta receptors to increase heart rate and contractility, and it also raises glucose; vomiting is common, so airway protection is planned. Naloxone reverses opioids, flumazenil reverses benzodiazepines, and protamine reverses heparin, so none treats beta blockade."
+    },
+    {
+      "id": "a5_bb_007",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "A client with heart failure with reduced ejection fraction is starting carvedilol 3.125 mg PO twice daily. Which instruction should the nurse give?",
+      "options": [
+        "Expect your breathing to improve within 24 hours",
+        "Take each dose with food",
+        "Increase the dose yourself if you still feel short of breath",
+        "Take it on an empty stomach for best absorption"
+      ],
+      "correct": [
+        1
+      ],
+      "rationale": "Taking carvedilol with food slows its absorption and reduces orthostatic hypotension, a common problem because it also blocks alpha-1 receptors. An empty stomach increases that risk. In heart failure, beta blockers are started at low doses and increased slowly by the provider; benefit takes weeks to months, and symptoms can briefly worsen at first, so dose changes are never self-directed."
+    },
+    {
+      "id": "a5_bb_008",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 2,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "A client with type 1 diabetes started atenolol last month. Beta blockers can blunt the {{1}} that usually warn of hypoglycemia, but {{2}} is preserved, so the nurse teaches the client to {{3}}.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "tremor and rapid heartbeat",
+            "frequent urination",
+            "hunger and thirst",
+            "headache and blurred vision"
+          ],
+          "correct": 0
+        },
+        {
+          "options": [
+            "sweating",
+            "tachycardia",
+            "tremor",
+            "anxiety"
+          ],
+          "correct": 0
+        },
+        {
+          "options": [
+            "skip insulin on days the pulse is slow",
+            "stop the atenolol before exercise",
+            "check the glucose whenever sweating, confusion or unusual tiredness occurs",
+            "rely on a racing heartbeat as the main warning sign"
+          ],
+          "correct": 2
+        }
+      ],
+      "rationale": "Tremor, palpitations and anxiety in hypoglycemia are beta-adrenergic responses, so beta blockers dampen them; hunger is not blunted, and thirst and urination are signs of high glucose. Sweating is driven by sympathetic cholinergic fibers and persists, so sweating or neurologic signs become the cue to test. Stopping the beta blocker or skipping insulin without the provider is unsafe, and a racing heartbeat is exactly the sign the drug hides."
+    },
+    {
+      "id": "a5_bb_009",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Recognize Cues",
+      "difficulty": 3,
+      "stem": "The nurse reviews new prescriptions for propranolol. For which clients should the nurse contact the provider before giving the first dose? Select all that apply.",
+      "options": [
+        "A client with severe asthma who uses albuterol daily",
+        "A client with sinus bradycardia at 46/min",
+        "A client with thyrotoxicosis and a pulse of 124/min",
+        "A client with hypertension and a pulse of 84/min",
+        "A client with acute pulmonary edema from decompensated heart failure",
+        "A client taking it for migraine prevention",
+        "A client with second-degree type II AV block and no pacemaker"
+      ],
+      "correct": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "rationale": "Nonselective beta blockade can trigger bronchospasm in asthma, worsen sinus bradycardia, and progress second-degree type II block to complete heart block without a pacemaker, and its negative inotropy can worsen acutely decompensated heart failure. Hypertension with a pulse of 84/min, migraine prevention and the tachycardia and tremor of thyrotoxicosis are all accepted uses of propranolol."
+    },
+    {
+      "id": "a5_bb_010",
+      "batch": "a5",
+      "type": "highlight",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Recognize Cues",
+      "difficulty": 2,
+      "stem": "Click to highlight the findings in the home health note that the nurse should report to the provider.",
+      "highlightSegments": [
+        {
+          "text": "Home visit: client with heart failure, 2 weeks after metoprolol succinate was increased to 100 mg daily.",
+          "correct": false
+        },
+        {
+          "text": "Takes medications from a weekly pill organizer; all doses taken.",
+          "correct": false
+        },
+        {
+          "text": "Weight 2.1 kg higher than at the last visit 4 days ago.",
+          "correct": true
+        },
+        {
+          "text": "Now sleeps in a recliner because lying flat causes shortness of breath.",
+          "correct": true
+        },
+        {
+          "text": "Apical pulse 64/min, regular.",
+          "correct": false
+        },
+        {
+          "text": "Nearly fell when standing up from the toilet yesterday.",
+          "correct": true
+        },
+        {
+          "text": "BP 108/66 mm Hg sitting.",
+          "correct": false
+        },
+        {
+          "text": "Says the tiredness from the dose increase is 'a little better than last week.'",
+          "correct": false
+        },
+        {
+          "text": "Eating a low-sodium diet prepared by a daughter.",
+          "correct": false
+        }
+      ],
+      "rationale": "A gain of 2.1 kg in 4 days and new orthopnea show fluid retention, which can occur when a beta blocker is increased in heart failure and needs the provider's attention, often a diuretic adjustment. A near fall on standing suggests symptomatic orthostatic hypotension. A pulse of 64/min and a BP of 108/66 mm Hg are acceptable for a client on a beta blocker, improving fatigue is expected after a dose increase, and good adherence and diet are positive findings."
+    },
+    {
+      "id": "a5_bb_011",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "stem": "A client in the intensive care unit is receiving an esmolol infusion for rate control. The BP falls to 80/46 mm Hg and the client reports lightheadedness. Which action should the nurse take first?",
+      "options": [
+        "Reduce the infusion by half and recheck in 1 hour",
+        "Stop the esmolol infusion",
+        "Give glucagon IV",
+        "Place the client in high Fowler's position"
+      ],
+      "correct": [
+        1
+      ],
+      "rationale": "Esmolol has a half-life of about 9 minutes, so stopping the infusion reverses its effects within 10 to 30 minutes; the nurse then notifies the provider. Glucagon is for severe beta-blocker toxicity that does not resolve and is not needed first for a drug that wears off this quickly. High Fowler's position worsens hypotension. Halving the infusion and waiting an hour leaves a symptomatic client hypotensive."
+    },
+    {
+      "id": "a5_bb_012",
+      "batch": "a5",
+      "type": "trend",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 2,
+      "stem": "A client with atrial fibrillation was started on metoprolol tartrate for rate control. The provider's goal is a resting heart rate below 110/min. Based on the trended data, which conclusion should the nurse draw?",
+      "options": [
+        "The BP decrease shows the client is becoming hypotensive",
+        "Rate control is effective and the client is tolerating the medication",
+        "The client is developing bradycardia and the dose should be held",
+        "The rate is not yet controlled and the dose should be increased"
+      ],
+      "correct": [
+        1
+      ],
+      "trendHeaders": [
+        "Day",
+        "Resting HR (/min)",
+        "BP (mm Hg)",
+        "Client report"
+      ],
+      "trendRows": [
+        [
+          "1",
+          "132",
+          "138/84",
+          "Palpitations, short of breath walking"
+        ],
+        [
+          "2",
+          "104",
+          "128/78",
+          "Palpitations less often"
+        ],
+        [
+          "3",
+          "86",
+          "122/76",
+          "Walked the hallway twice without symptoms"
+        ]
+      ],
+      "rationale": "The resting heart rate has fallen from 132 to 86/min, inside the provider's goal, and the client's symptoms and activity tolerance have improved, so the medication is working. A rate of 86/min is not bradycardia, a BP of 122/76 mm Hg is not hypotension, and the rate has already met the target, so no increase is needed."
+    },
+    {
+      "id": "a5_bb_013",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Safety and Infection Control",
+      "topic": "Beta Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 2,
+      "stem": "A client receives labetalol 20 mg IV for a BP of 192/112 mm Hg. Which nursing action is most important after the dose?",
+      "options": [
+        "Restrict the client's fluid intake to 500 mL for the next 24 hours",
+        "Keep the client in bed and assist with the first time getting up",
+        "Encourage the client to walk to promote circulation",
+        "Give a second dose if the BP is still elevated after 1 minute"
+      ],
+      "correct": [
+        1
+      ],
+      "rationale": "Labetalol blocks alpha-1 as well as beta receptors, so orthostatic hypotension is common after IV doses; the client stays in bed and is helped to get up the first time while BP is monitored. Early walking invites a fall. A severe fluid restriction has no basis here. IV labetalol takes about 5 to 15 minutes to reach its peak effect, so repeat doses are given only as prescribed after reassessment, not after 1 minute."
+    },
+    {
+      "id": "a5_bb_014",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "stem": "An older adult who uses timolol eye drops for glaucoma reports dizziness and a pulse of 50/min. The client takes no other heart medications. Which explanation should the nurse consider first?",
+      "options": [
+        "Systemic absorption of timolol through the nasolacrimal duct",
+        "Increased intraocular pressure lowering the heart rate",
+        "An unrelated inner-ear problem, since eye drops act only on the eye",
+        "Hyperkalemia caused by the eye drops"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "Timolol is a nonselective beta blocker, and drops drained through the nasolacrimal duct are absorbed through the nasal mucosa directly into the circulation, which can cause bradycardia, dizziness and bronchospasm. Teaching the client to press on the inner corner of the eye for 1 to 2 minutes after each drop reduces this. Eye drops are not limited to the eye, timolol drops do not cause hyperkalemia, and raised eye pressure does not slow the heart."
+    },
+    {
+      "id": "a5_bb_015",
+      "batch": "a5",
+      "type": "numeric",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "stem": "Esmolol is prescribed at 50 mcg/kg/min for a client who weighs 80 kg. The infusion contains esmolol 2,500 mg in 250 mL. At what rate should the nurse set the infusion pump? Round to the nearest whole number.",
+      "numericAnswer": 24.0,
+      "unit": "mL/hr",
+      "rationale": "The dose is 50 mcg/kg/min x 80 kg = 4,000 mcg/min, which is 4 mg/min or 240 mg/hr. The concentration is 2,500 mg / 250 mL = 10 mg/mL, so 240 mg/hr / 10 mg/mL = 24 mL/hr. Forgetting to convert minutes to hours gives 0.4 mL, and forgetting to convert micrograms to milligrams gives 24,000 mL/hr, both of which an infusion pump check should catch."
+    },
+    {
+      "id": "a5_bb_016",
+      "batch": "a5",
+      "type": "ordering",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Beta Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 1,
+      "stem": "The nurse is preparing to give oral metoprolol tartrate, which has a written hold parameter. Place the steps in the correct order.",
+      "options": [
+        "Document the apical pulse and BP with the administration",
+        "Identify the client using two identifiers",
+        "Give the medication",
+        "Count the apical pulse for 1 full minute and measure the BP",
+        "Compare the findings with the hold parameter written in the prescription"
+      ],
+      "correct": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      "rationale": "The client is identified with two identifiers first so the assessment and medication belong to the right person. The apical pulse is counted for a full minute, because irregular rhythms are miscounted over shorter periods, and the BP is measured. Those values are compared with the parameter exactly as the provider wrote it; only if neither criterion is met is the medication given. The pulse and BP are documented with the administration so the next nurse can see the trend."
+    },
+    {
+      "id": "a5_ccb_001",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 2,
+      "stem": "A client who started amlodipine 10 mg daily 6 weeks ago reports ankle swelling that is worse at the end of the day. Weight is unchanged, lungs are clear and there is no jugular venous distention. Which explanation should the nurse give?",
+      "options": [
+        "Amlodipine dilates small arteries more than veins, so fluid leaks into the ankles; report it to the provider, who may adjust the treatment",
+        "The swelling means you are allergic to amlodipine and should stop it now",
+        "The swelling shows heart failure and you need a diuretic tonight",
+        "The swelling is caused by eating too much potassium"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "Dose-related ankle edema is the most common side effect of dihydropyridine calcium channel blockers: arteriolar dilation raises capillary pressure and fluid shifts into the tissues. It responds poorly to diuretics and is reported so the provider can lower the dose or change therapy. Stable weight, clear lungs and no jugular venous distention do not suggest heart failure, the swelling is not allergic, and it is not caused by potassium intake."
+    },
+    {
+      "id": "a5_ccb_002",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "A client prescribed felodipine extended-release for hypertension drinks a large glass of grapefruit juice every morning. Which response by the nurse is appropriate?",
+      "options": [
+        "Grapefruit juice is fine because it only interacts with antibiotics",
+        "Avoid grapefruit and grapefruit juice, because they raise felodipine levels and can cause low BP, flushing and swelling",
+        "Drink the juice at night instead and take felodipine in the morning",
+        "Grapefruit juice helps felodipine work better, so continue it"
+      ],
+      "correct": [
+        1
+      ],
+      "rationale": "Grapefruit inhibits CYP3A4 in the gut wall for more than 24 hours, and felodipine is one of the drugs most affected, with levels that can rise several-fold, causing hypotension, tachycardia, flushing and edema. The effect is not limited to antibiotics. Because the inhibition lasts more than a day, separating the times does not prevent it. Higher, unpredictable drug levels are a safety problem, not a benefit."
+    },
+    {
+      "id": "a5_ccb_003",
+      "batch": "a5",
+      "type": "matrix",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 3,
+      "stem": "The nurse is preparing discharge teaching about grapefruit. For each medication, specify the teaching the nurse should give.",
+      "matrixRows": [
+        "Felodipine",
+        "Nifedipine extended-release",
+        "Amlodipine",
+        "Metoprolol succinate"
+      ],
+      "matrixColumns": [
+        "Teach the client to avoid grapefruit",
+        "No routine grapefruit restriction"
+      ],
+      "matrixCorrect": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "rationale": "Grapefruit teaching is drug-specific, not a rule for the whole class. Felodipine and nifedipine are extensively broken down by intestinal CYP3A4, and their labeling advises against grapefruit because levels rise markedly. Amlodipine is largely absorbed intact, and its labeling reports no significant change in exposure with grapefruit juice, so it carries no routine restriction. Metoprolol is cleared by CYP2D6, which grapefruit does not meaningfully inhibit. The nurse still checks the current drug information for each prescription."
+    },
+    {
+      "id": "a5_ccb_004",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Basic Care and Comfort",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 1,
+      "stem": "An older adult taking verapamil extended-release for hypertension reports having a bowel movement only every 4 days since starting the drug. Which recommendation should the nurse make first?",
+      "options": [
+        "Take a stimulant laxative every day indefinitely",
+        "Reduce fluid intake to avoid swelling",
+        "Stop the verapamil until the bowels move",
+        "Increase fluid and fiber intake and stay active, and tell the provider if it persists"
+      ],
+      "correct": [
+        3
+      ],
+      "rationale": "Verapamil relaxes intestinal smooth muscle, and constipation is its most common side effect, especially in older adults; fluids, fiber and activity are first-line measures, and the provider is told if they fail. Stopping an antihypertensive without the provider risks uncontrolled BP. Daily stimulant laxatives indefinitely are not first-line, and restricting fluids worsens constipation."
+    },
+    {
+      "id": "a5_ccb_005",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Recognize Cues",
+      "difficulty": 3,
+      "stem": "Diltiazem extended-release is newly prescribed for several clients. For which clients should the nurse contact the provider before giving the first dose? Select all that apply.",
+      "options": [
+        "A client with heart failure and an ejection fraction of 25%",
+        "A client with sinus bradycardia at 48/min",
+        "A client with a systolic BP of 84 mm Hg",
+        "A client with hypertension and a pulse of 88/min",
+        "A client with stable angina",
+        "A client with atrial fibrillation and a ventricular rate of 126/min",
+        "A client with second-degree type II AV block and no pacemaker"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "rationale": "Diltiazem slows the SA and AV nodes and depresses contractility, so it can worsen sinus bradycardia, advance second-degree type II block to complete block, precipitate decompensation in heart failure with reduced ejection fraction, and deepen hypotension. Rate control of atrial fibrillation, stable angina and hypertension with a normal pulse are standard indications."
+    },
+    {
+      "id": "a5_ccb_006",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Safety and Infection Control",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "stem": "Which prescription should the nurse question?",
+      "options": [
+        "Diltiazem extended-release 180 mg PO daily for atrial fibrillation, HR 88/min",
+        "Verapamil extended-release 180 mg PO daily for hypertension, HR 76/min, BP 146/90 mm Hg",
+        "Nifedipine immediate-release 10 mg, capsule to be bitten and swallowed, for an asymptomatic BP of 184/104 mm Hg",
+        "Amlodipine 5 mg PO daily for a client with hypertension, BP 152/92 mm Hg"
+      ],
+      "correct": [
+        2
+      ],
+      "rationale": "Immediate-release nifedipine given by biting or sublingually lowers BP abruptly and unpredictably and has been linked to stroke, myocardial infarction and death, so it is not used for hypertensive urgency; an asymptomatic elevated BP is lowered gradually. The amlodipine, diltiazem and verapamil prescriptions match their indications, and the heart rates and BPs listed are appropriate for giving them."
+    },
+    {
+      "id": "a5_ccb_007",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "A client who has had a stroke and now has dysphagia is prescribed nifedipine extended-release 60 mg daily. The nurse cannot give the tablet whole. Which action should the nurse take?",
+      "options": [
+        "Contact the provider and pharmacist for a formulation that can be given safely",
+        "Omit the dose until the client can swallow tablets",
+        "Crush the tablet and mix it with applesauce",
+        "Dissolve the tablet in water and give it by syringe"
+      ],
+      "correct": [
+        0
+      ],
+      "rationale": "Crushing or dissolving an extended-release tablet releases the whole day's dose at once, which can cause severe hypotension and reflex tachycardia, so the provider and pharmacist are contacted for a different drug or formulation. Simply omitting an antihypertensive without the provider leaves BP uncontrolled after a stroke."
+    },
+    {
+      "id": "a5_ccb_008",
+      "batch": "a5",
+      "type": "numeric",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "A diltiazem IV bolus of 0.25 mg/kg over 2 minutes is prescribed for a client with atrial fibrillation with rapid ventricular response who weighs 84 kg. How many milligrams should the nurse give? Round to the nearest whole number.",
+      "numericAnswer": 21.0,
+      "unit": "mg",
+      "rationale": "0.25 mg/kg x 84 kg = 21 mg, given over 2 minutes with continuous ECG and BP monitoring. Giving it faster than ordered increases the risk of hypotension and bradycardia. Common errors are using 0.35 mg/kg, which is the repeat dose in some protocols, or calculating with the weight in pounds."
+    },
+    {
+      "id": "a5_ccb_009",
+      "batch": "a5",
+      "type": "cloze",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 2,
+      "stem": "Complete the following sentences by choosing from the lists of options.",
+      "clozeText": "Amlodipine is a dihydropyridine that acts mainly on {{1}} and can cause {{2}}. Diltiazem and verapamil act mainly on {{3}}, so the nurse checks the heart rate before each dose.",
+      "clozeBlanks": [
+        {
+          "options": [
+            "the renal tubules",
+            "bronchial smooth muscle",
+            "the AV node",
+            "arterial smooth muscle"
+          ],
+          "correct": 3
+        },
+        {
+          "options": [
+            "bradycardia and heart block",
+            "flushing, headache and reflex tachycardia",
+            "hyperkalemia",
+            "bronchospasm"
+          ],
+          "correct": 1
+        },
+        {
+          "options": [
+            "the SA and AV nodes and the myocardium",
+            "the venous system only",
+            "the beta-2 receptors in the lungs",
+            "the loop of Henle"
+          ],
+          "correct": 0
+        }
+      ],
+      "rationale": "Dihydropyridines such as amlodipine and nifedipine relax arterial smooth muscle, so vasodilation causes flushing, headache, ankle edema and sometimes reflex tachycardia; they have little effect on conduction. Diltiazem and verapamil act on the SA and AV nodes and the myocardium, so they slow the heart rate and conduction and can cause bradycardia or block, which is why the pulse is checked before each dose. Calcium channel blockers do not act on beta-2 receptors or the renal tubules and do not cause hyperkalemia."
+    },
+    {
+      "id": "a5_ccb_010",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Physiological Adaptation",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Generate Solutions",
+      "difficulty": 3,
+      "stem": "A client arrives after an intentional overdose of verapamil extended-release. HR 42/min, BP 74/40 mm Hg, glucose 248 mg/dL. Which medication should the nurse anticipate as a specific early treatment?",
+      "options": [
+        "Potassium chloride IV",
+        "Digoxin immune fab",
+        "Calcium gluconate or calcium chloride IV",
+        "Naloxone IV"
+      ],
+      "correct": [
+        2
+      ],
+      "rationale": "In calcium channel blocker overdose, IV calcium increases the calcium gradient across the blocked channels and can improve contractility and BP; high-dose insulin with dextrose and vasopressors are often added. The high glucose reflects the drug blocking insulin release from the pancreas. Digoxin immune fab treats digoxin toxicity, naloxone reverses opioids, and potassium does not reverse calcium channel blockade."
+    },
+    {
+      "id": "a5_ccb_011",
+      "batch": "a5",
+      "type": "highlight",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Recognize Cues",
+      "difficulty": 3,
+      "stem": "Click to highlight the findings in the home health note that require follow-up.",
+      "highlightSegments": [
+        {
+          "text": "Home visit: client with atrial fibrillation who takes digoxin 0.125 mg daily.",
+          "correct": false
+        },
+        {
+          "text": "Verapamil extended-release was added by a new cardiologist 10 days ago.",
+          "correct": true
+        },
+        {
+          "text": "Apical pulse 50/min.",
+          "correct": true
+        },
+        {
+          "text": "Reports nausea and no appetite for 3 days.",
+          "correct": true
+        },
+        {
+          "text": "Says the television 'looks yellowish lately.'",
+          "correct": true
+        },
+        {
+          "text": "BP 118/72 mm Hg.",
+          "correct": false
+        },
+        {
+          "text": "Lungs clear; no edema.",
+          "correct": false
+        },
+        {
+          "text": "Uses a weekly pill organizer filled by a daughter.",
+          "correct": false
+        }
+      ],
+      "rationale": "Verapamil reduces the clearance of digoxin and can raise its level substantially, and it also slows AV conduction, so starting it 10 days ago is the key cue. A pulse of 50/min, anorexia with nausea, and yellow-tinted vision are classic signs of digoxin toxicity, and the nurse should report them for a digoxin level and medication review. A normal BP, clear lungs without edema and a filled pill organizer are reassuring."
+    },
+    {
+      "id": "a5_ccb_012",
+      "batch": "a5",
+      "type": "trend",
+      "category": "pharm",
+      "clientNeeds": "Reduction of Risk Potential",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Analyze Cues",
+      "difficulty": 3,
+      "stem": "A client in sinus rhythm is taking diltiazem extended-release for angina, and the dose was increased on Day 1. Based on the trended data, which action should the nurse take?",
+      "options": [
+        "Document the findings as the expected therapeutic effect",
+        "Increase the client's fluid intake",
+        "Report the lengthening PR interval and slowing heart rate to the provider before the next dose",
+        "Give the next dose because the BP is within normal limits"
+      ],
+      "correct": [
+        2
+      ],
+      "trendHeaders": [
+        "Day",
+        "HR (/min)",
+        "PR interval (seconds)",
+        "BP (mm Hg)"
+      ],
+      "trendRows": [
+        [
+          "1",
+          "78",
+          "0.18",
+          "134/82"
+        ],
+        [
+          "3",
+          "66",
+          "0.22",
+          "126/78"
+        ],
+        [
+          "5",
+          "58",
+          "0.28",
+          "118/74"
+        ]
+      ],
+      "rationale": "The PR interval has lengthened from 0.18 to 0.28 seconds (first-degree AV block, which starts above 0.20 seconds) while the heart rate has fallen, showing progressive AV-node slowing from the higher dose that could advance to a higher-grade block; the provider needs this before the next dose. A normal BP does not make the conduction change safe. Fluids do not affect AV conduction. Some slowing is expected, but a steadily lengthening PR interval is a change to report, not to document as expected."
+    },
+    {
+      "id": "a5_ccb_013",
+      "batch": "a5",
+      "type": "selectAll",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 2,
+      "stem": "The nurse is teaching a client who has been prescribed nifedipine extended-release for hypertension. Which instructions should the nurse include? Select all that apply.",
+      "options": [
+        "Change position slowly to prevent dizziness",
+        "Avoid grapefruit and grapefruit juice",
+        "You may see the empty tablet shell in your stool",
+        "Take a double dose the next day if you miss one",
+        "Swallow the tablet whole; do not crush, split or chew it",
+        "Brush and floss daily and keep dental appointments",
+        "Stop the tablets if your ankles swell"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "rationale": "Extended-release nifedipine must be swallowed whole to avoid dose dumping, vasodilation causes orthostatic dizziness, gingival overgrowth is a known effect that good oral hygiene reduces, nifedipine levels rise markedly with grapefruit, and some extended-release tablets pass an intact shell in the stool, which is harmless. Doses are never doubled, and ankle swelling is reported to the provider rather than handled by stopping the drug, which could let the BP rebound."
+    },
+    {
+      "id": "a5_ccb_014",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Safety and Infection Control",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Take Action",
+      "difficulty": 3,
+      "stem": "A client with an aneurysmal subarachnoid hemorrhage is prescribed nimodipine 60 mg every 4 hours. The client cannot swallow capsules and has a nasogastric tube. Which action by the nurse is correct?",
+      "options": [
+        "Hold nimodipine until the client can swallow",
+        "Give the capsule contents IV push slowly over 5 minutes",
+        "Draw the liquid out of the capsule and give it through the IV line",
+        "Give the oral solution or contents prepared by pharmacy through the nasogastric tube, never by any IV route"
+      ],
+      "correct": [
+        3
+      ],
+      "rationale": "Nimodipine is given to reduce harm from cerebral vasospasm after subarachnoid hemorrhage, and it is given only by mouth or enteral tube; capsule contents injected IV have caused cardiac arrest and death. When the client cannot swallow, the nurse uses the oral solution or a pharmacy-prepared form through the tube and labels the syringe as enteral only. Holding the drug removes its protective benefit."
+    },
+    {
+      "id": "a5_ccb_015",
+      "batch": "a5",
+      "type": "multipleChoice",
+      "category": "pharm",
+      "clientNeeds": "Pharmacological and Parenteral Therapies",
+      "topic": "Calcium Channel Blockers",
+      "cjStep": "Evaluate Outcomes",
+      "difficulty": 1,
+      "stem": "A client with Raynaud phenomenon started nifedipine extended-release 1 month ago. Which finding indicates the medication is effective?",
+      "options": [
+        "A resting heart rate that has fallen from 80 to 60/min",
+        "New swelling of both ankles",
+        "Fingers that turn white for longer after handling frozen food",
+        "Fewer and shorter episodes of white, painful fingers in the cold"
+      ],
+      "correct": [
+        3
+      ],
+      "rationale": "Nifedipine relaxes digital arteries, so success in Raynaud phenomenon means fewer, shorter and milder vasospastic attacks. Nifedipine does not slow the heart rate and may raise it slightly. Ankle swelling is an adverse effect, and longer episodes of blanching mean the treatment is not working."
+    }
+  ]
+}

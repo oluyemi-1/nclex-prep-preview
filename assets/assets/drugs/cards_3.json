@@ -452,7 +452,7 @@
       "Asthma and COPD exacerbations",
       "Adjunct to shift potassium into cells in hyperkalemia"
     ],
-    "quickTip": "This is the rescue inhaler and it goes first, before any inhaled steroid. Needing it more than twice a week means the asthma is not controlled.",
+    "quickTip": "This is the short-acting rescue inhaler for quick relief. Needing it for symptoms on more than 2 days a week means the asthma is not well controlled, so report it; a dose taken before exercise to prevent symptoms does not count toward that.",
     "administration": "MDI: shake, exhale fully, inhale slowly while pressing, hold breath 10 seconds, wait 1 minute between puffs; use a spacer. Nebulizer over 5-15 minutes.",
     "sideEffects": [
       {"label": "Tachycardia", "icon": "tachycardia"},
