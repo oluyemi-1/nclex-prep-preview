@@ -1,11 +1,11 @@
 {
-    "name": "NCLEX Prep",
-    "short_name": "NCLEX Prep",
+    "name": "Bedside Ready",
+    "short_name": "Bedside Ready",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F4F8F8",
     "theme_color": "#00696D",
-    "description": "NCLEX-RN practice: adaptive exams, unfolding case studies, drug cards and clinical simulations, with spoken explanations.",
+    "description": "Bedside Ready: NCLEX practice with adaptive exams, unfolding case studies, drug cards and clinical simulations, with spoken explanations.",
     "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
