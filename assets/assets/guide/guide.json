@@ -4,63 +4,73 @@
   {
    "id": "tour",
    "title": "Find your way around",
-   "summary": "The four tabs, your dashboard, and the voice guide.",
-   "seconds": 121,
+   "summary": "The five tabs, Nurse Grace, settings and the voice guide.",
+   "seconds": 149,
    "steps": [
     {
      "title": "Welcome to NCLEX Prep",
-     "say": "Welcome to NCLEX Prep. Everything in the app lives under four tabs along the bottom of the screen: Home, Learn, Practice and Simulate.",
+     "say": "Welcome to NCLEX Prep. Everything in the app lives under five tabs along the bottom of the screen: Home, Learn, Practice, Simulate and Progress.",
      "image": "assets/guide/tour/1.jpg"
+    },
+    {
+     "title": "Meet Nurse Grace",
+     "say": "At the top of Home, Nurse Grace offers a short study tip when it helps: a welcome now, and later a nudge when revision is due. Tap a tip to hear it, or close it with the cross.",
+     "image": "assets/guide/tour/2.jpg"
     },
     {
      "title": "Your dashboard",
      "say": "Home is your dashboard. The ring shows your overall accuracy. Beside it are your study streak, how many questions you've answered, and how much of the question bank you've covered.",
-     "image": "assets/guide/tour/2.jpg"
+     "image": "assets/guide/tour/3.jpg"
     },
     {
      "title": "Today's plan",
      "say": "Below it is Today's plan. Set your test date there, and the app builds a study plan for every day until your exam. The next tutorial shows how.",
-     "image": "assets/guide/tour/3.jpg"
+     "image": "assets/guide/tour/4.jpg"
     },
     {
      "title": "Category mastery",
      "say": "Scroll down to Category mastery. Each bar tracks your correct answers in that subject. Tap any category for a quick ten-question quiz on it.",
-     "image": "assets/guide/tour/4.jpg"
-    },
-    {
-     "title": "Your progress",
-     "say": "The chart icon at the top opens Your Progress, with your score trend and your recent sessions.",
      "image": "assets/guide/tour/5.jpg"
     },
     {
-     "title": "Back up your progress",
-     "say": "Further down, save a backup of everything you've done to a file. If you change phones or reinstall the app, restore it and carry on where you left off.",
+     "title": "The Progress tab",
+     "say": "The Progress tab shows your accuracy over the last seven days, your milestones, and the weak areas to review next.",
      "image": "assets/guide/tour/6.jpg"
     },
     {
-     "title": "The Learn tab",
-     "say": "The Learn tab is for studying: flashcards, lab values, visual drug cards and study guides.",
+     "title": "Back up your progress",
+     "say": "Further down Progress, save a backup of everything you've done to a file. If you change phones or reinstall the app, restore it and carry on where you left off.",
      "image": "assets/guide/tour/7.jpg"
+    },
+    {
+     "title": "The Learn tab",
+     "say": "The Learn tab is for studying: the Clinical Tutor, drug cards, flashcards, lab values, study guides, and every topic grouped by body system.",
+     "image": "assets/guide/tour/8.jpg"
     },
     {
      "title": "The Practice tab",
      "say": "The Practice tab is where you test yourself, from the Exam Center and your analytics to case studies and drills.",
-     "image": "assets/guide/tour/8.jpg"
-    },
-    {
-     "title": "The Simulate tab",
-     "say": "Simulate holds nine animated labs for hands-on skills, like reading heart rhythms and blood gases.",
      "image": "assets/guide/tour/9.jpg"
     },
     {
-     "title": "Set the speaking speed",
-     "say": "The app can read aloud as you study. In the Learn tab, open Voice and narration, and slide to set how fast it speaks, from slower to fastest. If you study in a web browser, you can pick which voice reads to you as well.",
+     "title": "The Simulate tab",
+     "say": "Simulate holds hands-on labs for clinical skills, a Simulation Lab for every study guide, and a virtual ward of patients.",
      "image": "assets/guide/tour/10.jpg"
+    },
+    {
+     "title": "Set the speaking speed",
+     "say": "The app can read aloud as you study. Tap your initials at the top to open Profile and settings, choose Voice, text size and motion, and slide to set how fast it speaks.",
+     "image": "assets/guide/tour/11.jpg"
+    },
+    {
+     "title": "Light or dark",
+     "say": "Under Appearance, choose Light or Dark, Auto to turn dark from seven in the evening to seven in the morning, or Device to follow your phone.",
+     "image": "assets/guide/tour/12.jpg"
     },
     {
      "title": "The voice guide",
      "say": "Finally, the speaker at the top of every tab switches that narration on and off. Tap it whenever you want quiet, and again when you want the explanations read to you.",
-     "image": "assets/guide/tour/11.jpg"
+     "image": "assets/guide/tour/13.jpg"
     }
    ]
   },
@@ -68,7 +78,7 @@
    "id": "plan",
    "title": "Plan your study",
    "summary": "Set your test date and follow a day-by-day plan built around your weak areas.",
-   "seconds": 80,
+   "seconds": 83,
    "steps": [
     {
      "title": "Plan your study",
@@ -126,7 +136,7 @@
    "id": "quiz",
    "title": "Answer your first questions",
    "summary": "Start a quick quiz, check your answer, and learn from the rationale.",
-   "seconds": 66,
+   "seconds": 68,
    "steps": [
     {
      "title": "Start Quick 10",
@@ -139,8 +149,8 @@
      "image": "assets/guide/quiz/2.jpg"
     },
     {
-     "title": "Answer, then Submit",
-     "say": "Choose your answer, then tap Submit.",
+     "title": "Answer, then submit",
+     "say": "Choose your answer, then tap Submit answer.",
      "image": "assets/guide/quiz/3.jpg"
     },
     {
@@ -231,7 +241,7 @@
     },
     {
      "title": "Multiple choice",
-     "say": "Multiple choice asks for the single best answer. Tap one option, then tap Submit.",
+     "say": "Multiple choice asks for the single best answer. Tap one option, then tap Submit answer.",
      "image": "assets/guide/formats/3.jpg"
     },
     {
@@ -285,7 +295,7 @@
    "id": "exam",
    "title": "Build a practice exam",
    "summary": "Set the mode, length, question pool and filters in the Exam Center.",
-   "seconds": 106,
+   "seconds": 107,
    "steps": [
     {
      "title": "Open the Exam Center",
@@ -343,7 +353,7 @@
    "id": "cat",
    "title": "Take an adaptive exam",
    "summary": "Full-length CAT exams that adapt like test day, and quick adaptive runs with rationales.",
-   "seconds": 87,
+   "seconds": 101,
    "steps": [
     {
      "title": "Switch to exam mode",
@@ -492,11 +502,11 @@
    "id": "drugs",
    "title": "Learn drugs with visual cards",
    "summary": "Search the drug library, color the mechanism drawing, and quiz yourself.",
-   "seconds": 78,
+   "seconds": 81,
    "steps": [
     {
      "title": "Open the drug library",
-     "say": "Visual drug cards are on the Learn tab. Tap Visual Drug Cards.",
+     "say": "Visual drug cards are on the Learn tab. Tap Drug cards.",
      "image": "assets/guide/drugs/1.jpg"
     },
     {
@@ -526,7 +536,7 @@
     },
     {
      "title": "Check yourself",
-     "say": "Compare your answer, then tap Got it. Coloring every part is a memorable way to lock in how the drug works.",
+     "say": "Compare your answer, then tap I remembered this, and the part comes back for review when it's due. Coloring every part is a memorable way to lock in how the drug works.",
      "image": "assets/guide/drugs/7.jpg"
     },
     {
@@ -550,21 +560,21 @@
    "id": "sims",
    "title": "Practice in the simulation labs",
    "summary": "Calculate drip rates, sequence procedures, and read live heart rhythms.",
-   "seconds": 68,
+   "seconds": 73,
    "steps": [
     {
-     "title": "Nine hands-on labs",
-     "say": "The Simulate tab has nine hands-on labs. A green badge appears beside each lab you complete.",
+     "title": "Hands-on labs",
+     "say": "The Simulate tab has hands-on labs. Filter them to the ones you still need to try, or the ones you've completed.",
      "image": "assets/guide/sims/1.jpg"
     },
     {
      "title": "IV drip rate",
-     "say": "In the IV Drip Rate Lab, read the provider's order and work out the drops per minute.",
+     "say": "In the IV Drip Rate Lab, read the order: the volume, the time and the tubing's drop factor. Then work out the drops per minute.",
      "image": "assets/guide/sims/2.jpg"
     },
     {
      "title": "Set the rate",
-     "say": "Type your answer and tap Set rate. The drip chamber runs at whatever rate you enter, so you can watch your answer work.",
+     "say": "Type your answer and tap Check my rate. The drip chamber runs at whatever rate you enter, so you can watch your answer work.",
      "image": "assets/guide/sims/3.jpg"
     },
     {
@@ -598,7 +608,7 @@
    "id": "study",
    "title": "Flashcards, lab values and guides",
    "summary": "Quick-review tools for the facts you need to know cold.",
-   "seconds": 61,
+   "seconds": 90,
    "steps": [
     {
      "title": "Flashcard decks",
@@ -611,8 +621,8 @@
      "image": "assets/guide/study/2.jpg"
     },
     {
-     "title": "Sort what you know",
-     "say": "Tap Got it if you knew it, or Still learning to keep that card in your review pool.",
+     "title": "Rate your recall",
+     "say": "Rate how well you knew it: Again, Difficult, Good or Easy. Each card comes back when it's due, sooner if you found it hard.",
      "image": "assets/guide/study/3.jpg"
     },
     {
@@ -621,19 +631,29 @@
      "image": "assets/guide/study/4.jpg"
     },
     {
-     "title": "Study guides",
-     "say": "Further down the Learn tab are study guides for every subject. The speaker button on each section reads it aloud.",
+     "title": "Browse by body system",
+     "say": "Further down Learn, browse by body system. Each system gathers its topic hubs, Clinical Tutor lessons and drug cards in one place.",
      "image": "assets/guide/study/5.jpg"
+    },
+    {
+     "title": "A topic hub",
+     "say": "A topic hub turns a study guide into a learning path: read the guide, watch a lesson, explore in the lab, practise questions and assess a patient. Each step ticks as you go.",
+     "image": "assets/guide/study/6.jpg"
+    },
+    {
+     "title": "Study guides",
+     "say": "Read the study guide opens the notes. The speaker button on each section reads it aloud, and some sections launch a simulation.",
+     "image": "assets/guide/study/7.jpg"
     },
     {
      "title": "Dynamic drills",
      "say": "For calculation practice, open Dynamic Drills on the Practice tab. The numbers change every time, so you can't just memorize answers.",
-     "image": "assets/guide/study/6.jpg"
+     "image": "assets/guide/study/8.jpg"
     },
     {
      "title": "Drill until it's automatic",
      "say": "Answer, submit, and keep going until the math becomes automatic.",
-     "image": "assets/guide/study/7.jpg"
+     "image": "assets/guide/study/9.jpg"
     }
    ]
   }
