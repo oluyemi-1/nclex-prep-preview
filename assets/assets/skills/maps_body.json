@@ -1,0 +1,1000 @@
+{
+  "maps": [
+    {
+      "id": "map_heart_failure",
+      "title": "Heart failure",
+      "system": "Cardiovascular",
+      "category": "medsurg",
+      "summary": "The heart cannot pump enough blood to meet the body's needs, so fluid backs up behind the failing side: into the lungs (left) or the body (right).",
+      "sections": {
+        "body": [
+          "Left-sided failure: the left ventricle cannot empty, so pressure backs up into the pulmonary veins and fluid leaks into the alveoli.",
+          "Right-sided failure: the right ventricle cannot empty, so blood backs up into the venous system, liver and legs.",
+          "HFrEF: weak squeeze, ejection fraction 40% or less. HFpEF: stiff ventricle that fills poorly, ejection fraction 50% or more.",
+          "Low output triggers the RAAS and sympathetic system: sodium and water retention and vasoconstriction raise the workload further."
+        ],
+        "causes": [
+          "Coronary artery disease and previous myocardial infarction (the most common cause of HFrEF).",
+          "Long-standing hypertension, which thickens and stiffens the left ventricle.",
+          "Valve disease, cardiomyopathy, uncontrolled atrial fibrillation.",
+          "Left-sided failure is the most common cause of right-sided failure; COPD can cause right-sided failure alone (cor pulmonale).",
+          "Triggers for a flare: excess sodium or fluid, missed diuretics, infection, NSAIDs, new dysrhythmia."
+        ],
+        "signs": [
+          "Left: dyspnea, orthopnea, paroxysmal nocturnal dyspnea, crackles, cough with pink frothy sputum in pulmonary edema.",
+          "Right: dependent pitting edema, jugular venous distention, hepatomegaly, ascites, weight gain.",
+          "Fatigue and activity intolerance from low cardiac output.",
+          "S3 gallop; tachycardia; reduced urine output; restlessness or confusion when perfusion falls."
+        ],
+        "tests": [
+          "BNP above 100 pg/mL (or NT-proBNP above 300 pg/mL) supports heart failure; a falling level shows response to treatment.",
+          "Echocardiogram measures ejection fraction (normal 55-70%) and valve function.",
+          "Chest x-ray: cardiomegaly, pleural effusions, pulmonary congestion.",
+          "Potassium, sodium, creatinine and BUN before and during diuretic, ACE inhibitor and spironolactone therapy."
+        ],
+        "assess": [
+          "Daily weight at the same time, same scale, same clothing, after voiding: the best measure of fluid status.",
+          "Lung sounds, respiratory rate and SpO2 every shift; new crackles mean fluid is returning to the lungs.",
+          "Intake and output, edema grade, JVD and orientation.",
+          "Apical pulse for a full minute before digoxin or a beta blocker."
+        ],
+        "interventions": [
+          "High-Fowler position with legs dependent to reduce venous return in acute pulmonary edema.",
+          "Oxygen to keep SpO2 at 94% or above (unless the provider sets another target).",
+          "Sodium restriction (commonly under 2 g/day) and fluid restriction if ordered, often 1.5-2 L/day.",
+          "Cluster care and pace activity with rest; stop activity if dyspnea, chest pain or heart rate rises over 20/min above rest."
+        ],
+        "meds": [
+          "Loop diuretics (furosemide, bumetanide) for congestion: monitor potassium (3.5-5.0 mEq/L), blood pressure and weight.",
+          "ACE inhibitor, ARB or sacubitril-valsartan reduce afterload and remodeling: watch potassium, creatinine, cough, angioedema.",
+          "Beta blockers (carvedilol, metoprolol succinate) improve survival: start low, hold if heart rate under 60/min or SBP under 90 mm Hg per order.",
+          "Spironolactone and SGLT2 inhibitors (empagliflozin) reduce deaths and admissions; spironolactone raises potassium.",
+          "Digoxin for symptom control: toxicity risk rises with potassium under 3.5 mEq/L; signs are nausea, vision changes, bradycardia."
+        ],
+        "complications": [
+          "Acute pulmonary edema: severe dyspnea, frothy pink sputum, SpO2 falling.",
+          "Cardiogenic shock: SBP under 90 mm Hg, cool clammy skin, urine under 0.5 mL/kg/h.",
+          "Dysrhythmias (atrial fibrillation, ventricular tachycardia) and sudden cardiac death.",
+          "Kidney injury from low perfusion or overdiuresis; hypokalemia from loop diuretics."
+        ],
+        "teaching": [
+          "Weigh daily; report a gain of 2-3 lb (1 kg) in a day or 5 lb (2 kg) in a week.",
+          "Limit sodium: avoid canned soup, deli meat, pickles, fast food; read labels.",
+          "Take diuretics in the morning; rise slowly to avoid orthostatic hypotension.",
+          "Avoid NSAIDs (ibuprofen, naproxen): they retain sodium and water.",
+          "Report new swelling, needing more pillows to sleep, or a persistent dry cough."
+        ],
+        "mistakes": [
+          "Lying the dyspneic client flat for an assessment — sit them high-Fowler with legs down first.",
+          "Using intake and output as the best fluid measure — daily weight is more accurate.",
+          "Giving digoxin without checking potassium — low potassium makes toxicity more likely.",
+          "Choosing a salt substitute for a client on spironolactone or an ACE inhibitor — most contain potassium chloride."
+        ]
+      },
+      "topics": [
+        "heart failure"
+      ],
+      "lessons": [
+        "heart_failure_fluid"
+      ],
+      "drugs": [
+        "furosemide",
+        "bumetanide",
+        "lisinopril",
+        "carvedilol",
+        "metoprolol",
+        "spironolactone",
+        "empagliflozin",
+        "digoxin"
+      ],
+      "sims": [
+        "heart_failure",
+        "diuretics",
+        "ace_arbs",
+        "beta_blockers",
+        "digoxin"
+      ],
+      "ward": [
+        "heart_failure_edema"
+      ]
+    },
+    {
+      "id": "map_myocardial_infarction",
+      "title": "Myocardial infarction",
+      "system": "Cardiovascular",
+      "category": "medsurg",
+      "summary": "A coronary artery is blocked, usually by a clot on a ruptured plaque, and the heart muscle it feeds starts to die within minutes. Time to reperfusion decides how much is saved.",
+      "sections": {
+        "body": [
+          "A plaque ruptures, platelets aggregate and a thrombus blocks the coronary artery.",
+          "Ischemia becomes injury and then necrosis; damage spreads from the inner wall outward over hours.",
+          "STEMI: full-thickness blockage with ST elevation. NSTEMI: partial blockage, troponin rises without ST elevation.",
+          "Dead muscle cannot contract or conduct normally, so pump failure and dysrhythmias follow."
+        ],
+        "causes": [
+          "Atherosclerosis: smoking, hypertension, LDL above 100 mg/dL, diabetes, obesity, inactivity.",
+          "Family history of early heart disease, male sex, postmenopausal women, older age.",
+          "Cocaine or methamphetamine use (coronary spasm).",
+          "Women, older adults and clients with diabetes often present without classic chest pain."
+        ],
+        "signs": [
+          "Crushing or squeezing chest pain over 20 minutes, not relieved by rest or nitroglycerin.",
+          "Pain radiating to the left arm, jaw, neck, back or epigastrium.",
+          "Diaphoresis, dyspnea, nausea, anxiety or a sense of doom.",
+          "Atypical: fatigue, indigestion, shortness of breath alone (women, older adults, diabetes)."
+        ],
+        "tests": [
+          "12-lead ECG within 10 minutes of arrival: ST elevation, new left bundle branch block, or later Q waves.",
+          "Cardiac troponin: rises within 3-6 hours, peaks at 24 hours, stays high for up to 2 weeks; repeat serially.",
+          "Coronary angiography (cardiac catheterization) to find and open the blocked artery.",
+          "Echocardiogram for wall-motion damage and ejection fraction."
+        ],
+        "assess": [
+          "Pain score, location and response to each nitroglycerin dose.",
+          "Continuous cardiac monitoring for ventricular dysrhythmias, the most common cause of early death.",
+          "Blood pressure before each nitroglycerin and morphine dose; lung sounds for crackles (heart failure).",
+          "After catheterization: puncture site, distal pulses, color and temperature of the limb."
+        ],
+        "interventions": [
+          "Call for help, start monitoring, establish IV access and obtain a 12-lead ECG immediately.",
+          "Oxygen only if SpO2 is under 90% or the client is in respiratory distress.",
+          "STEMI goal: door-to-balloon (PCI) within 90 minutes, or fibrinolytic door-to-needle within 30 minutes.",
+          "Bed rest in semi-Fowler position until pain-free and stable; calm, quiet environment."
+        ],
+        "meds": [
+          "Aspirin 162-325 mg chewed (non-enteric) as soon as possible.",
+          "Nitroglycerin 0.4 mg sublingual every 5 minutes, up to 3 doses: hold if SBP under 90 mm Hg or a PDE-5 inhibitor was taken recently.",
+          "Morphine IV for pain unrelieved by nitroglycerin; watch respiratory rate and blood pressure.",
+          "Heparin plus a P2Y12 inhibitor (clopidogrel, ticagrelor); alteplase if PCI is not available in time.",
+          "Before discharge: beta blocker, ACE inhibitor, high-intensity statin (atorvastatin)."
+        ],
+        "complications": [
+          "Ventricular fibrillation and ventricular tachycardia.",
+          "Heart failure and cardiogenic shock (large anterior wall damage).",
+          "Papillary muscle rupture (new loud murmur, sudden pulmonary edema) or ventricular wall rupture.",
+          "Pericarditis: pain worse lying flat and better leaning forward, friction rub."
+        ],
+        "teaching": [
+          "Chest pain at home: take 1 nitroglycerin; if not better or worse after 5 minutes, call 911.",
+          "Store nitroglycerin in its original dark glass bottle; it may cause headache and dizziness.",
+          "Never take sildenafil or tadalafil with nitrates: severe hypotension.",
+          "Join cardiac rehabilitation; stop smoking; follow a low saturated fat diet.",
+          "Sexual activity can usually resume when the client can climb 2 flights of stairs without symptoms."
+        ],
+        "mistakes": [
+          "Giving oxygen first to every client with chest pain — give it only if SpO2 is under 90%; the ECG and aspirin are the priority.",
+          "Giving enteric-coated aspirin to swallow — chewed non-enteric aspirin acts faster.",
+          "Giving nitroglycerin with SBP under 90 mm Hg or in right ventricular infarction — it drops preload and pressure further.",
+          "Reassuring a woman with fatigue and nausea that it is indigestion — obtain an ECG; atypical MI is common."
+        ]
+      },
+      "topics": [
+        "myocardial infarction",
+        "chest pain"
+      ],
+      "lessons": [
+        "acute_mi_reperfusion"
+      ],
+      "drugs": [
+        "aspirin",
+        "nitroglycerin",
+        "morphine",
+        "heparin",
+        "clopidogrel",
+        "ticagrelor",
+        "alteplase",
+        "metoprolol",
+        "atorvastatin"
+      ],
+      "sims": [
+        "acs",
+        "antiplatelets",
+        "nitrates",
+        "heparin",
+        "beta_blockers"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_shock",
+      "title": "Shock",
+      "system": "Cardiovascular",
+      "category": "medsurg",
+      "summary": "Tissues are not getting enough oxygen because blood flow has failed. The cause may be lost volume, a failing pump, widened vessels or a blockage, but the end is the same: cells switch to anaerobic metabolism.",
+      "sections": {
+        "body": [
+          "Low perfusion forces cells into anaerobic metabolism, producing lactate and metabolic acidosis.",
+          "Compensation: sympathetic release raises heart rate and constricts vessels; the kidneys retain sodium and water.",
+          "Blood pressure stays normal early; hypotension is a late sign that compensation is failing.",
+          "Without correction, organs fail one by one: kidneys, lungs, liver, brain (multiple organ dysfunction)."
+        ],
+        "causes": [
+          "Hypovolemic: hemorrhage, burns, vomiting, diarrhea.",
+          "Cardiogenic: large myocardial infarction, severe heart failure, dysrhythmia.",
+          "Distributive: sepsis, anaphylaxis, neurogenic (spinal cord injury above T6).",
+          "Obstructive: massive pulmonary embolism, cardiac tamponade, tension pneumothorax."
+        ],
+        "signs": [
+          "Early: tachycardia, restlessness or anxiety, narrowing pulse pressure, rising respiratory rate.",
+          "Cool, pale, clammy skin with capillary refill over 3 seconds (hypovolemic, cardiogenic).",
+          "Warm, flushed skin early in septic shock; urticaria, wheeze and stridor in anaphylaxis.",
+          "Neurogenic: hypotension with bradycardia and warm, dry skin.",
+          "Late: SBP under 90 mm Hg, urine under 0.5 mL/kg/h, confusion, mottled skin."
+        ],
+        "tests": [
+          "Serum lactate above 2 mmol/L shows hypoperfusion; 4 mmol/L or more is severe.",
+          "ABG: metabolic acidosis (pH under 7.35, HCO3 under 22 mEq/L).",
+          "Blood cultures, CBC, hemoglobin and hematocrit, type and crossmatch, troponin as the cause suggests.",
+          "Mean arterial pressure (MAP): target 65 mm Hg or higher."
+        ],
+        "assess": [
+          "Heart rate, blood pressure, MAP and SpO2 at least every 15 minutes while unstable.",
+          "Hourly urine output with an indwelling catheter; under 0.5 mL/kg/h means the kidneys are underperfused.",
+          "Level of consciousness, skin color and temperature, capillary refill.",
+          "Lung sounds after each fluid bolus: crackles mean stop and report."
+        ],
+        "interventions": [
+          "Airway and oxygen first; two large-bore IV lines (18 gauge or larger).",
+          "Lay the client flat with legs raised (passive leg raise) unless head injury or respiratory distress.",
+          "Hypovolemic and septic: isotonic crystalloid boluses; sepsis-induced hypotension usually gets 30 mL/kg within 3 hours.",
+          "Sepsis: draw blood cultures, then give broad-spectrum antibiotics within 1 hour.",
+          "Hemorrhage: stop the bleeding and give blood products; cardiogenic: small cautious boluses only."
+        ],
+        "meds": [
+          "Norepinephrine: first-line vasopressor in septic shock; titrate to MAP 65 mm Hg or higher.",
+          "Vasopressin added when norepinephrine alone is not enough.",
+          "Epinephrine 0.3-0.5 mg IM (1 mg/mL) in the outer thigh is first-line for anaphylaxis.",
+          "Dobutamine or milrinone (inotropes) for cardiogenic shock.",
+          "Give vasopressors through a central line when possible; if extravasation occurs, stop and give phentolamine per protocol."
+        ],
+        "complications": [
+          "Acute kidney injury (acute tubular necrosis).",
+          "Acute respiratory distress syndrome: SpO2 falling despite rising oxygen.",
+          "Disseminated intravascular coagulation: oozing from IV sites, falling platelets.",
+          "Multiple organ dysfunction syndrome and cardiac arrest."
+        ],
+        "teaching": [
+          "Anaphylaxis: carry two epinephrine auto-injectors and use one at the first sign; then call 911.",
+          "Wear a medical alert bracelet for severe allergies.",
+          "Sepsis prevention: report fever with fast heart rate, confusion or reduced urine early.",
+          "After discharge, report dizziness, fainting or black stools (bleeding)."
+        ],
+        "mistakes": [
+          "Waiting for hypotension to call it shock — rising heart rate, restlessness and narrowing pulse pressure come first.",
+          "Using Trendelenburg position — it does not improve perfusion; lay flat with legs raised.",
+          "Giving large fluid boluses in cardiogenic shock — the pump is the problem; watch for pulmonary edema.",
+          "Giving diphenhydramine first in anaphylaxis — IM epinephrine is first; antihistamines are adjuncts."
+        ]
+      },
+      "topics": [
+        "shock"
+      ],
+      "lessons": [
+        "fluid_resuscitation_map",
+        "sepsis_vasodilation_shock",
+        "lactate_perfusion",
+        "gi_bleed_volume_loss"
+      ],
+      "drugs": [
+        "norepinephrine",
+        "vasopressin",
+        "epinephrine"
+      ],
+      "sims": [],
+      "ward": [
+        "septic_shock_uti"
+      ]
+    },
+    {
+      "id": "map_asthma",
+      "title": "Asthma",
+      "system": "Respiratory",
+      "category": "medsurg",
+      "summary": "Chronic airway inflammation makes the bronchi twitchy. A trigger causes bronchospasm, swelling and mucus, trapping air behind narrowed airways. It is reversible with treatment.",
+      "sections": {
+        "body": [
+          "Inflamed airways overreact to triggers: smooth muscle spasms, the mucosa swells, thick mucus is produced.",
+          "Narrowing is worse on expiration, so air is trapped and expiration is prolonged.",
+          "Unlike COPD, the obstruction is mostly reversible with bronchodilators and steroids.",
+          "Repeated uncontrolled inflammation can permanently remodel the airway."
+        ],
+        "causes": [
+          "Allergens: dust mites, pet dander, pollen, mold, cockroaches.",
+          "Viral respiratory infections, cold air, exercise, smoke and strong odors.",
+          "Aspirin and NSAIDs, beta blockers (especially nonselective, such as propranolol).",
+          "Family history, atopy (eczema, allergic rhinitis), obesity, GERD."
+        ],
+        "signs": [
+          "Expiratory wheeze, cough (often at night), chest tightness, dyspnea.",
+          "Prolonged expiration, accessory muscle use, tripod position, speaking in short phrases.",
+          "Tachycardia and tachypnea; SpO2 falling below 90% in a severe attack.",
+          "A silent chest (no wheeze, little air movement) means near-total obstruction: an emergency."
+        ],
+        "tests": [
+          "Peak flow zones: green 80-100% of personal best, yellow 50-79%, red under 50%.",
+          "Spirometry: FEV1 rises 12% or more after a bronchodilator, confirming reversibility.",
+          "ABG early in an attack: respiratory alkalosis (PaCO2 under 35 mm Hg) from rapid breathing.",
+          "A normal or rising PaCO2 (40 mm Hg or more) during an attack means the client is tiring."
+        ],
+        "assess": [
+          "Respiratory rate, work of breathing, ability to speak in full sentences, SpO2.",
+          "Breath sounds before and after each bronchodilator treatment.",
+          "Peak flow before and after treatment, compared with personal best.",
+          "Level of consciousness: drowsiness or confusion signals rising carbon dioxide."
+        ],
+        "interventions": [
+          "Sit upright (high-Fowler or leaning forward); stay with the client.",
+          "Oxygen to keep SpO2 93-95% in adults (94-98% in children).",
+          "Give the rescue bronchodilator immediately, then reassess within 15-20 minutes.",
+          "Remove triggers; encourage oral fluids to thin secretions if not in distress.",
+          "Prepare for intubation if the client tires, becomes drowsy or PaCO2 rises."
+        ],
+        "meds": [
+          "Albuterol (SABA): rescue inhaler; causes tachycardia, tremor, nervousness.",
+          "Ipratropium added to albuterol in a severe attack in the emergency department.",
+          "Inhaled corticosteroids (fluticasone, budesonide): daily controllers; rinse mouth after use to prevent thrush.",
+          "Salmeterol (LABA): never alone and never for rescue; always combined with an inhaled steroid.",
+          "Systemic corticosteroids (prednisone, IV methylprednisolone) for moderate to severe attacks; montelukast is an oral controller."
+        ],
+        "complications": [
+          "Status asthmaticus: severe attack not responding to repeated bronchodilators.",
+          "Respiratory failure with hypercapnia and respiratory acidosis.",
+          "Pneumothorax from air trapping.",
+          "Thrush and hoarseness from inhaled steroids; hyperglycemia from systemic steroids."
+        ],
+        "teaching": [
+          "Use the rescue inhaler first; wait 5 minutes, then use the steroid inhaler.",
+          "Use a spacer with a metered-dose inhaler; wait 1 minute between puffs of the same drug.",
+          "Check peak flow daily and follow the written asthma action plan by zone.",
+          "Using the rescue inhaler more than 2 days a week means asthma is not controlled: see the provider.",
+          "Get a yearly influenza vaccine; avoid smoke and known triggers."
+        ],
+        "mistakes": [
+          "Reading a quieter wheeze as improvement — a silent chest with distress means airflow has almost stopped.",
+          "Using salmeterol or an inhaled steroid for an acute attack — only a short-acting bronchodilator (albuterol) rescues.",
+          "Seeing a normal PaCO2 in an attack as reassuring — it should be low; normal means the client is tiring.",
+          "Giving propranolol for tachycardia caused by albuterol — nonselective beta blockers can trigger bronchospasm."
+        ]
+      },
+      "topics": [
+        "asthma"
+      ],
+      "lessons": [],
+      "drugs": [
+        "albuterol",
+        "ipratropium",
+        "fluticasone",
+        "budesonide",
+        "salmeterol",
+        "prednisone"
+      ],
+      "sims": [
+        "resp_asthma",
+        "peds_resp_asthma_cf"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_copd",
+      "title": "COPD",
+      "system": "Respiratory",
+      "category": "medsurg",
+      "summary": "Chronic obstructive pulmonary disease is lasting, mostly irreversible airflow limitation from emphysema, chronic bronchitis or both. Air is trapped, gas exchange worsens and carbon dioxide rises.",
+      "sections": {
+        "body": [
+          "Emphysema: alveolar walls are destroyed and lose elastic recoil, so air is trapped and surface area for gas exchange falls.",
+          "Chronic bronchitis: inflamed airways with excess mucus; productive cough on most days for 3 months in 2 years in a row.",
+          "Airflow limitation is progressive and not fully reversible, unlike asthma.",
+          "Chronic hypoxemia constricts pulmonary vessels, raising pressure on the right ventricle (cor pulmonale)."
+        ],
+        "causes": [
+          "Cigarette smoking: the main cause.",
+          "Occupational dust and chemicals, indoor smoke from biomass fuels, air pollution.",
+          "Alpha-1 antitrypsin deficiency: emphysema at a young age, often under 45.",
+          "Exacerbation triggers: respiratory infections, air pollution, stopping maintenance inhalers."
+        ],
+        "signs": [
+          "Dyspnea on exertion that progresses to dyspnea at rest; chronic cough and sputum.",
+          "Barrel chest, pursed-lip breathing, tripod position, accessory muscle use.",
+          "Diminished breath sounds, prolonged expiration, wheeze or coarse crackles.",
+          "Weight loss in emphysema; peripheral edema and JVD when cor pulmonale develops."
+        ],
+        "tests": [
+          "Spirometry: post-bronchodilator FEV1/FVC under 0.70 confirms the diagnosis.",
+          "ABG: chronic respiratory acidosis compensated by the kidneys (PaCO2 above 45 mm Hg, HCO3 above 26 mEq/L, pH near normal).",
+          "Chest x-ray: hyperinflation and flattened diaphragm.",
+          "CBC: hematocrit may be high (polycythemia) from chronic hypoxemia; alpha-1 antitrypsin level in all COPD."
+        ],
+        "assess": [
+          "SpO2, respiratory rate, work of breathing and use of accessory muscles.",
+          "Sputum color, amount and thickness: a change to yellow or green suggests infection.",
+          "Level of consciousness: drowsiness, headache or confusion can mean rising carbon dioxide.",
+          "Weight and nutrition; ankle edema and JVD for right-sided heart failure."
+        ],
+        "interventions": [
+          "Titrate oxygen to SpO2 88-92% (or the prescribed target); never withhold oxygen from a hypoxemic client.",
+          "High-Fowler or sitting leaning forward with arms on an overbed table.",
+          "Teach pursed-lip and diaphragmatic breathing to slow the rate and empty the lungs.",
+          "Fluids 2-3 L/day to thin secretions unless restricted; huff coughing; pulmonary rehabilitation.",
+          "Small, frequent, high-calorie, high-protein meals; rest before meals."
+        ],
+        "meds": [
+          "Long-acting bronchodilators are the maintenance base: tiotropium (LAMA) and salmeterol (LABA).",
+          "Short-acting rescue: albuterol, ipratropium.",
+          "Anticholinergics cause dry mouth; use caution with narrow-angle glaucoma and enlarged prostate.",
+          "Inhaled corticosteroid (budesonide) is added for frequent exacerbations; rinse mouth after.",
+          "Exacerbations: short course of prednisone and antibiotics if sputum is purulent."
+        ],
+        "complications": [
+          "Acute exacerbation and hypercapnic respiratory failure.",
+          "Cor pulmonale (right-sided heart failure).",
+          "Pneumonia and spontaneous pneumothorax from ruptured bullae.",
+          "Weight loss, anxiety and depression."
+        ],
+        "teaching": [
+          "Stopping smoking is the single most effective way to slow decline.",
+          "Vaccines: yearly influenza, pneumococcal, COVID-19, Tdap, and a single RSV dose for older adults with chronic lung disease.",
+          "Home oxygen: no smoking or open flame nearby; keep tanks upright and secured.",
+          "Report more dyspnea, sputum turning yellow or green, or fever early: these signal an exacerbation.",
+          "Tiotropium dry-powder capsules go in the inhaler device and are never swallowed."
+        ],
+        "mistakes": [
+          "Withholding oxygen from a hypoxemic COPD client for fear of retaining carbon dioxide — give it and titrate to 88-92%.",
+          "Pushing SpO2 to 100% on high-flow oxygen — over-oxygenation can raise PaCO2; aim for the prescribed target.",
+          "Reading a pH near normal with a high PaCO2 as acute failure — in COPD this is often compensated baseline.",
+          "Laying the dyspneic client flat to rest — sitting upright and leaning forward eases the diaphragm."
+        ]
+      },
+      "topics": [
+        "copd"
+      ],
+      "lessons": [
+        "copd_oxygen_targets"
+      ],
+      "drugs": [
+        "tiotropium",
+        "salmeterol",
+        "albuterol",
+        "ipratropium",
+        "budesonide",
+        "prednisone"
+      ],
+      "sims": [
+        "resp_copd"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_pulmonary_embolism",
+      "title": "Pulmonary embolism",
+      "system": "Respiratory",
+      "category": "medsurg",
+      "summary": "A clot, usually from a deep leg vein, travels to the lungs and blocks a pulmonary artery. Air reaches the alveoli but blood does not, so oxygen falls and the right ventricle strains.",
+      "sections": {
+        "body": [
+          "A deep vein thrombosis breaks off and lodges in the pulmonary arterial tree.",
+          "Ventilated alveoli lose their blood supply: ventilation-perfusion mismatch and hypoxemia.",
+          "A large clot raises pulmonary pressure, the right ventricle dilates and fails, and cardiac output falls.",
+          "Fat (long bone fracture), air or amniotic fluid can also embolize."
+        ],
+        "causes": [
+          "Virchow's triad: venous stasis, vessel wall injury, hypercoagulability.",
+          "Immobility, long flights, recent surgery (especially hip and knee), trauma.",
+          "Cancer, pregnancy and postpartum, estrogen-containing contraceptives, hormone therapy.",
+          "Previous DVT or PE, obesity, smoking, central venous catheters."
+        ],
+        "signs": [
+          "Sudden dyspnea and tachypnea: the most common findings.",
+          "Pleuritic chest pain, tachycardia, anxiety or a sense of doom.",
+          "SpO2 falling despite oxygen; cough, sometimes hemoptysis.",
+          "Massive PE: hypotension, JVD, syncope, cardiac arrest.",
+          "Unilateral leg swelling, warmth and calf pain from the source DVT."
+        ],
+        "tests": [
+          "CT pulmonary angiography: the main diagnostic test (check contrast allergy and creatinine).",
+          "D-dimer: a normal result helps rule out PE when probability is low; a high result is not specific.",
+          "V/Q scan when contrast cannot be given (kidney impairment, contrast allergy, pregnancy).",
+          "ABG: hypoxemia with respiratory alkalosis from hyperventilation; troponin and BNP show right ventricular strain."
+        ],
+        "assess": [
+          "Respiratory rate, SpO2, heart rate and blood pressure; level of anxiety.",
+          "On heparin: aPTT and platelets; on warfarin: INR.",
+          "Bleeding: gums, urine, stool, IV sites, neurologic changes.",
+          "Legs for signs of DVT; never massage a swollen calf."
+        ],
+        "interventions": [
+          "Raise the head of the bed, give oxygen, stay with the client and call the rapid response team.",
+          "Establish IV access and prepare for CT and anticoagulation.",
+          "Massive PE with shock: prepare for alteplase or catheter or surgical embolectomy.",
+          "IVC filter when anticoagulation is contraindicated.",
+          "Prevention: early ambulation, sequential compression devices, leg exercises, prophylactic enoxaparin."
+        ],
+        "meds": [
+          "Heparin IV: aPTT 1.5-2.5 times control; antidote protamine sulfate; watch for heparin-induced thrombocytopenia.",
+          "Enoxaparin subcut: no routine aPTT; inject in the abdomen, do not expel the air bubble or rub the site.",
+          "Apixaban or rivaroxaban (DOACs): no routine lab monitoring; antidote andexanet alfa.",
+          "Warfarin: INR 2.0-3.0; overlap with heparin at least 5 days until INR is in range; antidote vitamin K.",
+          "Alteplase for massive PE: bleeding precautions, no IM injections or new punctures."
+        ],
+        "complications": [
+          "Right ventricular failure, obstructive shock and cardiac arrest.",
+          "Pulmonary infarction and pleural effusion.",
+          "Bleeding from anticoagulants or thrombolytics.",
+          "Chronic thromboembolic pulmonary hypertension and recurrent clots."
+        ],
+        "teaching": [
+          "Take anticoagulants at the same time daily; never double a missed dose without advice.",
+          "Use a soft toothbrush and electric razor; report black stools, blood in urine or unusual bruising.",
+          "On warfarin, keep vitamin K intake (leafy greens) consistent rather than avoiding it.",
+          "Avoid NSAIDs and aspirin unless prescribed; wear a medical alert bracelet.",
+          "On long trips, walk every 1-2 hours, do ankle pumps and stay hydrated."
+        ],
+        "mistakes": [
+          "Massaging a painful, swollen calf — this can dislodge the clot; elevate and report.",
+          "Waiting for CT before oxygen and help for sudden dyspnea — raise the head, give oxygen and call for help first.",
+          "Stopping heparin as soon as warfarin starts — overlap until the INR is therapeutic.",
+          "Telling a client on warfarin to stop eating greens — keep vitamin K intake consistent."
+        ]
+      },
+      "topics": [
+        "pulmonary embolism"
+      ],
+      "lessons": [
+        "pe_vq_mismatch",
+        "anticoagulants_labs_antidotes"
+      ],
+      "drugs": [
+        "heparin",
+        "enoxaparin",
+        "apixaban",
+        "rivaroxaban",
+        "warfarin",
+        "alteplase"
+      ],
+      "sims": [
+        "resp_emergencies",
+        "heparin",
+        "lmwh_doac",
+        "warfarin"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_dka",
+      "title": "Diabetic ketoacidosis",
+      "system": "Endocrine",
+      "category": "medsurg",
+      "summary": "Without insulin, cells cannot use glucose, so the body burns fat and produces ketoacids. The result is hyperglycemia, metabolic acidosis and severe dehydration, usually in type 1 diabetes.",
+      "sections": {
+        "body": [
+          "No insulin: glucose stays in the blood while cells starve, so the liver makes more glucose.",
+          "Fat breakdown produces ketones, which are acids: metabolic acidosis with a high anion gap.",
+          "High glucose pulls water into the urine (osmotic diuresis): severe dehydration and loss of potassium.",
+          "Acidosis shifts potassium out of cells, so serum potassium can look normal or high while total body potassium is low."
+        ],
+        "causes": [
+          "Type 1 diabetes, often as the first presentation.",
+          "Infection or illness (the most common trigger), missed or reduced insulin doses.",
+          "Insulin pump failure or a kinked catheter.",
+          "SGLT2 inhibitors (empagliflozin) can cause DKA with glucose under 250 mg/dL (euglycemic DKA)."
+        ],
+        "signs": [
+          "Polyuria, polydipsia, weakness and weight loss over hours to a day or two.",
+          "Kussmaul respirations: deep and rapid; fruity (acetone) breath.",
+          "Nausea, vomiting and abdominal pain.",
+          "Dehydration: dry mucous membranes, tachycardia, hypotension; drowsiness progressing to coma."
+        ],
+        "tests": [
+          "Blood glucose usually above 250 mg/dL.",
+          "Arterial pH under 7.30 and serum bicarbonate under 18 mEq/L.",
+          "Serum and urine ketones positive; anion gap above 12 mEq/L.",
+          "Potassium, sodium, BUN and creatinine; potassium every 1-2 hours during treatment."
+        ],
+        "assess": [
+          "Hourly blood glucose; aim for a fall of about 50-75 mg/dL per hour.",
+          "Continuous cardiac monitoring for potassium-related dysrhythmias.",
+          "Hourly intake and output, lung sounds and blood pressure during fluid replacement.",
+          "Neurologic status: headache, confusion or falling level of consciousness can mean cerebral edema."
+        ],
+        "interventions": [
+          "Fluids first: 0.9% sodium chloride IV, often 1-1.5 L in the first hour.",
+          "Confirm potassium is at least 3.3 mEq/L before starting the insulin infusion.",
+          "When glucose falls to about 250 mg/dL, add dextrose to the IV fluids and keep the insulin running.",
+          "Continue the insulin infusion until the anion gap closes and acidosis resolves, not just until glucose is normal.",
+          "Give subcutaneous basal insulin 1-2 hours before stopping the IV infusion."
+        ],
+        "meds": [
+          "Regular insulin IV is the only insulin given IV; typical infusion 0.1 units/kg/h.",
+          "Potassium chloride added to IV fluids once urine output is confirmed and potassium is under 5.0-5.3 mEq/L.",
+          "Never give potassium IV push; use an infusion pump.",
+          "Sodium bicarbonate only for severe acidosis (pH under 7.0)."
+        ],
+        "complications": [
+          "Hypokalemia as insulin moves potassium back into cells: muscle weakness, flat T waves, dysrhythmias.",
+          "Hypoglycemia from insulin without enough dextrose.",
+          "Cerebral edema from correcting glucose or sodium too fast (higher risk in children).",
+          "Hypovolemic shock and acute kidney injury."
+        ],
+        "teaching": [
+          "Sick days: never skip insulin, even if not eating; check glucose every 3-4 hours.",
+          "Check urine or blood ketones when glucose is above 240 mg/dL.",
+          "Drink 8-12 oz of sugar-free fluid every hour while awake; sip carbohydrate fluids if unable to eat.",
+          "Call the provider for vomiting, moderate or large ketones, or glucose staying above 250 mg/dL.",
+          "Pump users: carry backup insulin and change the site if glucose rises unexpectedly."
+        ],
+        "mistakes": [
+          "Starting insulin before checking potassium — if it is under 3.3 mEq/L, replace potassium first.",
+          "Stopping insulin when glucose reaches 250 mg/dL — add dextrose and keep insulin going until acidosis clears.",
+          "Treating Kussmaul breathing with oxygen or a paper bag — it compensates for acidosis; treat the DKA.",
+          "Assuming a normal potassium means stores are fine — total body potassium is low and will drop with insulin."
+        ]
+      },
+      "topics": [
+        "dka",
+        "diabetic ketoacidosis"
+      ],
+      "lessons": [
+        "dka_mechanism",
+        "insulin_potassium_shift"
+      ],
+      "drugs": [
+        "insulin_regular",
+        "potassium_chloride"
+      ],
+      "sims": [
+        "dka_hhs"
+      ],
+      "ward": [
+        "dka_type1"
+      ]
+    },
+    {
+      "id": "map_hhs",
+      "title": "Hyperosmolar hyperglycemic state",
+      "system": "Endocrine",
+      "category": "medsurg",
+      "summary": "In type 2 diabetes, enough insulin remains to prevent ketosis, but glucose climbs very high over days. Profound dehydration and high serum osmolality cause neurologic changes.",
+      "sections": {
+        "body": [
+          "Some insulin is still made, enough to stop fat breakdown, so there is little or no ketosis or acidosis.",
+          "Glucose rises slowly over days to weeks, often above 600 mg/dL.",
+          "Osmotic diuresis causes severe dehydration; the fluid deficit can be about 9 L in an adult.",
+          "High serum osmolality pulls water out of brain cells: confusion, seizures, coma."
+        ],
+        "causes": [
+          "Type 2 diabetes, usually in older adults; may be the first sign of diabetes.",
+          "Infection (pneumonia, urinary tract infection) or acute illness (stroke, myocardial infarction).",
+          "Poor fluid intake: impaired thirst, dementia, dependence on others for drinks.",
+          "Drugs: corticosteroids, thiazide diuretics, some antipsychotics."
+        ],
+        "signs": [
+          "Polyuria and polydipsia over days, then falling urine output as dehydration worsens.",
+          "Very dry mucous membranes, poor skin turgor, tachycardia, hypotension.",
+          "Confusion, lethargy, focal weakness, seizures or coma.",
+          "No Kussmaul breathing and no fruity breath (little ketosis)."
+        ],
+        "tests": [
+          "Blood glucose above 600 mg/dL.",
+          "Serum osmolality above 320 mOsm/kg (2024 ADA criteria accept above 300).",
+          "Arterial pH above 7.30 and bicarbonate above 15 mEq/L.",
+          "Ketones absent or small; BUN and creatinine high from dehydration."
+        ],
+        "assess": [
+          "Neurologic status at least hourly: orientation, pupils, seizure activity.",
+          "Hourly glucose, intake and output, blood pressure and heart rate.",
+          "Lung sounds and edema during large-volume fluids, especially with heart or kidney disease.",
+          "Sodium, potassium and osmolality; watch serum osmolality fall gradually."
+        ],
+        "interventions": [
+          "Fluid replacement is the first and most important treatment: 0.9% sodium chloride IV.",
+          "Switch to 0.45% sodium chloride as directed once blood pressure stabilizes and sodium is normal or high.",
+          "Add dextrose when glucose falls to about 250-300 mg/dL, and keep the insulin running.",
+          "Seizure and fall precautions; turn and reposition the confused, immobile client.",
+          "VTE prevention: sequential compression devices or prophylactic anticoagulation as ordered."
+        ],
+        "meds": [
+          "Regular insulin IV infusion, started after fluids are under way and potassium is at least 3.3 mEq/L.",
+          "Potassium chloride added to fluids once urine output is confirmed.",
+          "Antibiotics for the triggering infection after cultures.",
+          "Review and stop contributing drugs (corticosteroids, thiazides) with the provider."
+        ],
+        "complications": [
+          "Hypovolemic shock and acute kidney injury.",
+          "Venous and arterial thrombosis from hemoconcentration.",
+          "Cerebral edema if osmolality is corrected too quickly; seizures.",
+          "Fluid overload in older adults with heart failure; higher mortality than DKA."
+        ],
+        "teaching": [
+          "Drink fluids regularly; older adults may not feel thirst.",
+          "Check glucose more often when ill and report readings above 300 mg/dL.",
+          "Report increased urination, extreme thirst or new confusion early.",
+          "Caregivers: offer drinks every 1-2 hours to clients who cannot get their own."
+        ],
+        "mistakes": [
+          "Giving insulin as the first action — restoring fluid volume comes first in HHS.",
+          "Looking for Kussmaul breathing to confirm — HHS has little ketosis, so it is usually absent.",
+          "Treating confusion as dementia in an older diabetic client — check glucose and hydration first.",
+          "Dropping glucose as fast as possible — rapid falls in osmolality risk cerebral edema."
+        ]
+      },
+      "topics": [
+        "hhs"
+      ],
+      "lessons": [
+        "insulin_potassium_shift"
+      ],
+      "drugs": [
+        "insulin_regular",
+        "potassium_chloride"
+      ],
+      "sims": [
+        "dka_hhs"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_siadh",
+      "title": "SIADH",
+      "system": "Endocrine",
+      "category": "medsurg",
+      "summary": "Syndrome of inappropriate antidiuretic hormone: too much ADH makes the kidneys hold on to water. Blood is diluted, sodium falls, and the urine becomes small in volume and concentrated.",
+      "sections": {
+        "body": [
+          "ADH is released even though the blood is already dilute, so the collecting ducts keep reabsorbing water.",
+          "Retained water dilutes the blood: dilutional hyponatremia and low serum osmolality.",
+          "Urine is scant and concentrated, with high urine sodium.",
+          "Low serum sodium moves water into brain cells: cerebral edema, confusion and seizures."
+        ],
+        "causes": [
+          "Small cell lung cancer and other tumors that secrete ADH.",
+          "Head injury, brain surgery, meningitis, stroke.",
+          "Lung disease: pneumonia, tuberculosis, positive-pressure ventilation.",
+          "Drugs: SSRIs, carbamazepine, cyclophosphamide, vincristine; pain, nausea and opioids after surgery."
+        ],
+        "signs": [
+          "Low urine output and weight gain without edema.",
+          "Headache, nausea, vomiting, muscle cramps and weakness.",
+          "Confusion, lethargy, irritability; seizures and coma when sodium is under 120 mEq/L.",
+          "Normal or slightly high blood pressure; no signs of dehydration."
+        ],
+        "tests": [
+          "Serum sodium under 135 mEq/L.",
+          "Serum osmolality under 280 mOsm/kg.",
+          "Urine osmolality high (above 100 mOsm/kg) and urine sodium above 30 mEq/L.",
+          "Urine specific gravity high (often above 1.030)."
+        ],
+        "assess": [
+          "Neurologic status and seizure activity; sodium every 2-4 hours during correction.",
+          "Daily weight; strict intake and output.",
+          "Signs of overly rapid correction: difficulty speaking or swallowing, weakness in all limbs.",
+          "Lung sounds and blood pressure while hypertonic saline runs."
+        ],
+        "interventions": [
+          "Fluid restriction, often 800-1,000 mL/day: the first-line treatment.",
+          "Seizure precautions; padded side rails as per policy; reorient the client.",
+          "Severe symptomatic hyponatremia: 3% sodium chloride on a pump, given slowly.",
+          "Raise sodium no more than 8 mEq/L in 24 hours.",
+          "Offer ice chips sparingly, sugarless gum and mouth care for thirst; treat the underlying cause."
+        ],
+        "meds": [
+          "3% hypertonic sodium chloride for seizures or severe confusion; monitor sodium closely.",
+          "Tolvaptan or conivaptan (vasopressin antagonists): started in hospital; monitor sodium and liver function.",
+          "Demeclocycline blocks ADH in the kidney; causes photosensitivity.",
+          "Loop diuretic with oral salt tablets in some chronic cases."
+        ],
+        "complications": [
+          "Seizures, cerebral edema, coma and respiratory arrest.",
+          "Osmotic demyelination syndrome from overly rapid correction: dysarthria, dysphagia, quadriparesis.",
+          "Falls and injury from confusion.",
+          "Fluid overload with high-volume IV fluids."
+        ],
+        "teaching": [
+          "Follow the fluid limit exactly; spread fluids across the day and count all liquids, including soup and ice.",
+          "Weigh daily; report a gain of 2 lb (1 kg) or more in a day.",
+          "Report headache, nausea, muscle cramps or confusion.",
+          "Avoid sun exposure while taking demeclocycline."
+        ],
+        "mistakes": [
+          "Encouraging fluids for low urine output — SIADH is water excess; restrict fluids.",
+          "Mixing up SIADH and diabetes insipidus — SIADH: low sodium, scant concentrated urine; DI: high sodium, large dilute urine.",
+          "Correcting sodium as fast as possible — more than 8 mEq/L in 24 hours risks osmotic demyelination.",
+          "Expecting edema with the weight gain — the extra water spreads into cells, so edema is usually absent."
+        ]
+      },
+      "topics": [
+        "siadh"
+      ],
+      "lessons": [],
+      "drugs": [],
+      "sims": [
+        "pituitary"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_acute_kidney_injury",
+      "title": "Acute kidney injury",
+      "system": "Renal",
+      "category": "medsurg",
+      "summary": "The kidneys lose function over hours to days, so waste, potassium, acid and fluid build up. It is often reversible if the cause (low perfusion, toxin or blockage) is found and treated early.",
+      "sections": {
+        "body": [
+          "Prerenal: too little blood reaches the kidneys; the tubules are still healthy at first.",
+          "Intrarenal: the kidney tissue itself is damaged, most often acute tubular necrosis.",
+          "Postrenal: urine flow is blocked, pressure backs up and damages the kidney.",
+          "Phases: oliguric (under 400 mL/day), then diuretic (large output, 1-3 weeks), then recovery over months."
+        ],
+        "causes": [
+          "Prerenal: hemorrhage, dehydration, shock, heart failure, burns.",
+          "Intrarenal: aminoglycosides (gentamicin), vancomycin, NSAIDs, IV contrast, rhabdomyolysis, prolonged prerenal state.",
+          "Postrenal: enlarged prostate, kidney stones, tumors, a blocked urinary catheter.",
+          "Risk: older age, diabetes, chronic kidney disease, sepsis, major surgery."
+        ],
+        "signs": [
+          "Urine output under 0.5 mL/kg/h for 6 hours or more (though some forms are not oliguric).",
+          "Fluid overload: weight gain, edema, crackles, hypertension.",
+          "Fatigue, nausea, confusion from retained waste (uremia).",
+          "Muscle weakness and dysrhythmias from high potassium; Kussmaul breathing from metabolic acidosis."
+        ],
+        "tests": [
+          "Serum creatinine rise of 0.3 mg/dL or more within 48 hours, or 1.5 times baseline within 7 days.",
+          "BUN to creatinine ratio above 20:1 and urine sodium under 20 mEq/L point to a prerenal cause.",
+          "Potassium (normal 3.5-5.0 mEq/L), ABG for metabolic acidosis, phosphorus.",
+          "Bladder scan and renal ultrasound to rule out obstruction; urinalysis for casts."
+        ],
+        "assess": [
+          "Hourly urine output; daily weight; strict intake and output.",
+          "Potassium and the ECG: peaked T waves, widened QRS.",
+          "Lung sounds, edema and blood pressure for fluid overload.",
+          "Medication list for nephrotoxic drugs and drugs needing renal dose adjustment; trough levels."
+        ],
+        "interventions": [
+          "Treat the cause: fluids for prerenal, stop nephrotoxins for intrarenal, relieve the blockage for postrenal.",
+          "Fluid restriction in oliguria: usually the previous day's output plus about 500-600 mL.",
+          "Diet: limit potassium, sodium and phosphorus; adequate calories to limit tissue breakdown.",
+          "Prepare for dialysis for refractory hyperkalemia, acidosis, fluid overload or uremic symptoms.",
+          "In the diuretic phase, replace fluid and watch for low potassium and sodium."
+        ],
+        "meds": [
+          "Hyperkalemia with ECG changes: IV calcium gluconate first to protect the heart.",
+          "Then shift potassium into cells: regular insulin IV with dextrose; albuterol nebulizer.",
+          "Remove potassium: sodium zirconium cyclosilicate, patiromer, or dialysis; furosemide if still making urine.",
+          "Hold or adjust nephrotoxic drugs (gentamicin, vancomycin, NSAIDs) and metformin as ordered."
+        ],
+        "complications": [
+          "Hyperkalemia leading to ventricular dysrhythmias and cardiac arrest.",
+          "Pulmonary edema from fluid overload.",
+          "Metabolic acidosis; uremic pericarditis and encephalopathy.",
+          "Progression to chronic kidney disease; infection."
+        ],
+        "teaching": [
+          "Avoid NSAIDs (ibuprofen, naproxen) unless the provider approves.",
+          "Tell every provider about kidney injury before contrast scans or new drugs.",
+          "Keep follow-up blood tests: creatinine can take months to settle.",
+          "Report a sudden fall in urine output, swelling or shortness of breath."
+        ],
+        "mistakes": [
+          "Giving potassium or a high-potassium diet before checking urine output — confirm the kidneys are clearing potassium first.",
+          "Assuming calcium gluconate lowers potassium — it only protects the heart; insulin with dextrose shifts it.",
+          "Giving a fluid bolus to every oliguric client — check for overload and a blocked catheter or full bladder first.",
+          "Relaxing monitoring once urine output rises — the diuretic phase brings dehydration and hypokalemia."
+        ]
+      },
+      "topics": [
+        "acute kidney injury",
+        "contrast-induced",
+        "aki"
+      ],
+      "lessons": [
+        "hyperkalemia_conduction",
+        "calcium_membrane_stabilization",
+        "insulin_potassium_shift"
+      ],
+      "drugs": [
+        "gentamicin",
+        "vancomycin",
+        "furosemide"
+      ],
+      "sims": [
+        "renal_aki",
+        "renal_electrolytes",
+        "renal_dialysis"
+      ],
+      "ward": []
+    },
+    {
+      "id": "map_chronic_kidney_disease",
+      "title": "Chronic kidney disease",
+      "system": "Renal",
+      "category": "medsurg",
+      "summary": "Kidney function is lost slowly and permanently over months to years. Waste, fluid, potassium and phosphorus accumulate while hormone roles (EPO, vitamin D) fail, affecting almost every system.",
+      "sections": {
+        "body": [
+          "CKD: GFR under 60 mL/min/1.73 m² or kidney damage (such as albuminuria) for more than 3 months.",
+          "Stage 5 (end-stage kidney disease): GFR under 15 mL/min/1.73 m², needing dialysis or a transplant.",
+          "Less erythropoietin is made: normocytic anemia.",
+          "Phosphorus rises, calcium falls and active vitamin D is lacking: parathyroid hormone rises and bones weaken."
+        ],
+        "causes": [
+          "Diabetes and hypertension: the two leading causes.",
+          "Glomerulonephritis, polycystic kidney disease, recurrent pyelonephritis.",
+          "Long-term NSAID use, repeated acute kidney injury.",
+          "Risk: older age, family history, obesity, smoking, cardiovascular disease."
+        ],
+        "signs": [
+          "Early CKD often has no symptoms: it is found on blood and urine tests.",
+          "Fatigue, pallor, shortness of breath from anemia.",
+          "Edema, hypertension, weight gain; reduced urine output in late disease.",
+          "Uremia: nausea, metallic taste, itching, confusion; uremic frost in severe untreated disease."
+        ],
+        "tests": [
+          "Estimated GFR and urine albumin-to-creatinine ratio (30 mg/g or more is abnormal).",
+          "Rising BUN and creatinine; potassium above 5.0 mEq/L and phosphorus above 4.5 mg/dL.",
+          "Low calcium, high PTH, metabolic acidosis (bicarbonate under 22 mEq/L).",
+          "Hemoglobin often under 10 g/dL in advanced CKD."
+        ],
+        "assess": [
+          "Daily weight, blood pressure, edema and lung sounds.",
+          "Potassium, phosphorus, calcium, hemoglobin and pre- and post-dialysis labs.",
+          "AV fistula or graft: feel the thrill and listen for the bruit every shift.",
+          "Skin for itching and breakdown; mental status for uremic changes."
+        ],
+        "interventions": [
+          "No blood pressure, IV lines or blood draws in the fistula or graft arm.",
+          "Diet: limit sodium, potassium and phosphorus; fluid limit for clients on dialysis.",
+          "Protein: moderate restriction before dialysis; higher protein once on dialysis (losses in dialysate).",
+          "Hold dialyzable drugs and, as ordered, antihypertensives before hemodialysis.",
+          "Peritoneal dialysis: warm dialysate, sterile technique; cloudy effluent means peritonitis."
+        ],
+        "meds": [
+          "ACE inhibitors or ARBs (lisinopril, losartan) and SGLT2 inhibitors slow progression: watch potassium and creatinine.",
+          "Phosphate binders (calcium acetate, sevelamer) taken with meals.",
+          "Epoetin alfa for anemia: check blood pressure; dose is reduced or held as hemoglobin nears 11 g/dL; give iron as ordered.",
+          "Calcitriol (active vitamin D) for low calcium and high PTH.",
+          "Avoid magnesium antacids and laxatives, phosphate enemas, NSAIDs and metformin at low GFR."
+        ],
+        "complications": [
+          "Hyperkalemia and dysrhythmias.",
+          "Fluid overload, heart failure and pulmonary edema.",
+          "Cardiovascular disease: the leading cause of death in CKD.",
+          "Renal bone disease, anemia, uremic pericarditis; dialysis disequilibrium syndrome."
+        ],
+        "teaching": [
+          "High-potassium foods to limit: bananas, oranges, potatoes, tomatoes, dried fruit.",
+          "High-phosphorus foods to limit: dairy, cola drinks, processed foods.",
+          "Do not use salt substitutes: they contain potassium chloride.",
+          "Protect the fistula arm: no tight sleeves, watches, heavy lifting or sleeping on it.",
+          "Control blood pressure and glucose; avoid over-the-counter NSAIDs and herbal products."
+        ],
+        "mistakes": [
+          "Taking a blood pressure on the fistula arm — use the other arm to protect the access.",
+          "Giving phosphate binders between meals — give them with meals so they bind dietary phosphorus.",
+          "Offering a salt substitute to cut sodium — it is potassium chloride and can cause hyperkalemia.",
+          "Restricting protein heavily in a client on dialysis — dialysis removes protein, so intake goes up."
+        ]
+      },
+      "topics": [
+        "dialysis",
+        "renal diet"
+      ],
+      "lessons": [
+        "erythropoiesis_ckd",
+        "hyperkalemia_conduction",
+        "calcium_membrane_stabilization"
+      ],
+      "drugs": [
+        "lisinopril",
+        "losartan",
+        "empagliflozin"
+      ],
+      "sims": [
+        "renal_ckd",
+        "renal_dialysis",
+        "renal_electrolytes"
+      ],
+      "ward": [
+        "hyperkalemia_ckd"
+      ]
+    }
+  ]
+}

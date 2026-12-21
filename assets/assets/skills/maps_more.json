@@ -1,0 +1,800 @@
+{
+  "maps": [
+    {
+      "id": "map_stroke",
+      "title": "Stroke",
+      "system": "Neurological",
+      "category": "medsurg",
+      "summary": "Blood flow to part of the brain stops, from a clot (ischemic, about 87%) or a burst vessel (hemorrhagic), and brain cells start dying within minutes.",
+      "sections": {
+        "body": [
+          "Ischemic: a thrombus or embolus blocks a cerebral artery. The core dies; the surrounding penumbra can be saved if flow returns fast.",
+          "Hemorrhagic: a ruptured vessel bleeds into or around the brain, raising intracranial pressure and compressing tissue.",
+          "Deficits appear on the side opposite the lesion. Left brain: right weakness, aphasia. Right brain: left weakness, neglect, impulsivity.",
+          "TIA: focal deficits that resolve, usually within 1 hour, with no infarct on imaging. It is a warning that a stroke may follow."
+        ],
+        "causes": [
+          "Hypertension: the biggest modifiable risk factor for both ischemic and hemorrhagic stroke.",
+          "Atrial fibrillation: clot forms in the left atrium and embolizes to the brain.",
+          "Diabetes, smoking, high LDL cholesterol, obesity, physical inactivity, heavy alcohol use, carotid stenosis.",
+          "Hemorrhagic: anticoagulant therapy, ruptured aneurysm or arteriovenous malformation, cocaine or amphetamine use.",
+          "Prior TIA or stroke, sickle cell disease, estrogen-containing contraceptives combined with smoking."
+        ],
+        "signs": [
+          "BE-FAST: Balance loss, Eyes (vision loss), Face drooping, Arm weakness, Speech difficulty, Time to call 911.",
+          "Sudden weakness or numbness of the face, arm or leg on one side.",
+          "Expressive (Broca) aphasia: understands but cannot form words. Receptive (Wernicke) aphasia: fluent speech that makes no sense.",
+          "Dysphagia, homonymous hemianopia (loss of the same half of each visual field), unilateral neglect.",
+          "Hemorrhagic clue: sudden 'worst headache of my life', vomiting, rapidly falling level of consciousness."
+        ],
+        "tests": [
+          "Non-contrast CT head at once (within 25 minutes of arrival) to rule out bleeding before any thrombolytic.",
+          "Bedside glucose first: a value below 60 mg/dL can mimic stroke and must be corrected.",
+          "PT/INR, aPTT and platelets. Alteplase is generally withheld if INR is above 1.7 or platelets are below 100,000/mm³.",
+          "CT angiography finds a large-vessel occlusion for thrombectomy; MRI shows early ischemia better than CT.",
+          "ECG and telemetry for atrial fibrillation; NIH Stroke Scale (NIHSS, 0-42) scores severity."
+        ],
+        "assess": [
+          "Neuro checks and NIHSS per protocol: every 15 minutes during and for 2 hours after alteplase.",
+          "After alteplase, new headache, nausea, vomiting or a worse deficit means possible bleeding: stop the infusion, call the provider.",
+          "Blood pressure: below 185/110 mm Hg before alteplase, then below 180/105 mm Hg for 24 hours after.",
+          "Bedside swallow screen before any food, fluid or oral medication.",
+          "Airway and SpO2 (oxygen only if below 94%); keep glucose 140-180 mg/dL and temperature normal."
+        ],
+        "interventions": [
+          "NPO until the swallow screen is passed; then sit upright, chin tuck, food on the unaffected side, check for pocketing.",
+          "Head of bed 30 degrees when aspiration or ICP risk is present, head midline.",
+          "For 24 hours after alteplase, avoid arterial punctures, IM injections, NG tubes and urinary catheters if possible.",
+          "Fall precautions, turn every 2 hours, support the affected arm to prevent shoulder subluxation, splints against contractures.",
+          "Hemianopia: place items in the intact field and teach head turning. Neglect: cue the client to look at the affected side."
+        ],
+        "meds": [
+          "Alteplase 0.9 mg/kg IV (max 90 mg): 10% bolus, rest over 60 min, within 4.5 h of last known well. Tenecteplase is a 1-bolus alternative.",
+          "Antihypertensives: labetalol or nicardipine IV to bring BP below 185/110 mm Hg before thrombolysis.",
+          "Aspirin within 24-48 h for ischemic stroke, but not until 24 h after alteplase and a repeat CT shows no bleeding.",
+          "Anticoagulants for atrial fibrillation (apixaban, warfarin) start days later, timed by stroke size; never in hemorrhagic stroke.",
+          "High-intensity statin (atorvastatin) for secondary prevention; report muscle pain."
+        ],
+        "complications": [
+          "Hemorrhagic transformation, especially after thrombolysis.",
+          "Aspiration pneumonia from dysphagia.",
+          "Cerebral edema and raised ICP, peaking around days 2-5 after a large infarct.",
+          "DVT, pulmonary embolism, pressure injuries and contractures from immobility.",
+          "Post-stroke depression, which slows rehabilitation."
+        ],
+        "teaching": [
+          "Call 911 at the first BE-FAST sign and note the time the person was last known well.",
+          "Take antiplatelets or anticoagulants exactly as prescribed; report black stools, bleeding gums or blood in urine.",
+          "Control BP (usual goal below 130/80 mm Hg), stop smoking, manage glucose and cholesterol.",
+          "Eat upright with small bites and a chin tuck; use thickened liquids if prescribed; check the cheek for pocketed food.",
+          "Home safety: remove loose rugs, add grab bars; hold a cane on the strong side."
+        ],
+        "mistakes": [
+          "Tempting: give aspirin and oral meds on arrival. Right: NPO until a swallow screen is passed; aspirin waits until CT excludes bleeding.",
+          "Tempting: lower BP to normal quickly. Right: without a thrombolytic, permit BP up to 220/120 mm Hg; with alteplase keep it below 185/110.",
+          "Tempting: the 4.5 h window starts at ED arrival. Right: it starts when the client was last known well.",
+          "Tempting: wait for all labs before CT. Right: check glucose, then non-contrast CT; do not delay imaging.",
+          "Tempting: place food on the affected side to 'exercise' it. Right: place food on the unaffected side."
+        ]
+      },
+      "topics": ["stroke"],
+      "lessons": ["stroke_clot_or_bleed"],
+      "drugs": ["alteplase", "labetalol", "aspirin", "clopidogrel", "apixaban", "atorvastatin"],
+      "sims": ["neuro_stroke"],
+      "ward": ["acute_ischemic_stroke"]
+    },
+    {
+      "id": "map_seizures",
+      "title": "Seizures and status epilepticus",
+      "system": "Neurological",
+      "category": "medsurg",
+      "summary": "Sudden, uncontrolled bursts of electrical activity in the brain change movement, sensation, awareness or behavior. Epilepsy means recurrent unprovoked seizures.",
+      "sections": {
+        "body": [
+          "Neurons fire in excessive, synchronized bursts when excitation (glutamate) outweighs inhibition (GABA).",
+          "Focal seizures start in one hemisphere, with or without impaired awareness. Generalized seizures involve both hemispheres from the start.",
+          "Tonic-clonic: stiffening (tonic), rhythmic jerking (clonic), then a postictal phase of confusion and sleepiness.",
+          "Absence: a 5-10 second stare with no fall and no postictal confusion, most common in children.",
+          "Status epilepticus: a seizure lasting 5 minutes or more, or repeated seizures without recovery between them."
+        ],
+        "causes": [
+          "Epilepsy, from genetic factors, prior head injury, stroke or brain tumor.",
+          "Metabolic: hypoglycemia, hyponatremia, hypocalcemia, hypomagnesemia, uremia.",
+          "Alcohol or benzodiazepine withdrawal; stimulant overdose; missed antiseizure doses (the commonest cause of status).",
+          "Infection: meningitis, encephalitis; fever in children 6 months to 5 years (febrile seizures).",
+          "Triggers: sleep deprivation, flashing lights, stress; eclampsia in pregnancy."
+        ],
+        "signs": [
+          "Aura before some seizures: an odd smell, a rising feeling in the stomach, or visual flashes.",
+          "Tonic-clonic: loss of consciousness, rigidity, jerking, cyanosis, frothing, tongue biting, incontinence.",
+          "Focal impaired awareness: lip smacking, picking at clothes, staring, no response to voice.",
+          "Postictal: confusion, headache, deep sleep, sometimes temporary one-sided weakness (Todd paralysis)."
+        ],
+        "tests": [
+          "EEG shows the abnormal discharges and seizure type; a normal EEG between seizures does not rule out epilepsy.",
+          "Bedside glucose (treat below 70 mg/dL); sodium 135-145 mEq/L, calcium 8.5-10.5 mg/dL, magnesium 1.5-2.5 mEq/L.",
+          "Drug levels: phenytoin 10-20 mcg/mL; valproic acid 50-100 mcg/mL; carbamazepine 4-12 mcg/mL.",
+          "CT or MRI for a structural cause; lumbar puncture if infection is suspected; toxicology screen."
+        ],
+        "assess": [
+          "Airway, breathing and SpO2 during and after the seizure; have suction ready.",
+          "Time it and record onset, duration, body parts involved, eye deviation, incontinence and postictal state.",
+          "After the seizure: level of consciousness, injuries to head and tongue, neuro checks and vital signs.",
+          "Ask about missed doses, sleep loss, alcohol use and any aura."
+        ],
+        "interventions": [
+          "During: stay, call for help, time it, ease to the floor, turn on the side, loosen clothing, cushion the head.",
+          "Never restrain the client or put anything in the mouth, including fingers, tongue blades or an oral airway.",
+          "After: side-lying recovery position, suction and oxygen as needed, reorient, let the client rest.",
+          "Seizure precautions: bed low, padded side rails per policy, oxygen and suction at the bedside, IV access if high risk.",
+          "Status epilepticus: ABCs, glucose check, IV lorazepam, then a second-line drug; prepare for intubation."
+        ],
+        "meds": [
+          "Status, first line: lorazepam 0.1 mg/kg IV (max 4 mg per dose); diazepam rectal or midazolam IM or nasal if no IV. Watch breathing.",
+          "Phenytoin: infuse no faster than 50 mg/min, in normal saline only; gum overgrowth, hypotension, dysrhythmias.",
+          "Fosphenytoin or levetiracetam IV as second line; levetiracetam needs no levels but can cause irritability and mood change.",
+          "Valproic acid: hepatotoxicity, pancreatitis, low platelets; causes neural tube defects in pregnancy.",
+          "Carbamazepine: hyponatremia and agranulocytosis. Lamotrigine: stop at any rash (Stevens-Johnson syndrome)."
+        ],
+        "complications": [
+          "Status epilepticus: hypoxia, aspiration, hyperthermia, rhabdomyolysis, permanent brain injury.",
+          "Head injury, fractures, tongue lacerations.",
+          "SUDEP (sudden unexpected death in epilepsy), highest with uncontrolled tonic-clonic seizures.",
+          "Depression and anxiety; all antiseizure drugs carry a warning for suicidal thoughts."
+        ],
+        "teaching": [
+          "Take antiseizure drugs every day at the same time; never stop suddenly, as seizures can rebound.",
+          "Wear medical ID; avoid alcohol, sleep loss and known triggers; shower rather than bathe; never swim alone.",
+          "Driving: follow state law, which requires a seizure-free period.",
+          "Family: time it, roll onto the side, call 911 if it lasts 5 minutes or more, or with injury or breathing trouble.",
+          "Some antiseizure drugs weaken hormonal contraceptives; plan pregnancy with the provider and take folic acid."
+        ],
+        "mistakes": [
+          "Tempting: insert an oral airway or bite block during jerking. Right: turn on the side, protect the head, keep the mouth clear.",
+          "Tempting: hold the limbs to prevent injury. Right: never restrain; move objects away and time the seizure.",
+          "Tempting: call it status only after 30 minutes. Right: treat as status at 5 minutes of continuous seizure.",
+          "Tempting: mix IV phenytoin in D5W. Right: normal saline only, as it precipitates in dextrose; flush before and after.",
+          "Tempting: a normal EEG rules out epilepsy. Right: diagnosis rests on the history; EEG between seizures is often normal."
+        ]
+      },
+      "topics": ["seizure"],
+      "lessons": [],
+      "drugs": ["lorazepam", "diazepam", "phenytoin", "valproic_acid", "carbamazepine", "lamotrigine"],
+      "sims": ["neuro_seizure", "emerg_seizure", "peds_gi_emergency"],
+      "ward": []
+    },
+    {
+      "id": "map_increased_icp",
+      "title": "Increased intracranial pressure",
+      "system": "Neurological",
+      "category": "medsurg",
+      "summary": "Pressure inside the rigid skull rises above 20 mm Hg because brain, blood or CSF volume grows; untreated, the brain herniates and compresses the brainstem.",
+      "sections": {
+        "body": [
+          "Monro-Kellie: the skull holds brain, blood and CSF. If one increases and the others cannot shrink, pressure rises.",
+          "Normal ICP is 5-15 mm Hg; treatment usually starts above 20-22 mm Hg.",
+          "Cerebral perfusion pressure (CPP) = MAP minus ICP; keep CPP 60-70 mm Hg so the brain stays perfused.",
+          "Rising PaCO2 dilates cerebral vessels and raises ICP; hypoxia does the same.",
+          "When compensation fails, the brain shifts downward and compresses the brainstem, which controls breathing and heart rate."
+        ],
+        "causes": [
+          "Traumatic brain injury, epidural or subdural hematoma, hemorrhagic stroke.",
+          "Large ischemic stroke with edema, brain tumor or abscess.",
+          "Meningitis, encephalitis, hydrocephalus.",
+          "Hypoxia, hypercapnia, and hyponatremia causing cerebral edema."
+        ],
+        "signs": [
+          "Earliest sign: a change in level of consciousness (restlessness, confusion, drowsiness).",
+          "Headache, vomiting (often projectile, without nausea), papilledema.",
+          "Pupil changes: a dilated, sluggish pupil on the side of the lesion, then fixed and dilated.",
+          "Late: Cushing triad of rising systolic BP with widening pulse pressure, bradycardia and irregular respirations.",
+          "Decorticate (flexion) then decerebrate (extension) posturing; infants show a bulging fontanel and high-pitched cry."
+        ],
+        "tests": [
+          "ICP monitor (external ventricular drain or parenchymal probe): report ICP above 20 mm Hg or CPP below 60 mm Hg.",
+          "Non-contrast CT head for bleeding, edema, midline shift or hydrocephalus.",
+          "ABG: keep PaCO2 35-45 mm Hg and PaO2 above 80 mm Hg.",
+          "Sodium 135-145 mEq/L (hypertonic saline often targets 145-155 mEq/L); with mannitol, report osmolality above 320 mOsm/kg.",
+          "Lumbar puncture is avoided when ICP is high because it can trigger herniation."
+        ],
+        "assess": [
+          "Glasgow Coma Scale (3-15): report a drop of 2 or more points at once; 8 or less means the airway needs protecting.",
+          "Pupils for size, equality and reaction to light, hourly or more often.",
+          "Vital signs for Cushing triad; temperature, as fever raises brain oxygen demand.",
+          "EVD: level the drain at the tragus, record CSF amount and color, watch for infection.",
+          "Clear fluid from the nose or ear after head injury: check for a halo sign on gauze and report."
+        ],
+        "interventions": [
+          "Head of bed 30 degrees, head midline; avoid neck flexion, extreme hip flexion and tight trach ties.",
+          "Space out care; suction no longer than 10 seconds and oxygenate before suctioning.",
+          "Prevent straining: stool softeners, no Valsalva; quiet, dim room with limited stimulation.",
+          "Keep temperature, glucose and oxygenation normal; treat pain and agitation.",
+          "Seizure precautions; clamp the EVD before moving the client or changing head height, per order."
+        ],
+        "meds": [
+          "Osmotic diuretic: mannitol IV through a filter; monitor osmolality, urine output, electrolytes and signs of fluid overload.",
+          "Hypertonic saline (3% or 23.4%) draws water out of brain tissue; monitor sodium; give 23.4% only through a central line.",
+          "Sedation and analgesia (propofol, fentanyl) lower brain metabolic demand and agitation; watch BP to protect CPP.",
+          "Levetiracetam or phenytoin for seizure prophylaxis after severe brain injury; acetaminophen for fever.",
+          "Dexamethasone reduces edema around brain tumors only; corticosteroids are not given for traumatic brain injury."
+        ],
+        "complications": [
+          "Brain herniation and brain death.",
+          "Diabetes insipidus (urine above 200 mL/h, sodium rising) or SIADH (sodium falling, fluid retention).",
+          "Seizures, ventriculitis from an EVD, aspiration pneumonia.",
+          "Permanent neurologic deficit."
+        ],
+        "teaching": [
+          "After a head injury at home: return for vomiting, worsening headache, confusion, unequal pupils or clear nasal drainage.",
+          "Family: keep the room calm; gentle touch and soft talk are fine, but avoid upsetting talk at the bedside.",
+          "Awake client: exhale when turning; avoid coughing, straining, blowing the nose and holding the breath.",
+          "Prevent head injury: helmets, seat belts, fall prevention."
+        ],
+        "mistakes": [
+          "Tempting: lay the head flat to improve brain flow. Right: head of bed 30 degrees, head midline, to help venous drainage.",
+          "Tempting: Cushing triad is an early sign. Right: falling level of consciousness comes first; Cushing triad is late.",
+          "Tempting: routine hyperventilation to lower ICP. Right: keep PaCO2 35-45 mm Hg; brief hyperventilation only for herniation.",
+          "Tempting: tachycardia and hypotension point to raised ICP. Right: ICP causes bradycardia and wide pulse pressure; look for bleeding.",
+          "Tempting: cluster all care together. Right: space activities so ICP returns to baseline between them."
+        ]
+      },
+      "topics": ["increased icp", "intracranial pressure"],
+      "lessons": ["icp_cushing_triad"],
+      "drugs": [],
+      "sims": ["neuro_icp", "positioning_neuro"],
+      "ward": []
+    },
+    {
+      "id": "map_preeclampsia",
+      "title": "Preeclampsia",
+      "system": "Maternity",
+      "category": "maternity",
+      "summary": "New hypertension of 140/90 mm Hg or more after 20 weeks of pregnancy, with proteinuria or organ damage. Only delivery of the placenta ends it.",
+      "sections": {
+        "body": [
+          "Abnormal placental blood vessels form early; the poorly perfused placenta releases factors that damage the parent's endothelium.",
+          "Widespread vasospasm and leaky capillaries reduce flow to the kidneys, liver, brain and placenta.",
+          "Fluid shifts into tissues: edema despite low intravascular volume, with a high risk of pulmonary edema.",
+          "Eclampsia: new-onset seizures. HELLP: hemolysis, elevated liver enzymes, low platelets.",
+          "It can appear up to 6 weeks after birth, most often in the first week."
+        ],
+        "causes": [
+          "First pregnancy, prior preeclampsia, multiple gestation.",
+          "Chronic hypertension, pregestational diabetes, kidney disease, lupus, antiphospholipid syndrome.",
+          "Age 35 or older, BMI above 30, IVF conception, family history of preeclampsia.",
+          "Higher rates in Black clients, reflecting social and health-care inequities rather than biology alone."
+        ],
+        "signs": [
+          "BP 140/90 mm Hg or more on two readings 4 hours apart; severe range is 160/110 mm Hg or more.",
+          "Severe features: persistent headache, visual changes (spots, blurring), right upper quadrant or epigastric pain.",
+          "Hyperreflexia (3+ or 4+) and ankle clonus show CNS irritability and seizure risk.",
+          "Facial and hand edema and rapid weight gain are common but no longer needed for diagnosis.",
+          "Shortness of breath and crackles suggest pulmonary edema."
+        ],
+        "tests": [
+          "Proteinuria: 300 mg or more in 24 h, protein/creatinine ratio 0.3 or more, or dipstick 2+ if others are unavailable.",
+          "Severe: platelets below 100,000/mm³, creatinine above 1.1 mg/dL, liver enzymes twice normal.",
+          "HELLP: LDH 600 units/L or more, AST and ALT twice normal, platelets below 100,000/mm³.",
+          "Serum magnesium on infusion: therapeutic 4-7 mEq/L; reflexes are lost near 8-10 mEq/L.",
+          "Fetal testing: nonstress test, biophysical profile, ultrasound for growth restriction and amniotic fluid."
+        ],
+        "assess": [
+          "BP seated with a correctly sized cuff at heart level; repeat a severe-range value within 15 minutes.",
+          "On magnesium: deep tendon reflexes, clonus, respirations, level of consciousness and lung sounds every hour.",
+          "Strict intake and output, often with an indwelling catheter; report urine below 30 mL/h.",
+          "Headache, visual disturbance and epigastric pain: report at once, as they can precede eclampsia.",
+          "Continuous fetal heart rate and contractions; watch for abruption (painful bleeding, rigid uterus)."
+        ],
+        "interventions": [
+          "Treat BP of 160/110 mm Hg or more that persists 15 minutes, within 60 minutes (ideally sooner).",
+          "Quiet, dim room; seizure precautions with padded rails, suction and oxygen at the bedside.",
+          "Limit total IV and oral fluids (often 60-80 mL/h) to prevent pulmonary edema.",
+          "Eclamptic seizure: turn to the side, protect the airway, give magnesium, stay; assess the fetus after.",
+          "Left lateral position improves blood flow to the placenta."
+        ],
+        "meds": [
+          "Magnesium sulfate prevents seizures: 4-6 g IV load over 15-20 min, then 1-2 g/h by pump; continue 24 h after birth.",
+          "Magnesium toxicity: absent reflexes, respirations below 12/min, urine below 30 mL/h. Stop it; give calcium gluconate 1 g IV.",
+          "Severe BP: labetalol IV (avoid in asthma or bradycardia), hydralazine IV, or immediate-release oral nifedipine.",
+          "Low-dose aspirin 81 mg daily from 12-28 weeks (ideally before 16) for clients at high risk.",
+          "Betamethasone before 34 weeks to mature fetal lungs if early birth is likely."
+        ],
+        "complications": [
+          "Eclamptic seizures, stroke, pulmonary edema, acute kidney injury.",
+          "HELLP syndrome, liver hematoma or rupture, disseminated intravascular coagulation.",
+          "Placental abruption, fetal growth restriction, preterm birth, stillbirth.",
+          "Higher lifelong risk of heart disease and stroke for the client."
+        ],
+        "teaching": [
+          "Report headache, vision changes, upper abdominal pain, sudden swelling or shortness of breath at once.",
+          "Check BP at home if prescribed and keep every prenatal visit.",
+          "Count fetal movements daily; report a decrease.",
+          "Warning signs still apply for 6 weeks after birth: seek care for the same symptoms.",
+          "Future pregnancies: early prenatal care and low-dose aspirin; yearly BP and heart-risk checks."
+        ],
+        "mistakes": [
+          "Tempting: absent reflexes on magnesium are expected. Right: loss of reflexes is an early toxicity sign; stop the infusion and report.",
+          "Tempting: magnesium treats the hypertension. Right: magnesium prevents seizures; labetalol, hydralazine or nifedipine lower BP.",
+          "Tempting: stop magnesium once the baby is born. Right: continue 24 h postpartum, when seizure risk persists.",
+          "Tempting: order strict bed rest and a low-salt diet. Right: neither prevents progression; monitor closely and plan birth.",
+          "Tempting: bring BP down to normal fast. Right: aim for about 140-150/90-100 mm Hg to protect placental perfusion."
+        ]
+      },
+      "topics": ["preeclampsia", "hypertensive disorders of pregnancy", "magnesium sulfate"],
+      "lessons": ["preeclampsia_magnesium"],
+      "drugs": ["magnesium_sulfate", "labetalol", "hydralazine", "nifedipine", "aspirin"],
+      "sims": ["antepartum_preeclampsia"],
+      "ward": []
+    },
+    {
+      "id": "map_postpartum_hemorrhage",
+      "title": "Postpartum hemorrhage",
+      "system": "Maternity",
+      "category": "maternity",
+      "summary": "Cumulative blood loss of 1,000 mL or more, or any loss with signs of hypovolemia, within 24 hours of birth. Uterine atony causes most cases.",
+      "sections": {
+        "body": [
+          "After the placenta separates, the uterine muscle must contract to clamp the open vessels; a boggy uterus keeps bleeding.",
+          "The 4 Ts: Tone (atony, about 70%), Trauma (lacerations, hematoma), Tissue (retained placenta), Thrombin (clotting disorders).",
+          "Pregnancy adds about 1,500 mL of blood volume, so BP falls late; tachycardia and anxiety come first.",
+          "Primary PPH occurs in the first 24 hours; secondary PPH from 24 hours to 12 weeks, often from retained tissue or infection."
+        ],
+        "causes": [
+          "Overdistended uterus: macrosomia, twins, polyhydramnios.",
+          "Uterine fatigue: prolonged or very rapid labor, long oxytocin induction, high parity.",
+          "Uterine relaxants: magnesium sulfate, general anesthesia; chorioamnionitis.",
+          "Full bladder pushing the uterus aside; retained placental fragments; placenta accreta.",
+          "Operative or instrumental birth; previous PPH; anticoagulants or bleeding disorders."
+        ],
+        "signs": [
+          "Soft, boggy fundus above the umbilicus; displaced to the right if the bladder is full.",
+          "Saturating a pad in 15 minutes or less, a steady trickle, or large clots.",
+          "Firm fundus with bright red bleeding: suspect a laceration. Severe perineal pain and pressure: suspect a hematoma.",
+          "Tachycardia, anxiety, pallor, cool clammy skin, capillary refill over 3 seconds; hypotension is late.",
+          "Shock index (heart rate divided by systolic BP) of 0.9 or more signals major loss."
+        ],
+        "tests": [
+          "Quantitative blood loss: weigh pads and drapes (1 g = 1 mL) instead of estimating by eye.",
+          "Hemoglobin and hematocrit; values lag behind acute loss by hours, so treat the client, not the number.",
+          "Type and crossmatch; platelets, PT/INR, aPTT, fibrinogen (below 200 mg/dL predicts severe PPH).",
+          "Ultrasound for retained placenta or hematoma."
+        ],
+        "assess": [
+          "Fundal height, firmness and position every 15 minutes in the first hour after birth.",
+          "Lochia amount, color and clots; check under the buttocks, where blood pools.",
+          "Heart rate, BP, SpO2, level of consciousness, skin color and capillary refill.",
+          "Bladder distension; urine output of at least 30 mL/h."
+        ],
+        "interventions": [
+          "First: massage the boggy fundus with one hand while the other supports the lower uterus above the symphysis.",
+          "Call for help and activate the hemorrhage protocol; empty the bladder (void or catheterize).",
+          "Two large-bore IVs (16-18 gauge); warmed crystalloid, then blood products as ordered.",
+          "Oxygen by nonrebreather at 10 L/min, legs raised, keep warm, stay at the bedside.",
+          "Prepare for balloon tamponade, manual removal of placenta, surgery or massive transfusion."
+        ],
+        "meds": [
+          "Oxytocin: first line, 10 units IM or diluted IV infusion; never undiluted IV push; watch for water intoxication.",
+          "Methylergonovine 0.2 mg IM: contraindicated in hypertension and preeclampsia; check BP first.",
+          "Carboprost 250 mcg IM every 15-90 min (max 8 doses): contraindicated in asthma; causes diarrhea and fever.",
+          "Misoprostol 600-1,000 mcg rectal or sublingual: causes fever and shivering.",
+          "Tranexamic acid 1 g IV over 10 min within 3 h of birth; a second dose after 30 min if bleeding continues."
+        ],
+        "complications": [
+          "Hypovolemic shock and acute kidney injury.",
+          "Disseminated intravascular coagulation; transfusion reactions.",
+          "Sheehan syndrome (pituitary necrosis): failure to produce milk, absent periods, fatigue.",
+          "Hysterectomy; anemia and fatigue that interfere with breastfeeding and bonding."
+        ],
+        "teaching": [
+          "Report soaking a pad in 1 hour, clots larger than a golf ball, or bright red bleeding after lochia had turned pink or brown.",
+          "Lochia: rubra (days 1-3), serosa (days 4-10), alba (up to 6 weeks); a foul smell suggests infection.",
+          "Void every 2-3 hours; breastfeeding releases oxytocin, which firms the uterus.",
+          "Take iron as prescribed with iron-rich foods; rise slowly and get help for the first walks."
+        ],
+        "mistakes": [
+          "Tempting: call the provider first. Right: massage the boggy fundus first, then call for help and empty the bladder.",
+          "Tempting: a normal BP means the loss is small. Right: tachycardia comes first; BP falls only after major loss.",
+          "Tempting: keep massaging a firm uterus that still bleeds. Right: firm fundus with bleeding means trauma; report for repair.",
+          "Tempting: give methylergonovine to every bleeding client. Right: check BP; it is contraindicated with hypertension.",
+          "Tempting: give carboprost to a client with asthma. Right: it causes bronchospasm; choose another uterotonic."
+        ]
+      },
+      "topics": ["postpartum hemorrhage"],
+      "lessons": ["postpartum_hemorrhage"],
+      "drugs": ["oxytocin", "methylergonovine", "carboprost"],
+      "sims": ["postpartum_hemorrhage", "postpartum_assessment"],
+      "ward": ["postpartum_hemorrhage"]
+    },
+    {
+      "id": "map_croup",
+      "title": "Croup",
+      "system": "Pediatrics",
+      "category": "peds",
+      "summary": "A viral infection, most often parainfluenza, swells the airway just below the vocal cords, causing a barking cough and stridor in young children.",
+      "sections": {
+        "body": [
+          "Laryngotracheobronchitis: inflammation and edema of the subglottic area, the narrowest part of a young child's airway.",
+          "A child's airway is so small that 1 mm of swelling greatly increases resistance to airflow.",
+          "Most common from 6 months to 3 years; worse at night; usually lasts 3-5 days.",
+          "Not epiglottitis: that is bacterial, with sudden high fever, drooling, tripod position and no barking cough."
+        ],
+        "causes": [
+          "Parainfluenza virus most often; also RSV, influenza, adenovirus, SARS-CoV-2.",
+          "Peaks in fall and early winter; slightly more common in boys.",
+          "Spasmodic croup: sudden night attacks without fever that may recur.",
+          "Higher risk of severe disease: prior intubation, subglottic stenosis, airway anomalies, age under 6 months."
+        ],
+        "signs": [
+          "Seal-like barking cough, hoarse voice, inspiratory stridor.",
+          "Runny nose and low-grade fever for 1-2 days before the cough.",
+          "Suprasternal and intercostal retractions, nasal flaring, tachypnea.",
+          "Danger: stridor at rest, agitation, then lethargy, pallor or cyanosis and falling SpO2.",
+          "Quieter stridor with increasing drowsiness means exhaustion, not improvement."
+        ],
+        "tests": [
+          "Diagnosis is clinical. Westley croup score: mild 2 or less, moderate 3-5, severe 6-11, impending failure 12 or more.",
+          "Neck x-ray only if unsure: steeple sign (subglottic narrowing). Epiglottitis shows a thumb sign.",
+          "SpO2 below 92% is a late, serious sign in croup.",
+          "Avoid blood draws and throat examination in a distressed child: crying worsens the obstruction."
+        ],
+        "assess": [
+          "Respiratory rate, effort, retractions; stridor only when crying versus at rest.",
+          "Level of consciousness and agitation; restlessness is an early sign of hypoxia.",
+          "Hydration: oral intake, wet diapers, mucous membranes.",
+          "After racemic epinephrine: watch at least 2-3 hours for returning stridor before discharge."
+        ],
+        "interventions": [
+          "Keep the child calm on the caregiver's lap; avoid painful procedures and separation.",
+          "Humidified oxygen by blow-by if SpO2 is low; let the child sit upright.",
+          "Encourage oral fluids; IV fluids if the child cannot drink.",
+          "Severe croup: emergency airway equipment, with an endotracheal tube 0.5-1 size smaller than usual, at the bedside."
+        ],
+        "meds": [
+          "Dexamethasone 0.15-0.6 mg/kg (max 16 mg) once, by mouth or IM, for every severity; works within 2-6 hours.",
+          "Nebulized racemic epinephrine for stridor at rest: relief in 10-30 min, lasts about 2 h; watch heart rate and rebound.",
+          "Acetaminophen or ibuprofen for fever and comfort.",
+          "Antibiotics, cough suppressants and decongestants do not help croup."
+        ],
+        "complications": [
+          "Complete airway obstruction and respiratory failure.",
+          "Bacterial tracheitis: high fever, toxic look, thick secretions, poor response to epinephrine.",
+          "Dehydration from poor intake; otitis media; pneumonia."
+        ],
+        "teaching": [
+          "Call 911 for stridor at rest, retractions, drooling, blue lips, or trouble speaking or swallowing.",
+          "Keep the child calm and upright; sleep in the same room during the illness.",
+          "Symptoms peak on nights 1-2 and may recur for a few nights.",
+          "Offer fluids often; wash hands and cover coughs to limit spread."
+        ],
+        "mistakes": [
+          "Tempting: inspect the throat with a tongue blade. Right: avoid it, as it can trigger spasm if this is epiglottitis.",
+          "Tempting: quieter stridor means improvement. Right: check level of consciousness; tiring and drowsiness signal failure.",
+          "Tempting: discharge 30 minutes after racemic epinephrine. Right: observe 2-3 hours for rebound obstruction.",
+          "Tempting: start antibiotics. Right: croup is viral; dexamethasone is the main treatment."
+        ]
+      },
+      "topics": ["croup"],
+      "lessons": [],
+      "drugs": ["dexamethasone", "epinephrine"],
+      "sims": ["peds_resp_airway"],
+      "ward": []
+    },
+    {
+      "id": "map_bronchiolitis",
+      "title": "Bronchiolitis",
+      "system": "Pediatrics",
+      "category": "peds",
+      "summary": "A viral infection, most often RSV, inflames the small airways of children under 2, plugging them with mucus and debris. Care is supportive.",
+      "sections": {
+        "body": [
+          "The virus infects the lining cells of the bronchioles, which slough off; mucus and edema plug the small airways.",
+          "Air trapping and atelectasis cause wheeze, crackles and hypoxemia from ventilation-perfusion mismatch.",
+          "Young infants breathe mainly through the nose, so nasal congestion alone can cause distress and poor feeding.",
+          "Symptoms peak on days 3-5; the cough can last 2-4 weeks."
+        ],
+        "causes": [
+          "RSV causes most cases; also rhinovirus, human metapneumovirus, parainfluenza, influenza.",
+          "High risk: age under 12 weeks, prematurity, chronic lung disease, congenital heart disease, immunodeficiency.",
+          "Tobacco smoke exposure, daycare, older siblings.",
+          "Spread by contact with secretions and large droplets; RSV survives for hours on hands and surfaces."
+        ],
+        "signs": [
+          "Starts with runny nose, congestion and low-grade fever, then cough, tachypnea and wheeze.",
+          "Retractions, nasal flaring, grunting, head bobbing.",
+          "Fine crackles and wheezes with prolonged expiration.",
+          "Poor feeding and fewer wet diapers; apnea may be the first sign in young or premature infants.",
+          "Respiratory rate above 60/min: distress, with high aspiration risk during oral feeds."
+        ],
+        "tests": [
+          "Diagnosis is clinical; routine chest x-ray, blood tests and viral swabs are not recommended.",
+          "SpO2: supplemental oxygen when it stays below 90%.",
+          "Rapid RSV test may be used to cohort patients; chest x-ray only if severe or pneumonia is suspected.",
+          "Blood gas in severe distress: a rising PaCO2 shows the infant is tiring."
+        ],
+        "assess": [
+          "Respiratory rate for a full minute, work of breathing, SpO2, color and apnea.",
+          "Hydration: wet diapers, fontanel, mucous membranes, daily weight.",
+          "Feeding: watch breathing during feeds; stop if the infant tires, coughs or chokes.",
+          "Reassess after nasal suctioning, which often eases breathing."
+        ],
+        "interventions": [
+          "Gentle nasal suction with saline drops and a bulb before feeds and sleep; avoid deep suctioning.",
+          "Oxygen by nasal cannula or high-flow nasal cannula if SpO2 stays below 90%.",
+          "Small frequent feeds; NG or IV fluids if breathing is too fast or intake is poor.",
+          "Contact precautions (many units add droplet), strict hand hygiene, cohort RSV-positive infants.",
+          "Cardiorespiratory and apnea monitoring for young or premature infants; head slightly elevated."
+        ],
+        "meds": [
+          "Supportive care: albuterol, epinephrine, corticosteroids and chest physiotherapy are not routinely recommended.",
+          "Antibiotics only for a proven bacterial infection such as otitis media.",
+          "Acetaminophen for fever; ibuprofen only from 6 months; never aspirin in children.",
+          "Prevention: nirsevimab or clesrovimab, a one-dose monoclonal antibody, for infants under 8 months in their first RSV season.",
+          "Prevention: RSV vaccine at 32-36 weeks of pregnancy; if given 14+ days before birth, the infant usually skips the antibody."
+        ],
+        "complications": [
+          "Apnea, most often in infants under 2 months or born premature.",
+          "Respiratory failure needing high-flow oxygen, CPAP or intubation.",
+          "Dehydration; otitis media; secondary bacterial pneumonia.",
+          "Recurrent wheezing in later childhood for some children."
+        ],
+        "teaching": [
+          "Suction the nose with saline drops before feeds; offer small, frequent feeds.",
+          "Seek care for retractions, grunting, pauses in breathing, blue lips, or fewer than 4 wet diapers in 24 hours.",
+          "Wash hands, avoid tobacco smoke and sick contacts; keep high-risk infants out of crowds in RSV season.",
+          "The cough may last up to 4 weeks; antibiotics do not help.",
+          "Ask about the RSV antibody for infants entering their first RSV season."
+        ],
+        "mistakes": [
+          "Tempting: give albuterol for the wheeze. Right: bronchodilators are not recommended; suction the nose and support oxygen and fluids.",
+          "Tempting: bottle-feed an infant breathing 70/min. Right: hold oral feeds and give NG or IV fluids.",
+          "Tempting: deep suction to clear secretions. Right: gentle nasal suction; deep suction causes airway edema.",
+          "Tempting: start antibiotics for the fever. Right: it is viral; antibiotics only for a proven bacterial infection."
+        ]
+      },
+      "topics": ["bronchiolitis"],
+      "lessons": [],
+      "drugs": [],
+      "sims": ["peds_resp_bronchiolitis"],
+      "ward": []
+    },
+    {
+      "id": "map_major_depression",
+      "title": "Major depressive disorder",
+      "system": "Mental health",
+      "category": "mental",
+      "summary": "Depressed mood or loss of interest for at least 2 weeks, with other symptoms that impair daily life. Suicide risk is the first nursing priority.",
+      "sections": {
+        "body": [
+          "No single cause: genes, stress, inflammation and brain circuits interact. 'Chemical imbalance' is an oversimplification.",
+          "Changes in serotonin, norepinephrine, dopamine and glutamate signaling are involved; antidepressants alter these systems.",
+          "Chronic stress overactivates the cortisol (HPA) axis and may reduce plasticity in mood circuits such as the hippocampus.",
+          "Antidepressants take 2-6 weeks, likely because brain circuits adapt slowly, not because the chemical is topped up at once."
+        ],
+        "causes": [
+          "Family history, previous episodes, female sex, adverse childhood experiences.",
+          "Stressful life events: loss, unemployment, isolation, abuse.",
+          "Chronic illness: chronic pain, stroke, cancer, diabetes, hypothyroidism.",
+          "Substance use; medications such as corticosteroids and interferon.",
+          "Postpartum period; older age with loss and isolation."
+        ],
+        "signs": [
+          "SIG E CAPS: Sleep change, Interest lost, Guilt, Energy low, Concentration poor, Appetite change, Psychomotor change, Suicidal thoughts.",
+          "Diagnosis: 5 or more symptoms for 2 weeks, including depressed mood or loss of interest.",
+          "Flat affect, slow speech, poor hygiene, social withdrawal.",
+          "Warning signs: giving away possessions, saying goodbye, a written plan, sudden calm after deep depression.",
+          "Older adults may present with memory complaints and physical symptoms."
+        ],
+        "tests": [
+          "PHQ-9 (0-27): 10 or more suggests moderate depression; any positive answer on item 9 needs immediate suicide assessment.",
+          "Columbia Suicide Severity Rating Scale (C-SSRS) assesses ideation, plan and behavior.",
+          "Rule out medical causes: TSH (about 0.4-4.0 mU/L), CBC, vitamin B12, folate, metabolic panel, toxicology.",
+          "Older adults on SSRIs: sodium below 135 mEq/L suggests SIADH."
+        ],
+        "assess": [
+          "Ask directly: 'Are you thinking about killing yourself?' Then ask about plan, means, timing and past attempts.",
+          "Risk rises with a specific plan, access to firearms or stockpiled pills, a prior attempt, substance use and recent loss.",
+          "High-risk times: when energy returns 1-3 weeks into treatment, and the weeks after discharge.",
+          "Nutrition, weight, sleep, hygiene; psychomotor slowing or agitation."
+        ],
+        "interventions": [
+          "High suicide risk: 1:1 observation within arm's length; room free of ligature points, cords and sharps.",
+          "Build a safety plan: warning signs, coping steps, contacts, removing means. No-suicide contracts are not effective.",
+          "Search belongings per policy; check that oral medications are swallowed.",
+          "Short, frequent contacts; simple choices; schedule small steps in activity and self-care.",
+          "Therapeutic communication: offer self, accept silence, reflect feelings; avoid false reassurance."
+        ],
+        "meds": [
+          "SSRIs first line (sertraline, fluoxetine, escitalopram): effect in 2-6 weeks; boxed warning for suicidality under age 25.",
+          "Serotonin syndrome: agitation, fever, clonus, hyperreflexia, diarrhea. Stop the drug and report at once.",
+          "Venlafaxine (SNRI) can raise BP. Bupropion lowers the seizure threshold; avoid in seizure or eating disorders.",
+          "MAOIs: avoid tyramine (aged cheese, cured meats, tap beer), hypertensive crisis risk; wait 2 weeks after an SSRI, 5 after fluoxetine.",
+          "ECT for severe or resistant depression: consent, NPO, anesthesia and muscle relaxant; expect short-term memory loss.",
+          "Esketamine nasal spray for resistant depression: given in a certified clinic; observe 2 hours for dissociation and high BP."
+        ],
+        "complications": [
+          "Suicide: depression is the leading psychiatric risk factor.",
+          "Substance use, self-neglect, malnutrition, worsening physical illness.",
+          "Mania triggered by an antidepressant in undiagnosed bipolar disorder.",
+          "Discontinuation syndrome after abrupt stopping: dizziness, 'brain zaps', irritability, flu-like symptoms."
+        ],
+        "teaching": [
+          "Take the antidepressant daily; benefit takes 2-6 weeks; continue 6-12 months after feeling well.",
+          "Never stop suddenly; taper with the prescriber.",
+          "Report worse mood, agitation or suicidal thoughts at once, especially early on; call or text 988 in a crisis.",
+          "Avoid alcohol and St. John's wort; lock up or remove firearms and stockpiled medicines.",
+          "Psychotherapy (CBT), exercise and a regular sleep routine add to medication."
+        ],
+        "mistakes": [
+          "Tempting: avoid asking about suicide in case it plants the idea. Right: ask directly; asking does not raise the risk.",
+          "Tempting: sudden calm and energy mean recovery. Right: it may mean a decision to act; reassess suicide risk now.",
+          "Tempting: 'Don't worry, things will get better.' Right: reflect and explore feelings; false reassurance shuts down talk.",
+          "Tempting: change the drug after 1 week without effect. Right: allow 2-6 weeks before judging response.",
+          "Tempting: rely on a no-suicide contract. Right: close observation and a collaborative safety plan."
+        ]
+      },
+      "topics": ["depression screening", "suicide"],
+      "lessons": ["suicide_risk_safety"],
+      "drugs": ["sertraline", "fluoxetine", "escitalopram", "venlafaxine", "bupropion"],
+      "sims": ["psych_crisis_suicide", "ssri_snri", "maoi"],
+      "ward": []
+    },
+    {
+      "id": "map_schizophrenia",
+      "title": "Schizophrenia",
+      "system": "Mental health",
+      "category": "mental",
+      "summary": "A chronic psychotic disorder with delusions, hallucinations, disorganized thinking and negative symptoms, lasting 6 months or more.",
+      "sections": {
+        "body": [
+          "Excess dopamine activity in the mesolimbic pathway is linked to positive symptoms such as hallucinations and delusions.",
+          "Low dopamine activity in the prefrontal cortex is linked to negative and cognitive symptoms; glutamate changes also play a part.",
+          "Seen as neurodevelopmental: genetic risk plus early-life factors alter brain wiring; onset usually late teens to early 30s.",
+          "Group studies show enlarged ventricles and less gray matter, but no scan or blood test can diagnose it."
+        ],
+        "causes": [
+          "Family history: about 10% risk with an affected parent or sibling, versus about 1% overall.",
+          "Prenatal infection or malnutrition, birth complications, older paternal age.",
+          "Heavy cannabis use in adolescence, especially high-potency products.",
+          "Stress and trauma can trigger episodes; stopping medication is the commonest cause of relapse."
+        ],
+        "signs": [
+          "Positive: hallucinations (mostly auditory), delusions, disorganized speech, bizarre behavior.",
+          "Negative: flat affect, alogia (little speech), avolition, anhedonia, social withdrawal.",
+          "Cognitive: poor attention, working memory and decision-making.",
+          "Prodrome: withdrawal, falling school or work performance and odd beliefs before the first episode.",
+          "Command hallucinations to harm self or others are a safety emergency."
+        ],
+        "tests": [
+          "Clinical diagnosis; rule out substances (toxicology), delirium, thyroid disease, brain lesion and infection.",
+          "Antipsychotics: baseline and follow-up weight, BMI, waist, BP, fasting glucose or A1C, and lipids.",
+          "Clozapine: ANC before and during treatment; interrupt if ANC falls below 1,000/mm³ (general population).",
+          "ECG for QTc with some antipsychotics; report QTc above 500 ms."
+        ],
+        "assess": [
+          "Ask what the voices are saying; commands to harm self or others need immediate action.",
+          "Suicide risk (lifetime about 5%) and violence risk: pacing, clenched fists, loud voice, staring.",
+          "Extrapyramidal effects every shift; AIMS for tardive dyskinesia at baseline and every 3-6 months.",
+          "Self-care, nutrition, sleep, adherence and substance use."
+        ],
+        "interventions": [
+          "Present reality: 'I don't hear voices, but I can see they frighten you.' Do not argue with or support delusions.",
+          "Focus on feelings and here-and-now activities; low-stimulation environment.",
+          "Safety: approach calmly, keep a clear exit, use least-restrictive measures; restraints only as a last resort, with an order.",
+          "Clear, simple statements; consistent staff and routine; social skills training and family education.",
+          "Long-acting injectable antipsychotics help when oral doses are often missed."
+        ],
+        "meds": [
+          "First generation (haloperidol): high risk of EPS; treat acute dystonia with IM benztropine or diphenhydramine.",
+          "Second generation (risperidone, olanzapine, quetiapine): weight gain, diabetes, high lipids; monitor metabolic labs.",
+          "Clozapine for treatment-resistant illness: agranulocytosis, myocarditis, seizures, severe constipation; report fever or sore throat.",
+          "NMS: temperature above 104 °F (40 °C), lead-pipe rigidity, unstable BP, confusion, high CK. Stop the drug, cool, give dantrolene.",
+          "Tardive dyskinesia (lip smacking, tongue thrusting) may be permanent; valbenazine or deutetrabenazine can reduce it.",
+          "Xanomeline-trospium (approved 2024) works without blocking dopamine; watch for urinary retention, nausea and constipation."
+        ],
+        "complications": [
+          "Suicide; violence when acutely psychotic; being a victim of violence.",
+          "Metabolic syndrome and heart disease; life expectancy about 15 years shorter.",
+          "Psychogenic polydipsia causing hyponatremia and seizures.",
+          "Homelessness, substance use, nonadherence and relapse."
+        ],
+        "teaching": [
+          "Keep taking the antipsychotic when well; relapse often follows stopping.",
+          "Report fever, muscle stiffness, sore throat or new abnormal movements at once.",
+          "Rise slowly (orthostatic hypotension); avoid overheating and dehydration; use sunscreen.",
+          "Healthy diet and exercise to limit weight gain; avoid alcohol and cannabis.",
+          "Know early relapse signs: poor sleep, withdrawal, returning voices."
+        ],
+        "mistakes": [
+          "Tempting: argue the delusion is false or explore its details. Right: acknowledge feelings, state reality briefly, redirect.",
+          "Tempting: 'What do the voices sound like?' Right: 'What are the voices telling you?' to screen for commands to harm.",
+          "Tempting: give acetaminophen for fever with rigidity and continue the drug. Right: suspect NMS; hold the drug and report.",
+          "Tempting: a sudden neck spasm on haloperidol is anxiety. Right: acute dystonia; give IM benztropine and watch the airway.",
+          "Tempting: benztropine reverses tardive dyskinesia. Right: anticholinergics do not treat TD and may worsen it."
+        ]
+      },
+      "topics": ["schizophrenia", "first-episode psychosis", "hallucinations", "delusions", "antipsychotics"],
+      "lessons": ["schizophrenia_antipsychotics"],
+      "drugs": ["haloperidol", "risperidone", "olanzapine", "quetiapine", "clozapine", "benztropine"],
+      "sims": ["psych_crisis_psychosis", "antipsychotics"],
+      "ward": []
+    },
+    {
+      "id": "map_bipolar_disorder",
+      "title": "Bipolar disorder",
+      "system": "Mental health",
+      "category": "mental",
+      "summary": "Recurrent episodes of mania or hypomania, usually with episodes of major depression. Mania endangers life through exhaustion, risk-taking and poor judgment.",
+      "sections": {
+        "body": [
+          "Strongly heritable; it reflects altered regulation of mood circuits, not a single chemical.",
+          "Mania is linked to overactive reward and dopamine signaling and to disrupted sleep and circadian rhythms.",
+          "Bipolar I: at least 1 manic episode of 7 days (any length if hospitalized). Bipolar II: hypomania of 4 days or more plus major depression.",
+          "Lithium and other mood stabilizers act on signaling inside nerve cells; exactly how they prevent episodes is not fully known."
+        ],
+        "causes": [
+          "A first-degree relative with bipolar disorder (the strongest risk factor).",
+          "Triggers: sleep loss, stressful events, stimulants and cocaine.",
+          "Antidepressants without a mood stabilizer, and corticosteroids, can trigger mania.",
+          "The postpartum period carries a high risk of relapse."
+        ],
+        "signs": [
+          "Mania (DIG FAST): Distractibility, Impulsivity, Grandiosity, Flight of ideas, Activity increase, Sleep need down, Talkativeness.",
+          "Pressured speech, irritability, hypersexuality, spending sprees, going days without eating or sleeping.",
+          "Severe mania may include psychosis, such as grandiose delusions.",
+          "Depressive and mixed episodes carry high suicide risk."
+        ],
+        "tests": [
+          "Lithium therapeutic level 0.6-1.2 mEq/L; toxicity above 1.5 mEq/L; above 2.0 mEq/L is severe.",
+          "Draw lithium levels 12 hours after the last dose; check every few days when starting, then every 3-6 months.",
+          "Before and during lithium: creatinine, BUN, TSH, sodium (135-145 mEq/L), calcium, pregnancy test, ECG if heart disease.",
+          "Valproic acid level 50-125 mcg/mL for mania; check liver enzymes, platelets, and ammonia if confused."
+        ],
+        "assess": [
+          "Safety: risky behavior, aggression, exhaustion and dehydration; suicide risk in depressive or mixed states.",
+          "Food and fluid intake, hours of sleep, weight.",
+          "Lithium toxicity signs every shift: vomiting, diarrhea, coarse tremor, ataxia, slurred speech, confusion.",
+          "Insight, adherence and substance use."
+        ],
+        "interventions": [
+          "Low-stimulation setting, single room if possible; limit group activities during acute mania.",
+          "Finger foods and high-calorie drinks the client can take while moving.",
+          "Firm, calm, consistent limits with brief, simple statements; set limits on intrusive or sexual behavior.",
+          "Redirect energy to noncompetitive solitary activities such as walking or drawing.",
+          "On lithium: keep normal dietary sodium and fluids of 2-3 L per day."
+        ],
+        "meds": [
+          "Lithium: narrow therapeutic range; dehydration, low sodium, NSAIDs, ACE inhibitors, ARBs and thiazides raise the level.",
+          "Expected lithium effects: fine tremor, thirst, polyuria, mild nausea. Toxicity: coarse tremor, vomiting, ataxia, confusion.",
+          "Long-term lithium: hypothyroidism, kidney damage, weight gain; risk of fetal heart defects (Ebstein anomaly).",
+          "Valproic acid and carbamazepine: liver toxicity, pancreatitis, blood disorders, birth defects. Lamotrigine: stop for any rash.",
+          "Second-generation antipsychotics (olanzapine, quetiapine) treat acute mania; monitor weight, glucose and lipids."
+        ],
+        "complications": [
+          "Suicide: risk far above the general population, highest in depressive and mixed episodes.",
+          "Exhaustion, dehydration, injury and malnutrition during mania.",
+          "Lithium toxicity: seizures, dysrhythmias and kidney failure; severe cases need hemodialysis.",
+          "Financial, legal and relationship harm; substance use."
+        ],
+        "teaching": [
+          "Keep a regular sleep schedule; losing sleep can trigger mania.",
+          "Lithium: steady salt intake and 2-3 L of fluid a day; drink more with heat, exercise, vomiting or diarrhea.",
+          "Avoid NSAIDs such as ibuprofen; acetaminophen is safer for pain. Check with the prescriber before any new drug.",
+          "Keep appointments for lithium levels and kidney and thyroid tests; plan pregnancy with the prescriber.",
+          "Know early relapse signs: less sleep, racing thoughts, spending; contact the team early."
+        ],
+        "mistakes": [
+          "Tempting: cut down on salt. Right: keep sodium steady; low sodium makes the kidneys hold lithium and causes toxicity.",
+          "Tempting: ibuprofen for a headache on lithium. Right: NSAIDs raise lithium levels; use acetaminophen.",
+          "Tempting: a competitive volleyball game to burn energy. Right: a noncompetitive solitary activity such as walking.",
+          "Tempting: sit-down meals at set times. Right: portable finger foods and high-calorie drinks.",
+          "Tempting: hold lithium for fine tremor and thirst. Right: these are expected; coarse tremor, vomiting and confusion mean toxicity."
+        ]
+      },
+      "topics": ["bipolar", "mania", "lithium"],
+      "lessons": ["lithium_sodium_balance"],
+      "drugs": ["lithium", "valproic_acid", "carbamazepine", "lamotrigine", "olanzapine", "quetiapine"],
+      "sims": ["psych_crisis_mania", "lithium"],
+      "ward": []
+    }
+  ]
+}

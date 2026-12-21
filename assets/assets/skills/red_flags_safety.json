@@ -1,0 +1,412 @@
+{
+  "cases": [
+    {
+      "id": "rf_digoxin_toxicity_home",
+      "title": "Digoxin at home: off her food",
+      "category": "pharm",
+      "setting": "Home health visit, 1000",
+      "patient": "Mrs. Kowalski, 81, has heart failure and takes digoxin 0.125 mg and furosemide 40 mg every morning. She has not taken today's doses yet.",
+      "findings": [
+        {"text": "Apical pulse 46/min, irregular, counted for 1 full minute", "flag": true, "critical": true,
+         "why": "Digoxin slows conduction through the AV node. A rate under 60 with new symptoms points to toxicity, and the next dose must not be given."},
+        {"text": "Says lights look yellow and have halos around them", "flag": true,
+         "why": "Yellow-green vision and halos are a classic sign of digoxin toxicity, not an eye problem to refer routinely."},
+        {"text": "Nausea and almost no appetite for 3 days", "flag": true,
+         "why": "Anorexia and nausea are often the earliest signs of digoxin toxicity in older adults."},
+        {"text": "Daughter says she has been 'muddled' since the weekend", "flag": true,
+         "why": "New confusion in an older adult on digoxin is a toxicity sign. Furosemide can also lower potassium, which makes toxicity more likely."},
+        {"text": "Blood pressure 124/72 mm Hg, within her usual range", "flag": false,
+         "why": "Her pressure is stable, so the slow rhythm is not yet causing low output. The problem is the drug effect, not the pressure."},
+        {"text": "Trace ankle edema, unchanged over her last four visits", "flag": false,
+         "why": "Stable trace edema is her chronic heart failure baseline and does not suggest the failure is worsening."},
+        {"text": "Weight 142 lb, the same as at last week's visit", "flag": false,
+         "why": "No weight gain means no new fluid retention, so this is not a heart failure exacerbation."},
+        {"text": "Lungs clear to auscultation in all fields", "flag": false,
+         "why": "Clear lungs show no pulmonary congestion, which supports a drug effect rather than worsening heart failure."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Hold today's digoxin and call the provider to report the findings and get a digoxin level and potassium",
+          "Give the digoxin with breakfast so it upsets her stomach less",
+          "Tell her to take half a tablet each day until the provider calls back",
+          "Recheck her pulse at next week's visit"
+        ],
+        "why": "A pulse under 60 with visual changes, nausea and confusion means probable toxicity: hold the dose and get a level and potassium. Giving it with food treats the nausea and keeps the toxic drug going; changing the dose is prescribing."
+      }
+    },
+    {
+      "id": "rf_heparin_hit_limb",
+      "title": "Day 7 of a heparin infusion",
+      "category": "pharm",
+      "setting": "Medical unit, 0800 assessment and morning labs",
+      "patient": "Mr. Thibodeaux, 63, has a left leg DVT and has been on a continuous IV heparin infusion for 7 days. His platelet count on admission was 240,000/mm³.",
+      "findings": [
+        {"text": "Platelets 62,000/mm³ (150,000-400,000)", "flag": true, "critical": true,
+         "why": "A fall of more than 50% after 5-10 days of heparin is the pattern of heparin-induced thrombocytopenia, which causes clots, not just bleeding."},
+        {"text": "Right foot pale and cool, with new pain in the toes", "flag": true,
+         "why": "HIT activates platelets and forms new clots. A cold, painful foot on the other leg suggests an arterial clot."},
+        {"text": "Right dorsalis pedis pulse heard only by Doppler", "flag": true,
+         "why": "A pulse that has become Doppler-only confirms reduced arterial flow to the foot, a limb-threatening emergency."},
+        {"text": "aPTT 68 seconds, within the protocol target range", "flag": false,
+         "why": "A therapeutic aPTT shows the dose is right. HIT is an immune reaction to heparin, so a correct dose does not rule it out."},
+        {"text": "Left calf swollen and tender, unchanged since admission", "flag": false,
+         "why": "This is the known DVT, and an unchanged leg is expected after a week of treatment."},
+        {"text": "Hemoglobin 14.2 g/dL (13.5-17.5), unchanged from admission", "flag": false,
+         "why": "A stable hemoglobin shows no bleeding. In HIT the danger is new thrombosis, not blood loss."},
+        {"text": "No bruising, bleeding gums or oozing at the IV site", "flag": false,
+         "why": "No bleeding signs fits HIT, where low platelets come with clotting rather than hemorrhage."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Stop the heparin infusion and notify the provider at once",
+          "Give protamine sulfate to reverse the heparin",
+          "Ask for a platelet transfusion to raise the count",
+          "Continue the infusion and recheck platelets with tomorrow's labs"
+        ],
+        "why": "Every exposure to heparin feeds HIT, so stop it, including heparin flushes, and get a non-heparin anticoagulant ordered. Protamine reverses bleeding risk he does not have and leaves him without anticoagulation while clotting."
+      },
+      "lesson": "anticoagulants_labs_antidotes"
+    },
+    {
+      "id": "rf_anaphylaxis_ceftriaxone",
+      "title": "Five minutes into an IV antibiotic",
+      "category": "pharm",
+      "setting": "Emergency department, IV antibiotic started 5 minutes ago",
+      "patient": "Ms. Reyes, 34, has pyelonephritis. Her first dose of IV ceftriaxone is infusing. She says, 'Something is wrong, my throat feels tight.'",
+      "findings": [
+        {"text": "Hoarse voice and says her throat feels tight", "flag": true, "critical": true,
+         "why": "Hoarseness and throat tightness mean laryngeal edema. The airway can close within minutes in anaphylaxis."},
+        {"text": "Blood pressure 84/50 mm Hg (was 118/74 at triage)", "flag": true,
+         "why": "Widespread vasodilation and leaking capillaries drop the pressure fast. Hypotension makes this anaphylaxis, not a mild rash."},
+        {"text": "Raised, itchy hives spreading over her chest and arms", "flag": true,
+         "why": "Hives appearing minutes after a new IV drug show a systemic allergic reaction to that drug."},
+        {"text": "Expiratory wheeze in both lungs", "flag": true,
+         "why": "Bronchospasm narrows the lower airways and adds to the airway threat."},
+        {"text": "Temperature 101.2 °F (38.4 °C)", "flag": false,
+         "why": "Fever was present at triage and fits her kidney infection. It is the reason for the antibiotic, not part of the reaction."},
+        {"text": "Right flank tender to percussion", "flag": false,
+         "why": "Costovertebral angle tenderness is an expected sign of pyelonephritis."},
+        {"text": "IV site in the left forearm flushes easily, no swelling", "flag": false,
+         "why": "A patent site without swelling rules out infiltration and confirms the drug is reaching her bloodstream."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Stop the ceftriaxone infusion immediately",
+          "Give diphenhydramine IV for the hives",
+          "Slow the infusion to half the rate",
+          "Recheck her blood pressure in 15 minutes"
+        ],
+        "why": "Stop the trigger first, then call for help and give IM epinephrine per protocol. Diphenhydramine only eases hives and does nothing for the closing airway or the falling pressure, and the drug keeps flowing meanwhile."
+      }
+    },
+    {
+      "id": "rf_insulin_missed_lunch",
+      "title": "Insulin given, lunch not eaten",
+      "category": "pharm",
+      "setting": "Medical unit, 1230",
+      "patient": "Mr. Okafor, 58, has type 2 diabetes. He was given insulin aspart 8 units at 1150 for lunch, ate two bites, and pushed the tray away because of nausea.",
+      "findings": [
+        {"text": "Fingerstick glucose 52 mg/dL", "flag": true, "critical": true,
+         "why": "Under 70 mg/dL is hypoglycemia. Rapid-acting insulin peaks 1-3 hours after the dose, so without food it will keep falling."},
+        {"text": "Skin cool, pale and sweaty", "flag": true,
+         "why": "Diaphoresis is an adrenergic response to low glucose, one of the body's first warnings."},
+        {"text": "Hands trembling; says he feels shaky and anxious", "flag": true,
+         "why": "Tremor and anxiety come from the epinephrine surge that low glucose triggers."},
+        {"text": "Heart rate 108/min (was 78/min at 1100)", "flag": true,
+         "why": "The same adrenergic surge speeds the heart. Beta-blockers can hide this sign, so never rely on it alone."},
+        {"text": "Alert, oriented to person, place and time, swallowing safely", "flag": false,
+         "why": "He can protect his airway, which means oral fast-acting carbohydrate is safe and is the right route."},
+        {"text": "Blood pressure 134/80 mm Hg", "flag": false,
+         "why": "His pressure is normal; hypoglycemia does not usually lower blood pressure."},
+        {"text": "Temperature 98.4 °F (36.9 °C)", "flag": false,
+         "why": "No fever suggests no infection behind the nausea; the sweating is from low glucose."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Give 15 g of fast-acting carbohydrate, such as 4 oz of juice, and recheck glucose in 15 minutes",
+          "Give glucagon 1 mg IM",
+          "Call the provider before treating",
+          "Offer a turkey sandwich from the unit pantry"
+        ],
+        "why": "He is alert and can swallow, so the rule of 15 by mouth corrects him fastest. Glucagon is for a patient who cannot swallow safely. Calling first delays treatment; a sandwich's protein and fat absorb too slowly."
+      }
+    },
+    {
+      "id": "rf_transfusion_hemolytic",
+      "title": "Ten minutes into a blood transfusion",
+      "category": "safety",
+      "setting": "Oncology unit, 10 minutes into a unit of packed red blood cells",
+      "patient": "Mrs. Chen, 66, has chemotherapy-related anemia. Two RNs verified the unit at the bedside before it was hung. She now says her back hurts.",
+      "findings": [
+        {"text": "Blood pressure 88/54 mm Hg (124/76 before the transfusion)", "flag": true, "critical": true,
+         "why": "Hypotension minutes into a transfusion signals an acute hemolytic reaction, which can progress to shock and kidney failure."},
+        {"text": "Temperature 101.0 °F (38.3 °C), was 98.6 °F (37.0 °C) at the start", "flag": true,
+         "why": "A rise of 1.8 °F (1 °C) or more during a transfusion is a reaction until proven otherwise."},
+        {"text": "Shaking chills", "flag": true,
+         "why": "Rigors early in a transfusion come from the immune attack on the donor red cells."},
+        {"text": "New low back and flank pain", "flag": true,
+         "why": "Back pain during a transfusion is classic for hemolysis, as broken red cells injure the kidneys."},
+        {"text": "Hemoglobin 7.1 g/dL drawn this morning", "flag": false,
+         "why": "This low value is the reason for the transfusion, not a sign of the reaction."},
+        {"text": "18-gauge IV in the right forearm, no swelling or redness", "flag": false,
+         "why": "A large, patent IV is correct for blood and will be needed to give normal saline."},
+        {"text": "Patient name and ID number match the blood bank label", "flag": false,
+         "why": "Correct verification was done. Reactions can still happen with a matched unit, so it does not rule one out."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Stop the transfusion and keep the IV open with normal saline through new tubing",
+          "Slow the transfusion and give acetaminophen for the fever",
+          "Call the provider and let the unit keep running until a decision is made",
+          "Send the blood bag and tubing to the blood bank"
+        ],
+        "why": "Every extra milliliter of incompatible blood worsens hemolysis, so stop it first and keep the vein open with saline through new tubing. Slowing it still gives more blood. Returning the bag comes later."
+      }
+    },
+    {
+      "id": "rf_fall_on_apixaban",
+      "title": "Unwitnessed fall on an anticoagulant",
+      "category": "safety",
+      "setting": "Medical unit, 0300, found on the floor 20 minutes ago",
+      "patient": "Mrs. Lindqvist, 79, takes apixaban for atrial fibrillation. She was oriented and chatting at 0100.",
+      "findings": [
+        {"text": "Does not know where she is or what year it is", "flag": true, "critical": true,
+         "why": "A new drop in level of consciousness after a head strike on an anticoagulant suggests intracranial bleeding until a CT says otherwise."},
+        {"text": "Right pupil 5 mm and sluggish; left 3 mm and brisk", "flag": true,
+         "why": "A newly unequal, sluggish pupil means pressure on the third cranial nerve from an expanding bleed."},
+        {"text": "Says her headache is getting worse", "flag": true,
+         "why": "A worsening headache after a fall points to a growing bleed and rising intracranial pressure."},
+        {"text": "Vomited once since the fall", "flag": true,
+         "why": "Vomiting after a head injury is a sign of raised intracranial pressure."},
+        {"text": "2 cm skin tear on the left forearm, bleeding stopped with pressure", "flag": false,
+         "why": "A small, controlled skin tear needs simple dressing; it is not where the danger is tonight."},
+        {"text": "Both legs equal length, hips move fully without pain", "flag": false,
+         "why": "This makes a hip fracture unlikely, the other injury to check after a fall in an older adult."},
+        {"text": "SpO2 97% on room air", "flag": false,
+         "why": "Oxygenation is normal, so the confusion is not from hypoxia."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Call the rapid response team for emergency evaluation and a head CT",
+          "Give acetaminophen for the headache and recheck neuro signs in an hour",
+          "Complete the incident report while details are fresh",
+          "Hold tomorrow's apixaban dose and let her sleep"
+        ],
+        "why": "New confusion and an unequal pupil on an anticoagulant mean a possible intracranial bleed that needs imaging and reversal decisions now. Treating the headache and waiting an hour lets a bleed expand."
+      }
+    },
+    {
+      "id": "rf_aspiration_tube_feeding",
+      "title": "Coughing during a tube feeding",
+      "category": "fundamentals",
+      "setting": "Long-term care facility, 1400, after a linen change",
+      "patient": "Mr. Haddad, 71, had a stroke 2 months ago and receives a continuous formula feeding through a PEG tube. The aide changed his linen 15 minutes ago.",
+      "findings": [
+        {"text": "SpO2 88% on room air (96% this morning)", "flag": true, "critical": true,
+         "why": "A sudden fall in oxygen saturation during a feeding suggests formula has entered the lungs."},
+        {"text": "Head of the bed flat; feeding pump still running", "flag": true,
+         "why": "Lying flat while formula flows lets it reflux and be aspirated. Feeding needs the head raised at least 30 degrees."},
+        {"text": "Coughing and gurgling with each breath", "flag": true,
+         "why": "Coughing and wet, gurgling breathing during a feed are direct signs of aspiration."},
+        {"text": "Respiratory rate 28/min, new crackles in the right lower lobe", "flag": true,
+         "why": "Fast breathing and new crackles show fluid in the airways; the right lower lobe is the usual site because of the bronchus angle."},
+        {"text": "PEG site clean and dry, no redness", "flag": false,
+         "why": "The stoma is healthy, so the problem is not the tube site."},
+        {"text": "Right-sided weakness, unchanged since the stroke", "flag": false,
+         "why": "This is his stable deficit from the stroke, not a new neurological change."},
+        {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+         "why": "Fever from aspiration pneumonia takes hours to develop, so a normal temperature now is expected."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Stop the feeding and raise the head of the bed to at least 30 degrees",
+          "Check the gastric residual volume before deciding what to do",
+          "Call the provider for a chest x-ray order",
+          "Teach the aide to keep the head raised during linen changes"
+        ],
+        "why": "Stop more formula reaching the lungs, then suction, give oxygen and report. Checking residual volume delays this while the pump keeps running; the x-ray and the teaching come after he is safe."
+      },
+      "lesson": "enteral_feeding_aspiration"
+    },
+    {
+      "id": "rf_central_line_air_embolism",
+      "title": "Disconnected central line",
+      "category": "safety",
+      "setting": "Step-down unit, just after the patient stood up to use the commode",
+      "patient": "Ms. Brennan, 46, has a right subclavian central venous catheter. Her IV tubing came apart at the hub as she stood. She is now short of breath.",
+      "findings": [
+        {"text": "IV tubing separated from the catheter hub; the hub is open to air", "flag": true, "critical": true,
+         "why": "An open central line lets air be drawn into the vein with each breath in, because central venous pressure is low."},
+        {"text": "Sudden shortness of breath and sharp chest pain", "flag": true,
+         "why": "Air reaching the right heart and pulmonary artery blocks flow, giving sudden dyspnea and chest pain."},
+        {"text": "SpO2 84% on room air", "flag": true,
+         "why": "Air blocking the pulmonary circulation stops gas exchange in those lung areas, so saturation falls fast."},
+        {"text": "Heart rate 126/min, blood pressure 86/50 mm Hg", "flag": true,
+         "why": "An air lock in the right heart cuts cardiac output: the heart races and the pressure falls."},
+        {"text": "Dressing dated today, dry and intact", "flag": false,
+         "why": "The dressing is correct; the problem is the open hub, not the insertion site."},
+        {"text": "Temperature 98.2 °F (36.8 °C)", "flag": false,
+         "why": "No fever argues against line infection as the cause of her symptoms."},
+        {"text": "Alert and oriented, answering questions in short sentences", "flag": false,
+         "why": "She is still perfusing her brain, which means quick action can reverse this."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Clamp the catheter and place her on her left side with her head down",
+          "Sit her upright to make breathing easier",
+          "Flush the catheter with 10 mL of normal saline",
+          "Remove the central line and apply pressure"
+        ],
+        "why": "Clamping stops more air entering; left side, head down traps air in the right atrium away from the pulmonary artery. Then give oxygen and call for help. Sitting her up feels natural but lets air travel into the lungs and brain."
+      }
+    },
+    {
+      "id": "rf_hypokalemia_diuresis_ecg",
+      "title": "Three days of IV diuresis",
+      "category": "labs",
+      "setting": "Telemetry unit, 0700 labs and rhythm review",
+      "patient": "Mr. Patel, 67, was admitted with heart failure and has had furosemide 40 mg IV twice a day for 3 days. His next dose is due at 0800.",
+      "findings": [
+        {"text": "Potassium 2.8 mEq/L (3.5-5.0)", "flag": true, "critical": true,
+         "why": "Loop diuretics waste potassium. Below 3.0 mEq/L the risk of dangerous dysrhythmias is high, and the due dose will push it lower."},
+        {"text": "Monitor: U waves, flat T waves, PVCs about 8/min", "flag": true,
+         "why": "Low potassium slows repolarization, producing U waves and flat T waves; frequent PVCs warn of ventricular tachycardia."},
+        {"text": "Magnesium 1.1 mEq/L (1.3-2.1)", "flag": true,
+         "why": "Diuretics also waste magnesium. Low magnesium adds to dysrhythmia risk and stops potassium replacement from holding."},
+        {"text": "Leg cramps and weakness when standing", "flag": true,
+         "why": "Muscle cramps and weakness are the skeletal muscle signs of hypokalemia."},
+        {"text": "Sodium 138 mEq/L (135-145)", "flag": false,
+         "why": "Sodium is normal, so the diuresis has not caused hyponatremia."},
+        {"text": "Creatinine 1.0 mg/dL (0.6-1.2)", "flag": false,
+         "why": "Normal kidney function means he can excrete potassium and will need it replaced, not restricted."},
+        {"text": "Weight down 2.1 kg since admission", "flag": false,
+         "why": "Fluid loss is the goal of diuresis in heart failure, and this amount over 3 days is expected."},
+        {"text": "Crackles now only at the lung bases (were halfway up on admission)", "flag": false,
+         "why": "Less congestion shows the diuretic is working as intended."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Hold the 0800 furosemide and call the provider now about the potassium, magnesium and PVCs",
+          "Give the furosemide as scheduled and ask for a repeat potassium tomorrow",
+          "Give potassium chloride 20 mEq by IV push",
+          "Encourage bananas and orange juice with breakfast"
+        ],
+        "why": "A critical potassium with ECG changes needs prompt prescribed replacement, magnesium included, and the next diuretic dose would worsen it. Potassium is never given by IV push; it can stop the heart. Diet is far too slow at 2.8 mEq/L."
+      }
+    },
+    {
+      "id": "rf_postop_hgb_drop_hip",
+      "title": "Day 1 after hip replacement",
+      "category": "labs",
+      "setting": "Orthopedic unit, 0600 labs and observations",
+      "patient": "Mrs. Alvarez, 72, had a total hip arthroplasty yesterday. Her preoperative hemoglobin was 12.8 g/dL. She says she feels lightheaded.",
+      "findings": [
+        {"text": "Hemoglobin 7.4 g/dL (12.0-16.0)", "flag": true, "critical": true,
+         "why": "A fall of more than 5 g/dL is far beyond the expected postoperative drop and means ongoing bleeding."},
+        {"text": "Heart rate 116/min", "flag": true,
+         "why": "Tachycardia is the body's first compensation for lost circulating volume."},
+        {"text": "Blood pressure 98/60 mm Hg (136/82 before surgery)", "flag": true,
+         "why": "A drop this large from her baseline shows compensation is starting to fail."},
+        {"text": "Right thigh swollen and tense; dressing soaked through", "flag": true,
+         "why": "A tense, enlarging thigh and saturated dressing show where the blood is going: a hematoma at the surgical site."},
+        {"text": "Temperature 99.3 °F (37.4 °C)", "flag": false,
+         "why": "A low-grade temperature on day 1 is the normal inflammatory response to surgery."},
+        {"text": "WBC 9,200/mm³ (5,000-10,000)", "flag": false,
+         "why": "A normal white count gives no sign of infection."},
+        {"text": "Pedal pulses strong, foot warm, moves toes", "flag": false,
+         "why": "Circulation and nerve function below the surgery are intact, so there is no limb compromise yet."},
+        {"text": "Potassium 4.1 mEq/L (3.5-5.0)", "flag": false,
+         "why": "Normal potassium means no electrolyte problem explains her symptoms."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Notify the surgeon now and prepare for a type and crossmatch",
+          "Reinforce the dressing and reassess in 2 hours",
+          "Increase the IV fluid rate to 250 mL/h without an order",
+          "Recheck the hemoglobin with tomorrow morning's labs"
+        ],
+        "why": "A large hemoglobin drop with tachycardia, falling pressure and a growing hematoma needs the surgeon now for transfusion and possible return to surgery. Reinforcing and waiting 2 hours lets her slide into shock."
+      }
+    },
+    {
+      "id": "rf_asthma_rising_paco2",
+      "title": "Asthma that has gone quiet",
+      "category": "labs",
+      "setting": "Emergency department, after three albuterol nebulizers",
+      "patient": "Ms. Navarro, 24, came in with an asthma attack 90 minutes ago. She is on 4 L/min oxygen by nasal cannula. Her ABG has just been reported.",
+      "findings": [
+        {"text": "ABG pH 7.29, PaCO2 52 mm Hg, HCO3 25 mEq/L", "flag": true, "critical": true,
+         "why": "Early asthma blows off CO2. A rising PaCO2 with uncompensated respiratory acidosis means she is tiring and heading for respiratory failure."},
+        {"text": "Breath sounds very faint; wheeze barely audible", "flag": true,
+         "why": "A quiet chest is not improvement. Too little air is moving to make a wheeze, a sign of near-complete obstruction."},
+        {"text": "Drowsy, eyes closing between questions", "flag": true,
+         "why": "Drowsiness reflects CO2 retention and exhaustion, so she is losing the effort that keeps her breathing."},
+        {"text": "SpO2 89% on 4 L/min oxygen", "flag": true,
+         "why": "Saturation is falling despite oxygen, showing gas exchange is failing."},
+        {"text": "PaO2 62 mm Hg", "flag": true,
+         "why": "Hypoxemia on supplemental oxygen confirms worsening ventilation, alongside the rising CO2."},
+        {"text": "Potassium 3.9 mEq/L (3.5-5.0)", "flag": false,
+         "why": "Albuterol can lower potassium, but this value is normal and needs no action now."},
+        {"text": "Temperature 98.9 °F (37.2 °C)", "flag": false,
+         "why": "No fever makes an infection driving this attack less likely."},
+        {"text": "WBC 8,100/mm³ (5,000-10,000)", "flag": false,
+         "why": "A normal white count also argues against pneumonia as the cause."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Notify the ED provider at once that she is tiring and needs airway support",
+          "Give another albuterol nebulizer and repeat the ABG in an hour",
+          "Document that the wheezing has resolved",
+          "Let her sleep to recover from the attack"
+        ],
+        "why": "Rising CO2, drowsiness and a silent chest mean impending respiratory failure; she needs the provider now for airway management and possible intubation. Another nebulizer with an hour's wait misses the window."
+      }
+    },
+    {
+      "id": "rf_cirrhosis_ammonia_confusion",
+      "title": "Cirrhosis and new confusion",
+      "category": "labs",
+      "setting": "Medical unit, 1000 rounds",
+      "patient": "Mr. Doyle, 59, has alcohol-related cirrhosis and takes lactulose. His wife says he 'isn't himself' today and keeps trying to get out of bed.",
+      "findings": [
+        {"text": "Ammonia 118 mcg/dL (15-45)", "flag": true,
+         "why": "The failing liver cannot convert ammonia to urea, so it builds up and crosses into the brain."},
+        {"text": "Disoriented to time and place; very sleepy and slow to answer", "flag": true, "critical": true,
+         "why": "A falling level of consciousness is hepatic encephalopathy progressing, with risk of airway loss and coma."},
+        {"text": "Hands flap when he holds his arms out with wrists bent back", "flag": true,
+         "why": "Asterixis is the hallmark flapping tremor of hepatic encephalopathy."},
+        {"text": "One bowel movement in the last 2 days", "flag": true,
+         "why": "Lactulose works by clearing ammonia in stool, aiming for 2-3 soft stools a day; too few lets ammonia accumulate."},
+        {"text": "Glucose 96 mg/dL (70-110)", "flag": false,
+         "why": "A normal glucose rules out hypoglycemia, which can also cause confusion in liver disease."},
+        {"text": "Sodium 137 mEq/L (135-145)", "flag": false,
+         "why": "Normal sodium rules out hyponatremia as the cause of his confusion."},
+        {"text": "Moderate ascites, abdominal girth unchanged since admission", "flag": false,
+         "why": "Stable ascites is part of his chronic cirrhosis, not a new change."},
+        {"text": "Spider angiomas on the chest", "flag": false,
+         "why": "These are a long-standing skin sign of cirrhosis from raised estrogen, not an acute problem."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Notify the provider of the change in mental status and the ammonia level",
+          "Give the as-needed lorazepam for his restlessness",
+          "Offer a high-protein snack to build his strength",
+          "Recheck the ammonia with tomorrow's labs"
+        ],
+        "why": "Worsening encephalopathy needs the provider now to adjust lactulose, add rifaximin and look for a trigger. Lorazepam is cleared by the liver and deepens encephalopathy, and it can mask a falling level of consciousness."
+      }
+    }
+  ]
+}

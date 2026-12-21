@@ -1,0 +1,413 @@
+{
+  "cases": [
+    {
+      "id": "rf_inferior_stemi_ed",
+      "title": "Chest pressure and a slow pulse",
+      "category": "medsurg",
+      "setting": "Emergency department, triage ECG",
+      "patient": "Mr. Brennan, 61, drove himself in with 40 minutes of crushing chest pressure. His first 12-lead ECG has just printed.",
+      "findings": [
+        {"text": "12-lead ECG: ST elevation in leads II, III and aVF", "flag": true, "critical": true,
+         "why": "ST elevation in the inferior leads means a coronary artery is blocked right now. Heart muscle dies every minute until the artery is reopened."},
+        {"text": "Heart rate 48/min, sinus bradycardia", "flag": true,
+         "why": "The right coronary artery usually feeds the SA and AV nodes, so an inferior MI often slows the heart and can progress to heart block."},
+        {"text": "Blood pressure 94/58 mm Hg", "flag": true,
+         "why": "Low pressure with an inferior MI suggests right ventricular involvement and poor output. It also makes nitrates dangerous."},
+        {"text": "Cool, clammy skin and heavy sweating", "flag": true,
+         "why": "Diaphoresis and cool skin show a sympathetic surge and reduced cardiac output, both signs of a large, active infarct."},
+        {"text": "SpO2 96% on room air", "flag": false,
+         "why": "Saturation is above 90%, so supplemental oxygen is not needed; giving it routinely in MI without hypoxemia brings no benefit."},
+        {"text": "Respiratory rate 18/min", "flag": false,
+         "why": "A normal rate with no distress means breathing is not the problem here; the threat is the blocked artery."},
+        {"text": "Temperature 98.2 °F (36.8 °C)", "flag": false,
+         "why": "Normal temperature. A low-grade fever can follow an MI a day or two later, but it plays no part in this first hour."},
+        {"text": "Takes atorvastatin daily for high cholesterol", "flag": false,
+         "why": "A long-term statin is a risk-factor clue, not an acute problem. It is continued after an MI."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Report the ST elevation to the provider now so the cardiac catheterization team can be activated",
+          "Give sublingual nitroglycerin 0.4 mg for the chest pressure",
+          "Repeat the 12-lead ECG in 30 minutes to confirm the changes",
+          "Wait for the first troponin result before calling the provider"
+        ],
+        "why": "STEMI is diagnosed from the ECG, not the troponin, and the goal is an open artery within 90 minutes of arrival. Nitroglycerin is the tempting choice, but with a soft blood pressure and a likely right ventricular infarct it drops preload and can cause severe hypotension."
+      },
+      "lesson": "acute_mi_reperfusion"
+    },
+    {
+      "id": "rf_post_pci_retroperitoneal_bleed",
+      "title": "Back pain after a femoral cath",
+      "category": "medsurg",
+      "setting": "Cardiac telemetry unit, 3 hours after PCI",
+      "patient": "Mrs. Lindqvist, 70, had a stent placed through the right femoral artery 3 hours ago. She calls you because of new pain in her back.",
+      "findings": [
+        {"text": "Blood pressure 86/52 mm Hg (132/78 on return from the cath lab)", "flag": true, "critical": true,
+         "why": "A falling pressure after femoral access means blood is being lost somewhere. Hypotension is a late sign that compensation is failing."},
+        {"text": "Heart rate 122/min", "flag": true,
+         "why": "Tachycardia is the body's first compensation for a falling circulating volume."},
+        {"text": "New aching pain in the right flank and lower back, 7/10", "flag": true,
+         "why": "Bleeding from a high femoral puncture can track behind the peritoneum. Back or flank pain is the classic sign of a retroperitoneal bleed."},
+        {"text": "Restless, picking at the sheets, says 'something is wrong'", "flag": true,
+         "why": "Restlessness and a sense of doom reflect reduced blood flow to the brain and often come before the blood pressure falls further."},
+        {"text": "Right groin dressing dry, with no hematoma", "flag": false,
+         "why": "The puncture site itself looks fine. A retroperitoneal bleed collects inside the body, so a dry site is typical of it and does not explain the shock."},
+        {"text": "Right dorsalis pedis pulse 2+, foot warm and pink", "flag": false,
+         "why": "Good distal pulse and color show blood still reaches the leg, so there is no arterial occlusion at the access site."},
+        {"text": "Temperature 98.4 °F (36.9 °C)", "flag": false,
+         "why": "Normal temperature makes infection or sepsis an unlikely cause of this sudden change."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Keep her flat, stay with her and call the rapid response team",
+          "Give the prescribed oxycodone for her back pain and reassess in 30 minutes",
+          "Raise the head of the bed to 45 degrees to ease her back",
+          "Remove the groin dressing to look for bleeding underneath"
+        ],
+        "why": "Hypotension, tachycardia and back pain after femoral access point to a retroperitoneal bleed that needs fluids, labs, imaging and reversal of anticoagulation now. Treating the pain hides the warning sign and loses time while she keeps bleeding."
+      }
+    },
+    {
+      "id": "rf_tension_pneumothorax_line",
+      "title": "Short of breath after a central line",
+      "category": "medsurg",
+      "setting": "ICU step-down unit, 40 minutes after a procedure",
+      "patient": "Mr. Haddad, 55, had a right subclavian central line placed 40 minutes ago. He suddenly gasps that he cannot breathe.",
+      "findings": [
+        {"text": "Trachea shifted to the left of midline", "flag": true, "critical": true,
+         "why": "Air trapped under pressure in the right chest is pushing the mediastinum across. This is a tension pneumothorax and kills within minutes."},
+        {"text": "No breath sounds over the right chest", "flag": true,
+         "why": "The needle has punctured the lung, and air in the pleural space has collapsed the lung beneath it."},
+        {"text": "Blood pressure 82/48 mm Hg with distended neck veins", "flag": true,
+         "why": "Rising chest pressure squeezes the great veins, so blood cannot return to the heart. Distended neck veins with hypotension mean obstructive shock."},
+        {"text": "SpO2 85% on 2 L/min nasal cannula", "flag": true,
+         "why": "One lung is collapsed and the other is compressed, so oxygenation is failing fast."},
+        {"text": "Central line dressing clean, dry and intact", "flag": false,
+         "why": "The insertion site is not bleeding. The complication is inside the chest, not at the skin."},
+        {"text": "Pupils equal, 3 mm, reactive to light", "flag": false,
+         "why": "Normal pupils show no neurological cause for his distress."},
+        {"text": "Temperature 98.6 °F (37.0 °C)", "flag": false,
+         "why": "Normal temperature. This sudden change minutes after a procedure is mechanical, not infectious."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Call for the provider to perform immediate needle decompression",
+          "Send him for a chest x-ray to confirm the diagnosis",
+          "Decompress his chest yourself with a large-bore needle",
+          "Lay him flat and raise his legs to treat the low blood pressure"
+        ],
+        "why": "Tension pneumothorax is diagnosed at the bedside and treated at once with needle decompression, then a chest tube. Waiting for an x-ray is the tempting mistake: he can arrest before the film is read. Needle decompression is outside the RN's scope in most settings."
+      }
+    },
+    {
+      "id": "rf_copd_co2_narcosis",
+      "title": "Sleepy on extra oxygen",
+      "category": "medsurg",
+      "setting": "Outpatient pulmonary clinic, walk-in visit",
+      "patient": "Mr. Pruitt, 74, has COPD and uses home oxygen at 2 L/min. His wife turned it up to 5 L/min last night because he seemed breathless, and brings him in because he is 'not himself'.",
+      "findings": [
+        {"text": "Drowsy, falls asleep mid-sentence but wakes to his name", "flag": true, "critical": true,
+         "why": "Falling alertness in a CO2 retainer on high-flow oxygen means carbon dioxide is building up. Left untreated this progresses to coma and respiratory arrest."},
+        {"text": "Respiratory rate 10/min, shallow", "flag": true,
+         "why": "Slow, shallow breathing means he is clearing less CO2, which deepens the narcosis."},
+        {"text": "SpO2 98% on 5 L/min nasal cannula", "flag": true,
+         "why": "This is above his 88-92% target. Excess oxygen in COPD worsens ventilation-perfusion matching and raises CO2."},
+        {"text": "Woke this morning with a throbbing headache", "flag": true,
+         "why": "Carbon dioxide dilates cerebral blood vessels, so a morning headache is a classic sign of hypercapnia."},
+        {"text": "Barrel-shaped chest", "flag": false,
+         "why": "Long-standing air trapping in COPD widens the chest. It is a stable, chronic finding, not a new problem."},
+        {"text": "Blood pressure 134/80 mm Hg", "flag": false,
+         "why": "Blood pressure is within his usual range, so circulation is not the issue."},
+        {"text": "Temperature 98.4 °F (36.9 °C)", "flag": false,
+         "why": "No fever, so an infective exacerbation is less likely as the cause of his drowsiness."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Turn the oxygen down to his prescribed 2 L/min and notify the provider",
+          "Remove the oxygen completely until he is fully awake",
+          "Leave the oxygen at 5 L/min because his saturation is excellent",
+          "Let him nap in the waiting room and reassess in an hour"
+        ],
+        "why": "Returning to the prescribed flow targets 88-92% and removes the cause; the provider then needs to assess him and order an arterial blood gas. Stopping oxygen completely is the tempting overcorrection: it can drop his oxygen to a dangerous level, which is worse than the high CO2."
+      },
+      "lesson": "copd_oxygen_targets"
+    },
+    {
+      "id": "rf_post_craniotomy_rising_icp",
+      "title": "Harder to wake after brain surgery",
+      "category": "medsurg",
+      "setting": "Neurosurgical unit, 0400 neuro checks",
+      "patient": "Mrs. Varga, 52, is 18 hours after a craniotomy to remove a meningioma. At midnight her GCS was 14; tonight she is harder to wake.",
+      "findings": [
+        {"text": "Right pupil 6 mm and sluggish; left pupil 3 mm and brisk", "flag": true, "critical": true,
+         "why": "A newly dilated, sluggish pupil means the third cranial nerve is being compressed. This is a sign of brain herniation and needs surgery now."},
+        {"text": "GCS 10: opens eyes to pain, inappropriate words, localizes pain", "flag": true,
+         "why": "A drop of 2 or more GCS points is a significant decline. Level of consciousness is the earliest sign of rising intracranial pressure."},
+        {"text": "Blood pressure 182/60 mm Hg", "flag": true,
+         "why": "Rising systolic pressure with a widening pulse pressure is part of Cushing's triad: the body is forcing blood into a brain under pressure."},
+        {"text": "Heart rate 50/min", "flag": true,
+         "why": "Bradycardia with hypertension completes the picture of Cushing's response, a late sign of rising intracranial pressure."},
+        {"text": "Head dressing dry and intact", "flag": false,
+         "why": "No drainage at the dressing. Bleeding inside the skull does not show on the outside, so this does not change the concern."},
+        {"text": "Urine output 70 mL/h, pale yellow", "flag": false,
+         "why": "Adequate output. Diabetes insipidus after brain surgery would produce large volumes of very dilute urine."},
+        {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+         "why": "Normal temperature, so fever is not adding to her brain's oxygen demand."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Call the neurosurgeon now to report the pupil change and falling GCS",
+          "Lower the head of the bed flat to improve blood flow to the brain",
+          "Give the PRN hydralazine to bring the blood pressure down",
+          "Give PRN acetaminophen and recheck neuro signs in an hour"
+        ],
+        "why": "A new unequal pupil with a falling GCS after craniotomy suggests a bleed or swelling that may need emergency imaging and a return to the operating room. Lowering the blood pressure is tempting, but the high pressure is keeping her brain perfused; treating the number without the cause can worsen brain ischemia."
+      },
+      "lesson": "icp_cushing_triad"
+    },
+    {
+      "id": "rf_autonomic_dysreflexia_home",
+      "title": "Pounding headache with a spinal injury",
+      "category": "medsurg",
+      "setting": "Home health visit, afternoon",
+      "patient": "Mr. Kowalczyk, 34, has a T4 spinal cord injury and an indwelling urinary catheter. As you arrive he says his head is pounding.",
+      "findings": [
+        {"text": "Blood pressure 212/112 mm Hg (his usual is 98/60)", "flag": true, "critical": true,
+         "why": "A sudden surge of this size in a client with an injury at T6 or above is autonomic dysreflexia. It can cause stroke, seizure or death."},
+        {"text": "Heart rate 50/min", "flag": true,
+         "why": "Baroreceptors sense the high pressure and slow the heart through the vagus nerve, which still works above the injury."},
+        {"text": "Flushed, sweating skin on his face and neck", "flag": true,
+         "why": "Above the injury the body dilates vessels to try to vent the pressure, so flushing and sweating appear above the level of the lesion."},
+        {"text": "No urine in the drainage bag since morning; bladder palpable above the pubis", "flag": true,
+         "why": "A full bladder is the most common trigger. Stimuli below the injury set off uncontrolled sympathetic reflexes."},
+        {"text": "Respiratory rate 16/min, lungs clear", "flag": false,
+         "why": "Breathing is normal, so there is no airway or respiratory problem to treat ahead of the blood pressure."},
+        {"text": "Sacral skin intact, no pressure injury", "flag": false,
+         "why": "Intact skin rules out a pressure injury as the trigger, which points the search toward the bladder."},
+        {"text": "Temperature 98.2 °F (36.8 °C)", "flag": false,
+         "why": "Normal temperature makes infection unlikely as the cause of this episode."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Sit him upright with his legs lowered",
+          "Lay him flat and raise his legs",
+          "Recheck his blood pressure in 15 minutes",
+          "Phone his provider to report the blood pressure and wait for instructions"
+        ],
+        "why": "Sitting upright with the legs down pools blood in the lower body and lowers the pressure at once. Next, loosen tight clothing and find the trigger: check the catheter for kinks and drain the bladder. Waiting for a call back is the tempting mistake while the pressure stays high enough to cause a stroke."
+      }
+    },
+    {
+      "id": "rf_siadh_severe_hyponatremia",
+      "title": "New confusion with lung cancer",
+      "category": "labs",
+      "setting": "Oncology unit, morning lab review",
+      "patient": "Mr. Abernathy, 67, has small cell lung cancer. He has been drinking a lot of water for a dry mouth, and this morning he is newly confused.",
+      "findings": [
+        {"text": "Serum sodium 117 mEq/L", "flag": true, "critical": true,
+         "why": "Sodium below 120 mEq/L lets water shift into brain cells, causing cerebral edema. Seizures and coma can follow."},
+        {"text": "Confused to place and time; fully oriented yesterday", "flag": true,
+         "why": "New confusion shows the low sodium is already affecting the brain. Neurological signs are what make hyponatremia an emergency."},
+        {"text": "Twitching of the muscles in both hands", "flag": true,
+         "why": "Neuromuscular irritability with severe hyponatremia is a warning that a seizure may follow."},
+        {"text": "Urine specific gravity 1.032", "flag": true,
+         "why": "Concentrated urine despite a very low serum sodium means the kidneys are holding water under too much ADH. Small cell lung cancer can secrete ADH."},
+        {"text": "Serum potassium 4.0 mEq/L", "flag": false,
+         "why": "Normal potassium. SIADH disturbs water balance, not potassium handling."},
+        {"text": "No peripheral edema", "flag": false,
+         "why": "Retained water in SIADH spreads through all body compartments, so edema is usually absent. Its absence fits the diagnosis."},
+        {"text": "Blood pressure 128/78 mm Hg", "flag": false,
+         "why": "Normal pressure. Clients with SIADH are usually neither dry nor overloaded enough to change it."},
+        {"text": "Temperature 98.6 °F (37.0 °C)", "flag": false,
+         "why": "No fever, so infection is unlikely to explain his new confusion."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Report the sodium to the provider now and put seizure precautions in place",
+          "Offer extra oral fluids to relieve his dry mouth",
+          "Recheck the sodium with tomorrow morning's labs",
+          "Start 3% saline from unit stock before the provider responds"
+        ],
+        "why": "Severe hyponatremia with neurological signs needs a provider order for fluid restriction and possibly hypertonic saline, given slowly to avoid osmotic demyelination. Extra fluids are the tempting kindness but add more free water and drop the sodium further."
+      }
+    },
+    {
+      "id": "rf_contrast_aki_metformin",
+      "title": "Little urine after a contrast scan",
+      "category": "pharm",
+      "setting": "Medical-surgical unit, 0730 before morning medications",
+      "patient": "Mrs. Delacroix, 76, weighs 70 kg and has type 2 diabetes. She had a CT with IV contrast yesterday. Her 0800 metformin is due.",
+      "findings": [
+        {"text": "Urine output 45 mL in the last 4 hours", "flag": true, "critical": true,
+         "why": "About 11 mL/h is far below 0.5 mL/kg/h (35 mL/h for her). Oliguria this low signals acute kidney injury."},
+        {"text": "Serum creatinine 2.3 mg/dL (0.9 mg/dL before the CT)", "flag": true,
+         "why": "Creatinine has more than doubled since the scan. This fits contrast-induced acute kidney injury."},
+        {"text": "BUN 48 mg/dL", "flag": true,
+         "why": "A raised BUN along with creatinine shows the kidneys are not clearing waste."},
+        {"text": "Metformin 1,000 mg due at 0800", "flag": true,
+         "why": "Metformin is cleared by the kidneys. With acute kidney injury it accumulates and can cause life-threatening lactic acidosis."},
+        {"text": "Bladder scan shows 40 mL", "flag": false,
+         "why": "An almost empty bladder rules out urinary retention, so the low output is coming from the kidneys, not a blocked outflow."},
+        {"text": "Serum potassium 4.4 mEq/L", "flag": false,
+         "why": "Potassium is still normal, so there is no immediate cardiac risk from this injury yet."},
+        {"text": "Lungs clear, no peripheral edema", "flag": false,
+         "why": "No sign of fluid overload, so she is not yet retaining enough fluid to compromise breathing."},
+        {"text": "Blood pressure 138/76 mm Hg", "flag": false,
+         "why": "Normal pressure: she is not hypotensive, which points away from shock as the cause of her low output."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Hold the metformin and report the urine output and creatinine to the provider",
+          "Give the metformin with breakfast as scheduled",
+          "Increase her IV fluid rate to 200 mL/h",
+          "Insert an indwelling urinary catheter to measure hourly output"
+        ],
+        "why": "Holding metformin prevents lactic acidosis, and the provider needs the new kidney injury reported now to adjust fluids and medications. Raising the IV rate is the tempting fix, but it needs an order and can overload a client whose kidneys are not making urine."
+      }
+    },
+    {
+      "id": "rf_insulin_hypoglycemia_postop",
+      "title": "Sweaty and slurring after lunch insulin",
+      "category": "pharm",
+      "setting": "Orthopedic surgical unit, 1300",
+      "patient": "Mr. Tanaka, 69, is day 1 after hip surgery and has type 2 diabetes. He has a peripheral IV and a standing hypoglycemia protocol.",
+      "findings": [
+        {"text": "Fingerstick glucose 44 mg/dL", "flag": true, "critical": true,
+         "why": "Below 54 mg/dL is clinically significant hypoglycemia, and his confusion makes it severe. Without glucose the brain can progress to seizures and coma within minutes."},
+        {"text": "Drowsy with slurred speech; cannot reliably follow a command to swallow", "flag": true,
+         "why": "Neuroglycopenia is affecting his brain, and he cannot protect his airway. Anything by mouth could be aspirated."},
+        {"text": "Cool, sweaty skin and a fine tremor in both hands", "flag": true,
+         "why": "Sweating and tremor come from the epinephrine surge the body releases in response to a falling glucose."},
+        {"text": "Insulin lispro 8 units given 45 minutes ago; lunch tray untouched", "flag": true,
+         "why": "Lispro peaks 30 to 90 minutes after injection. Given without eating, it is the cause of this low glucose."},
+        {"text": "Blood pressure 134/80 mm Hg", "flag": false,
+         "why": "Normal pressure. Hypoglycemia threatens the brain long before it affects blood pressure."},
+        {"text": "Peripheral IV in the left forearm patent, no redness", "flag": false,
+         "why": "A working IV is in place, which gives a safe route for glucose when he cannot swallow."},
+        {"text": "Hip dressing dry and intact", "flag": false,
+         "why": "No bleeding at the surgical site, so blood loss does not explain his drowsiness or sweating."},
+        {"text": "Temperature 98.6 °F (37.0 °C)", "flag": false,
+         "why": "Normal temperature makes infection an unlikely cause of his sudden change."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Give dextrose 50% IV through his patent IV per the hypoglycemia protocol",
+          "Give 4 oz of orange juice to drink",
+          "Recheck the fingerstick glucose in 15 minutes",
+          "Call the provider and wait for a new order"
+        ],
+        "why": "He cannot swallow safely, so the protocol calls for IV dextrose now, then a recheck in 15 minutes. Juice is the tempting choice because it is the usual first step, but only for a client who is alert enough to swallow; here it risks aspiration."
+      }
+    },
+    {
+      "id": "rf_adrenal_crisis_steroid_stop",
+      "title": "Vomiting after running out of prednisone",
+      "category": "medsurg",
+      "setting": "Emergency department, resuscitation bay",
+      "patient": "Ms. Ferreira, 46, has taken prednisone 20 mg daily for 2 years for lupus. She ran out 4 days ago and has been vomiting since yesterday.",
+      "findings": [
+        {"text": "Blood pressure 78/46 mm Hg", "flag": true, "critical": true,
+         "why": "Without cortisol, blood vessels stop responding to catecholamines. Hypotension that does not respond to fluids alone is the danger of adrenal crisis."},
+        {"text": "Heart rate 124/min", "flag": true,
+         "why": "Tachycardia is compensating for low circulating volume from vomiting and vascular collapse."},
+        {"text": "No prednisone for 4 days after 2 years of daily use", "flag": true,
+         "why": "Long-term steroids suppress the adrenal glands. Stopping suddenly leaves her with almost no cortisol of her own."},
+        {"text": "Blood glucose 56 mg/dL", "flag": true,
+         "why": "Cortisol supports glucose production, so its loss causes hypoglycemia, made worse by days without eating."},
+        {"text": "Serum sodium 128 mEq/L", "flag": true,
+         "why": "Low cortisol raises ADH release and lets the body hold free water, which dilutes sodium."},
+        {"text": "Serum potassium 4.2 mEq/L", "flag": false,
+         "why": "Steroid withdrawal suppresses ACTH, not aldosterone, so potassium usually stays normal. A normal level does not rule out crisis."},
+        {"text": "Butterfly-shaped facial rash, unchanged for months", "flag": false,
+         "why": "A stable malar rash is a chronic feature of her lupus, not a new acute problem."},
+        {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+         "why": "Normal temperature. There is no fever to suggest infection as the trigger, although infection is a common one."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Report the findings to the provider now and prepare for IV hydrocortisone and a saline bolus",
+          "Give her usual prednisone 20 mg by mouth",
+          "Give 4 oz of juice for the low glucose",
+          "Give the prescribed ondansetron and reassess in 30 minutes"
+        ],
+        "why": "Adrenal crisis is treated with IV hydrocortisone, IV saline and IV dextrose without delay. Her usual oral prednisone is the tempting choice, but she is vomiting, absorption is unreliable, and the dose is far too low for a crisis."
+      }
+    },
+    {
+      "id": "rf_compartment_syndrome_tibia",
+      "title": "Pain the morphine won't touch",
+      "category": "medsurg",
+      "setting": "Orthopedic unit, night shift",
+      "patient": "Mr. Osei, 23, had a long-leg cast applied 10 hours ago for a closed tibial fracture. He says the pain is 'way worse' even after morphine 1 hour ago.",
+      "findings": [
+        {"text": "Severe pain when you gently stretch his toes", "flag": true, "critical": true,
+         "why": "Pain on passive stretch of the muscles in a closed compartment is the most reliable early sign of compartment syndrome."},
+        {"text": "Pain 9/10, not relieved by IV morphine given 1 hour ago", "flag": true,
+         "why": "Pain out of proportion to the injury and unrelieved by opioids suggests muscle ischemia, not ordinary fracture pain."},
+        {"text": "Numbness and tingling in his toes", "flag": true,
+         "why": "Rising pressure in the compartment is compressing the nerves. Paresthesia warns that nerve damage is starting."},
+        {"text": "Capillary refill in the toes 4 seconds", "flag": true,
+         "why": "Slow refill shows blood flow to the foot is falling. Within 4 to 6 hours of ischemia, muscle and nerve damage can be permanent."},
+        {"text": "Heart rate 92/min", "flag": false,
+         "why": "Within normal limits. A heart rate in this range fits a young man in pain and does not suggest bleeding or shock."},
+        {"text": "Cast edges padded; skin at the edges intact", "flag": false,
+         "why": "The cast edges are not rubbing. The problem is pressure building inside the leg, not at the skin."},
+        {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+         "why": "Normal temperature makes infection an unlikely cause of his worsening pain."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Notify the provider now to report suspected compartment syndrome",
+          "Raise the leg on three pillows well above heart level",
+          "Give the next PRN morphine dose early and reassess",
+          "Apply ice packs to the cast and recheck in an hour"
+        ],
+        "why": "Compartment syndrome needs the cast split or a fasciotomy within hours to save the muscle and nerves. Raising the leg high is the tempting comfort step, but it lowers arterial pressure into the compartment; keep the limb at heart level."
+      }
+    },
+    {
+      "id": "rf_strangulated_bowel_obstruction",
+      "title": "The cramping pain has changed",
+      "category": "medsurg",
+      "setting": "General surgical unit, evening",
+      "patient": "Mrs. Whitfield, 58, was admitted yesterday with a small bowel obstruction from old adhesions. She is NPO with a nasogastric tube to low intermittent suction.",
+      "findings": [
+        {"text": "Abdomen rigid, with pain when your hand is released", "flag": true, "critical": true,
+         "why": "Rigidity and rebound tenderness mean peritonitis. The trapped loop of bowel has likely lost its blood supply and may perforate."},
+        {"text": "Pain now constant and 9/10; it was crampy and came in waves", "flag": true,
+         "why": "Colicky pain is the bowel fighting the blockage. Constant, severe pain suggests the bowel wall is ischemic."},
+        {"text": "Temperature 101.6 °F (38.7 °C)", "flag": true,
+         "why": "New fever with obstruction suggests bowel necrosis and bacteria crossing the damaged wall."},
+        {"text": "Heart rate 124/min", "flag": true,
+         "why": "Tachycardia reflects fluid loss into the bowel, inflammation and early sepsis."},
+        {"text": "NG tube draining green fluid, 150 mL over 4 hours", "flag": false,
+         "why": "Green gastric drainage of this amount is expected while the tube decompresses the stomach above the obstruction."},
+        {"text": "Serum potassium 4.0 mEq/L", "flag": false,
+         "why": "Normal potassium, so NG losses have not yet caused hypokalemia."},
+        {"text": "Healed scar from a hysterectomy 10 years ago", "flag": false,
+         "why": "An old surgical scar explains the adhesions behind her obstruction but is not an acute problem."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Notify the surgeon now to report signs of strangulation",
+          "Give the PRN morphine and reassess in an hour",
+          "Irrigate the NG tube with 30 mL of saline",
+          "Walk her in the hallway to stimulate peristalsis"
+        ],
+        "why": "Fever, tachycardia, constant pain and peritoneal signs mean the bowel is strangulating, which is a surgical emergency. Giving morphine and waiting is the tempting choice, but it masks the pain while the bowel dies; irrigating a draining NG tube does not address the problem."
+      }
+    }
+  ]
+}

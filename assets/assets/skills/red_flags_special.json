@@ -1,0 +1,433 @@
+{
+  "cases": [
+    {
+      "id": "rf_magnesium_toxicity",
+      "title": "Magnesium sulfate for severe preeclampsia",
+      "category": "maternity",
+      "setting": "Antepartum unit, hourly magnesium checks",
+      "patient": "Ms. Ortega, 29, is 35 weeks pregnant with severe preeclampsia. Magnesium sulfate has run at 2 g/h for 6 hours. She says she feels very sleepy.",
+      "findings": [
+        {"text": "Respiratory rate 10/min", "flag": true, "critical": true,
+         "why": "Magnesium depresses breathing as the level climbs. A rate below 12/min is a sign of toxicity and the infusion must stop now."},
+        {"text": "Patellar reflexes absent (0) on both sides", "flag": true,
+         "why": "Loss of deep tendon reflexes is an early sign that magnesium has passed the therapeutic range, before breathing and the heart are affected."},
+        {"text": "Serum magnesium 10.8 mg/dL", "flag": true,
+         "why": "The usual therapeutic range for seizure prevention is about 4-7 mg/dL. This level explains the lost reflexes and slow breathing."},
+        {"text": "Urine output 18 mL/h for the last 4 hours", "flag": true,
+         "why": "Magnesium leaves the body through the kidneys. Output below 30 mL/h lets it build up, which is how this level rose."},
+        {"text": "Says she feels warm, face flushed", "flag": false,
+         "why": "Flushing and warmth are expected side effects of magnesium, which relaxes blood vessels. They are not a sign of toxicity."},
+        {"text": "Fetal heart rate baseline 135/min with moderate variability", "flag": false,
+         "why": "A baseline of 110-160/min with moderate variability is reassuring and means the fetus is well oxygenated right now."},
+        {"text": "Temperature 98.4 °F (36.9 °C)", "flag": false,
+         "why": "Her temperature is normal, so there is no sign of infection adding to the picture."},
+        {"text": "Heart rate 88/min", "flag": false,
+         "why": "A heart rate of 88/min is normal in late pregnancy, when the heart rate rises 10-20 beats above the non-pregnant level."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Stop the magnesium sulfate infusion",
+          "Give calcium gluconate IV push before doing anything else",
+          "Slow the infusion to 1 g/h and recheck reflexes in 1 hour",
+          "Encourage deep breathing and wait for the next scheduled magnesium level"
+        ],
+        "why": "Stopping the infusion removes the source of the toxic level. Then notify the provider and give calcium gluconate as prescribed. Giving the antidote while magnesium keeps flowing treats the effect but not the cause."
+      },
+      "lesson": "preeclampsia_magnesium"
+    },
+    {
+      "id": "rf_placental_abruption",
+      "title": "Sudden pain at 33 weeks",
+      "category": "maternity",
+      "setting": "Labor and delivery triage, on arrival",
+      "patient": "Mrs. Bennett, 31, is 33 weeks pregnant and has chronic hypertension. She arrived with sudden, severe abdominal pain that began an hour ago.",
+      "findings": [
+        {"text": "Fetal heart rate baseline 100/min with recurrent late decelerations", "flag": true, "critical": true,
+         "why": "A baseline below 110/min with late decelerations means the fetus is not getting enough oxygen as the placenta separates."},
+        {"text": "Abdomen rigid and board-like, tender to touch", "flag": true,
+         "why": "Blood trapped behind the placenta seeps into the uterine muscle, making it hard and tender. It is a classic sign of abruption."},
+        {"text": "Constant pain rated 9/10 that does not ease between contractions", "flag": true,
+         "why": "Labor pain comes and goes. Constant, severe pain points to bleeding behind the placenta, not normal labor."},
+        {"text": "Small amount of dark red vaginal bleeding", "flag": true,
+         "why": "In abruption much of the blood can stay hidden behind the placenta, so a small visible loss can hide a large one."},
+        {"text": "Maternal heart rate 122/min, blood pressure 96/58 mm Hg", "flag": true,
+         "why": "Tachycardia with a low pressure in a woman who is usually hypertensive means she has lost a large volume of blood."},
+        {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+         "why": "Her temperature is normal, so infection is not the cause of the pain."},
+        {"text": "Blood type O positive", "flag": false,
+         "why": "She is Rh positive, so she does not need Rh immune globulin after this bleed."},
+        {"text": "Respiratory rate 20/min", "flag": false,
+         "why": "A rate of 20/min is normal in late pregnancy, when the growing uterus pushes up on the diaphragm."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Call the obstetric provider to the bedside now and prepare for immediate birth",
+          "Perform a vaginal exam to check cervical dilation",
+          "Recheck the fetal heart rate after she rests for 20 minutes",
+          "Give an oral analgesic and reassess the pain in 30 minutes"
+        ],
+        "why": "Mother and fetus are both deteriorating, and only birth stops an abruption of this size. Waiting or giving pain relief loses time. A vaginal exam is avoided when the cause of bleeding is unknown, as it can worsen bleeding if the placenta is low."
+      }
+    },
+    {
+      "id": "rf_oxytocin_tachysystole",
+      "title": "Oxytocin induction at term",
+      "category": "maternity",
+      "setting": "Labor and delivery, continuous fetal monitoring",
+      "patient": "Ms. Kowalski, 26, is 40 weeks pregnant with her first baby. Her oxytocin infusion is at 14 milliunits/min.",
+      "findings": [
+        {"text": "Recurrent late decelerations after most contractions", "flag": true, "critical": true,
+         "why": "Late decelerations mean the placenta cannot supply enough oxygen during contractions. Recurrent ones need action now."},
+        {"text": "6 contractions in 10 minutes, averaged over 30 minutes", "flag": true,
+         "why": "More than 5 contractions in 10 minutes is tachysystole, and oxytocin is the likely cause."},
+        {"text": "Contractions last 80 seconds with about 20 seconds of rest between them", "flag": true,
+         "why": "Blood refills the placenta between contractions. Twenty seconds of rest is too short for the fetus to recover."},
+        {"text": "Fetal heart rate variability minimal (3/min amplitude)", "flag": true,
+         "why": "Minimal variability alongside late decelerations suggests the fetus is running out of reserve."},
+        {"text": "Fetal heart rate baseline 140/min", "flag": false,
+         "why": "A baseline of 110-160/min is normal. The concern is the decelerations, not the baseline."},
+        {"text": "Maternal blood pressure 118/74 mm Hg", "flag": false,
+         "why": "Her blood pressure is normal, so low maternal pressure is not reducing blood flow to the placenta."},
+        {"text": "Cervix 6 cm dilated, 90% effaced, 0 station", "flag": false,
+         "why": "This is normal progress in active labor for a first baby."},
+        {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+         "why": "Her temperature is normal, so there is no sign of infection in the uterus."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Stop the oxytocin infusion",
+          "Lower the oxytocin by 2 milliunits/min and recheck in 30 minutes",
+          "Call the provider and keep the oxytocin running until they arrive",
+          "Rupture the membranes to speed up the birth"
+        ],
+        "why": "Stopping oxytocin lets the uterus relax and the placenta refill. Then reposition her, give an IV fluid bolus and notify the provider. Lowering the dose still leaves contractions too close together while the fetus is in trouble."
+      }
+    },
+    {
+      "id": "rf_newborn_respiratory_distress",
+      "title": "One-hour-old late preterm baby",
+      "category": "maternity",
+      "setting": "Newborn nursery, first assessment",
+      "patient": "Baby boy Nguyen was born by cesarean birth at 36 weeks, one hour ago. His mother wants to try breastfeeding now.",
+      "findings": [
+        {"text": "Oxygen saturation 85% on room air (right hand), lips and tongue blue", "flag": true, "critical": true,
+         "why": "Blue lips and tongue are central cyanosis. By one hour of age saturation should be above 95%, so he is not oxygenating."},
+        {"text": "Respiratory rate 84/min", "flag": true,
+         "why": "A newborn's normal rate is 30-60/min. Above 60/min is tachypnea and an early sign of respiratory distress."},
+        {"text": "Grunting on expiration and nasal flaring", "flag": true,
+         "why": "Grunting keeps the alveoli open by holding pressure in the lungs. With flaring, it shows he is working hard to breathe."},
+        {"text": "Substernal retractions with each breath", "flag": true,
+         "why": "The soft newborn chest wall pulls in when the lungs are stiff, a sign of increased work of breathing."},
+        {"text": "Heart rate 150/min", "flag": false,
+         "why": "This is normal for a newborn, whose heart rate is usually 110-160/min."},
+        {"text": "Axillary temperature 98.2 °F (36.8 °C)", "flag": false,
+         "why": "This is normal for a newborn (97.7-99.5 °F, 36.5-37.5 °C), so cold stress is not adding to his distress."},
+        {"text": "Hands and feet bluish, trunk pink", "flag": false,
+         "why": "Acrocyanosis is normal in the first day of life. The lips and tongue, not the hands and feet, show central oxygenation."},
+        {"text": "Blood glucose 55 mg/dL", "flag": false,
+         "why": "This is a safe level for a newborn in the first hours of life, so hypoglycemia is not the cause of his signs."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Give supplemental oxygen and call the neonatal provider to the bedside",
+          "Help his mother start breastfeeding to settle him",
+          "Wrap him in a warm blanket and recheck his breathing in 1 hour",
+          "Document the findings and reassess at the next routine check"
+        ],
+        "why": "He has central cyanosis and signs of respiratory distress and needs oxygen and a provider now. Feeding is tempting because his mother asked, but a newborn breathing over 60/min cannot coordinate suck and swallow and may aspirate."
+      }
+    },
+    {
+      "id": "rf_epiglottitis",
+      "title": "Sore throat and drooling",
+      "category": "peds",
+      "setting": "Pediatric emergency department, triage",
+      "patient": "Jaden Brooks, 4, has had no vaccines. His sore throat and fever began suddenly 6 hours ago. He is sitting on his mother's lap.",
+      "findings": [
+        {"text": "Inspiratory stridor at rest", "flag": true, "critical": true,
+         "why": "Stridor at rest means the upper airway is already severely narrowed. A swollen epiglottis can block it completely."},
+        {"text": "Drooling, will not swallow his saliva", "flag": true,
+         "why": "Swallowing is too painful past a swollen epiglottis, so saliva pools and spills out. It is a key sign of epiglottitis."},
+        {"text": "Sitting upright, leaning forward with his chin thrust out", "flag": true,
+         "why": "This tripod position opens the airway as far as possible. He has chosen it to breathe and should be left in it."},
+        {"text": "Muffled voice", "flag": true,
+         "why": "A muffled voice comes from swelling above the vocal cords, unlike the hoarse, barking cough of croup."},
+        {"text": "Temperature 103.5 °F (39.7 °C)", "flag": true,
+         "why": "A sudden high fever with drooling points to a bacterial infection such as Hib, a risk for unvaccinated children."},
+        {"text": "Blood pressure 98/62 mm Hg", "flag": false,
+         "why": "This is normal for a 4-year-old, so his circulation is holding up."},
+        {"text": "Capillary refill 2 seconds", "flag": false,
+         "why": "Refill of 2 seconds or less is normal and shows good perfusion."},
+        {"text": "Weight 16 kg, on the 50th percentile", "flag": false,
+         "why": "His weight is normal for a 4-year-old, which shows healthy growth. It gives the dose weight for any drugs."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Keep him upright on his mother's lap and call for emergency airway support",
+          "Examine his throat with a tongue blade",
+          "Lay him flat on the stretcher to start an IV",
+          "Take a throat swab for culture"
+        ],
+        "why": "Anything that upsets him or changes his position can trigger complete airway obstruction. Keep him calm and upright until a team ready to secure the airway is present. Looking in the throat is the most tempting mistake and can cause spasm."
+      }
+    },
+    {
+      "id": "rf_bronchiolitis_fatigue",
+      "title": "RSV bronchiolitis, day 4",
+      "category": "peds",
+      "setting": "Pediatric ward, mid-morning",
+      "patient": "Ava Patel, 3 months, was admitted with RSV bronchiolitis. Her father says she 'keeps falling asleep' and seems too tired to feed.",
+      "findings": [
+        {"text": "Pauses in breathing lasting 15-20 seconds", "flag": true, "critical": true,
+         "why": "Apnea in a young infant with RSV means she is tiring and may stop breathing. Pauses of 15 seconds or more need action now."},
+        {"text": "Head bobbing and grunting with each breath", "flag": true,
+         "why": "Head bobbing shows she is using neck muscles to breathe. With grunting, it is a sign of severe work of breathing and fatigue."},
+        {"text": "Oxygen saturation 88% on room air", "flag": true,
+         "why": "Saturation below 90% in bronchiolitis means she needs oxygen."},
+        {"text": "Took 30 mL over 40 minutes, falling asleep at the bottle", "flag": true,
+         "why": "She is too tired to feed. Poor intake shows how hard she is working to breathe and puts her at risk of dehydration."},
+        {"text": "Heart rate 148/min", "flag": false,
+         "why": "This is normal for a 3-month-old, whose heart rate is usually 100-160/min."},
+        {"text": "Temperature 99.3 °F (37.4 °C)", "flag": false,
+         "why": "This is a normal temperature for an infant, so fever is not adding to her oxygen needs."},
+        {"text": "Thick, clear nasal secretions", "flag": false,
+         "why": "Clear mucus is expected with RSV. It is managed with gentle nasal suction before feeds."},
+        {"text": "Capillary refill less than 2 seconds", "flag": false,
+         "why": "Brisk refill shows her circulation is good, so she is not in shock."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Call the rapid response team and give oxygen while staying with her",
+          "Suction her nose and try the bottle again",
+          "Recheck her oxygen saturation in 1 hour",
+          "Give an albuterol nebulizer from the unit stock"
+        ],
+        "why": "Apnea and head bobbing are signs of impending respiratory failure, so she needs urgent help and oxygen. Suctioning is useful, but it does not treat apnea, and feeding a tired infant risks aspiration."
+      }
+    },
+    {
+      "id": "rf_meningococcal_rash",
+      "title": "Fever and a spreading rash",
+      "category": "peds",
+      "setting": "Pediatric emergency department, triage",
+      "patient": "Sofia Ramirez, 7, has had a fever and headache since this morning. Her mother noticed spots on her legs an hour ago.",
+      "findings": [
+        {"text": "Purple spots on legs and trunk that do not fade under a pressed glass", "flag": true, "critical": true,
+         "why": "A non-blanching rash with fever suggests meningococcal infection, which can cause septic shock within hours."},
+        {"text": "Neck stiffness, cries when her chin is bent to her chest", "flag": true,
+         "why": "Pain on neck flexion is a sign of inflamed meninges."},
+        {"text": "Temperature 104.0 °F (40.0 °C)", "flag": true,
+         "why": "A high fever with a non-blanching rash and neck stiffness fits bacterial meningitis."},
+        {"text": "Heart rate 148/min", "flag": true,
+         "why": "This is well above the normal 70-120/min for a 7-year-old and is an early sign of shock in a child."},
+        {"text": "Capillary refill 4 seconds, cool hands and feet", "flag": true,
+         "why": "Slow refill and cool extremities show poor perfusion. Children keep their blood pressure until late, so this is an early shock sign."},
+        {"text": "Pupils equal and reactive to light", "flag": false,
+         "why": "Equal, reactive pupils mean there is no sign of brain herniation at this moment."},
+        {"text": "Oxygen saturation 98% on room air", "flag": false,
+         "why": "Her oxygenation is normal."},
+        {"text": "Blood glucose 92 mg/dL", "flag": false,
+         "why": "Her glucose is normal, so low blood sugar is not causing her headache or drowsiness."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Place her on droplet precautions and notify the provider for immediate IV antibiotics",
+          "Hold antibiotics until the lumbar puncture results are back",
+          "Give acetaminophen and recheck her temperature in 1 hour",
+          "Place her in a shared room next to another child with a fever"
+        ],
+        "why": "Meningococcal disease spreads by droplets and kills quickly, so isolate her and get antibiotics started without delay. Waiting for lumbar puncture results is the tempting error: antibiotics must not wait for the test."
+      },
+      "lesson": "meningitis_antibiotics_first"
+    },
+    {
+      "id": "rf_sickle_cell_acute_chest",
+      "title": "New chest pain in a sickle cell crisis",
+      "category": "peds",
+      "setting": "Pediatric ward, afternoon",
+      "patient": "Marcus Johnson, 12, has sickle cell disease and was admitted yesterday with a leg pain crisis. He has a morphine PCA. He now says his chest hurts.",
+      "findings": [
+        {"text": "Oxygen saturation 89% on room air", "flag": true, "critical": true,
+         "why": "Low oxygen makes more cells sickle, which blocks more lung vessels. Hypoxia with new chest pain suggests acute chest syndrome."},
+        {"text": "Respiratory rate 32/min", "flag": true,
+         "why": "This is well above the normal 12-20/min for a 12-year-old and shows he is working hard to breathe."},
+        {"text": "New sharp right-sided chest pain and cough", "flag": true,
+         "why": "New chest pain and cough during a crisis is acute chest syndrome until proven otherwise. It is a leading cause of death in sickle cell disease."},
+        {"text": "Temperature 102.2 °F (39.0 °C)", "flag": true,
+         "why": "Fever with chest signs suggests infection, which can trigger acute chest syndrome. People with sickle cell disease are at high risk of serious infection."},
+        {"text": "Crackles at the right lung base", "flag": true,
+         "why": "Crackles show new lung involvement in the area of his pain."},
+        {"text": "Leg pain 3/10, down from 8/10 on admission", "flag": false,
+         "why": "His leg pain is improving on the PCA, which shows the original crisis is responding to treatment."},
+        {"text": "Mild yellow tinge to the whites of his eyes, present at his baseline", "flag": false,
+         "why": "Chronic red cell breakdown in sickle cell disease often causes mild jaundice. It is unchanged, so it is not new."},
+        {"text": "Blood pressure 112/70 mm Hg", "flag": false,
+         "why": "This is normal for a 12-year-old."},
+        {"text": "Hemoglobin 8.4 g/dL, his usual level", "flag": false,
+         "why": "Chronic anemia is expected in sickle cell disease. A level at his usual baseline is stable."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Start oxygen and notify the provider of suspected acute chest syndrome",
+          "Coach him to use the incentive spirometer and recheck in 1 hour",
+          "Increase the PCA dose to control his chest pain",
+          "Give acetaminophen and recheck his temperature in 1 hour"
+        ],
+        "why": "He is hypoxic, and hypoxia causes more sickling, so correct it now and get the provider. Incentive spirometry helps prevent acute chest syndrome but does not treat it once he is hypoxic. Changing the PCA dose needs a prescription."
+      },
+      "lesson": "sickle_cell_crisis"
+    },
+    {
+      "id": "rf_suicide_sudden_calm",
+      "title": "Suddenly calm after days of despair",
+      "category": "mental",
+      "setting": "Inpatient mental health unit, morning rounds",
+      "patient": "Mr. Harlan, 52, was admitted 6 days ago with major depression after losing his job. Until yesterday he stayed in bed, tearful and withdrawn.",
+      "findings": [
+        {"text": "Says: \"I won't be a burden to anyone after this weekend.\"", "flag": true, "critical": true,
+         "why": "This is a veiled statement of suicidal intent with a time frame. It must be followed up immediately."},
+        {"text": "Suddenly calm and smiling today", "flag": true,
+         "why": "A sudden lift in mood can mean the person has made a decision to die and feels relief. It is not the same as gradual recovery."},
+        {"text": "Gave his watch to another patient", "flag": true,
+         "why": "Giving away possessions is a classic warning sign that a person is putting affairs in order before suicide."},
+        {"text": "Asked staff exactly what time the night checks happen", "flag": true,
+         "why": "Asking about the timing of observation can mean he is looking for an unobserved moment."},
+        {"text": "Blood pressure 124/78 mm Hg, heart rate 72/min", "flag": false,
+         "why": "His vital signs are normal, so there is no physical illness that needs attention now."},
+        {"text": "Temperature 98.2 °F (36.8 °C)", "flag": false,
+         "why": "His temperature is normal, with no sign of infection."},
+        {"text": "Ate 80% of his breakfast", "flag": false,
+         "why": "His nutrition is adequate, so poor intake is not a concern this morning."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Ask him directly whether he is thinking of killing himself and whether he has a plan",
+          "Tell him the team is pleased that his mood has lifted",
+          "Lower his observation level because he seems calmer",
+          "Raise the concern with the psychiatrist at rounds this afternoon"
+        ],
+        "why": "Asking directly does not plant the idea. It shows how close he is to acting and guides the level of observation. Praising his calm mood is the tempting error: it treats a warning sign as recovery and closes the conversation."
+      },
+      "lesson": "suicide_risk_safety"
+    },
+    {
+      "id": "rf_neuroleptic_malignant_syndrome",
+      "title": "Rigid and feverish after haloperidol",
+      "category": "mental",
+      "setting": "Inpatient mental health unit, evening",
+      "patient": "Mr. Reyes, 34, has schizophrenia. He received IM haloperidol three times in the last 2 days for agitation. Staff say he is 'stiff and not himself'.",
+      "findings": [
+        {"text": "Temperature 104.2 °F (40.1 °C)", "flag": true, "critical": true,
+         "why": "Very high fever after an antipsychotic suggests neuroleptic malignant syndrome, which can be fatal within hours."},
+        {"text": "Lead-pipe rigidity in both arms", "flag": true,
+         "why": "Steady resistance through the whole movement is typical of NMS, caused by dopamine blockade. It is more severe than ordinary drug-induced stiffness."},
+        {"text": "Blood pressure 176/102 mm Hg, heart rate 124/min", "flag": true,
+         "why": "High blood pressure and tachycardia show autonomic instability, a core feature of NMS."},
+        {"text": "Confused, does not know where he is", "flag": true,
+         "why": "New confusion is the altered mental status seen in NMS. It is different from his usual psychotic symptoms."},
+        {"text": "Creatine kinase (CK) 5,800 units/L", "flag": true,
+         "why": "A very high CK shows muscle breakdown from rigidity. It can cause acute kidney injury."},
+        {"text": "Hears voices commenting on him, as on admission", "flag": false,
+         "why": "These are his baseline symptoms of schizophrenia and are unchanged, so they are not the new problem."},
+        {"text": "Potassium 4.2 mEq/L", "flag": false,
+         "why": "His potassium is normal (3.5-5.0 mEq/L), so it is not adding a risk of dysrhythmia right now."},
+        {"text": "Blood glucose 98 mg/dL", "flag": false,
+         "why": "His glucose is normal, so low or high blood sugar is not causing his confusion."},
+        {"text": "Oxygen saturation 97% on room air", "flag": false,
+         "why": "His oxygenation is normal at this moment."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Hold the haloperidol and notify the provider immediately",
+          "Give the PRN IM haloperidol for his agitation",
+          "Give benztropine for the stiffness and recheck in 1 hour",
+          "Apply restraints to prevent a fall"
+        ],
+        "why": "The antipsychotic is the cause, so stop it and get the provider for cooling, IV fluids and possibly dantrolene. Benztropine is tempting because the stiffness looks like a side effect, but fever, autonomic instability and confusion make this NMS, not simple stiffness."
+      },
+      "lesson": "schizophrenia_antipsychotics"
+    },
+    {
+      "id": "rf_lithium_toxicity",
+      "title": "Lithium after a stomach bug",
+      "category": "mental",
+      "setting": "Home health visit, morning",
+      "patient": "Ms. Carter, 41, has bipolar I disorder and takes lithium 300 mg three times a day. She has had vomiting and diarrhea for 3 days. Her lithium level was drawn yesterday.",
+      "findings": [
+        {"text": "Serum lithium 2.2 mEq/L", "flag": true, "critical": true,
+         "why": "The maintenance range is about 0.6-1.2 mEq/L. A level above 2.0 mEq/L is serious toxicity and can lead to seizures and kidney damage."},
+        {"text": "Coarse hand tremor", "flag": true,
+         "why": "A fine tremor is a common side effect of lithium. A coarse tremor is a sign of toxicity."},
+        {"text": "Slurred speech and unsteady gait", "flag": true,
+         "why": "Lithium is affecting her brain and cerebellum. These neurologic signs mean the level is dangerous."},
+        {"text": "Vomiting and diarrhea for 3 days", "flag": true,
+         "why": "Fluid and sodium loss makes the kidneys hold on to lithium, which is how the level rose. Ongoing GI signs are also a symptom of toxicity."},
+        {"text": "Mild thirst and passing more urine since she started lithium last year", "flag": false,
+         "why": "Increased thirst and urine output are common, long-standing side effects of lithium and are unchanged."},
+        {"text": "Blood pressure 118/74 mm Hg", "flag": false,
+         "why": "Her blood pressure is normal, so she is not in shock at this moment."},
+        {"text": "TSH 2.1 mIU/L last month", "flag": false,
+         "why": "Lithium can cause hypothyroidism, but her TSH is normal, so her thyroid is not the cause of her symptoms."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Hold the lithium and arrange urgent transfer to the emergency department",
+          "Give today's dose with an extra glass of water",
+          "Advise a low-sodium diet to protect her kidneys",
+          "Recheck the lithium level at next week's visit"
+        ],
+        "why": "A level of 2.2 mEq/L with neurologic signs needs emergency treatment, which may include IV fluids or dialysis. Hold the dose and inform the provider. Extra water does not make another dose safe, and low sodium raises lithium further."
+      },
+      "lesson": "lithium_sodium_balance"
+    },
+    {
+      "id": "rf_alcohol_withdrawal_delirium",
+      "title": "Day 3 after hip surgery",
+      "category": "mental",
+      "setting": "Orthopedic unit, 2200",
+      "patient": "Mr. Lindqvist, 58, had a hip fracture repaired 2 days ago. His wife says he drinks a bottle of wine every day. His last drink was 64 hours ago.",
+      "findings": [
+        {"text": "Picking at the sheets, says insects are crawling on the walls", "flag": true, "critical": true,
+         "why": "Hallucinations with agitation 2-4 days after the last drink signal alcohol withdrawal delirium, which can be fatal without treatment."},
+        {"text": "Disoriented, thinks he is at home", "flag": true,
+         "why": "New disorientation is the delirium that separates delirium tremens from earlier, milder withdrawal."},
+        {"text": "Heart rate 128/min, blood pressure 172/100 mm Hg", "flag": true,
+         "why": "Tachycardia and hypertension show autonomic overactivity as the brain rebounds without alcohol."},
+        {"text": "Temperature 100.8 °F (38.2 °C)", "flag": true,
+         "why": "Fever is part of the autonomic overactivity in severe withdrawal."},
+        {"text": "Drenching sweat and a coarse tremor of both hands", "flag": true,
+         "why": "Sweating and tremor are signs of nervous system overactivity in withdrawal."},
+        {"text": "Hip incision clean and dry, edges together", "flag": false,
+         "why": "The wound is healing as expected, so it is not a source of infection or bleeding."},
+        {"text": "Hip pain 2/10", "flag": false,
+         "why": "His pain is well controlled, so pain is not driving his heart rate or agitation."},
+        {"text": "Oxygen saturation 96% on room air", "flag": false,
+         "why": "His oxygenation is normal, so hypoxia is not the cause of his confusion."},
+        {"text": "Blood glucose 104 mg/dL", "flag": false,
+         "why": "His glucose is in a normal range, so low blood sugar is not causing his confusion."}
+      ],
+      "next": {
+        "prompt": "What do you do first?",
+        "options": [
+          "Give the prescribed lorazepam per the withdrawal protocol and stay with him",
+          "Apply four-point restraints to keep him in bed",
+          "Give the PRN haloperidol for his hallucinations",
+          "Reorient him and recheck his vital signs in 1 hour"
+        ],
+        "why": "A benzodiazepine treats the cause by calming the overactive brain and lowers seizure risk. Then notify the provider. Haloperidol is tempting for hallucinations, but it does not treat withdrawal and can lower the seizure threshold."
+      },
+      "lesson": "alcohol_withdrawal_timeline"
+    }
+  ]
+}
