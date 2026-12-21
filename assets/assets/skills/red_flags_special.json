@@ -12,7 +12,7 @@
         {"text": "Patellar reflexes absent (0) on both sides", "flag": true,
          "why": "Loss of deep tendon reflexes is an early sign that magnesium has passed the therapeutic range, before breathing and the heart are affected."},
         {"text": "Serum magnesium 10.8 mg/dL", "flag": true,
-         "why": "The usual therapeutic range for seizure prevention is about 4-7 mg/dL. This level explains the lost reflexes and slow breathing."},
+         "why": "The usual therapeutic range for seizure prevention is about 4.8-8.4 mg/dL (4-7 mEq/L). This level explains the lost reflexes and slow breathing."},
         {"text": "Urine output 18 mL/h for the last 4 hours", "flag": true,
          "why": "Magnesium leaves the body through the kidneys. Output below 30 mL/h lets it build up, which is how this level rose."},
         {"text": "Says she feels warm, face flushed", "flag": false,
@@ -84,7 +84,7 @@
          "why": "More than 5 contractions in 10 minutes is tachysystole, and oxytocin is the likely cause."},
         {"text": "Contractions last 80 seconds with about 20 seconds of rest between them", "flag": true,
          "why": "Blood refills the placenta between contractions. Twenty seconds of rest is too short for the fetus to recover."},
-        {"text": "Fetal heart rate variability minimal (3/min amplitude)", "flag": true,
+        {"text": "Fetal heart rate variability minimal (amplitude 3 beats/min)", "flag": true,
          "why": "Minimal variability alongside late decelerations suggests the fetus is running out of reserve."},
         {"text": "Fetal heart rate baseline 140/min", "flag": false,
          "why": "A baseline of 110-160/min is normal. The concern is the decelerations, not the baseline."},
@@ -184,7 +184,7 @@
       "patient": "Ava Patel, 3 months, was admitted with RSV bronchiolitis. Her father says she 'keeps falling asleep' and seems too tired to feed.",
       "findings": [
         {"text": "Pauses in breathing lasting 15-20 seconds", "flag": true, "critical": true,
-         "why": "Apnea in a young infant with RSV means she is tiring and may stop breathing. Pauses of 15 seconds or more need action now."},
+         "why": "Apnea is a known danger of RSV in young infants. Long pauses while she is tiring and desaturating mean she may stop breathing."},
         {"text": "Head bobbing and grunting with each breath", "flag": true,
          "why": "Head bobbing shows she is using neck muscles to breathe. With grunting, it is a sign of severe work of breathing and fatigue."},
         {"text": "Oxygen saturation 88% on room air", "flag": true,
@@ -233,7 +233,7 @@
         {"text": "Oxygen saturation 98% on room air", "flag": false,
          "why": "Her oxygenation is normal."},
         {"text": "Blood glucose 92 mg/dL", "flag": false,
-         "why": "Her glucose is normal, so low blood sugar is not causing her headache or drowsiness."}
+         "why": "Her glucose is normal, so low blood sugar is not causing her headache."}
       ],
       "next": {
         "prompt": "What do you do first?",
@@ -393,7 +393,7 @@
     },
     {
       "id": "rf_alcohol_withdrawal_delirium",
-      "title": "Day 3 after hip surgery",
+      "title": "Two days after hip surgery",
       "category": "mental",
       "setting": "Orthopedic unit, 2200",
       "patient": "Mr. Lindqvist, 58, had a hip fracture repaired 2 days ago. His wife says he drinks a bottle of wine every day. His last drink was 64 hours ago.",

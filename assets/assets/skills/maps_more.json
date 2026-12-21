@@ -100,7 +100,7 @@
         "causes": [
           "Epilepsy, from genetic factors, prior head injury, stroke or brain tumor.",
           "Metabolic: hypoglycemia, hyponatremia, hypocalcemia, hypomagnesemia, uremia.",
-          "Alcohol or benzodiazepine withdrawal; stimulant overdose; missed antiseizure doses (the commonest cause of status).",
+          "Alcohol or benzodiazepine withdrawal; stimulant overdose; missed antiseizure doses (a common cause of status in known epilepsy).",
           "Infection: meningitis, encephalitis; fever in children 6 months to 5 years (febrile seizures).",
           "Triggers: sleep deprivation, flashing lights, stress; eclampsia in pregnancy."
         ],
@@ -112,7 +112,7 @@
         ],
         "tests": [
           "EEG shows the abnormal discharges and seizure type; a normal EEG between seizures does not rule out epilepsy.",
-          "Bedside glucose (treat below 70 mg/dL); sodium 135-145 mEq/L, calcium 8.5-10.5 mg/dL, magnesium 1.5-2.5 mEq/L.",
+          "Bedside glucose (treat below 70 mg/dL); sodium 135-145 mEq/L, calcium 8.5-10.5 mg/dL, magnesium 1.6-2.6 mg/dL.",
           "Drug levels: phenytoin 10-20 mcg/mL; valproic acid 50-100 mcg/mL; carbamazepine 4-12 mcg/mL.",
           "CT or MRI for a structural cause; lumbar puncture if infection is suspected; toxicology screen."
         ],
@@ -275,7 +275,7 @@
           "Proteinuria: 300 mg or more in 24 h, protein/creatinine ratio 0.3 or more, or dipstick 2+ if others are unavailable.",
           "Severe: platelets below 100,000/mm³, creatinine above 1.1 mg/dL, liver enzymes twice normal.",
           "HELLP: LDH 600 units/L or more, AST and ALT twice normal, platelets below 100,000/mm³.",
-          "Serum magnesium on infusion: therapeutic 4-7 mEq/L; reflexes are lost near 8-10 mEq/L.",
+          "Serum magnesium on infusion: therapeutic 4.8-8.4 mg/dL; reflexes are lost near 9.6-12 mg/dL.",
           "Fetal testing: nonstress test, biophysical profile, ultrasound for growth restriction and amniotic fluid."
         ],
         "assess": [

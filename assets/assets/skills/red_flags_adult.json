@@ -326,7 +326,7 @@
         {"text": "Serum sodium 128 mEq/L", "flag": true,
          "why": "Low cortisol raises ADH release and lets the body hold free water, which dilutes sodium."},
         {"text": "Serum potassium 4.2 mEq/L", "flag": false,
-         "why": "Steroid withdrawal suppresses ACTH, not aldosterone, so potassium usually stays normal. A normal level does not rule out crisis."},
+         "why": "Long-term prednisone suppresses ACTH, not aldosterone, so potassium usually stays normal after stopping it. A normal level does not rule out crisis."},
         {"text": "Butterfly-shaped facial rash, unchanged for months", "flag": false,
          "why": "A stable malar rash is a chronic feature of her lupus, not a new acute problem."},
         {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,

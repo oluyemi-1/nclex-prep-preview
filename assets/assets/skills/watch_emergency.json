@@ -5,7 +5,7 @@
       "title": "The first dose",
       "category": "pharm",
       "setting": "Medical unit, afternoon, first dose of an IV antibiotic",
-      "patient": "Mrs. Alvarez, 52, admitted with community-acquired pneumonia. She has no known drug allergies and is receiving her first dose of IV ceftriaxone.",
+      "patient": "Mrs. Haley, 52, admitted with community-acquired pneumonia. She has no known drug allergies and is receiving her first dose of IV ceftriaxone.",
       "look": {"tone": "medium", "age": "adult", "sex": "female"},
       "scenes": [
         {
@@ -16,7 +16,7 @@
                       "sweat": false, "oxygen": "none", "breathing": "normal",
                       "shake": "none"},
           "narration": [
-            "Two in the afternoon. You started Mrs. Alvarez's first dose of IV ceftriaxone ten minutes ago.",
+            "Two in the afternoon. You started Mrs. Haley's first dose of IV ceftriaxone ten minutes ago.",
             "Heart rate 84, blood pressure 126 over 78, oxygen saturation 97 percent on room air. She is reading a magazine."
           ]
         },
@@ -29,7 +29,7 @@
                       "shake": "none"},
           "alarm": true,
           "narration": [
-            "The call bell rings. Mrs. Alvarez is scratching her neck. Raised red welts cover her chest and neck.",
+            "The call bell rings. Mrs. Haley is scratching her neck. Raised red welts cover her chest and neck.",
             "She says her throat feels tight. Heart rate 112, blood pressure 98 over 60, respirations 24, saturation 94 percent."
           ],
           "pause": {

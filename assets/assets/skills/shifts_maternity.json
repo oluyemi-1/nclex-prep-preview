@@ -15,7 +15,7 @@
           "handover": {
             "s": "Mrs. Delgado, 29, is 34 weeks 2 days pregnant with preeclampsia with severe features. She has had magnesium sulfate at 2 g/h since a 4 g loading dose at 0200, and at 0600 she reported a new frontal headache of 6/10.",
             "b": "First pregnancy. She was admitted last evening with a blood pressure of 168/110 and a urine protein-to-creatinine ratio of 0.6. Her first betamethasone dose was given at 2300.",
-            "a": "At 0630 her blood pressure was 162/108, respirations 14/min and patellar reflexes 1+, down from 3+ on admission. Her catheter drained 60 mL in the last 3 hours, which is 20 mL/h. The fetal heart rate is 140/min with moderate variability, and a magnesium level drawn at 0645 is pending.",
+            "a": "At 0630 her blood pressure was 162/108, so labetalol 20 mg IV was given per the severe-range protocol at 0640; respirations were 14/min and patellar reflexes 1+, down from 3+ on admission. Her catheter drained 60 mL in the last 3 hours, which is 20 mL/h. The fetal heart rate is 140/min with moderate variability, and a magnesium level drawn at 0645 is pending.",
             "r": "See her first. Her kidneys are clearing less magnesium and her headache is new, so check the magnesium level, her reflexes and her breathing right away; fading reflexes are an early warning."
           },
           "tier": "acuteChange",
@@ -27,8 +27,8 @@
                "why": "Respirations under 12/min on magnesium signal toxicity heading toward respiratory arrest. This is the finding that needs action now."},
               {"text": "Patellar reflexes absent (0) on both sides", "flag": true,
                "why": "Reflexes were 1+ at 0630 and 3+ on admission. Lost patellar reflexes are the first clinical sign that magnesium has reached a toxic level."},
-              {"text": "Magnesium level from 0645: 9.6 mEq/L", "flag": true,
-               "why": "The usual therapeutic range is 4-7 mEq/L. Reflexes disappear around 8-10 mEq/L, and breathing slows as the level climbs further."},
+              {"text": "Magnesium level from 0645: 11.6 mg/dL", "flag": true,
+               "why": "The usual therapeutic range is 4.8-8.4 mg/dL (4-7 mEq/L). Patellar reflexes are lost from about 9-12 mg/dL, and breathing slows as the level passes about 12 mg/dL."},
               {"text": "Urine output 15 mL in the last hour", "flag": true,
                "why": "Magnesium leaves the body only through the kidneys. Output under 30 mL/h lets it accumulate while the infusion keeps running."},
               {"text": "Feels warm and her face is flushed", "flag": false,

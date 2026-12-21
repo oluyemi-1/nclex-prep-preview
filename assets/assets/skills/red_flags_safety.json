@@ -279,7 +279,7 @@
          "why": "Loop diuretics waste potassium. Below 3.0 mEq/L the risk of dangerous dysrhythmias is high, and the due dose will push it lower."},
         {"text": "Monitor: U waves, flat T waves, PVCs about 8/min", "flag": true,
          "why": "Low potassium slows repolarization, producing U waves and flat T waves; frequent PVCs warn of ventricular tachycardia."},
-        {"text": "Magnesium 1.1 mEq/L (1.3-2.1)", "flag": true,
+        {"text": "Magnesium 1.3 mg/dL (1.5-2.5)", "flag": true,
          "why": "Diuretics also waste magnesium. Low magnesium adds to dysrhythmia risk and stops potassium replacement from holding."},
         {"text": "Leg cramps and weakness when standing", "flag": true,
          "why": "Muscle cramps and weakness are the skeletal muscle signs of hypokalemia."},
@@ -405,7 +405,7 @@
           "Offer a high-protein snack to build his strength",
           "Recheck the ammonia with tomorrow's labs"
         ],
-        "why": "Worsening encephalopathy needs the provider now to adjust lactulose, add rifaximin and look for a trigger. Lorazepam is cleared by the liver and deepens encephalopathy, and it can mask a falling level of consciousness."
+        "why": "Worsening encephalopathy needs the provider now to adjust lactulose, add rifaximin and look for a trigger. Any benzodiazepine, lorazepam included, deepens encephalopathy and masks a falling level of consciousness."
       }
     }
   ]

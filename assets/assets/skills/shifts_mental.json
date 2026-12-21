@@ -19,7 +19,7 @@
             "r": "The protocol gives lorazepam 2 mg PO for a score of 10 or more and says to call the provider for a score of 20 or more, hallucinations, disorientation or a seizure. Please see him first; seizure precautions are in place."
           },
           "tier": "acuteChange",
-          "why": "His score is rising despite two doses, he is entering the 48-72 hour window for withdrawal delirium and has a seizure history, so a physiological change outranks everyone else.",
+          "why": "His score is rising despite two doses, he is approaching the 48-96 hour window for withdrawal delirium and has a seizure history, so a physiological change outranks everyone else.",
           "round": {
             "setting": "1515 assessment",
             "findings": [
@@ -198,7 +198,7 @@
         "time": "1815",
         "client": "Mr. Asante, 24",
         "title": "The 15-minute check",
-        "message": "The assistant calls you to Mr. Asante's room. His head is pulled hard to the right, his eyes are fixed upward, and he says 'my tongue is thick' in slurred words, looking terrified. HR 104/min, BP 130/82, RR 20, SpO2 98% on room air, no stridor, Temperature 98.6 °F (37.0 °C). His arms and legs move freely, with no rigidity.",
+        "message": "The assistant calls you to Mr. Asante's room. His head is pulled hard to the right, his eyes are fixed upward, and he says 'my tongue is thick' in slurred words, looking terrified. HR 104/min, BP 130/82, RR 20, SpO2 98% on room air, no stridor, temperature 98.6 °F (37.0 °C). His arms and legs move freely, with no rigidity.",
         "options": [
           "Give the PRN benztropine 2 mg IM, stay with him and watch his airway",
           "Hold tonight's haloperidol dose and recheck him in an hour",
@@ -211,7 +211,7 @@
         "client": "Mr. Asante, 24",
         "s": "Mr. Asante, 24, had an acute dystonic reaction at 1815: his neck pulled to the right, his eyes fixed upward and his tongue felt thick. I gave benztropine 2 mg IM at 1820 and stayed with him.",
         "b": "He is a person living with schizophrenia in his first episode. Haloperidol 5 mg PO twice daily started yesterday, and he had his third dose at 0900 today.",
-        "a": "By 1845 his neck, eyes and jaw had relaxed and his speech was clear; he had no stridor at any point, SpO2 98%, HR 88/min, Temperature 98.6 °F (37.0 °C). He was frightened and asked if it will happen again, so I explained it is a known, treatable side effect.",
+        "a": "By 1845 his neck, eyes and jaw had relaxed and his speech was clear; he had no stridor at any point, SpO2 98%, HR 88/min, temperature 98.6 °F (37.0 °C). He was frightened and asked if it will happen again, so I explained it is a known, treatable side effect.",
         "r": "The provider continued haloperidol with benztropine 1 mg PO twice daily and will review the antipsychotic in the morning. Please watch for spasm returning, especially throat tightness or trouble swallowing; report any fever or muscle rigidity at once. Keep the every-15-minute checks going."
       }
     }

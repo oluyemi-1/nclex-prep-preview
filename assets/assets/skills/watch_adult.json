@@ -167,7 +167,7 @@
               {"text": "Respiratory rate up from 16 to 30/min", "flag": true,
                "why": "Sudden fast breathing with sharp chest pain after surgery is the classic picture of a pulmonary embolism."},
               {"text": "Heart rate up from 84 to 124/min", "flag": true,
-               "why": "Tachycardia is the most common sign of PE: the heart speeds up to push blood past the blocked vessels."},
+               "why": "Tachycardia is a common sign of PE: the heart speeds up to push blood past the blocked vessels."},
               {"text": "Temperature 99.2 °F (37.3 °C)", "flag": false,
                "why": "A low-grade temperature two days after joint surgery is expected inflammation."},
               {"text": "Blood pressure 118/74 mm Hg", "flag": false,
@@ -337,7 +337,7 @@
           "narration": [
             "The stroke team saw him by 0750 and the CT scan was done at 0805. It shows no bleeding.",
             "The neurologist plans alteplase. Blood pressure is now 190 over 102, and the monitor alarms.",
-            "IV labetalol is prescribed, to be given if the pressure is above 185 over 110."
+            "IV labetalol is prescribed, to be given if the systolic is above 185 or the diastolic above 110."
           ],
           "pause": {
             "kind": "act",

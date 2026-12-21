@@ -67,7 +67,7 @@
             "findings": [
               {"text": "Fingerstick glucose 252 mg/dL, checked at 0725", "flag": true, "critical": true,
                "why": "Her glucose is high and her meal is in front of her. Mealtime lispro plus the correction dose must be given now, or her glucose will climb further after eating."},
-              {"text": "Hemoglobin A1c 9.4% on admission", "flag": true,
+              {"text": "Hemoglobin A1c 9.4% on admission", "flag": false,
                "why": "An A1c above 7% shows months of poor control. It does not change this morning's dose, but it is the focus of her diabetes teaching."},
               {"text": "Temperature 98.9 °F (37.2 °C)", "flag": false,
                "why": "She is afebrile on day 3 of antibiotics, which suggests the heel infection is responding."},
@@ -427,7 +427,7 @@
         "client": "Mr. Haddad, 71",
         "s": "Mr. Haddad, 71, had a potassium of 2.8 mEq/L with a 5-beat run of ventricular tachycardia at 2215.",
         "b": "He is on day 3 of treatment for a heart failure exacerbation on furosemide 40 mg IV every 12 hours; he put out 2,400 mL by 1900 and had no potassium supplement.",
-        "a": "The provider ordered potassium chloride 10 mEq/h IV by pump for four doses, from 2300 to 0300, and magnesium sulfate 2 g IV for a magnesium of 1.2 mEq/L. No runs of VT since 2330, only occasional PVCs; the palpitations and cramps have gone. At 0400 his potassium was 3.3 mEq/L and magnesium 1.8 mEq/L; he had oral potassium chloride 40 mEq at 0500 and the provider held the 0500 furosemide.",
+        "a": "The provider ordered potassium chloride 10 mEq/h IV by pump for four doses, from 2300 to 0300, and magnesium sulfate 2 g IV for a magnesium of 1.4 mg/dL. No runs of VT since 2330, only occasional PVCs; the palpitations and cramps have gone. At 0400 his potassium was 3.3 mEq/L and magnesium 2.0 mg/dL; he had oral potassium chloride 40 mEq at 0500 and the provider held the 0500 furosemide.",
         "r": "Repeat potassium is due at 1000; keep him on telemetry. Ask the provider about the furosemide dose and a daily potassium supplement before it restarts."
       }
     }

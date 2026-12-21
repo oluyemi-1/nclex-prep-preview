@@ -585,7 +585,7 @@
           "Dehydration: dry mucous membranes, tachycardia, hypotension; drowsiness progressing to coma."
         ],
         "tests": [
-          "Blood glucose usually above 250 mg/dL.",
+          "Blood glucose 200 mg/dL or more, or known diabetes (older sources say 250).",
           "Arterial pH under 7.30 and serum bicarbonate under 18 mEq/L.",
           "Serum and urine ketones positive; anion gap above 12 mEq/L.",
           "Potassium, sodium, BUN and creatinine; potassium every 1-2 hours during treatment."
@@ -675,7 +675,7 @@
         ],
         "tests": [
           "Blood glucose above 600 mg/dL.",
-          "Serum osmolality above 320 mOsm/kg (2024 ADA criteria accept above 300).",
+          "Total serum osmolality above 320 mOsm/kg, or calculated effective osmolality above 300 (2024 criteria).",
           "Arterial pH above 7.30 and bicarbonate above 15 mEq/L.",
           "Ketones absent or small; BUN and creatinine high from dehydration."
         ],

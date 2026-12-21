@@ -127,7 +127,7 @@
       "title": "Headache, then quiet breathing",
       "category": "maternity",
       "setting": "Labor and delivery, antepartum room, day shift",
-      "patient": "Ms. Delgado, 27, first pregnancy, 35 weeks. Admitted with preeclampsia with severe features. Magnesium sulfate is running at 2 g per hour after a loading dose; her last level was 5.6 mg/dL.",
+      "patient": "Ms. Fairbanks, 27, first pregnancy, 35 weeks. Admitted with preeclampsia with severe features. Magnesium sulfate is running at 2 g per hour after a loading dose; her last level was 5.6 mg/dL.",
       "look": {"tone": "medium", "age": "adult", "sex": "female"},
       "scenes": [
         {
@@ -138,7 +138,7 @@
                       "sweat": false, "oxygen": "none", "breathing": "normal",
                       "shake": "none"},
           "narration": [
-            "Eight in the morning. Ms. Delgado is lying tilted to her left side, lights dimmed, padded side rails up.",
+            "Eight in the morning. Ms. Fairbanks is lying tilted to her left side, lights dimmed, padded side rails up.",
             "Blood pressure 158 over 104, breathing 18 a minute. Knee reflexes 2+, urine 40 milliliters an hour.",
             "She feels warm and flushed from the magnesium. The fetal heart rate is 140 with moderate variability."
           ]
@@ -193,8 +193,8 @@
                "why": "Magnesium prevents seizures but does not lower blood pressure much, and the rate is the provider's prescription, never a nurse's change."},
               {"text": "Turn the lights up and reassess her vision in 30 minutes",
                "why": "Bright light can trigger a seizure, and waiting leaves a dangerous pressure untreated."},
-              {"text": "Give oral nifedipine and a second dose of acetaminophen",
-               "why": "Neither is prescribed here. A second analgesic dose does not treat the cause of a preeclamptic headache."}
+              {"text": "Give a second dose of acetaminophen and recheck the pressure in 1 hour",
+               "why": "Analgesia does not treat the cause of a preeclamptic headache, and an hour's wait leaves a stroke-level pressure untreated."}
             ]
           }
         },
@@ -262,7 +262,7 @@
                       "sweat": false, "oxygen": "mask", "breathing": "normal",
                       "shake": "none"},
           "narration": [
-            "You stopped the infusion and called for help. Her magnesium level came back at 10.2 mg/dL; therapeutic 4-7 mg/dL.",
+            "You stopped the infusion and called for help. Her magnesium level came back at 10.2 mg/dL; therapeutic is 4.8 to 8.4.",
             "The provider prescribed calcium gluconate 1 gram IV, given slowly. She is on oxygen by face mask.",
             "Now she is awake and answering questions. Breathing 14 a minute, saturation 97 percent.",
             "Grace says: check breathing, reflexes and urine output every hour on magnesium. If they fall, stop the infusion first."
