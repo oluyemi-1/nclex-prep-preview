@@ -1,0 +1,444 @@
+{
+  "episodes": [
+    {
+      "id": "wpd_alcohol_withdrawal_day2",
+      "title": "The shaking hands in bed 12",
+      "category": "mental",
+      "setting": "Medical unit, day shift, second day of admission",
+      "patient": "Mr. Novak, 52, admitted yesterday morning with a fractured ankle in a cast. He drinks about a pint of vodka a day; his last drink was the evening before admission, about 35 hours ago.",
+      "look": {"tone": "light", "age": "adult", "sex": "male"},
+      "scenes": [
+        {
+          "time": "0700",
+          "vitals": {"hr": 98, "sbp": 146, "dbp": 88, "spo2": 97, "rr": 18,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": [
+            "Seven in the morning. Mr. Novak slept badly and says he feels jittery.",
+            "His hands have a fine tremor as he lifts his water cup. Heart rate 98, blood pressure 146 over 88.",
+            "His morning CIWA-Ar score is 9, below the treatment threshold of 10 on his protocol."
+          ]
+        },
+        {
+          "time": "1000",
+          "vitals": {"hr": 118, "sbp": 164, "dbp": 98, "spo2": 97, "rr": 22,
+                     "tempF": 99.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "distressed", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "alarm": true,
+          "narration": [
+            "The monitor alarms for heart rate. Mr. Novak is sitting bolt upright, drenched in sweat, and his tremor is now coarse.",
+            "He says he feels sick and cannot stop worrying that something bad is about to happen.",
+            "Heart rate 118, blood pressure 164 over 98, respirations 22, temperature 99.8 °F (37.7 °C)."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Heart rate up from 98 to 118/min and blood pressure up from 146/88 to 164/98", "flag": true,
+               "why": "Rising heart rate and blood pressure show autonomic hyperactivity, the engine of alcohol withdrawal."},
+              {"text": "Drenching sweat and a coarse tremor", "flag": true,
+               "why": "Sweating and a worsening tremor are classic withdrawal signs and raise the CIWA-Ar score."},
+              {"text": "New nausea and a sense that something bad will happen", "flag": true,
+               "why": "Nausea and anxiety are scored items on the CIWA-Ar and show withdrawal is progressing."},
+              {"text": "Oxygen saturation 97% on room air", "flag": false,
+               "why": "Unchanged and normal; his breathing is not the problem."},
+              {"text": "Toes below the cast are pink and warm, with brisk capillary refill", "flag": false,
+               "why": "Good circulation below the cast; the fracture is stable."}
+            ]
+          }
+        },
+        {
+          "time": "1005",
+          "vitals": {"hr": 120, "sbp": 166, "dbp": 98, "spo2": 97, "rr": 22,
+                     "tempF": 99.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "distressed", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": [
+            "You complete a new CIWA-Ar. He now scores 18.",
+            "The provider has prescribed lorazepam by symptom-triggered protocol, plus daily thiamine."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Give the lorazepam dose the protocol sets for a score of 18", "why": "Symptom-triggered benzodiazepine dosing by CIWA-Ar score is the standard treatment and prevents progression to seizures."},
+              {"text": "Reassure him that this is anxiety and recheck in 4 hours", "why": "This is withdrawal, not simple anxiety; waiting lets it progress toward seizures and delirium tremens."},
+              {"text": "Give the prescribed acetaminophen for his temperature", "why": "His temperature is a sign of withdrawal, not infection; treating it ignores the cause."},
+              {"text": "Apply wrist restraints in case he becomes agitated", "why": "He is cooperative; restraints are a last resort and increase agitation and injury in withdrawal."}
+            ]
+          }
+        },
+        {
+          "time": "1300",
+          "vitals": {"hr": 124, "sbp": 168, "dbp": 100, "spo2": 97, "rr": 22,
+                     "tempF": 100.0, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "distressed", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "alarm": true,
+          "narration": [
+            "The lorazepam settled him for a while, but now he is picking at the sheets.",
+            "He points at the wall and says, \"Get those bugs off before they reach the bed.\" There is nothing there.",
+            "Heart rate 124, blood pressure 168 over 100, temperature 100.0 °F (37.8 °C). His CIWA-Ar score is now 22."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "He is now about 41 hours from his last drink. What do you do first?",
+            "options": [
+              {"text": "Give the protocol lorazepam dose for a score of 22 and start seizure precautions", "why": "Seizure risk peaks 24 to 48 hours after the last drink; treating the score and preparing for a seizure protects him."},
+              {"text": "Tell him firmly that there are no bugs and he is imagining them", "why": "Arguing with a hallucination increases fear. Say calmly that you do not see bugs, that he is safe, and treat the cause."},
+              {"text": "Dim the lights and close the door so he can rest alone", "why": "Leaving him alone is unsafe, and shadows in a dim room feed visual hallucinations; keep the room quietly lit."},
+              {"text": "Apply four-point restraints to keep him in bed", "why": "Restraints are a last resort; they raise agitation and injury risk in withdrawal and do not treat the cause."}
+            ]
+          }
+        },
+        {
+          "time": "1330",
+          "vitals": {"hr": 102, "sbp": 150, "dbp": 90, "spo2": 97, "rr": 18,
+                     "tempF": 99.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The lorazepam is working. Heart rate 102, blood pressure 150 over 90, respirations 18 and steady.",
+            "The bed is low, side rails are up, and suction and oxygen are ready at the bedside. His CIWA-Ar score is 8.",
+            "Grace says: withdrawal climbs in a timeline. Seizures peak at 24 to 48 hours and delirium tremens at 48 to 72, so score often and treat by the score."
+          ]
+        }
+      ],
+      "lesson": "alcohol_withdrawal_timeline"
+    },
+    {
+      "id": "wpd_suicide_sudden_calm",
+      "title": "A sudden calm in room 4",
+      "category": "mental",
+      "setting": "Inpatient mental health unit, day shift",
+      "patient": "Ms. Reyes, 34, admitted 6 days ago with major depressive disorder after weeks of hopelessness. She started sertraline 10 days ago.",
+      "look": {"tone": "dark", "age": "adult", "sex": "female"},
+      "scenes": [
+        {
+          "time": "0800",
+          "vitals": {"hr": 76, "sbp": 116, "dbp": 72, "spo2": 99, "rr": 16,
+                     "tempF": 98.2, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Eight in the morning. Ms. Reyes is in bed with the curtains drawn, as she has been most days this week.",
+            "She answers in single words, has not showered in 3 days and says, \"Nothing is going to change.\"",
+            "Her vital signs are normal: heart rate 76, blood pressure 116 over 72."
+          ]
+        },
+        {
+          "time": "1400",
+          "vitals": {"hr": 80, "sbp": 120, "dbp": 76, "spo2": 99, "rr": 16,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "upright", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "By two in the afternoon she is dressed, smiling and unusually calm.",
+            "Another client shows you the sweater and the journal Ms. Reyes just gave her.",
+            "Ms. Reyes tells you, \"I won't be needing them. Everything is sorted out now.\""
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "Which cues worry you?",
+            "options": [
+              {"text": "A sudden calm after days of hopelessness", "flag": true,
+               "why": "An abrupt lift in mood can mean the client has decided on a plan and feels relief."},
+              {"text": "Giving away her sweater and journal", "flag": true,
+               "why": "Giving away belongings is a classic behavioral warning sign of suicide."},
+              {"text": "Saying \"I won't be needing them\" and \"Everything is sorted out\"", "flag": true,
+               "why": "Indirect statements of finality are verbal cues of suicidal intent."},
+              {"text": "Heart rate 80/min, blood pressure 120/76", "flag": false,
+               "why": "Normal and unchanged; suicide risk shows in behavior, not vital signs."},
+              {"text": "She ate half of her lunch", "flag": false,
+               "why": "Eating part of a meal is not a warning sign on its own."}
+            ]
+          }
+        },
+        {
+          "time": "1405",
+          "vitals": {"hr": 80, "sbp": 120, "dbp": 76, "spo2": 99, "rr": 16,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "upright", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "You sit down with her in a quiet corner of the day room.",
+            "She is pleasant, makes eye contact and thanks you for being kind to her this week."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you say first?",
+            "options": [
+              {"text": "\"Are you thinking about killing yourself?\"", "why": "Ask directly and in plain words. Asking does not plant the idea, and it is the only way to assess her risk."},
+              {"text": "\"I'm so glad you're feeling better today.\"", "why": "This accepts the calm at face value and closes the door on the cues she just gave you."},
+              {"text": "\"Why did you give your things away?\"", "why": "\"Why\" questions put clients on the defensive and do not ask about suicide itself."},
+              {"text": "Chart her improved mood and mention it at tomorrow's rounds", "why": "The cues point to a plan now; delaying assessment until tomorrow could cost her life."}
+            ]
+          }
+        },
+        {
+          "time": "1407",
+          "vitals": {"hr": 82, "sbp": 120, "dbp": 76, "spo2": 99, "rr": 16,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "upright", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "She pauses, then nods. \"Tonight, after the last check. I kept a phone charger cord in my pillowcase.\"",
+            "She has a plan, a time and the means within reach."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Stay with her, call a colleague to remove the cord and start one-to-one observation", "why": "Never leave a client with an active plan alone. Remove the means and keep her within constant sight."},
+              {"text": "Go to the station to call the provider, then check on her in 15 minutes", "why": "Leaving her alone with access to the cord gives her the chance to act; call for help without leaving."},
+              {"text": "Ask her to sign a no-suicide contract", "why": "No-suicide contracts do not prevent suicide and give false reassurance; observation and safety measures do."},
+              {"text": "Promise to keep her plan between the two of you", "why": "Safety overrides confidentiality; the team must know, and a promise you cannot keep destroys trust."}
+            ]
+          }
+        },
+        {
+          "time": "1430",
+          "vitals": {"hr": 78, "sbp": 118, "dbp": 74, "spo2": 99, "rr": 16,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The cord is gone, her room has been searched and a staff member stays within arm's reach.",
+            "The provider has seen her and continued one-to-one observation. She is tearful but talking with you.",
+            "Grace says: when a depressed client suddenly seems at peace and gives things away, ask about suicide directly, then stay, remove the means and observe."
+          ]
+        }
+      ],
+      "lesson": "suicide_risk_safety",
+      "map": "map_major_depression"
+    },
+    {
+      "id": "wpd_transfusion_reaction",
+      "title": "Fifteen minutes into the first unit",
+      "category": "safety",
+      "setting": "Medical unit, afternoon, packed red blood cell transfusion",
+      "patient": "Mr. Osei, 58, admitted with a bleeding stomach ulcer. His hemoglobin is 6.8 g/dL and he is receiving his first unit of packed red blood cells.",
+      "look": {"tone": "medium", "age": "adult", "sex": "male"},
+      "scenes": [
+        {
+          "time": "1400",
+          "vitals": {"hr": 88, "sbp": 124, "dbp": 76, "spo2": 98, "rr": 16,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "pale",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Two in the afternoon. You and a second nurse have checked the unit against Mr. Osei's wristband and the order.",
+            "Baseline: heart rate 88, blood pressure 124 over 76, temperature 98.4 °F (36.9 °C).",
+            "You start the blood slowly and stay with him, because most serious reactions show in the first 15 minutes."
+          ]
+        },
+        {
+          "time": "1408",
+          "vitals": {"hr": 112, "sbp": 112, "dbp": 68, "spo2": 97, "rr": 22,
+                     "tempF": 100.6, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "alarm": true,
+          "narration": [
+            "Eight minutes in, he starts shaking with chills and says his lower back suddenly aches.",
+            "Heart rate 112, blood pressure 112 over 68, respirations 22, temperature 100.6 °F (38.1 °C)."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Chills with new lower back pain", "flag": true,
+               "why": "Chills and flank or back pain early in a transfusion point to an acute hemolytic reaction."},
+              {"text": "Temperature up from 98.4 °F (36.9 °C) to 100.6 °F (38.1 °C)", "flag": true,
+               "why": "A rise of more than 1.8 °F (1 °C) during a transfusion is a reaction until proven otherwise."},
+              {"text": "Heart rate up from 88 to 112/min", "flag": true,
+               "why": "Tachycardia this early signals a systemic reaction, not his anemia."},
+              {"text": "Oxygen saturation 97% on room air", "flag": false,
+               "why": "Close to baseline; no sign yet of a respiratory reaction."},
+              {"text": "IV site without swelling or redness", "flag": false,
+               "why": "The cannula is working well; the problem is the blood, not the line."}
+            ]
+          }
+        },
+        {
+          "time": "1409",
+          "vitals": {"hr": 114, "sbp": 110, "dbp": 66, "spo2": 97, "rr": 22,
+                     "tempF": 100.6, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": ["The blood is still running. He grips the rail and asks what is happening."],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Stop the transfusion", "why": "Every extra milliliter of incompatible blood worsens hemolysis. Stopping it comes before anything else."},
+              {"text": "Slow the transfusion and recheck vital signs in 15 minutes", "why": "Any suspected reaction means stopping, not slowing; more blood means more harm."},
+              {"text": "Give the prescribed acetaminophen and continue the unit", "why": "Treating the fever hides the reaction while incompatible blood keeps running."},
+              {"text": "Call the provider while the unit keeps running", "why": "The provider must know, but the blood is stopped first."}
+            ]
+          }
+        },
+        {
+          "time": "1410",
+          "vitals": {"hr": 112, "sbp": 110, "dbp": 66, "spo2": 97, "rr": 22,
+                     "tempF": 100.6, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": [
+            "You clamp the blood and disconnect the blood tubing at the hub of his IV.",
+            "He still needs IV access for fluids and medicines."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do next with the IV line?",
+            "options": [
+              {"text": "Run normal saline through new tubing to keep the vein open", "why": "New tubing keeps the line open without pushing the blood left in the old set into him."},
+              {"text": "Run normal saline through the existing blood tubing", "why": "That flushes the incompatible blood still in the tubing into his vein."},
+              {"text": "Remove the IV catheter", "why": "He may need fluids and emergency medicines; keep the access."},
+              {"text": "Discard the blood bag and tubing", "why": "The bag and tubing go back to the blood bank for testing to confirm the reaction."}
+            ]
+          }
+        },
+        {
+          "time": "1440",
+          "vitals": {"hr": 96, "sbp": 120, "dbp": 74, "spo2": 98, "rr": 18,
+                     "tempF": 99.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "pale",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Normal saline is running. The provider and blood bank are informed, and the bag and tubing went back with his blood and urine samples.",
+            "Heart rate 96, blood pressure 120 over 74, temperature 99.8 °F (37.7 °C). You watch his urine for dark or red color.",
+            "Grace says: stop the blood first, then keep the vein open with saline through new tubing. Stay at the bedside for the first 15 minutes of every unit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wpd_delirium_older_night",
+      "title": "The 3 a.m. escape attempt",
+      "category": "safety",
+      "setting": "Medical unit, night shift",
+      "patient": "Mrs. Brennan, 81, admitted yesterday with cellulitis of the left leg on IV antibiotics. At admission she was alert, oriented and living alone.",
+      "look": {"tone": "light", "age": "older", "sex": "female"},
+      "scenes": [
+        {
+          "time": "0030",
+          "vitals": {"hr": 82, "sbp": 136, "dbp": 78, "spo2": 95, "rr": 16,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Half past midnight. Mrs. Brennan knows where she is and asks you about her antibiotic.",
+            "Heart rate 82, blood pressure 136 over 78, oxygen saturation 95% on room air."
+          ]
+        },
+        {
+          "time": "0300",
+          "vitals": {"hr": 104, "sbp": 148, "dbp": 84, "spo2": 88, "rr": 24,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "distressed", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The bed alarm and the monitor sound together. She is sitting up with one leg over the side rail.",
+            "She is tugging at her IV and says, \"I have to fetch the children from school.\"",
+            "She does not know where she is or what time it is."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Stay with her, calmly guide her back to bed and call for a colleague", "why": "Her immediate danger is a fall or a pulled line. Stay, speak calmly and get help to you."},
+              {"text": "Apply wrist restraints to protect the IV", "why": "Restraints are a last resort; they increase agitation, falls and injury in delirium, and need a provider order."},
+              {"text": "Tell her firmly that her children are grown and she must stay in bed", "why": "Arguing with a confused person increases distress. Reassure and redirect instead."},
+              {"text": "Leave to page the provider about her confusion", "why": "Leaving her climbing over the rail invites a fall; call for help without leaving."}
+            ]
+          }
+        },
+        {
+          "time": "0305",
+          "vitals": {"hr": 102, "sbp": 146, "dbp": 82, "spo2": 88, "rr": 24,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "She is back in bed, the bed is low, and a colleague sits beside her holding her hand.",
+            "Oxygen saturation 88%, respirations 24, temperature 100.4 °F (38.0 °C). Her fingerstick glucose is 112 mg/dL."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "Which findings could explain her new confusion?",
+            "options": [
+              {"text": "Oxygen saturation down from 95% to 88%", "flag": true,
+               "why": "Hypoxia is a common and quickly fixable cause of acute delirium in older adults."},
+              {"text": "Respirations up from 16 to 24/min", "flag": true,
+               "why": "Faster, labored breathing goes with the low saturation and suggests a new lung problem."},
+              {"text": "Temperature 100.4 °F (38.0 °C), up from 98.6 °F (37.0 °C)", "flag": true,
+               "why": "New fever points to infection, a leading cause of delirium in older adults."},
+              {"text": "Fingerstick glucose 112 mg/dL", "flag": false,
+               "why": "Normal; low blood glucose is not the cause here."},
+              {"text": "Blood pressure 146/82", "flag": false,
+               "why": "Slightly up with agitation and close to her baseline; not the cause."}
+            ]
+          }
+        },
+        {
+          "time": "0307",
+          "vitals": {"hr": 102, "sbp": 146, "dbp": 82, "spo2": 88, "rr": 24,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "narration": [
+            "She is still restless and picking at the tape on her IV.",
+            "The unit protocol allows oxygen by nasal cannula to keep her saturation at 92% or above."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Apply oxygen by nasal cannula, raise the head of the bed and notify the provider", "why": "Treat the likely cause: correct the hypoxia, then report the new confusion, fever and low saturation."},
+              {"text": "Give the as-needed lorazepam for agitation", "why": "Benzodiazepines worsen delirium in older adults and can depress her breathing further."},
+              {"text": "Chart it as sundowning and keep watching", "why": "New confusion with hypoxia and fever is a medical problem, not sundowning."},
+              {"text": "Apply a vest restraint so she stays in bed", "why": "Restraints do not treat the cause and add risk; correct the hypoxia and keep someone with her."}
+            ]
+          }
+        },
+        {
+          "time": "0340",
+          "vitals": {"hr": 90, "sbp": 138, "dbp": 78, "spo2": 94, "rr": 18,
+                     "tempF": 100.2, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "cannula", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "On 2 L by nasal cannula her saturation is 94% and respirations 18. She is calmer and knows she is in the hospital.",
+            "The provider has ordered a chest x-ray and blood cultures, and her daughter is on her way in.",
+            "Grace says: new confusion in an older adult is a medical sign. Keep her safe, then look for the cause, such as hypoxia or infection, before restraints or sedatives."
+          ]
+        }
+      ]
+    }
+  ]
+}

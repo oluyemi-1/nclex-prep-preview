@@ -1,0 +1,476 @@
+{
+  "episodes": [
+    {
+      "id": "wpd_anaphylaxis_iv_antibiotic",
+      "title": "The first dose",
+      "category": "pharm",
+      "setting": "Medical unit, afternoon, first dose of an IV antibiotic",
+      "patient": "Mrs. Alvarez, 52, admitted with community-acquired pneumonia. She has no known drug allergies and is receiving her first dose of IV ceftriaxone.",
+      "look": {"tone": "medium", "age": "adult", "sex": "female"},
+      "scenes": [
+        {
+          "time": "1400",
+          "vitals": {"hr": 84, "sbp": 126, "dbp": 78, "spo2": 97, "rr": 16,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Two in the afternoon. You started Mrs. Alvarez's first dose of IV ceftriaxone ten minutes ago.",
+            "Heart rate 84, blood pressure 126 over 78, oxygen saturation 97 percent on room air. She is reading a magazine."
+          ]
+        },
+        {
+          "time": "1412",
+          "vitals": {"hr": 112, "sbp": 98, "dbp": 60, "spo2": 94, "rr": 24,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The call bell rings. Mrs. Alvarez is scratching her neck. Raised red welts cover her chest and neck.",
+            "She says her throat feels tight. Heart rate 112, blood pressure 98 over 60, respirations 24, saturation 94 percent."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "She says her throat feels tight", "flag": true,
+               "why": "Throat tightness means swelling of the upper airway, the part of anaphylaxis that can kill within minutes."},
+              {"text": "Blood pressure down from 126/78 to 98/60", "flag": true,
+               "why": "Mediators released in anaphylaxis dilate vessels and leak fluid out of them, so pressure falls and the heart races to compensate."},
+              {"text": "Hives spreading over her chest and neck", "flag": true,
+               "why": "New hives minutes into a first antibiotic dose point to a systemic allergic reaction, not a local one."},
+              {"text": "Temperature 99.0 °F (37.2 °C), unchanged since 1400", "flag": false,
+               "why": "A low-grade temperature fits her pneumonia and has not changed. It does not explain her new symptoms."},
+              {"text": "IV site in her left forearm is clean, with no swelling", "flag": false,
+               "why": "The cannula is working and not infiltrated. The problem is the drug reaching her bloodstream, not the site."}
+            ]
+          }
+        },
+        {
+          "time": "1413",
+          "vitals": {"hr": 116, "sbp": 94, "dbp": 58, "spo2": 93, "rr": 24,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The ceftriaxone is still dripping into her arm. Her voice sounds thick, and she grips the bed rail."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Stop the ceftriaxone infusion and call for help", "why": "Every drop that runs in adds more allergen. Stop the source first, keep the IV access, and bring the team to you."},
+              {"text": "Give the prescribed IV diphenhydramine", "why": "An antihistamine eases itching and hives but does not open the airway or raise the blood pressure, and the drug is still running."},
+              {"text": "Slow the infusion and recheck vital signs in 15 minutes", "why": "Slowing still delivers the allergen, and waiting lets airway swelling and shock progress."},
+              {"text": "Finish the dose, since she needs the antibiotic for pneumonia", "why": "No antibiotic is worth an anaphylactic reaction. The provider will choose a different drug."}
+            ]
+          }
+        },
+        {
+          "time": "1415",
+          "vitals": {"hr": 126, "sbp": 84, "dbp": 50, "spo2": 90, "rr": 28,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "flushed",
+                      "sweat": true, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "You stop the infusion, disconnect the tubing and hang normal saline through new tubing. A colleague calls the rapid response team.",
+            "Now she is wheezing and hoarse. Heart rate 126, blood pressure 84 over 50, saturation 90 percent, respirations 28.",
+            "The anaphylaxis protocol and its emergency drugs are at the bedside."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "Which medication do you give first?",
+            "options": [
+              {"text": "Epinephrine 0.5 mg IM (1 mg/mL) into the outer thigh, per protocol", "why": "Epinephrine is the only first-line drug: it tightens vessels, raises pressure, opens the airways and reduces swelling. IM in the thigh acts fast."},
+              {"text": "Methylprednisolone 125 mg IV", "why": "A steroid takes hours to work. It may help prevent a late reaction but does nothing for the shock in front of you."},
+              {"text": "Diphenhydramine 50 mg IV", "why": "An antihistamine is an add-on for itching and hives. It does not reverse airway swelling or low blood pressure."},
+              {"text": "Albuterol nebulizer", "why": "Albuterol eases wheeze only. It does not treat airway swelling or shock, so it never replaces epinephrine."}
+            ]
+          }
+        },
+        {
+          "time": "1428",
+          "vitals": {"hr": 110, "sbp": 108, "dbp": 66, "spo2": 96, "rr": 20,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "nonRebreather", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Epinephrine went into her thigh at 1416. A liter of normal saline is running fast, with oxygen by non-rebreather mask.",
+            "Heart rate 110, blood pressure 108 over 66, saturation 96 percent. The wheeze is quieter and the welts are fading.",
+            "You add ceftriaxone to her allergy list, and the team plans close monitoring in case symptoms return hours later.",
+            "Grace says: stop the drug, then epinephrine into the thigh. Antihistamines and steroids are extras, never the rescue."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wpd_opioid_pca_respiratory_depression",
+      "title": "The quiet snore",
+      "category": "pharm",
+      "setting": "Surgical unit, late evening, day 1 after surgery",
+      "patient": "Mr. Brooks, 71, is day 1 after an open bowel resection. He has a morphine PCA and oxygen at 2 L/min by nasal cannula. His wife is staying with him.",
+      "look": {"tone": "light", "age": "older", "sex": "male"},
+      "scenes": [
+        {
+          "time": "2200",
+          "vitals": {"hr": 82, "sbp": 132, "dbp": 80, "spo2": 95, "rr": 16,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "cannula", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Ten at night. Mr. Brooks rates his pain 4 out of 10 and is dozing off, but wakes easily when you speak.",
+            "Respirations 16, saturation 95 percent on 2 liters. His morphine PCA is set to 1 mg doses with a 10-minute lockout."
+          ]
+        },
+        {
+          "time": "2340",
+          "vitals": {"hr": 68, "sbp": 118, "dbp": 70, "spo2": 88, "rr": 8,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "pale",
+                      "sweat": false, "oxygen": "cannula", "breathing": "shallow",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The saturation alarm sounds. Mr. Brooks is snoring, with long gaps between shallow breaths.",
+            "Respirations 8, saturation 88 percent. He opens his eyes only when you call loudly, then drifts off mid-word.",
+            "His wife says she has pressed his button whenever he groaned in his sleep, so he would not hurt."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Respirations down from 16 to 8/min, shallow", "flag": true,
+               "why": "Opioids blunt the brainstem's drive to breathe. Fewer than 10 shallow breaths a minute is opioid respiratory depression."},
+              {"text": "Saturation down from 95% to 88% on 2 L/min", "flag": true,
+               "why": "Even with oxygen he is not moving enough air. Saturation falls late, after the breathing has already slowed."},
+              {"text": "He rouses only to a loud voice and falls asleep mid-word", "flag": true,
+               "why": "Sedation rises before breathing stops. A patient who cannot stay awake while you talk is at the danger stage."},
+              {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+               "why": "Normal, and unchanged since 2200. Infection is not the issue tonight."},
+              {"text": "Abdominal dressing dry and intact", "flag": false,
+               "why": "No sign of bleeding from the wound. His problem is breathing, not blood loss."},
+              {"text": "Urine output 50 mL in the last hour", "flag": false,
+               "why": "At least 0.5 mL/kg/h shows his kidneys are perfused. It is reassuring for a man of his size."}
+            ]
+          }
+        },
+        {
+          "time": "2341",
+          "vitals": {"hr": 66, "sbp": 116, "dbp": 68, "spo2": 87, "rr": 8,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "pale",
+                      "sweat": false, "oxygen": "cannula", "breathing": "shallow",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "His chest barely rises. Saturation 87 percent and still falling."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Shake his shoulder, call his name loudly and tell him to take deep breaths", "why": "Stimulation takes seconds and can restart his breathing while you get the next steps going."},
+              {"text": "Turn the oxygen up to 6 L/min and let him rest", "why": "More oxygen can mask the falling saturation while carbon dioxide climbs. He needs to breathe, not to sleep."},
+              {"text": "Recheck his saturation in 15 minutes", "why": "At 8 breaths a minute and falling, he could stop breathing before you return."},
+              {"text": "Ask his wife to stop pressing the button and document the event", "why": "This prevents more doses but does nothing about the morphine already depressing his breathing now."}
+            ]
+          }
+        },
+        {
+          "time": "2342",
+          "vitals": {"hr": 72, "sbp": 120, "dbp": 70, "spo2": 89, "rr": 9,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "pale",
+                      "sweat": false, "oxygen": "cannula", "breathing": "shallow",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "He opens his eyes to the shake and takes two deep breaths. Then his eyes close and his breathing slows again: 9 a minute.",
+            "You press the call light. A colleague arrives, and the standing order allows naloxone for respirations under 10."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do next?",
+            "options": [
+              {"text": "Stop the PCA, then give diluted naloxone IV in small repeated doses as prescribed", "why": "Stopping the pump ends the supply, and small doses of naloxone restore breathing without stripping away all his pain relief."},
+              {"text": "Give naloxone 2 mg IV push all at once", "why": "A large rapid dose reverses all pain relief and can cause severe pain, vomiting, a racing heart and pulmonary edema. Titrate to breathing."},
+              {"text": "Keep the PCA running but lower the dose", "why": "He is already overdosed. Any further morphine deepens the respiratory depression."},
+              {"text": "Give the prescribed ondansetron to settle him", "why": "Ondansetron treats nausea. It does nothing for opioid sedation or slow breathing."}
+            ]
+          }
+        },
+        {
+          "time": "2350",
+          "vitals": {"hr": 86, "sbp": 136, "dbp": 80, "spo2": 95, "rr": 14,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "cannula", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The PCA is off. After two small doses of naloxone he is awake and talking. Respirations 14, saturation 95 percent.",
+            "His pain is 5 out of 10. The rapid response nurse is here, and you have explained to his wife that only he may press the button.",
+            "Naloxone wears off sooner than morphine, so you will check his sedation and breathing every 15 minutes.",
+            "Grace says: sleepiness comes before the breathing stops. Rouse, stop the opioid, then titrate naloxone to breathing, not to wide awake."
+          ]
+        }
+      ],
+      "lesson": "opioid_respiratory_depression",
+      "ward": "opioid_respiratory_depression"
+    },
+    {
+      "id": "wpd_hyperkalemia_ckd",
+      "title": "Two missed dialysis sessions",
+      "category": "medsurg",
+      "setting": "Medical telemetry unit, morning",
+      "patient": "Mr. Coleman, 54, has kidney failure treated with hemodialysis three times a week. He missed his last two sessions and was admitted from the emergency department overnight.",
+      "look": {"tone": "dark", "age": "adult", "sex": "male"},
+      "scenes": [
+        {
+          "time": "0800",
+          "vitals": {"hr": 76, "sbp": 152, "dbp": 90, "spo2": 97, "rr": 18,
+                     "tempF": 98.2, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Eight in the morning. Mr. Coleman says his legs feel heavy. He missed dialysis because his ride fell through.",
+            "Heart rate 76, blood pressure 152 over 90, saturation 97 percent. His morning labs were drawn at 0730."
+          ]
+        },
+        {
+          "time": "0815",
+          "vitals": {"hr": 64, "sbp": 146, "dbp": 88, "spo2": 97, "rr": 18,
+                     "tempF": 98.2, "ecg": "peakedT", "rhythm": "Sinus rhythm, peaked T waves"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The lab phones a critical result: potassium 6.9 milliequivalents per liter. Creatinine is 6.8, close to his usual.",
+            "On the monitor the T waves now stand tall and pointed. He tries to lift his legs off the bed and cannot."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What worries you?",
+            "options": [
+              {"text": "Potassium 6.9 mEq/L", "flag": true,
+               "why": "Normal is 3.5-5.0 mEq/L. Above 6.5 the heart's electrical system becomes unstable, and the next step can be a fatal rhythm."},
+              {"text": "Tall, peaked T waves on the monitor", "flag": true,
+               "why": "Peaked T waves are the first ECG sign that high potassium is affecting the heart. They warn that conduction may fail next."},
+              {"text": "He cannot lift his legs off the bed", "flag": true,
+               "why": "High potassium disrupts nerve and muscle signals, causing weakness that can climb towards the breathing muscles."},
+              {"text": "Creatinine 6.8 mg/dL, close to his usual", "flag": false,
+               "why": "A high creatinine is expected in kidney failure. It is unchanged, so it is not today's emergency."},
+              {"text": "Saturation 97% on room air", "flag": false,
+               "why": "His oxygenation is normal. The danger here is electrical, not respiratory."}
+            ]
+          }
+        },
+        {
+          "time": "0816",
+          "vitals": {"hr": 62, "sbp": 144, "dbp": 86, "spo2": 97, "rr": 18,
+                     "tempF": 98.2, "ecg": "peakedT", "rhythm": "Sinus rhythm, peaked T waves"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "His breakfast tray and his scheduled 0900 medications, including lisinopril, are on the cart beside you."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Keep him on the cardiac monitor and call the provider now with the potassium and ECG", "why": "Potassium of 6.9 with ECG changes is an emergency. He needs urgent orders and a watched heart rhythm."},
+              {"text": "Ask the lab to redraw, since the sample may be hemolyzed", "why": "A hemolyzed sample can read high, but peaked T waves prove this result is real. Delay risks a fatal rhythm."},
+              {"text": "Give his scheduled lisinopril", "why": "ACE inhibitors raise potassium. It should be held, and the provider told."},
+              {"text": "Help him walk to ease the heaviness in his legs", "why": "The weakness comes from potassium, not stiffness. Walking risks a fall and takes him off continuous monitoring."}
+            ]
+          }
+        },
+        {
+          "time": "0825",
+          "vitals": {"hr": 48, "sbp": 108, "dbp": 64, "spo2": 96, "rr": 20,
+                     "tempF": 98.2, "ecg": "wide", "rhythm": "Bradycardia, wide QRS"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The provider is at the bedside when the alarm sounds. The QRS complexes have widened, and the heart rate has slowed to 48.",
+            "Blood pressure 108 over 64. He is pale and sweaty and says his heart feels like it is skipping.",
+            "Orders arrive: calcium gluconate, regular insulin with dextrose, an albuterol nebulizer and emergency dialysis."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "Which drug do you give first?",
+            "options": [
+              {"text": "Calcium gluconate IV as prescribed, watching the monitor", "why": "Calcium does not lower potassium, but it stabilizes the heart muscle membrane within minutes and buys time against a fatal rhythm."},
+              {"text": "Regular insulin 10 units IV with dextrose", "why": "Insulin moves potassium into cells over 15-30 minutes. It comes next, but it does not protect the heart right now."},
+              {"text": "Sodium polystyrene sulfonate by mouth", "why": "A binder removes potassium through the gut over hours. Far too slow when the QRS is widening."},
+              {"text": "Furosemide IV", "why": "A loop diuretic needs working kidneys. A man on dialysis makes little urine, so it will not lower his potassium in time."}
+            ]
+          }
+        },
+        {
+          "time": "0845",
+          "vitals": {"hr": 68, "sbp": 132, "dbp": 80, "spo2": 97, "rr": 18,
+                     "tempF": 98.2, "ecg": "peakedT", "rhythm": "Sinus rhythm, peaked T waves"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Minutes after the calcium, the QRS narrowed and the heart rate climbed to 68. The T waves are still peaked.",
+            "Insulin and dextrose are in, with glucose checks every hour, and the dialysis nurse is setting up.",
+            "Grace says: peaked T waves, then a widening QRS. Calcium protects the heart first, insulin shifts the potassium, dialysis removes it."
+          ]
+        }
+      ],
+      "lesson": "hyperkalemia_conduction",
+      "map": "map_chronic_kidney_disease",
+      "ward": "hyperkalemia_ckd"
+    },
+    {
+      "id": "wpd_in_hospital_cardiac_arrest",
+      "title": "The alarm in room 12",
+      "category": "medsurg",
+      "setting": "Cardiac telemetry unit, afternoon",
+      "patient": "Mrs. Holloway, 76, is day 2 after a heart attack (NSTEMI). She has been stable on telemetry and is waiting for a cardiac catheterization.",
+      "look": {"tone": "dark", "age": "older", "sex": "female"},
+      "scenes": [
+        {
+          "time": "1500",
+          "vitals": {"hr": 86, "sbp": 128, "dbp": 76, "spo2": 96, "rr": 16,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Three in the afternoon. Mrs. Holloway is chatting with you about her grandchildren.",
+            "Heart rate 86 in sinus rhythm, blood pressure 128 over 76, saturation 96 percent on room air."
+          ]
+        },
+        {
+          "time": "1518",
+          "vitals": {"hr": 0, "sbp": 0, "dbp": 0, "spo2": 82, "rr": 4,
+                     "tempF": 98.4, "ecg": "vfib", "rhythm": "Ventricular fibrillation"},
+          "patient": {"pose": "raised", "face": "unresponsive", "skin": "pale",
+                      "sweat": false, "oxygen": "none", "breathing": "gasping",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The telemetry alarm screams. The monitor shows a chaotic, wavy line with no clear beats.",
+            "You find her slumped against the pillow. You tap her shoulders and shout her name. Nothing.",
+            "Every few seconds she gives a single, noisy gasp."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What do you notice?",
+            "options": [
+              {"text": "No response when you tap her and shout her name", "flag": true,
+               "why": "Unresponsiveness is the first thing BLS checks. A patient who was talking minutes ago and now does not respond needs help now."},
+              {"text": "Occasional noisy gasps instead of normal breathing", "flag": true,
+               "why": "Agonal gasps are not breathing. Treat them as no breathing; they often follow cardiac arrest in its first minutes."},
+              {"text": "Chaotic, wavy trace with no clear beats on the monitor", "flag": true,
+               "why": "This is ventricular fibrillation: the ventricles quiver and pump no blood. It is a shockable rhythm."},
+              {"text": "Temperature 98.4 °F (36.9 °C) at the last check", "flag": false,
+               "why": "Normal, and irrelevant to the next minute. Do not let routine numbers slow you down."},
+              {"text": "IV site in her right hand clean and dry", "flag": false,
+               "why": "A working IV is useful for the code team later, but it is not what is wrong."}
+            ]
+          }
+        },
+        {
+          "time": "1518",
+          "vitals": {"hr": 0, "sbp": 0, "dbp": 0, "spo2": 80, "rr": 3,
+                     "tempF": 98.4, "ecg": "vfib", "rhythm": "Ventricular fibrillation"},
+          "patient": {"pose": "raised", "face": "unresponsive", "skin": "pale",
+                      "sweat": false, "oxygen": "none", "breathing": "gasping",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "You are alone in the room. The crash cart with the defibrillator is at the nurses' station."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Shout for help and call a code, then check her pulse and breathing for up to 10 seconds", "why": "Activate the emergency response at once, then a pulse and breathing check of no more than 10 seconds decides whether CPR starts."},
+              {"text": "Give two rescue breaths with the bag-valve mask", "why": "Adult BLS runs compressions first, then airway and breathing. Breaths before calling for help delay everything."},
+              {"text": "Run to the nurses' station for the defibrillator without calling", "why": "Leaving without raising the alarm wastes the team's time. Call first so others bring the defibrillator to you."},
+              {"text": "Take her blood pressure with the cuff", "why": "Measuring a pressure wastes vital seconds. A pulse check of no more than 10 seconds answers the question."}
+            ]
+          }
+        },
+        {
+          "time": "1519",
+          "vitals": {"hr": 0, "sbp": 0, "dbp": 0, "spo2": 78, "rr": 0,
+                     "tempF": 98.4, "ecg": "vfib", "rhythm": "Ventricular fibrillation"},
+          "patient": {"pose": "flat", "face": "unresponsive", "skin": "cyanotic",
+                      "sweat": false, "oxygen": "none", "breathing": "none",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The code is called overhead and a colleague runs for the crash cart.",
+            "Your fingers find no carotid pulse in 10 seconds. The gasps have stopped and her lips are turning blue. You lay the bed flat."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do now?",
+            "options": [
+              {"text": "Start chest compressions: 100-120 a minute, at least 2 inches deep, full recoil", "why": "Compressions are the only thing moving blood to her brain and heart until the shock. Push hard, push fast, and let the chest rise fully."},
+              {"text": "Check her pulse again for a full minute to be sure", "why": "Each minute without compressions cuts survival. One check of up to 10 seconds is enough."},
+              {"text": "Wait for the code team before touching her", "why": "Any nurse trained in BLS starts CPR at once. Waiting lets the brain go without blood."},
+              {"text": "Give amiodarone IV from the crash cart", "why": "Drugs come later and need an order. Compressions and a shock come first for VF."}
+            ]
+          }
+        },
+        {
+          "time": "1520",
+          "vitals": {"hr": 0, "sbp": 0, "dbp": 0, "spo2": 80, "rr": 0,
+                     "tempF": 98.4, "ecg": "vfib", "rhythm": "Ventricular fibrillation"},
+          "patient": {"pose": "flat", "face": "unresponsive", "skin": "cyanotic",
+                      "sweat": false, "oxygen": "mask", "breathing": "none",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "You are pushing hard and fast on a backboard. A colleague gives 2 breaths with a bag-valve mask after every 30 compressions.",
+            "The crash cart rolls in. The defibrillator is turned on."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "The defibrillator is here. What now?",
+            "options": [
+              {"text": "Apply the pads while compressions continue, then shock as soon as it is ready", "why": "In VF every minute before the shock lowers the chance of survival. Keep compressing until everyone stands clear for the shock."},
+              {"text": "Finish 5 cycles of CPR before using the defibrillator", "why": "For VF, shock as soon as the defibrillator is ready. Delaying the shock lowers the chance of restoring a rhythm."},
+              {"text": "Give epinephrine before the first shock", "why": "For VF the first shock comes before any drug. Epinephrine is given later, after shocks, on the team's orders."},
+              {"text": "Stop compressions while the pads go on", "why": "Pauses drop blood flow to near zero. Keep compressing until the moment the defibrillator needs everyone clear."}
+            ]
+          }
+        },
+        {
+          "time": "1524",
+          "vitals": {"hr": 108, "sbp": 94, "dbp": 58, "spo2": 94, "rr": 12,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "flat", "face": "drowsy", "skin": "pale",
+                      "sweat": false, "oxygen": "nonRebreather", "breathing": "shallow",
+                      "shake": "none"},
+          "narration": [
+            "One shock at 1521, then two more minutes of CPR. At the rhythm check, sinus rhythm at 108 and a strong carotid pulse.",
+            "Blood pressure 94 over 58, saturation 94 percent on a non-rebreather mask. She is breathing on her own and groans to her name.",
+            "The code team leader takes over and arranges transfer to intensive care.",
+            "Grace says: check, call, compress, and shock VF the moment the defibrillator is ready. Every pause in compressions costs her brain."
+          ]
+        }
+      ]
+    }
+  ]
+}

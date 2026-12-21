@@ -1,0 +1,528 @@
+{
+  "episodes": [
+    {
+      "id": "wpd_postpartum_hemorrhage",
+      "title": "The heavy pad in room 12",
+      "category": "maternity",
+      "setting": "Postpartum unit, afternoon",
+      "patient": "Mrs. Okafor, 34, gave birth vaginally to her third baby 2 hours ago after a long labor with oxytocin augmentation. The baby weighed 9 lb 4 oz. An oxytocin infusion is running.",
+      "look": {"tone": "dark", "age": "adult", "sex": "female"},
+      "scenes": [
+        {
+          "time": "1400",
+          "vitals": {"hr": 84, "sbp": 118, "dbp": 72, "spo2": 98, "rr": 16,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Two in the afternoon. Mrs. Okafor is holding her new son and smiling.",
+            "Her fundus is firm and midline at the umbilicus, and her pad shows a moderate amount of red lochia.",
+            "Heart rate 84, blood pressure 118 over 72."
+          ]
+        },
+        {
+          "time": "1445",
+          "vitals": {"hr": 106, "sbp": 112, "dbp": 68, "spo2": 98, "rr": 20,
+                     "tempF": 99.1, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "She calls you back. She feels a warm gush and a little dizzy.",
+            "Her pad, changed 15 minutes ago, is soaked through, and there is blood on the sheet beneath her.",
+            "Heart rate 106. Blood pressure 112 over 68."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "A full pad soaked in 15 minutes, with blood pooling under her", "flag": true,
+               "why": "Saturating a pad in 15 minutes is heavy bleeding. Check under the hips, where blood collects unseen."},
+              {"text": "Heart rate up from 84 to 106/min", "flag": true,
+               "why": "Tachycardia is an early sign of blood loss. After birth, blood pressure holds until late, so do not wait for it to fall."},
+              {"text": "She feels dizzy and is pale and sweaty", "flag": true,
+               "why": "Dizziness, pallor and diaphoresis are signs of reduced perfusion from blood loss."},
+              {"text": "Temperature 99.1 °F (37.3 °C)", "flag": false,
+               "why": "A slight rise in the first 24 hours after birth is common, from dehydration and exertion in labor."},
+              {"text": "She has cramping when the baby breastfeeds", "flag": false,
+               "why": "Afterpains during breastfeeding are expected, especially after a third baby. Breastfeeding releases oxytocin."}
+            ]
+          }
+        },
+        {
+          "time": "1447",
+          "vitals": {"hr": 110, "sbp": 108, "dbp": 66, "spo2": 98, "rr": 20,
+                     "tempF": 99.1, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "flat", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "You lower the head of the bed and feel for her fundus.",
+            "It is soft and boggy, 2 centimeters above the umbilicus and midline. Her bladder is not distended.",
+            "Heart rate 110. Blood pressure 108 over 66."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Massage the fundus firmly while supporting the lower uterine segment",
+               "why": "Uterine atony is the most common cause of postpartum hemorrhage. Massage makes the uterus contract and clamp the bleeding vessels."},
+              {"text": "Leave to call the provider and wait for orders",
+               "why": "Call for help, but do not leave her. Massage can start now, and every minute of atony means more blood lost."},
+              {"text": "Weigh the soaked pads to measure the blood loss",
+               "why": "Weighing pads helps quantify loss, but it does nothing to stop the bleeding. Do it after the uterus is firm."},
+              {"text": "Help her walk to the bathroom to empty her bladder",
+               "why": "Her bladder is not distended, and she is dizzy and bleeding. Walking her now risks a fall and delays treatment."}
+            ]
+          }
+        },
+        {
+          "time": "1452",
+          "vitals": {"hr": 108, "sbp": 108, "dbp": 64, "spo2": 98, "rr": 18,
+                     "tempF": 99.1, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "flat", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "You massage firmly and press the call light. Two large clots pass and the fundus firms under your hand.",
+            "The bleeding slows to a trickle. Your charge nurse arrives.",
+            "Heart rate 108. Blood pressure 108 over 64."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "The fundus is firming. What do you do next?",
+            "options": [
+              {"text": "Increase the oxytocin infusion as prescribed and notify the provider",
+               "why": "Oxytocin keeps the uterus contracted once massage has firmed it. The provider must know about a hemorrhage and assess the cause."},
+              {"text": "Keep massaging the fundus continuously for the next hour",
+               "why": "Massage only until the fundus is firm. Constant, vigorous massage tires the muscle and hurts the patient."},
+              {"text": "Stop the oxytocin infusion now that the fundus is firm",
+               "why": "Stopping oxytocin now lets the uterus relax again and the bleeding return."},
+              {"text": "Encourage her to breastfeed and recheck the fundus in 1 hour",
+               "why": "Breastfeeding helps, but an hour is far too long to wait after a hemorrhage. She needs checks every 15 minutes."}
+            ]
+          }
+        },
+        {
+          "time": "1530",
+          "vitals": {"hr": 94, "sbp": 114, "dbp": 70, "spo2": 98, "rr": 16,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "pale",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Forty minutes on, her fundus is firm at the umbilicus and the new pad shows only a light amount of lochia.",
+            "The provider has seen her and a blood count has been drawn. Heart rate 94, blood pressure 114 over 70.",
+            "Grace says: after birth, a rising heart rate and a boggy fundus come before the blood pressure falls. Feel the fundus and massage first."
+          ]
+        }
+      ],
+      "lesson": "postpartum_hemorrhage",
+      "map": "map_postpartum_hemorrhage",
+      "ward": "postpartum_hemorrhage"
+    },
+    {
+      "id": "wpd_preeclampsia_magnesium",
+      "title": "Headache, then quiet breathing",
+      "category": "maternity",
+      "setting": "Labor and delivery, antepartum room, day shift",
+      "patient": "Ms. Delgado, 27, first pregnancy, 35 weeks. Admitted with preeclampsia with severe features. Magnesium sulfate is running at 2 g per hour after a loading dose; her last level was 5.6 mg/dL.",
+      "look": {"tone": "medium", "age": "adult", "sex": "female"},
+      "scenes": [
+        {
+          "time": "0800",
+          "vitals": {"hr": 88, "sbp": 158, "dbp": 104, "spo2": 98, "rr": 18,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Eight in the morning. Ms. Delgado is lying tilted to her left side, lights dimmed, padded side rails up.",
+            "Blood pressure 158 over 104, breathing 18 a minute. Knee reflexes 2+, urine 40 milliliters an hour.",
+            "She feels warm and flushed from the magnesium. The fetal heart rate is 140 with moderate variability."
+          ]
+        },
+        {
+          "time": "1000",
+          "vitals": {"hr": 92, "sbp": 168, "dbp": 112, "spo2": 98, "rr": 18,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The blood pressure cuff alarms: 168 over 112. A repeat 15 minutes later reads the same.",
+            "She says her headache is the worst she has had, acetaminophen has not helped, and she is seeing flashing spots."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Blood pressure 168/112, the same on a repeat 15 minutes later", "flag": true,
+               "why": "A sustained pressure of 160 systolic or 110 diastolic or higher is a severe range. It raises the risk of stroke and needs treatment within the hour."},
+              {"text": "Severe headache not relieved by acetaminophen", "flag": true,
+               "why": "A severe headache that does not respond to analgesia signals cerebral irritation, a warning that eclampsia may follow."},
+              {"text": "She is seeing flashing spots", "flag": true,
+               "why": "Visual changes are a sign of cerebral involvement and of a seizure risk, even on magnesium."},
+              {"text": "She feels warm and flushed", "flag": false,
+               "why": "Warmth and flushing are common, expected side effects of a therapeutic magnesium infusion."},
+              {"text": "Knee reflexes 2+", "flag": false,
+               "why": "2+ is a normal reflex, a reassuring sign that the magnesium level is not toxic."}
+            ]
+          }
+        },
+        {
+          "time": "1002",
+          "vitals": {"hr": 94, "sbp": 170, "dbp": 112, "spo2": 98, "rr": 18,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The provider has a standing order for IV labetalol for severe-range blood pressure. The fetal heart rate is 138.",
+            "Blood pressure 170 over 112."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Give the prescribed IV labetalol and notify the provider",
+               "why": "Sustained severe-range pressure needs an antihypertensive quickly to prevent a stroke. The provider must know her symptoms are worsening."},
+              {"text": "Increase the magnesium sulfate rate on your own judgment",
+               "why": "Magnesium prevents seizures but does not lower blood pressure much, and the rate is the provider's prescription, never a nurse's change."},
+              {"text": "Turn the lights up and reassess her vision in 30 minutes",
+               "why": "Bright light can trigger a seizure, and waiting leaves a dangerous pressure untreated."},
+              {"text": "Give oral nifedipine and a second dose of acetaminophen",
+               "why": "Neither is prescribed here. A second analgesic dose does not treat the cause of a preeclamptic headache."}
+            ]
+          }
+        },
+        {
+          "time": "1400",
+          "vitals": {"hr": 76, "sbp": 148, "dbp": 96, "spo2": 93, "rr": 10,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "shallow",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "Labetalol brought her pressure down and the headache eased. Now, four hours later, the oximeter alarms at 93 percent.",
+            "She is hard to keep awake and her speech is slurred. Breathing 10 a minute and shallow.",
+            "You tap her knees: no reflex on either side. Urine for the last two hours: 20 and 15 milliliters."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What tells you something new is happening?",
+            "options": [
+              {"text": "Respiratory rate down from 18 to 10/min", "flag": true,
+               "why": "A rate below 12/min on magnesium is a sign of toxicity. Magnesium depresses breathing, and respiratory arrest can follow."},
+              {"text": "Knee reflexes absent on both sides", "flag": true,
+               "why": "Reflexes disappear as magnesium rises above the therapeutic range. Losing them comes before respiratory arrest."},
+              {"text": "Urine output 20 and then 15 mL per hour", "flag": true,
+               "why": "Magnesium leaves through the kidneys. Below 30 mL/hr it builds up, which is how this toxicity developed."},
+              {"text": "Blood pressure 148/96", "flag": false,
+               "why": "This is below the severe range and shows the labetalol is working. It is not what is threatening her now."},
+              {"text": "Fetal heart rate 136 with moderate variability", "flag": false,
+               "why": "A normal baseline with moderate variability is reassuring for the fetus."}
+            ]
+          }
+        },
+        {
+          "time": "1402",
+          "vitals": {"hr": 74, "sbp": 146, "dbp": 94, "spo2": 92, "rr": 9,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "shallow",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "Breathing 9 a minute. Oxygen saturation 92 percent. The magnesium is still running at 2 grams an hour."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Stop the magnesium infusion and call for help",
+               "why": "Stopping the source is first. Every minute it runs raises the level further and moves her closer to respiratory arrest."},
+              {"text": "Give calcium gluconate IV while the magnesium keeps running",
+               "why": "Calcium gluconate is the antidote and comes next, but giving it while magnesium still flows works against itself."},
+              {"text": "Halve the magnesium rate and recheck reflexes in 1 hour",
+               "why": "She already has signs of toxicity. Any magnesium still running worsens it, and an hour is too long to wait."},
+              {"text": "Give naloxone IV for her slow breathing",
+               "why": "Naloxone reverses opioids. She has had no opioid; her slow breathing is from magnesium."}
+            ]
+          }
+        },
+        {
+          "time": "1430",
+          "vitals": {"hr": 82, "sbp": 150, "dbp": 96, "spo2": 97, "rr": 14,
+                     "tempF": 98.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "mask", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "You stopped the infusion and called for help. Her magnesium level came back at 10.2 mg/dL; therapeutic 4-7 mg/dL.",
+            "The provider prescribed calcium gluconate 1 gram IV, given slowly. She is on oxygen by face mask.",
+            "Now she is awake and answering questions. Breathing 14 a minute, saturation 97 percent.",
+            "Grace says: check breathing, reflexes and urine output every hour on magnesium. If they fall, stop the infusion first."
+          ]
+        }
+      ],
+      "lesson": "preeclampsia_magnesium",
+      "map": "map_preeclampsia"
+    },
+    {
+      "id": "wpd_infant_bronchiolitis",
+      "title": "The baby who stopped feeding",
+      "category": "peds",
+      "setting": "Pediatric unit, evening shift",
+      "patient": "Baby Mateo Herrera, 3 months, admitted this morning on day 3 of a cold, now with RSV bronchiolitis. Born at full term. Weight 13 lb 3 oz. His mother is at the bedside.",
+      "look": {"tone": "light", "age": "infant", "sex": "male"},
+      "scenes": [
+        {
+          "time": "1900",
+          "vitals": {"hr": 148, "sbp": 84, "dbp": 52, "spo2": 95, "rr": 46,
+                     "tempF": 100.2, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Seven in the evening. Mateo is in his crib, head raised, sneezing with clear nasal discharge.",
+            "Heart rate 148, breathing 46 a minute, oxygen saturation 95 percent on room air.",
+            "He took a 4 ounce bottle at 1700 and had a wet diaper at 1830."
+          ]
+        },
+        {
+          "time": "2030",
+          "vitals": {"hr": 172, "sbp": 86, "dbp": 54, "spo2": 90, "rr": 60,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The oximeter alarms: 90 percent. Breathing 60 a minute, heart rate 172.",
+            "His nostrils flare with each breath and the skin pulls in between his ribs and under his breastbone.",
+            "His mother says he pulled away from his bottle after half an ounce, sweating and crying."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Oxygen saturation down from 95 to 90 percent", "flag": true,
+               "why": "Falling saturation means the airways can no longer move enough air. Bronchiolitis often worsens on days 3 to 5."},
+              {"text": "Nasal flaring with intercostal and substernal retractions", "flag": true,
+               "why": "Flaring and retractions show increased work of breathing. An infant tires fast and can go into respiratory failure."},
+              {"text": "Took only half an ounce, sweating and crying", "flag": true,
+               "why": "An infant too breathless to suck and swallow is in distress, risks aspiration and will soon be dehydrated."},
+              {"text": "Temperature 100.4 °F (38.0 °C)", "flag": false,
+               "why": "A low-grade fever is expected with a viral infection and is not what is threatening him now."},
+              {"text": "Clear nasal discharge", "flag": false,
+               "why": "Clear secretions are typical of RSV. What matters is how much they block his nose, not their color."}
+            ]
+          }
+        },
+        {
+          "time": "2032",
+          "vitals": {"hr": 170, "sbp": 86, "dbp": 54, "spo2": 90, "rr": 60,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "distressed", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "narration": [
+            "You can hear thick mucus bubbling in his nose. The provider has prescribed oxygen to keep his saturation at 90 percent or above, and nasal suction as needed."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Suction his nostrils with a bulb syringe and keep his head raised",
+               "why": "Young infants breathe mainly through the nose. Clearing thick secretions eases his breathing and often lifts his saturation."},
+              {"text": "Offer the rest of his bottle to settle him",
+               "why": "Breathing 60 a minute with retractions, he cannot suck, swallow and breathe safely. Feeding now risks aspiration."},
+              {"text": "Ask the provider for an albuterol nebulizer",
+               "why": "Bronchodilators are not recommended in routine bronchiolitis. The swelling and mucus are in small airways that do not respond to them."},
+              {"text": "Swaddle him tightly and recheck in 1 hour",
+               "why": "A tight swaddle restricts the chest, and an hour is too long to watch a struggling infant."}
+            ]
+          }
+        },
+        {
+          "time": "2045",
+          "vitals": {"hr": 160, "sbp": 86, "dbp": 54, "spo2": 94, "rr": 54,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": false, "oxygen": "cannula", "breathing": "labored",
+                      "shake": "none"},
+          "narration": [
+            "You suctioned a large plug of thick mucus from each nostril and started oxygen by nasal cannula.",
+            "Saturation 94 percent, breathing 54 a minute. He still has mild retractions. You stay close."
+          ]
+        },
+        {
+          "time": "2110",
+          "vitals": {"hr": 88, "sbp": 74, "dbp": 44, "spo2": 82, "rr": 0,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus bradycardia"},
+          "patient": {"pose": "raised", "face": "unresponsive", "skin": "cyanotic",
+                      "sweat": false, "oxygen": "cannula", "breathing": "none",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "Every alarm sounds at once. Mateo has stopped breathing. He is limp and blue around his lips.",
+            "It has been 20 seconds. Heart rate 88 and falling, saturation 82 percent."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Stimulate him by rubbing his back and feet; if he does not breathe, start bag-mask breaths",
+               "why": "Apnea is a known danger of RSV in young infants. Gentle stimulation often restarts breathing; if not, he needs breaths from you now."},
+              {"text": "Start chest compressions",
+               "why": "Compressions start in an infant when the heart rate is below 60 with poor perfusion. His is 88; he needs breathing first."},
+              {"text": "Turn up the nasal cannula oxygen and watch",
+               "why": "Oxygen through a cannula does nothing when he is not breathing. He needs stimulation and, if that fails, ventilation."},
+              {"text": "Leave the bedside to phone the provider",
+               "why": "Never leave an apneic infant. Use the emergency button and treat him while help comes to you."}
+            ]
+          }
+        },
+        {
+          "time": "2120",
+          "vitals": {"hr": 154, "sbp": 84, "dbp": 52, "spo2": 95, "rr": 48,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": false, "oxygen": "cannula", "breathing": "labored",
+                      "shake": "none"},
+          "narration": [
+            "You rubbed his back and pressed the emergency button. He gasped, cried and began breathing again.",
+            "Heart rate 154, saturation 95 percent. The rapid response team is moving him to the pediatric ICU for high-flow nasal oxygen.",
+            "Grace says: in an infant with bronchiolitis, poor feeding and retractions mean he is tiring. Clear his nose, and watch for apnea."
+          ]
+        }
+      ],
+      "map": "map_bronchiolitis"
+    },
+    {
+      "id": "wpd_peds_dehydration",
+      "title": "Too sleepy to cry",
+      "category": "peds",
+      "setting": "Pediatric unit, morning",
+      "patient": "Zara Mensah, 2, admitted at 0800 after 2 days of vomiting and watery diarrhea from viral gastroenteritis. Weight 26.4 lb (12 kg). She has a saline lock and has been offered oral rehydration solution.",
+      "look": {"tone": "dark", "age": "child", "sex": "female"},
+      "scenes": [
+        {
+          "time": "0900",
+          "vitals": {"hr": 130, "sbp": 96, "dbp": 60, "spo2": 99, "rr": 28,
+                     "tempF": 100.6, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Nine in the morning. Zara is fussy on her father's lap. Her lips are dry.",
+            "Heart rate 130, blood pressure 96 over 60. Capillary refill 2 seconds.",
+            "Her father says her last wet diaper was at 0300. She vomited the oral solution twice."
+          ]
+        },
+        {
+          "time": "1100",
+          "vitals": {"hr": 162, "sbp": 90, "dbp": 56, "spo2": 98, "rr": 34,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "flat", "face": "drowsy", "skin": "mottled",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The monitor alarms: heart rate 162. Zara lies still in the crib and only whimpers when you touch her.",
+            "Her eyes are sunken and she cries without tears. Capillary refill is 4 seconds, and her hands and feet are cool and mottled.",
+            "Her diaper is dry. She has had two more watery stools."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Lethargic, only whimpering when touched", "flag": true,
+               "why": "A change from fussy to lethargic means her brain is poorly perfused. This is severe dehydration."},
+              {"text": "Heart rate up from 130 to 162/min, capillary refill 4 seconds", "flag": true,
+               "why": "Tachycardia and slow refill are how a child compensates for low volume. Blood pressure stays normal until very late."},
+              {"text": "No wet diaper for 8 hours", "flag": true,
+               "why": "A toddler should wet a diaper every few hours. None in 8 hours means the kidneys are conserving every drop."},
+              {"text": "Temperature 100.4 °F (38.0 °C)", "flag": false,
+               "why": "A low-grade fever is common with viral gastroenteritis and is lower than this morning."},
+              {"text": "Red, irritated skin in the diaper area", "flag": false,
+               "why": "Diaper rash is common with frequent diarrhea. It needs care later but is not a threat now."}
+            ]
+          }
+        },
+        {
+          "time": "1102",
+          "vitals": {"hr": 164, "sbp": 88, "dbp": 54, "spo2": 98, "rr": 34,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "flat", "face": "drowsy", "skin": "mottled",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Heart rate 164, blood pressure 88 over 54. Her saline lock flushes easily.",
+            "Her father asks if he should try her on juice."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Call the provider now and prepare a 20 mL/kg isotonic saline bolus",
+               "why": "A lethargic child with poor perfusion needs IV fluid fast. A 20 mL/kg bolus of 0.9% sodium chloride is the standard first step."},
+              {"text": "Give oral rehydration solution 5 mL every 5 minutes",
+               "why": "Small oral sips suit mild to moderate dehydration. She is too drowsy to drink safely and too dry to wait."},
+              {"text": "Let her father give apple juice, which she likes",
+               "why": "Juice is high in sugar and low in sodium. It can worsen diarrhea and does not treat dehydration."},
+              {"text": "Let her sleep and reassess at the noon vital signs",
+               "why": "This is not sleep but lethargy from poor perfusion. An hour's wait could let her slide into shock."}
+            ]
+          }
+        },
+        {
+          "time": "1140",
+          "vitals": {"hr": 140, "sbp": 94, "dbp": 58, "spo2": 99, "rr": 28,
+                     "tempF": 100.2, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The provider came at once. A 240 mL bolus of 0.9% sodium chloride ran in over 20 minutes.",
+            "Zara is awake and crying. Heart rate 140, capillary refill 3 seconds, but her diaper is still dry.",
+            "The provider prescribes maintenance IV fluid with potassium chloride 20 mEq/L."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "Before you hang the fluid with potassium, what must you check?",
+            "options": [
+              {"text": "That she has passed urine",
+               "why": "Potassium is cleared by the kidneys. Giving it before she voids risks hyperkalemia if her kidneys are not yet working well."},
+              {"text": "That she has finished a cup of oral solution",
+               "why": "Oral intake is welcome but does not show her kidneys can clear potassium."},
+              {"text": "That her temperature is below 100.4 °F (38.0 °C)",
+               "why": "Fever does not affect whether IV potassium is safe to give."},
+              {"text": "That her heart rate is below 100/min",
+               "why": "A heart rate under 100 would be low for a 2-year-old. It is not the check for potassium."}
+            ]
+          }
+        },
+        {
+          "time": "1300",
+          "vitals": {"hr": 122, "sbp": 96, "dbp": 60, "spo2": 99, "rr": 26,
+                     "tempF": 99.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "At 1220 Zara had a wet diaper, and the potassium fluid was started. Now she is sitting up, sipping oral rehydration solution.",
+            "Heart rate 122, capillary refill 2 seconds, tears when she cries.",
+            "Grace says: a child's blood pressure holds until late. Watch the heart rate, refill, diapers and how alert she is, and act early."
+          ]
+        }
+      ],
+      "ward": "peds_dehydration",
+      "lesson": "pediatric_dehydration"
+    }
+  ]
+}

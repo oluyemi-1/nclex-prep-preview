@@ -1,0 +1,495 @@
+{
+  "episodes": [
+    {
+      "id": "wpd_sepsis_uti_creeping",
+      "title": "The muddled afternoon in bed 12",
+      "category": "medsurg",
+      "setting": "Medical unit, day shift",
+      "patient": "Mr. Danso, 81, admitted this morning with a urinary tract infection. He lives alone, is usually sharp, and weighs 72 kg.",
+      "look": {"tone": "dark", "age": "older", "sex": "male"},
+      "scenes": [
+        {
+          "time": "1400",
+          "vitals": {"hr": 92, "sbp": 124, "dbp": 72, "spo2": 96, "rr": 18,
+                     "tempF": 100.4, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Two in the afternoon. Mr. Danso is doing the crossword his daughter brought in.",
+            "Temperature 100.4 °F (38.0 °C), heart rate 92, blood pressure 124 over 72, breathing 18 a minute.",
+            "His first dose of IV ceftriaxone is due at 1500 once pharmacy sends it up."
+          ]
+        },
+        {
+          "time": "1600",
+          "vitals": {"hr": 108, "sbp": 104, "dbp": 62, "spo2": 95, "rr": 24,
+                     "tempF": 101.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "At four o'clock his daughter stops you in the hall. 'Dad just asked me if Mom is coming. She died six years ago.'",
+            "The crossword is on the floor. He picks at the sheet and says it is 1990.",
+            "Temperature 101.8 °F (38.8 °C), heart rate 108, blood pressure 104 over 62, breathing 24 a minute."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Respiratory rate up from 18 to 24/min", "flag": true,
+               "why": "Fast breathing is one of the earliest signs of sepsis, as the body blows off CO2 to offset rising lactic acid."},
+              {"text": "New confusion: he thinks it is 1990", "flag": true,
+               "why": "Acute confusion in an older adult with an infection is often the first sign the brain is underperfused. It is never just age."},
+              {"text": "Systolic pressure down from 124 to 104 mm Hg", "flag": true,
+               "why": "A 20-point fall with a rising heart rate means vessels are dilating and leaking. With his other signs, he meets sepsis screening criteria."},
+              {"text": "SpO2 95% on room air", "flag": false,
+               "why": "Normal for an 81-year-old breathing room air, and barely changed from 96%. Oxygenation is not the problem yet."},
+              {"text": "Lungs clear on both sides", "flag": false,
+               "why": "Clear lungs point away from pneumonia as a second source; the urinary tract is still the likely source."},
+              {"text": "Blood glucose 126 mg/dL", "flag": false,
+               "why": "Mildly raised by the stress of infection but not dangerous, and not low enough to explain the confusion."}
+            ]
+          }
+        },
+        {
+          "time": "1610",
+          "vitals": {"hr": 112, "sbp": 98, "dbp": 58, "spo2": 95, "rr": 24,
+                     "tempF": 101.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "flushed",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "You recheck. Blood pressure 98 over 58, heart rate 112. The monitor alarms.",
+            "His urinal holds 40 mL of dark urine since noon. The antibiotic has still not arrived."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Call the rapid response team and report suspected sepsis",
+               "why": "Fast breathing, new confusion and systolic pressure under 100 make sepsis likely. Every hour without fluids and antibiotics raises the risk of death."},
+              {"text": "Give acetaminophen for the fever and recheck in one hour",
+               "why": "Treating the number hides the fever without treating the infection, and an hour of waiting lets him slide into shock."},
+              {"text": "Reorient him and ask his daughter to stay at the bedside",
+               "why": "Company helps, but his confusion is a sign of poor perfusion. Reorienting him does not treat the cause."},
+              {"text": "Encourage him to drink two glasses of water",
+               "why": "A confused patient may not swallow safely, and oral fluid is far too slow to restore his circulating volume."}
+            ]
+          }
+        },
+        {
+          "time": "1630",
+          "vitals": {"hr": 114, "sbp": 92, "dbp": 54, "spo2": 93, "rr": 26,
+                     "tempF": 102.0, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "drowsy", "skin": "mottled",
+                      "sweat": false, "oxygen": "cannula", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The rapid response nurse arrives. His knees are mottled, blood pressure 92 over 54, SpO2 93%, so you start 2 liters of oxygen by nasal cannula.",
+            "Lactate comes back at 3.6 mmol/L. A 30 mL/kg bolus of lactated Ringer's, about 2,100 mL, is running in his second IV.",
+            "The antibiotic, now changed to piperacillin-tazobactam, has just arrived. Blood cultures are also ordered."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "The bolus is running. What do you do next?",
+            "options": [
+              {"text": "Draw two sets of blood cultures, then start the antibiotic",
+               "why": "Cultures taken after the first dose may grow nothing. Drawing them takes minutes, so it does not delay the antibiotic."},
+              {"text": "Start the antibiotic now and draw cultures with tomorrow's labs",
+               "why": "The antibiotic is urgent, but cultures drawn afterwards may be falsely negative and the team loses the chance to narrow treatment."},
+              {"text": "Hold the antibiotic until the lactate is repeated",
+               "why": "Antibiotics are due within the first hour of recognizing sepsis. The repeat lactate guides fluids, not whether to treat."},
+              {"text": "Slow the bolus to keep the vein open until his pressure is lower",
+               "why": "He needs volume now; waiting for a lower pressure means waiting for shock."}
+            ]
+          }
+        },
+        {
+          "time": "1745",
+          "vitals": {"hr": 96, "sbp": 112, "dbp": 66, "spo2": 96, "rr": 20,
+                     "tempF": 100.9, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "cannula", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Cultures went first, the antibiotic followed at 1645, and the bolus is finished.",
+            "Blood pressure 112 over 66, heart rate 96, breathing 20. He made 60 mL of urine in the last hour and knows he is in the hospital.",
+            "Grace says: in an older adult with an infection, new confusion and fast breathing are sepsis until proven otherwise. Act on the trend, not the thermometer."
+          ]
+        }
+      ],
+      "lesson": "sepsis_vasodilation_shock",
+      "map": "map_shock",
+      "ward": "septic_shock_uti"
+    },
+    {
+      "id": "wpd_postop_pulmonary_embolism",
+      "title": "Breathless on day two",
+      "category": "medsurg",
+      "setting": "Orthopedic unit, day shift",
+      "patient": "Mrs. Alvarez, 58, two days after a left total knee replacement. She has a BMI of 34 and took estrogen until last month.",
+      "look": {"tone": "medium", "age": "adult", "sex": "female"},
+      "scenes": [
+        {
+          "time": "0900",
+          "vitals": {"hr": 84, "sbp": 128, "dbp": 78, "spo2": 97, "rr": 16,
+                     "tempF": 99.0, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Nine in the morning. Mrs. Alvarez walked to the chair with physical therapy and is back in bed.",
+            "Heart rate 84, blood pressure 128 over 78, SpO2 97% on room air, breathing 16 a minute.",
+            "Her calf compression sleeves have been off since her shower at seven."
+          ]
+        },
+        {
+          "time": "1015",
+          "vitals": {"hr": 124, "sbp": 118, "dbp": 74, "spo2": 88, "rr": 30,
+                     "tempF": 99.2, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "distressed", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The call light flashes and the monitor alarms. She is sitting bolt upright, gripping the rail.",
+            "'I suddenly can't get my breath, and it hurts on the right when I breathe in.'",
+            "Heart rate 124, SpO2 88%, breathing 30 a minute. She is pale and sweaty."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "SpO2 down from 97% to 88% on room air", "flag": true,
+               "why": "A sudden fall in oxygen saturation means blood is passing through lung that is not ventilating it, or ventilated lung that has lost its blood supply."},
+              {"text": "Respiratory rate up from 16 to 30/min", "flag": true,
+               "why": "Sudden fast breathing with sharp chest pain after surgery is the classic picture of a pulmonary embolism."},
+              {"text": "Heart rate up from 84 to 124/min", "flag": true,
+               "why": "Tachycardia is the most common sign of PE: the heart speeds up to push blood past the blocked vessels."},
+              {"text": "Temperature 99.2 °F (37.3 °C)", "flag": false,
+               "why": "A low-grade temperature two days after joint surgery is expected inflammation."},
+              {"text": "Blood pressure 118/74 mm Hg", "flag": false,
+               "why": "Her pressure is holding, so she is not in shock. It also means she is stable enough for a CT scan."},
+              {"text": "Knee dressing dry and intact", "flag": false,
+               "why": "There is no sign of bleeding at the surgical site, so blood loss does not explain her breathlessness."}
+            ]
+          }
+        },
+        {
+          "time": "1016",
+          "vitals": {"hr": 126, "sbp": 116, "dbp": 72, "spo2": 87, "rr": 30,
+                     "tempF": 99.2, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "distressed", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "labored",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "You lift the sheet. Her left calf is red, warm and visibly larger than the right.",
+            "SpO2 is now 87%. She says, 'Please don't leave me.'"
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Raise the head of the bed, start oxygen, and call for help from the room",
+               "why": "Sitting up and oxygen treat the hypoxemia now. Pressing the emergency call button brings the rapid response team without leaving her."},
+              {"text": "Leave the room to phone the surgeon from the nurses' station",
+               "why": "The surgeon must know, but leaving a hypoxic patient alone is unsafe. Call from the room or have a colleague phone."},
+              {"text": "Massage her left calf to find the tender area",
+               "why": "Never rub a calf that may hold a clot. It can break off more clot and send it to the lungs."},
+              {"text": "Give the prescribed oral oxycodone for her chest pain",
+               "why": "Pain is a symptom of the clot. An opioid can also depress breathing in a patient who is already hypoxic."}
+            ]
+          }
+        },
+        {
+          "time": "1035",
+          "vitals": {"hr": 114, "sbp": 120, "dbp": 74, "spo2": 94, "rr": 24,
+                     "tempF": 99.2, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "upright", "face": "uneasy", "skin": "pale",
+                      "sweat": false, "oxygen": "nonRebreather", "breathing": "labored",
+                      "shake": "none"},
+          "narration": [
+            "With a non-rebreather mask at 15 liters, her SpO2 is up to 94% and she is breathing 24 a minute.",
+            "The rapid response team suspects a pulmonary embolism. A CT pulmonary angiogram is booked for 1100.",
+            "The provider prescribes a weight-based IV heparin bolus and infusion, to start now."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do before starting the heparin?",
+            "options": [
+              {"text": "Draw a baseline aPTT, platelet count and hemoglobin",
+               "why": "The baseline aPTT guides each dose change, and the platelet count lets the team spot heparin-induced thrombocytopenia later."},
+              {"text": "Give vitamin K so her incision does not bleed",
+               "why": "Vitamin K reverses warfarin, not heparin, and would work against the treatment she needs."},
+              {"text": "Give the bolus as a deep IM injection to act faster",
+               "why": "Heparin is never given IM: it causes large painful hematomas. The bolus goes IV."},
+              {"text": "Put the compression sleeve back on her left calf first",
+               "why": "Squeezing a leg with a suspected clot can dislodge more of it. The sleeve stays off the affected leg."}
+            ]
+          }
+        },
+        {
+          "time": "1145",
+          "vitals": {"hr": 102, "sbp": 122, "dbp": 76, "spo2": 95, "rr": 22,
+                     "tempF": 99.1, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "cannula", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "The CT showed a clot in the right lower lobe artery. The heparin infusion has run since 1045.",
+            "She is on 4 liters by nasal cannula with SpO2 95%, heart rate 102, and the pain has eased.",
+            "Grace says: sudden breathlessness after surgery is a pulmonary embolism until proven otherwise. Sit them up, give oxygen, and bring help to the bed."
+          ]
+        }
+      ],
+      "lesson": "pe_vq_mismatch",
+      "map": "map_pulmonary_embolism"
+    },
+    {
+      "id": "wpd_stroke_last_known_well",
+      "title": "The breakfast tray",
+      "category": "medsurg",
+      "setting": "Medical unit, early morning",
+      "patient": "Mr. Kowalski, 72, on day 3 of IV antibiotics for cellulitis of the right shin. He has high blood pressure and high cholesterol.",
+      "look": {"tone": "light", "age": "older", "sex": "male"},
+      "scenes": [
+        {
+          "time": "0630",
+          "vitals": {"hr": 78, "sbp": 142, "dbp": 84, "spo2": 96, "rr": 16,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Six thirty. Mr. Kowalski is awake early and chats about the baseball scores while you check his leg.",
+            "He moves all four limbs, speaks clearly and squeezes both your hands equally.",
+            "Blood pressure 142 over 84, heart rate 78, temperature 98.6 °F (37.0 °C)."
+          ]
+        },
+        {
+          "time": "0740",
+          "vitals": {"hr": 88, "sbp": 186, "dbp": 98, "spo2": 95, "rr": 18,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "At 0740 the aide calls you in. Coffee is dribbling from the right corner of his mouth.",
+            "When he smiles, the right side of his face does not lift. His words come out thick: 'I'm... fine. Just... clumsy.'",
+            "You ask him to hold both arms out. The right arm drifts down within five seconds. Blood pressure is 186 over 98."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Right facial droop when he smiles", "flag": true,
+               "why": "New one-sided facial weakness is a key sign of stroke: the F in BE FAST."},
+              {"text": "Slurred, thick speech", "flag": true,
+               "why": "He spoke clearly at 0630. New slurred speech means a part of the brain controlling speech has lost its blood supply."},
+              {"text": "Right arm drifts down within five seconds", "flag": true,
+               "why": "Pronator drift shows one-sided weakness. With the facial droop on the same side, it points to the left side of the brain."},
+              {"text": "Blood glucose 118 mg/dL", "flag": false,
+               "why": "This is normal, and checking it matters: low glucose can mimic a stroke. Here it rules that out."},
+              {"text": "Temperature 98.6 °F (37.0 °C)", "flag": false,
+               "why": "Normal, and unchanged. His cellulitis is responding and fever does not explain the new signs."},
+              {"text": "SpO2 95% on room air", "flag": false,
+               "why": "Normal for him, so he does not need oxygen. Oxygen is given in stroke only when SpO2 falls below 94%."}
+            ]
+          }
+        },
+        {
+          "time": "0742",
+          "vitals": {"hr": 88, "sbp": 188, "dbp": 100, "spo2": 95, "rr": 18,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "He tries to push the tray away with his right hand and cannot.",
+            "The aide asks if she should let him rest and see if it passes."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Call a stroke alert and report last known well at 0630",
+               "why": "Clot-busting drugs depend on time from last known well, 0630, not from when the signs were found. A stroke alert brings the team and CT fastest."},
+              {"text": "Let him rest and recheck his neuro signs in an hour",
+               "why": "Brain tissue dies every minute the vessel stays blocked. Waiting can close the window for treatment."},
+              {"text": "Give aspirin 325 mg by mouth",
+               "why": "Aspirin is never given before a CT rules out bleeding, and he has not passed a swallow screen."},
+              {"text": "Offer sips of water to test his swallowing",
+               "why": "Nothing goes by mouth until a formal swallow screen. With a facial droop he may aspirate."}
+            ]
+          }
+        },
+        {
+          "time": "0820",
+          "vitals": {"hr": 86, "sbp": 190, "dbp": 102, "spo2": 95, "rr": 18,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "alarm": true,
+          "narration": [
+            "The stroke team saw him by 0750 and the CT scan was done at 0805. It shows no bleeding.",
+            "The neurologist plans alteplase. Blood pressure is now 190 over 102, and the monitor alarms.",
+            "IV labetalol is prescribed, to be given if the pressure is above 185 over 110."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Give the prescribed IV labetalol and recheck the pressure",
+               "why": "Alteplase may not start until blood pressure is below 185/110, because high pressure raises the risk of bleeding into the brain."},
+              {"text": "Start the alteplase now; the pressure will settle by itself",
+               "why": "Starting with a systolic over 185 risks a brain hemorrhage. The pressure must come down first."},
+              {"text": "Bring his pressure down to 120/80 as fast as possible",
+               "why": "Dropping it that far starves the brain tissue around the clot. The aim before alteplase is just under 185/110."},
+              {"text": "Insert a urinary catheter before the infusion begins",
+               "why": "It is not urgent, and placing tubes right before alteplase adds bleeding risk and delays the drug."}
+            ]
+          }
+        },
+        {
+          "time": "0915",
+          "vitals": {"hr": 80, "sbp": 168, "dbp": 92, "spo2": 96, "rr": 16,
+                     "tempF": 98.6, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Labetalol brought the pressure to 176 over 96, and alteplase started at 0835, two hours after he was last known well.",
+            "Now his pressure is 168 over 92. His speech is clearer and he can lift his right hand to his chin. Neuro checks continue every 15 minutes.",
+            "Grace says: the stroke clock starts when the patient was last known well, not when you found them. Call the stroke alert first, then keep the pressure in range."
+          ]
+        }
+      ],
+      "lesson": "stroke_clot_or_bleed",
+      "map": "map_stroke",
+      "ward": "acute_ischemic_stroke"
+    },
+    {
+      "id": "wpd_insulin_hypoglycemia",
+      "title": "Shaky after lunch",
+      "category": "medsurg",
+      "setting": "Medical unit, day shift",
+      "patient": "Ms. Thompson, 46, has type 1 diabetes and is admitted with an infected foot ulcer. She had 8 units of insulin lispro at 1200 for a glucose of 182 mg/dL.",
+      "look": {"tone": "dark", "age": "adult", "sex": "female"},
+      "scenes": [
+        {
+          "time": "1215",
+          "vitals": {"hr": 82, "sbp": 122, "dbp": 76, "spo2": 98, "rr": 16,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "Twelve fifteen. Ms. Thompson's lunch tray arrived, but she says the antibiotic makes her queasy.",
+            "She eats two bites of the sandwich and pushes the tray away.",
+            "Heart rate 82, blood pressure 122 over 76, temperature 98.8 °F (37.1 °C)."
+          ]
+        },
+        {
+          "time": "1310",
+          "vitals": {"hr": 112, "sbp": 134, "dbp": 82, "spo2": 98, "rr": 18,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": [
+            "At 1310 her call light comes on. Her forehead is beaded with sweat and her hands are trembling.",
+            "She snaps, 'Why is everyone talking so fast?' and takes a long time to tell you the day of the week.",
+            "Heart rate 112."
+          ],
+          "pause": {
+            "kind": "notice",
+            "prompt": "What has changed that worries you?",
+            "options": [
+              {"text": "Sweating and trembling hands", "flag": true,
+               "why": "Sweating and tremor are epinephrine warning signs of a falling glucose, and she had rapid-acting insulin with almost no food."},
+              {"text": "Heart rate up from 82 to 112/min", "flag": true,
+               "why": "Epinephrine released in response to low glucose speeds the heart. With sweating, it fits hypoglycemia."},
+              {"text": "Irritable and slow to answer simple questions", "flag": true,
+               "why": "The brain runs on glucose. New irritability and slowed thinking mean it is running short, and she may soon be unable to swallow."},
+              {"text": "SpO2 98% on room air", "flag": false,
+               "why": "Normal. Her oxygenation is fine, so hypoxia is not causing her confusion."},
+              {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+               "why": "Normal and unchanged, so the trembling is not a fever chill from her foot infection."},
+              {"text": "Breathing 18/min and unlabored", "flag": false,
+               "why": "Normal. There is no deep, rapid breathing of the kind seen in ketoacidosis."}
+            ]
+          }
+        },
+        {
+          "time": "1312",
+          "vitals": {"hr": 114, "sbp": 134, "dbp": 82, "spo2": 98, "rr": 18,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": [
+            "She pulls the blanket up. 'I'm freezing and I feel strange.'",
+            "The glucose meter is on the cart just outside her door."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you do first?",
+            "options": [
+              {"text": "Check her capillary blood glucose now",
+               "why": "The meter is at hand, so a result in seconds confirms the cause and sets the treatment. Without a meter you would treat on symptoms."},
+              {"text": "Give acetaminophen for the shivering and recheck in 30 minutes",
+               "why": "Her temperature is normal. Shaking and sweating after insulin with no food is hypoglycemia, and 30 minutes is too long to wait."},
+              {"text": "Ask the aide to recheck her vital signs in 15 minutes",
+               "why": "This is a change in a patient on insulin. It needs the nurse now, not a repeat set of numbers later."},
+              {"text": "Give the prescribed as-needed lorazepam for anxiety",
+               "why": "Calling this anxiety misses a low glucose, and a sedative makes the confusion worse."}
+            ]
+          }
+        },
+        {
+          "time": "1314",
+          "vitals": {"hr": 114, "sbp": 132, "dbp": 80, "spo2": 98, "rr": 18,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus tachycardia"},
+          "patient": {"pose": "raised", "face": "uneasy", "skin": "pale",
+                      "sweat": true, "oxygen": "none", "breathing": "normal",
+                      "shake": "shiver"},
+          "narration": [
+            "The meter reads 48 mg/dL.",
+            "She is awake, sitting up, and can swallow when you offer her a sip."
+          ],
+          "pause": {
+            "kind": "act",
+            "prompt": "What do you give her?",
+            "options": [
+              {"text": "15 g of fast-acting carbohydrate, such as 4 oz (120 mL) of juice",
+               "why": "She is awake and can swallow, so simple sugar by mouth is fastest and safest. Recheck the glucose in 15 minutes."},
+              {"text": "Glucagon 1 mg IM",
+               "why": "Glucagon is for a patient who cannot swallow and has no IV access. She can drink, so oral sugar comes first."},
+              {"text": "A peanut butter sandwich and a glass of milk",
+               "why": "Fat and protein slow how fast the sugar is absorbed. This is the follow-up snack, not the rescue."},
+              {"text": "Nothing yet; recheck the glucose in 15 minutes to confirm",
+               "why": "A glucose of 48 mg/dL with symptoms needs treatment now. Delay risks seizure and loss of consciousness."}
+            ]
+          }
+        },
+        {
+          "time": "1330",
+          "vitals": {"hr": 90, "sbp": 124, "dbp": 76, "spo2": 98, "rr": 16,
+                     "tempF": 98.8, "ecg": "normal", "rhythm": "Sinus rhythm"},
+          "patient": {"pose": "raised", "face": "calm", "skin": "normal",
+                      "sweat": false, "oxygen": "none", "breathing": "normal",
+                      "shake": "none"},
+          "narration": [
+            "She drank 4 ounces of apple juice at 1315. Fifteen minutes later her glucose is 84 mg/dL.",
+            "The sweating has stopped, her heart rate is 90, and she apologizes for snapping. Supper is hours away, so she eats crackers with peanut butter.",
+            "Grace says: a patient on insulin who turns sweaty, shaky or confused gets a glucose check and 15 grams of sugar. Then recheck in 15 minutes and report the missed meal."
+          ]
+        }
+      ]
+    }
+  ]
+}
