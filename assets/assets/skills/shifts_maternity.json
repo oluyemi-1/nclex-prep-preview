@@ -1,0 +1,221 @@
+{
+  "shifts": [
+    {
+      "id": "shift_mother_baby_day",
+      "title": "Day shift on a mother-baby unit",
+      "unit": "Mother-baby unit, 20 rooms: antepartum, postpartum and newborn care",
+      "start": "0700",
+      "category": "maternity",
+      "summary": "Four patients from the night nurse: a pregnant woman on magnesium, a newborn with low glucose, a mother 12 hours after a big baby, and a mother going home after a cesarean.",
+      "patients": [
+        {
+          "bed": "Room 4",
+          "name": "Mrs. Delgado, 29",
+          "problem": "Preeclampsia with severe features at 34 weeks, on magnesium sulfate",
+          "handover": {
+            "s": "Mrs. Delgado, 29, is 34 weeks 2 days pregnant with preeclampsia with severe features. She has had magnesium sulfate at 2 g/h since a 4 g loading dose at 0200, and at 0600 she reported a new frontal headache of 6/10.",
+            "b": "First pregnancy. She was admitted last evening with a blood pressure of 168/110 and a urine protein-to-creatinine ratio of 0.6. Her first betamethasone dose was given at 2300.",
+            "a": "At 0630 her blood pressure was 162/108, respirations 14/min and patellar reflexes 1+, down from 3+ on admission. Her catheter drained 60 mL in the last 3 hours, which is 20 mL/h. The fetal heart rate is 140/min with moderate variability, and a magnesium level drawn at 0645 is pending.",
+            "r": "See her first. Her kidneys are clearing less magnesium and her headache is new, so check the magnesium level, her reflexes and her breathing right away; fading reflexes are an early warning."
+          },
+          "tier": "acuteChange",
+          "why": "She is first: a new headache and urine output under 30 mL/h on a magnesium infusion mean both worsening preeclampsia and building magnesium toxicity, which can stop her breathing.",
+          "round": {
+            "setting": "0715 bedside assessment",
+            "findings": [
+              {"text": "Respiratory rate 11/min and shallow; she is drowsy but opens her eyes to her name", "flag": true, "critical": true,
+               "why": "Respirations under 12/min on magnesium signal toxicity heading toward respiratory arrest. This is the finding that needs action now."},
+              {"text": "Patellar reflexes absent (0) on both sides", "flag": true,
+               "why": "Reflexes were 1+ at 0630 and 3+ on admission. Lost patellar reflexes are the first clinical sign that magnesium has reached a toxic level."},
+              {"text": "Magnesium level from 0645: 9.6 mEq/L", "flag": true,
+               "why": "The usual therapeutic range is 4-7 mEq/L. Reflexes disappear around 8-10 mEq/L, and breathing slows as the level climbs further."},
+              {"text": "Urine output 15 mL in the last hour", "flag": true,
+               "why": "Magnesium leaves the body only through the kidneys. Output under 30 mL/h lets it accumulate while the infusion keeps running."},
+              {"text": "Feels warm and her face is flushed", "flag": false,
+               "why": "Warmth and flushing are expected vasodilation effects of magnesium sulfate. They are not signs of toxicity on their own."},
+              {"text": "Fetal heart rate 140/min with moderate variability", "flag": false,
+               "why": "A baseline of 110-160/min with moderate variability shows a well-oxygenated fetus at this moment."},
+              {"text": "Lungs clear in all fields; SpO2 96% on room air", "flag": false,
+               "why": "Clear lungs and normal saturation mean there is no pulmonary edema yet, a complication of preeclampsia to keep checking for."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Stop the magnesium sulfate infusion, stay with her and call the provider",
+                "Give calcium gluconate 1 g IV from the bedside kit, then stop the infusion",
+                "Turn the infusion down to 1 g/h and recheck her reflexes in 1 hour",
+                "Position her on her left side and recheck her breathing in 30 minutes"
+              ],
+              "why": "Stopping the infusion removes the source of the rising level at once. Calcium gluconate is the antidote and should be ready, but it is given per order after the drip is off; giving it while magnesium still runs treats the effect and leaves the cause."
+            }
+          },
+          "lesson": "preeclampsia_magnesium",
+          "map": "map_preeclampsia"
+        },
+        {
+          "bed": "Nursery, crib 2",
+          "name": "Baby Ashford, 5 hours",
+          "problem": "Newborn of a mother with gestational diabetes, with low blood glucose overnight",
+          "handover": {
+            "s": "Baby boy Ashford was born at 0200 at 39 weeks, weighing 4,240 g. His mother has gestational diabetes treated with insulin.",
+            "b": "His glucose at 0300 was 28 mg/dL; he breastfed and it rose to 44 mg/dL at 0400. At 0500 he fed for only 10 minutes and was sleepy at the breast.",
+            "a": "Heart rate 140/min, respirations 50/min and axillary temperature 98.0 °F (36.7 °C). He has no jitteriness. His next glucose check is due before the 0730 feed.",
+            "r": "Check his glucose at 0730 as planned. After 4 hours of age the target is at least 45 mg/dL before a feed, so a weak feed at 0500 could leave him short."
+          },
+          "tier": "timeCritical",
+          "why": "He is second: his check is timed and his glucose is still falling into the low range, but he has no symptoms now, while Mrs. Delgado's change is already happening.",
+          "round": {
+            "setting": "0730 prefeed check in the nursery",
+            "findings": [
+              {"text": "Heel-stick glucose 38 mg/dL", "flag": true, "critical": true,
+               "why": "From 4 to 24 hours of age the goal is at least 45 mg/dL before feeds. His insulin level is still high from his mother's glucose, so it can keep falling."},
+              {"text": "Last feed at 0500 lasted 10 minutes with a weak suck", "flag": true,
+               "why": "A short, weak feed gives too little glucose to a newborn who is using it fast, which is why the level dropped after 0400."},
+              {"text": "Heart rate 138/min", "flag": false,
+               "why": "A newborn heart rate of 110-160/min at rest is normal."},
+              {"text": "Respiratory rate 52/min with no grunting or retractions", "flag": false,
+               "why": "30-60 breaths a minute without signs of effort is normal for a newborn."},
+              {"text": "Axillary temperature 98.1 °F (36.7 °C)", "flag": false,
+               "why": "A newborn axillary temperature of 97.7-99.5 °F (36.5-37.5 °C) is normal; he is not using extra glucose to keep warm."},
+              {"text": "Hands and feet are bluish; lips and trunk are pink", "flag": false,
+               "why": "Acrocyanosis is expected in the first days of life. Central cyanosis of the lips and trunk would be the concern."},
+              {"text": "Cries when unwrapped, good tone, no tremors", "flag": false,
+               "why": "Alertness, good tone and no jitteriness mean he has no symptoms of hypoglycemia, which keeps oral feeding as the first treatment."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Feed him now per the hypoglycemia protocol and recheck his glucose 1 hour after the feed",
+                "Ask the provider for an IV dextrose bolus now",
+                "Let him sleep and recheck his glucose before the next feed in 3 hours",
+                "Give him a bottle of sterile water and recheck in 30 minutes"
+              ],
+              "why": "An alert newborn without symptoms and a glucose of 35-45 mg/dL is fed again and rechecked. IV dextrose is for a newborn with symptoms or a level that stays low after feeding, so it is not the first step here."
+            }
+          }
+        },
+        {
+          "bed": "Room 11",
+          "name": "Ms. Tran, 33",
+          "problem": "12 hours after a vaginal birth of a 4,420 g baby",
+          "handover": {
+            "s": "Ms. Tran, 33, gave birth vaginally at 1900 yesterday to a baby weighing 4,420 g. She is 12 hours postpartum.",
+            "b": "This is her third baby, and a second-degree laceration was repaired. Her oxytocin infusion finished at 2300. Her hemoglobin this morning was 10.8 g/dL, down from 12.2 g/dL before birth.",
+            "a": "At 0500 her fundus was firm at the umbilicus and midline, with moderate lochia rubra. Blood pressure 118/72, heart rate 84/min, perineal pain 3/10 on ibuprofen. She last voided 300 mL at 0330.",
+            "r": "A large baby and three births stretch the uterus and raise her bleeding risk. Check her fundus and bladder this morning; she is not bleeding now."
+          },
+          "tier": "actualStable",
+          "why": "She is third: her fundus and vital signs were stable at handover, but her risk of hemorrhage is real, so she is seen before the woman going home.",
+          "round": {
+            "setting": "0800 postpartum assessment",
+            "findings": [
+              {"text": "Fundus firm, 1 cm above the umbilicus and deviated to the right", "flag": true, "critical": true,
+               "why": "A high fundus pushed to one side means a full bladder. It stops the uterus contracting well and is a common cause of postpartum bleeding."},
+              {"text": "Has not voided since 0330", "flag": true,
+               "why": "Four and a half hours without voiding after birth, with perineal swelling and stretched bladder tone, points to urinary retention."},
+              {"text": "Lochia rubra, about 10 cm stain on the pad in 1 hour, no clots", "flag": false,
+               "why": "A stain under 15 cm in an hour is moderate flow, which is expected on the first day after birth."},
+              {"text": "Blood pressure 116/70, heart rate 88/min", "flag": false,
+               "why": "Both are close to her handover values. Rising heart rate is the early sign of blood loss, and it has not appeared."},
+              {"text": "Temperature 99.5 °F (37.5 °C)", "flag": false,
+               "why": "A temperature under 100.4 °F (38 °C) in the first 24 hours after birth is usually from dehydration and exertion, not infection."},
+              {"text": "Laceration edges together, mild perineal edema, ice pack in place", "flag": false,
+               "why": "Mild swelling of a repaired second-degree laceration is expected; ice reduces it and her pain is controlled."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Help her to the bathroom to empty her bladder, then recheck her fundus",
+                "Massage the fundus firmly to expel clots",
+                "Insert an indwelling urinary catheter now",
+                "Call the provider to report uterine atony"
+              ],
+              "why": "The uterus is firm, so the problem is the full bladder displacing it; emptying it lets the uterus contract in place. Massaging a firm fundus only causes pain, and a catheter needs an order and comes after she has tried to void."
+            }
+          },
+          "lesson": "postpartum_hemorrhage",
+          "map": "map_postpartum_hemorrhage",
+          "ward": "postpartum_hemorrhage"
+        },
+        {
+          "bed": "Room 15",
+          "name": "Ms. Ruiz, 27",
+          "problem": "Day 2 after a repeat cesarean birth, going home today",
+          "handover": {
+            "s": "Ms. Ruiz, 27, is on day 2 after a planned repeat cesarean birth and is to go home this afternoon with her daughter.",
+            "b": "The surgery was uncomplicated under spinal anesthesia. Her BMI is 36, and her sequential compression devices came off yesterday when she started walking. She is breastfeeding well.",
+            "a": "Overnight blood pressure 118/74, heart rate 82/min, temperature 98.8 °F (37.1 °C). Pain is 2/10 on oral ibuprofen and acetaminophen. Her incision is dry, her fundus is firm and her lochia is light.",
+            "r": "She is stable. She needs her final assessment and discharge teaching before she leaves."
+          },
+          "tier": "potential",
+          "why": "She is last: her vital signs and pain are stable and her needs today are teaching and discharge. Her risks (surgery, obesity, the postpartum state) still need a full assessment before she leaves.",
+          "round": {
+            "setting": "0830 discharge assessment",
+            "findings": [
+              {"text": "Left calf aches when she walks; it is warm and 3 cm larger around than the right", "flag": true, "critical": true,
+               "why": "One-sided calf pain, warmth and swelling suggest deep vein thrombosis. Cesarean birth, obesity and the clotting changes after birth all raise her risk."},
+              {"text": "Incision edges together, dry, no redness or drainage", "flag": false,
+               "why": "A clean, closed, dry incision on day 2 shows normal healing with no sign of infection."},
+              {"text": "Fundus firm, 2 cm below the umbilicus, midline", "flag": false,
+               "why": "The uterus descends about 1 cm a day after birth, so this is the expected height on day 2."},
+              {"text": "Lochia rubra, light, no clots", "flag": false,
+               "why": "Light red lochia is normal for the first 3 days after birth; flow is often lighter after a cesarean."},
+              {"text": "Temperature 98.8 °F (37.1 °C), heart rate 84/min", "flag": false,
+               "why": "Both are normal and match the night readings. A clot in the calf often causes no fever or tachycardia."},
+              {"text": "Breasts soft and filling; her daughter latches with audible swallowing", "flag": false,
+               "why": "Filling breasts and audible swallowing on day 2 show milk is coming in and feeding is effective."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Hold the discharge, keep her resting in bed and report the calf findings to the provider",
+                "Massage her calf to ease the ache",
+                "Encourage her to walk the hallway before she leaves",
+                "Discharge her and teach her to report the calf if it gets worse"
+              ],
+              "why": "A suspected DVT needs a provider's evaluation, usually a duplex ultrasound, before she goes anywhere. Walking her more is the tempting choice because it prevents clots, but once a clot is suspected, activity and massage can dislodge it toward the lungs."
+            }
+          }
+        }
+      ],
+      "tasks": [
+        {"text": "Check Mrs. Delgado's reflexes, respiratory rate and level of consciousness every hour during the magnesium infusion", "client": "Mrs. Delgado, 29", "rule": "unstable",
+         "why": "It looks like routine vital signs, but it is assessment for magnesium toxicity in an unstable patient. Judging the findings and acting on them stays with the RN."},
+        {"text": "Recheck Ms. Tran's fundus and pad 15 minutes after she voids", "client": "Ms. Tran, 33", "rule": "assessment",
+         "why": "This is the first fundal check after a displaced fundus. Deciding whether the uterus is now firm and midline is assessment, which cannot be delegated."},
+        {"text": "Teach Ms. Ruiz the postpartum warning signs to report after she goes home", "client": "Ms. Ruiz, 27", "rule": "teaching",
+         "why": "Initial teaching, including what to report, needs the RN, who checks her understanding and adapts it."},
+        {"text": "Give Ms. Tran her scheduled oral ibuprofen 600 mg", "client": "Ms. Tran, 33", "rule": "stableMedication",
+         "why": "A scheduled oral medication for a stable patient with an expected response is within LPN/LVN scope."},
+        {"text": "Reinforce the incision care and no-heavy-lifting teaching the RN gave Ms. Ruiz", "client": "Ms. Ruiz, 27", "rule": "reinforceTeaching",
+         "why": "The LPN/LVN can reinforce teaching the RN has already given; the RN keeps the initial teaching."},
+        {"text": "Take Ms. Ruiz's vital signs before discharge", "client": "Ms. Ruiz, 27", "rule": "routineMeasurement",
+         "why": "Measuring vital signs on a stable patient is UAP work. The UAP reports the numbers and the RN interprets them."},
+        {"text": "Measure and record each of Ms. Tran's voids with a collection hat", "client": "Ms. Tran, 33", "rule": "intakeOutput",
+         "why": "Measuring output is UAP work. Small, frequent voids tell the RN the bladder is not emptying, so the UAP reports each amount."},
+        {"text": "Record Baby Ashford's wet and stooled diapers", "client": "Baby Ashford, 5 hours", "rule": "intakeOutput",
+         "why": "Counting diapers is a routine output measure a UAP can do; the RN uses it to judge whether he is feeding enough."}
+      ],
+      "event": {
+        "time": "1030",
+        "client": "Ms. Tran, 33",
+        "title": "Dizzy after her shower",
+        "message": "Ms. Tran calls from her bed after a shower. She feels dizzy and her pad is soaked through in 15 minutes, with a clot the size of a lemon. She voided 250 mL at 1000. Her fundus is soft and boggy, 2 cm above the umbilicus and midline. Heart rate 116/min, blood pressure 96/58, respirations 22/min, skin pale and cool.",
+        "options": [
+          "Massage the fundus firmly while supporting the lower uterus, and call for help",
+          "Leave the room to call the provider before touching the uterus",
+          "Insert a urinary catheter to empty her bladder first",
+          "Give oxytocin 10 units by IV push"
+        ],
+        "why": "A boggy, midline fundus with heavy bleeding is uterine atony, and massage makes the muscle contract within seconds. Her bladder was emptied at 1000 and the fundus is midline, so catheterizing first wastes time. Oxytocin is given as a diluted infusion or IM, never IV push, which can drop the blood pressure."
+      },
+      "endHandover": {
+        "client": "Ms. Tran, 33",
+        "s": "Ms. Tran, 33, is 24 hours after a vaginal birth of a 4,420 g baby. She had a postpartum hemorrhage from uterine atony at 1030.",
+        "b": "Third birth with an overdistended uterus. Her hemoglobin was 10.8 g/dL this morning, and she had voided 250 mL at 1000, so her bladder was not the cause.",
+        "a": "Her fundus firmed with massage within 2 minutes; the provider ordered an oxytocin infusion of 20 units in 1,000 mL and methylergonovine 0.2 mg IM, both given. Quantified blood loss for the event was 600 mL by weighed pads. Now her fundus is firm at the umbilicus and midline, lochia is moderate, heart rate 92/min, blood pressure 112/68; hemoglobin at 1300 was 9.1 g/dL.",
+        "r": "Check her fundus, pad, heart rate and blood pressure every hour while the oxytocin runs; massage and call the provider if the fundus softens or a pad soaks in an hour. Help her every time she stands, because she may faint; keep her bladder empty and record each void."
+      }
+    }
+  ]
+}

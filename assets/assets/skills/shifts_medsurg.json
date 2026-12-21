@@ -1,0 +1,435 @@
+{
+  "shifts": [
+    {
+      "id": "shift_medsurg_day",
+      "title": "Day shift on a medical-surgical unit",
+      "unit": "Adult medical-surgical unit, 28 beds",
+      "start": "0700",
+      "category": "medsurg",
+      "summary": "Four patients from the night nurse: one with pneumonia who is getting worse, one with diabetes and breakfast on the way, one after knee surgery, one going home.",
+      "patients": [
+        {
+          "bed": "Bed 12",
+          "name": "Mrs. Lindqvist, 74",
+          "problem": "Pneumonia, oxygen need rising overnight",
+          "handover": {
+            "s": "Mrs. Lindqvist, 74, was admitted yesterday with right lower lobe pneumonia, and her breathing got worse overnight.",
+            "b": "IV ceftriaxone and azithromycin started at 1500 yesterday. She has hypertension and no lung disease.",
+            "a": "At 0200 her SpO2 was 93% on 2 L/min; at 0630 it was 88%, so I went up to 4 L/min per protocol and it only reached 89%. Respiratory rate 28/min, heart rate 110/min, and she is newly unsure where she is.",
+            "r": "I paged the provider at 0640 and have not had a call back. Please see her first and escalate."
+          },
+          "tier": "breathing",
+          "why": "She is the only patient whose oxygenation is failing right now: falling SpO2 despite more oxygen, a rising respiratory rate and new confusion. Everyone else can wait a few minutes.",
+          "round": {
+            "setting": "0715 assessment",
+            "findings": [
+              {"text": "SpO2 87% on 4 L/min nasal cannula", "flag": true, "critical": true,
+               "why": "Her saturation keeps falling although her oxygen was doubled. Hypoxemia that does not respond to oxygen is respiratory failure in progress."},
+              {"text": "Respiratory rate 30/min with neck muscles working on each breath", "flag": true,
+               "why": "Accessory muscle use at this rate shows she is tiring. A patient who works this hard cannot keep it up for long."},
+              {"text": "Oriented to her name only; yesterday she knew the date and place", "flag": true,
+               "why": "New confusion in an older adult with pneumonia means the brain is short of oxygen or sepsis is developing."},
+              {"text": "Heart rate 114/min", "flag": true,
+               "why": "Tachycardia is compensation for low oxygen and infection. It rose from 110/min at 0630, so she is not settling."},
+              {"text": "Temperature 100.2 °F (37.9 °C), down from 102.4 °F (39.1 °C) on admission", "flag": false,
+               "why": "The fever is coming down on antibiotics, which is the expected course and not what threatens her now."},
+              {"text": "Crackles over the right lower lobe, as on admission", "flag": false,
+               "why": "Crackles over the infected lobe are expected with lobar pneumonia and have not spread to new areas."},
+              {"text": "Coughing up rust-colored sputum", "flag": false,
+               "why": "Rust-colored sputum is typical of bacterial pneumonia and matches her diagnosis."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Sit her upright, increase oxygen per protocol and call the rapid response team",
+                "Wait for the provider to return the 0640 page before changing anything",
+                "Give her scheduled acetaminophen and recheck her SpO2 in an hour",
+                "Ask the UAP to recheck her SpO2 in 30 minutes"
+              ],
+              "why": "She is hypoxemic despite oxygen, tiring and newly confused: upright positioning and more oxygen buy time, and the rapid response team brings help now. Waiting for an unanswered page is the tempting mistake; the RN escalates when the provider does not respond."
+            }
+          }
+        },
+        {
+          "bed": "Bed 15",
+          "name": "Mrs. Abernathy, 61",
+          "problem": "Type 2 diabetes, infected heel ulcer",
+          "handover": {
+            "s": "Mrs. Abernathy, 61, has type 2 diabetes and is on day 3 of IV cefazolin for an infected right heel ulcer.",
+            "b": "Home metformin is held while she is in hospital. She takes insulin glargine 18 units at 2100, insulin lispro with each meal and a correction scale.",
+            "a": "Glucose was 248 mg/dL at 0630. She is afebrile and her heel dressing stayed dry overnight.",
+            "r": "Breakfast trays come at 0730 and her lispro has to be given with the meal. Check her glucose again before lunch."
+          },
+          "tier": "timeCritical",
+          "why": "She is stable, but her rapid-acting insulin is timed to the 0730 breakfast tray. Seeing her second means the dose is given with the meal; she is not at risk the way Mrs. Lindqvist is.",
+          "round": {
+            "setting": "0725 assessment, breakfast tray arriving",
+            "findings": [
+              {"text": "Fingerstick glucose 252 mg/dL, checked at 0725", "flag": true, "critical": true,
+               "why": "Her glucose is high and her meal is in front of her. Mealtime lispro plus the correction dose must be given now, or her glucose will climb further after eating."},
+              {"text": "Hemoglobin A1c 9.4% on admission", "flag": true,
+               "why": "An A1c above 7% shows months of poor control. It does not change this morning's dose, but it is the focus of her diabetes teaching."},
+              {"text": "Temperature 98.9 °F (37.2 °C)", "flag": false,
+               "why": "She is afebrile on day 3 of antibiotics, which suggests the heel infection is responding."},
+              {"text": "Heel dressing dry and intact, no odor", "flag": false,
+               "why": "A dry dressing with no odor shows no new drainage, so the wound is not worsening."},
+              {"text": "Potassium 4.2 mEq/L this morning", "flag": false,
+               "why": "Potassium is normal, so it is safe to give insulin, which moves potassium into the cells."},
+              {"text": "Alert, oriented, skin warm and dry", "flag": false,
+               "why": "She has no signs of hypoglycemia (sweating, shakiness, confusion) and no signs of the dehydration seen with very high glucose."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Give the prescribed lispro and correction dose for 252 mg/dL with her breakfast",
+                "Hold breakfast until her glucose is below 180 mg/dL",
+                "Wait for the 0800 laboratory glucose before giving any insulin",
+                "Give her 2100 insulin glargine now to bring the glucose down"
+              ],
+              "why": "Lispro starts working within 15 minutes, so it is given with the meal; the fingerstick taken at 0725 is current. Holding the meal is the tempting mistake: it does not lower glucose safely and risks hypoglycemia once insulin is given."
+            }
+          }
+        },
+        {
+          "bed": "Bed 18",
+          "name": "Mr. Castellanos, 66",
+          "problem": "Day 2 after a left total knee arthroplasty",
+          "handover": {
+            "s": "Mr. Castellanos, 66, is on day 2 after a left total knee arthroplasty, and his pain is well controlled.",
+            "b": "He takes enoxaparin 30 mg subcutaneously every 12 hours, next at 0900, and oxycodone 5 mg as needed, last given at 0300.",
+            "a": "Pain 3/10 and vital signs normal. He walked 30 m with a walker and physical therapy yesterday. He took his compression devices off at 0200 because they kept him awake.",
+            "r": "Physical therapy is coming at 1000. Please put his compression devices back on."
+          },
+          "tier": "actualStable",
+          "why": "He is recovering as expected with normal vital signs, so he comes after the two patients with active or time-bound problems. His missing compression devices still need fixing this morning.",
+          "round": {
+            "setting": "0815 assessment",
+            "findings": [
+              {"text": "Compression devices lying at the foot of the bed, off since 0200", "flag": true, "critical": true,
+               "why": "After knee replacement, the risk of deep vein thrombosis is high. Six hours without mechanical prophylaxis is a gap to close now."},
+              {"text": "Pain 3/10 at the left knee", "flag": false,
+               "why": "Mild pain on day 2 after a knee replacement is expected and is controlled with his current plan."},
+              {"text": "Heart rate 84/min, BP 130/78 mm Hg", "flag": false,
+               "why": "Normal rate and pressure show no sign of bleeding or a clot affecting his circulation."},
+              {"text": "SpO2 96% on room air, respiratory rate 16/min", "flag": false,
+               "why": "Normal oxygenation and breathing; nothing suggests a clot has reached his lungs."},
+              {"text": "Knee dressing dry with a small, unchanged spot of old drainage", "flag": false,
+               "why": "A small, stable mark on the dressing is expected after surgery and shows no active bleeding."},
+              {"text": "Left foot warm, pedal pulse 2+, capillary refill under 3 seconds", "flag": false,
+               "why": "Good circulation below the surgery rules out a vascular problem in the operated leg."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Reapply the compression devices and explain why he needs them on in bed",
+                "Ask the provider to stop the devices because he is walking now",
+                "Give the 0900 enoxaparin early to make up for the gap",
+                "Keep him in bed until physical therapy arrives at 1000"
+              ],
+              "why": "Mechanical and drug prophylaxis work together, and he needs both while he spends most of the day in bed. Giving enoxaparin early is the tempting mistake: it changes a timed anticoagulant dose without an order and does not replace the devices."
+            }
+          },
+          "lesson": "pe_vq_mismatch",
+          "map": "map_pulmonary_embolism"
+        },
+        {
+          "bed": "Bed 20",
+          "name": "Mr. Doyle, 72",
+          "problem": "Atrial fibrillation, going home at 1100",
+          "handover": {
+            "s": "Mr. Doyle, 72, was admitted 2 days ago with atrial fibrillation with rapid ventricular response and is going home at 1100.",
+            "b": "His rate is now controlled on diltiazem extended-release 240 mg daily. Apixaban 5 mg twice daily started with a first dose at 2100 last night.",
+            "a": "At 0400 his heart rate was 76/min and irregular and his BP 124/74 mm Hg. No complaints overnight and his discharge paperwork is ready.",
+            "r": "He needs apixaban teaching and his 0900 doses before he leaves."
+          },
+          "tier": "actualStable",
+          "why": "He is the most stable patient, with a controlled rate and a planned discharge. He is seen last, but stable is not the same as safe to go home.",
+          "round": {
+            "setting": "0900 discharge check",
+            "findings": [
+              {"text": "Says his urine was pink-red when he voided at 0800", "flag": true, "critical": true,
+               "why": "Blood in the urine after starting an anticoagulant is new bleeding. The provider must know before another apixaban dose or discharge."},
+              {"text": "Heart rate 78/min and irregular", "flag": false,
+               "why": "An irregular rhythm is expected in atrial fibrillation; a rate under 110/min means his rate control is working."},
+              {"text": "BP 126/74 mm Hg", "flag": false,
+               "why": "His blood pressure is normal and close to his overnight reading."},
+              {"text": "SpO2 97% on room air", "flag": false,
+               "why": "Normal oxygenation; no sign of heart failure from the earlier fast rate."},
+              {"text": "Walks steadily to the bathroom without help", "flag": false,
+               "why": "He is safely mobile and does not need extra support at home."},
+              {"text": "Can state when he takes his diltiazem and why", "flag": false,
+               "why": "He understands his rate-control medication, which supports a safe discharge."},
+              {"text": "His wife is driving him home at 1100", "flag": false,
+               "why": "He has a ride and someone at home, so his discharge plan is in place."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Hold the 0900 apixaban and the discharge, and report the hematuria to the provider",
+                "Reassure him that pink urine is a harmless effect of apixaban",
+                "Give the apixaban and teach him to report heavier bleeding at home",
+                "Send a urine culture because this is probably a urinary tract infection"
+              ],
+              "why": "New bleeding on a new anticoagulant needs the provider's review before the next dose; the nurse holds the dose and reports at once. Giving the dose with teaching is the tempting mistake: it sends him home with unexplained bleeding."
+            }
+          },
+          "lesson": "anticoagulants_labs_antidotes"
+        }
+      ],
+      "tasks": [
+        {"text": "Take Mrs. Lindqvist's vital signs and SpO2 at 0800", "client": "Mrs. Lindqvist, 74", "rule": "unstable",
+         "why": "It looks like a routine measurement, but she is deteriorating. The RN must see and interpret her breathing, saturation and mental status at the bedside."},
+        {"text": "Measure and record Mrs. Lindqvist's intake and output", "client": "Mrs. Lindqvist, 74", "rule": "intakeOutput",
+         "why": "Recording intake and output is a standard UAP task; the RN reviews the totals."},
+        {"text": "Check Mrs. Abernathy's fingerstick glucose before lunch", "client": "Mrs. Abernathy, 61", "rule": "routineMeasurement",
+         "why": "A scheduled glucose check on a stable patient is a routine measurement the UAP can do and report; the RN decides on the insulin dose."},
+        {"text": "Change the dressing on Mrs. Abernathy's heel ulcer", "client": "Mrs. Abernathy, 61", "rule": "stableProcedure",
+         "why": "A routine dressing change on a stable, established wound is within LPN/LVN scope."},
+        {"text": "Reinforce the foot-care teaching the RN gave Mrs. Abernathy yesterday", "client": "Mrs. Abernathy, 61", "rule": "reinforceTeaching",
+         "why": "The LPN/LVN can reinforce teaching the RN has already given."},
+        {"text": "Walk Mr. Castellanos in the hallway with his walker after physical therapy", "client": "Mr. Castellanos, 66", "rule": "mobility",
+         "why": "Helping a stable patient walk with a device physical therapy has already cleared him to use is UAP work."},
+        {"text": "Give Mr. Doyle his 0900 oral diltiazem", "client": "Mr. Doyle, 72", "rule": "stableMedication",
+         "why": "An oral medication for a stable patient is within LPN/LVN scope."},
+        {"text": "Teach Mr. Doyle about apixaban and bleeding precautions before discharge", "client": "Mr. Doyle, 72", "rule": "teaching",
+         "why": "Discharge teaching on a new high-alert medication is initial teaching, which stays with the RN."}
+      ],
+      "event": {
+        "time": "1040",
+        "client": "Mr. Castellanos, 66",
+        "title": "Short of breath after the bathroom",
+        "message": "The UAP calls you: Mr. Castellanos became breathless walking back from the bathroom. He is sitting on the bed, anxious, with sharp chest pain when he breathes in. Heart rate 124/min, respiratory rate 30/min, SpO2 86% on room air, BP 104/68 mm Hg.",
+        "options": [
+          "Stay with him, raise the head of the bed, start oxygen and call the rapid response team",
+          "Get a 12-lead ECG before calling anyone",
+          "Give his as-needed oxycodone for the chest pain and recheck in 30 minutes",
+          "Massage his left calf to check for a clot"
+        ],
+        "why": "Sudden breathlessness, pleuritic chest pain, tachycardia and hypoxemia after knee surgery point to a pulmonary embolism: oxygen and help come first. An ECG is the tempting choice, but it delays treatment of hypoxemia; massaging the calf can dislodge more clot."
+      },
+      "endHandover": {
+        "client": "Mr. Castellanos, 66",
+        "s": "Mr. Castellanos, 66, had a pulmonary embolism at 1040 after walking back from the bathroom.",
+        "b": "He is on day 2 after a left total knee arthroplasty. He had enoxaparin 30 mg at 0900, and his compression devices were off from 0200 to 0815.",
+        "a": "The rapid response team came; oxygen at 4 L/min by nasal cannula raised his SpO2 from 86% to 94%. CT pulmonary angiography at 1150 showed a right lower lobe embolism; the provider stopped the prophylactic enoxaparin and started a heparin infusion per protocol at 1330. Now heart rate 98/min, respiratory rate 20/min, BP 124/76 mm Hg, and pain 2/10 on deep breaths.",
+        "r": "His aPTT is due at 1930; adjust the infusion by protocol. Watch for bleeding at the knee, gums and urine; call the rapid response team if his SpO2 falls below 92% or his heart rate rises above 120/min."
+      }
+    },
+    {
+      "id": "shift_medsurg_night",
+      "title": "Night shift on a medical unit",
+      "unit": "Adult medical unit, 30 beds with telemetry",
+      "start": "1900",
+      "category": "medsurg",
+      "summary": "Four patients from the day nurse: a GI bleed getting blood, an older woman newly confused after hip surgery, heart failure on IV diuretics, and a stroke patient waiting for rehab.",
+      "patients": [
+        {
+          "bed": "Bed 4",
+          "name": "Mr. Brandt, 63",
+          "problem": "Upper GI bleed, first unit of blood running",
+          "handover": {
+            "s": "Mr. Brandt, 63, has an upper GI bleed and his first unit of packed red blood cells started at 1850.",
+            "b": "He vomited 200 mL of coffee-ground material at 1730. Hemoglobin was 9.0 g/dL this morning and 7.1 g/dL at 1700. Endoscopy is planned for 0800.",
+            "a": "His BP was 112/70 mm Hg at 1800 and 100/62 at 1845; heart rate went from 104/min to 114/min. He has an 18-gauge IV and was afebrile before the blood started.",
+            "r": "His 15-minute transfusion check is due at 1905 and IV pantoprazole at 2100. Please see him first."
+          },
+          "tier": "circulation",
+          "why": "His pressure is falling and his heart rate is rising while he is still bleeding, and the first 15 minutes of a transfusion carry the highest reaction risk. No other patient is losing circulation.",
+          "round": {
+            "setting": "1905 bedside, 15 minutes into the first unit of blood",
+            "findings": [
+              {"text": "BP 94/58 mm Hg", "flag": true, "critical": true,
+               "why": "His systolic pressure has fallen from 112 to 100 to 94 in about an hour. Compensation is failing and he is heading into hypovolemic shock."},
+              {"text": "Heart rate 122/min", "flag": true,
+               "why": "The heart rate keeps climbing to hold the pressure up, a sign of ongoing blood loss."},
+              {"text": "Large black, tarry stool of about 300 mL at 1900", "flag": true,
+               "why": "Melena means he is still bleeding into the gut, so the transfusion is not keeping up with the loss."},
+              {"text": "Skin cool and clammy", "flag": true,
+               "why": "Vasoconstriction pulls blood away from the skin to protect the core organs, a shock sign."},
+              {"text": "Temperature 98.4 °F (36.9 °C), unchanged from before the transfusion", "flag": false,
+               "why": "No rise in temperature, so there is no sign of a febrile reaction to the blood."},
+              {"text": "No itching, rash, back pain or wheeze", "flag": false,
+               "why": "None of the signs of an allergic or hemolytic reaction are present; his tachycardia comes from blood loss."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Call the rapid response team and stay with him while the blood keeps running",
+                "Stop the transfusion because his heart rate has gone up",
+                "Slow the transfusion to prevent fluid overload",
+                "Recheck his vital signs at the next scheduled transfusion check"
+              ],
+              "why": "Falling pressure, rising heart rate and fresh melena mean active hemorrhage; he needs more help, volume and urgent endoscopy now. Stopping the blood is the tempting mistake: there are no reaction signs, and he needs the blood more than ever."
+            }
+          },
+          "lesson": "gi_bleed_volume_loss",
+          "map": "map_shock"
+        },
+        {
+          "bed": "Bed 7",
+          "name": "Mrs. Gallagher, 84",
+          "problem": "New confusion, day 1 after a right hip hemiarthroplasty",
+          "handover": {
+            "s": "Mrs. Gallagher, 84, is on day 1 after a right hip hemiarthroplasty for a fracture from a fall, and she has been confused since 1600.",
+            "b": "This morning she was fully oriented and doing a crossword. She had oxycodone 5 mg at 1500, and her urinary catheter came out at 1200.",
+            "a": "She is pulling at her IV and calling for her late husband. She has not voided since the catheter came out.",
+            "r": "She needs a full assessment for the cause of the confusion and close watching so she does not fall."
+          },
+          "tier": "acuteChange",
+          "why": "A sudden change in mental state is an acute problem with a cause to find, and she could fall on a new hip. She comes after Mr. Brandt, whose circulation is failing.",
+          "round": {
+            "setting": "1930 assessment",
+            "findings": [
+              {"text": "Has one leg over the bed rail and is trying to get up", "flag": true, "critical": true,
+               "why": "A fall now could dislocate the new hip or cause a head injury. Her immediate safety comes before anything else."},
+              {"text": "Oriented to her name only; this morning she was fully oriented", "flag": true,
+               "why": "An acute change from her baseline is delirium, which always has a cause to look for, such as retention, pain, infection, hypoxia or medication."},
+              {"text": "Lower abdomen firm and rounded above the pubic bone", "flag": true,
+               "why": "No void for 7.5 hours with a distended bladder suggests urinary retention, a common and reversible cause of delirium in older adults."},
+              {"text": "SpO2 95% on room air", "flag": false,
+               "why": "Normal oxygenation, so hypoxia is not driving her confusion."},
+              {"text": "Temperature 98.8 °F (37.1 °C)", "flag": false,
+               "why": "She is afebrile, which makes infection a less likely cause tonight."},
+              {"text": "Fingerstick glucose 112 mg/dL", "flag": false,
+               "why": "Normal glucose rules out hypoglycemia as the cause."},
+              {"text": "Hip dressing dry; right foot warm with capillary refill under 3 seconds", "flag": false,
+               "why": "The surgical site is intact and circulation to the leg is good."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Stay with her, guide her back into bed, lower the bed and then bladder scan her",
+                "Apply soft wrist restraints so she cannot climb out",
+                "Raise all four side rails",
+                "Ask the provider for haloperidol to settle her"
+              ],
+              "why": "Keep her safe first, then look for the reversible cause; retention is likely. Restraints and four raised rails are the tempting mistakes: they increase agitation and fall injury, and a sedative treats the behavior without finding the cause."
+            }
+          }
+        },
+        {
+          "bed": "Bed 9",
+          "name": "Mr. Haddad, 71",
+          "problem": "Heart failure on IV furosemide",
+          "handover": {
+            "s": "Mr. Haddad, 71, is on day 3 of treatment for a heart failure exacerbation and is on telemetry.",
+            "b": "He gets furosemide 40 mg IV every 12 hours, at 0500 and 1700; he is on a 1,500 mL fluid restriction and a 2 g sodium diet. No potassium supplement is ordered.",
+            "a": "Urine output was 2,400 mL since 0700. Potassium was 3.6 mEq/L this morning. He is in sinus rhythm at 88/min on 2 L/min oxygen.",
+            "r": "A repeat potassium is being drawn at 2100 because of the large output. He is on the fall-risk plan."
+          },
+          "tier": "actualStable",
+          "why": "He is improving and stable, but active IV diuresis with a pending potassium puts him ahead of the stroke patient, who is waiting for rehab.",
+          "round": {
+            "setting": "2045 assessment",
+            "findings": [
+              {"text": "Walked alone to the bathroom twice this evening without calling", "flag": true, "critical": true,
+               "why": "Brisk diuresis means urgency and possible low pressure on standing. Walking alone puts him at high risk of a fall."},
+              {"text": "Weight 82.4 kg, down 1.2 kg from yesterday", "flag": false,
+               "why": "Weight loss on diuretics means fluid is coming off, which is the goal of his treatment."},
+              {"text": "Fine crackles at both lung bases only; on admission they reached mid-lung", "flag": false,
+               "why": "Crackles retreating toward the bases show the pulmonary congestion is clearing."},
+              {"text": "SpO2 95% on 2 L/min nasal cannula", "flag": false,
+               "why": "Oxygenation is adequate on low-flow oxygen."},
+              {"text": "BP 118/72 mm Hg, heart rate 88/min in sinus rhythm", "flag": false,
+               "why": "Normal pressure and a regular rhythm; no sign of low volume from the diuresis or of an arrhythmia."},
+              {"text": "1+ ankle edema, down from 3+ on admission", "flag": false,
+               "why": "Less edema confirms the diuretic is working."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Put the urinal and call light within reach, explain why he should call, and turn on the bed alarm",
+                "Insert a urinary catheter so he does not need to get up",
+                "Ask the provider to stop the furosemide so he stops getting up",
+                "Ask the provider for restraints overnight"
+              ],
+              "why": "Simple fall measures meet his need to void and keep him safe. A catheter is the tempting mistake: it needs an order, adds infection risk and is not indicated just for convenience."
+            }
+          },
+          "lesson": "heart_failure_fluid",
+          "map": "map_heart_failure",
+          "ward": "heart_failure_edema"
+        },
+        {
+          "bed": "Bed 11",
+          "name": "Mrs. Nakamura, 77",
+          "problem": "Day 6 after an ischemic stroke, waiting for rehab",
+          "handover": {
+            "s": "Mrs. Nakamura, 77, is on day 6 after a left middle cerebral artery ischemic stroke and goes to inpatient rehab tomorrow.",
+            "b": "She has right-sided weakness and word-finding difficulty. Speech therapy put her on a pureed diet with mildly thick liquids on day 3.",
+            "a": "Her deficits are unchanged and her vital signs are normal. Her daughter is visiting this evening.",
+            "r": "Turn her every 2 hours, and she gets enoxaparin 40 mg subcutaneously at 2100."
+          },
+          "tier": "actualStable",
+          "why": "She is the most stable patient: unchanged deficits, normal vital signs and a rehab plan. She still needs her own careful check.",
+          "round": {
+            "setting": "2130 assessment",
+            "findings": [
+              {"text": "Voice wet and gurgly, with coughing, after sips of thin water her daughter poured", "flag": true, "critical": true,
+               "why": "She is ordered mildly thick liquids. A wet voice and coughing after thin liquid mean it is entering her airway, a direct route to aspiration pneumonia."},
+              {"text": "Right arm and leg strength 3/5, unchanged since admission", "flag": false,
+               "why": "Stable weakness matches her known stroke; there is no new deficit."},
+              {"text": "Word-finding pauses but follows commands, unchanged", "flag": false,
+               "why": "Her expressive aphasia is at its baseline, with no new neurological change."},
+              {"text": "BP 132/78 mm Hg, heart rate 80/min", "flag": false,
+               "why": "Normal values for her; nothing suggests a new neurological event."},
+              {"text": "Temperature 98.4 °F (36.9 °C), SpO2 96% on room air", "flag": false,
+               "why": "No fever and normal oxygenation, so no sign yet of aspiration pneumonia."},
+              {"text": "Sacral skin intact and blanches when pressed", "flag": false,
+               "why": "Turning every 2 hours is protecting her skin from pressure injury."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Stop the thin water, sit her fully upright and check her lungs and SpO2",
+                "Let her finish the cup slowly with her chin tucked",
+                "Add thickener to the cup she has been drinking from and continue",
+                "Leave a note for the speech therapist to review tomorrow"
+              ],
+              "why": "Stop the fluid entering her airway, position her upright and assess for aspiration, then tell the provider and teach her daughter. A chin tuck is the tempting mistake: it is a technique for her ordered liquid, not permission to drink thin water."
+            }
+          },
+          "map": "map_stroke"
+        }
+      ],
+      "tasks": [
+        {"text": "Take Mr. Brandt's 15-minute transfusion vital signs", "client": "Mr. Brandt, 63", "rule": "unstable",
+         "why": "It looks like a set of vital signs, but he is hemodynamically unstable in the highest-risk minutes of a transfusion. The RN assesses him for both bleeding and a reaction."},
+        {"text": "Give Mr. Brandt's 2100 IV pantoprazole", "client": "Mr. Brandt, 63", "rule": "ivPush",
+         "why": "IV push medications stay with the RN."},
+        {"text": "Sit with Mrs. Gallagher and tell the RN at once if she tries to get up", "client": "Mrs. Gallagher, 84", "rule": "observation",
+         "why": "After the RN has assessed her, a UAP can stay at the bedside as a safety observer and report changes."},
+        {"text": "Record Mr. Haddad's urine output every 2 hours", "client": "Mr. Haddad, 71", "rule": "intakeOutput",
+         "why": "Measuring and recording output is UAP work; the RN interprets the totals."},
+        {"text": "Weigh Mr. Haddad at 0500 on the same scale after he voids", "client": "Mr. Haddad, 71", "rule": "routineMeasurement",
+         "why": "A daily weight by a set method is a routine measurement the UAP can take and report."},
+        {"text": "Reinforce the 2 g sodium diet teaching with Mr. Haddad", "client": "Mr. Haddad, 71", "rule": "reinforceTeaching",
+         "why": "The LPN/LVN can reinforce diet teaching the RN and dietitian have already given."},
+        {"text": "Give Mrs. Nakamura her 2100 enoxaparin 40 mg subcutaneously", "client": "Mrs. Nakamura, 77", "rule": "stableMedication",
+         "why": "A scheduled subcutaneous medication for a stable patient is within LPN/LVN scope."},
+        {"text": "Help Mrs. Nakamura with mouth care before sleep", "client": "Mrs. Nakamura, 77", "rule": "adl",
+         "why": "Oral hygiene is personal care the UAP can give, and it lowers the risk of aspiration pneumonia."}
+      ],
+      "event": {
+        "time": "2215",
+        "client": "Mr. Haddad, 71",
+        "title": "A critical potassium",
+        "message": "The lab calls a critical potassium of 2.8 mEq/L from the 2100 draw. At the bedside the monitor shows frequent PVCs, then a 5-beat run of ventricular tachycardia. He is awake, says his heart is 'flip-flopping' and has cramps in both calves. Heart rate 96/min and irregular, BP 118/72 mm Hg, SpO2 95% on 2 L/min.",
+        "options": [
+          "Stay with him on the monitor and call the provider now with the potassium and the VT run",
+          "Ask the lab to redraw the sample first in case it is hemolyzed",
+          "Give potassium chloride by IV push to correct it quickly",
+          "Offer a banana and orange juice and recheck in the morning"
+        ],
+        "why": "Severe hypokalemia with runs of VT can become a lethal rhythm, so the provider needs it now for IV replacement while you watch the monitor. Redrawing first is the tempting mistake: a hemolyzed sample reads high, not low, and the ECG already confirms the danger."
+      },
+      "endHandover": {
+        "client": "Mr. Haddad, 71",
+        "s": "Mr. Haddad, 71, had a potassium of 2.8 mEq/L with a 5-beat run of ventricular tachycardia at 2215.",
+        "b": "He is on day 3 of treatment for a heart failure exacerbation on furosemide 40 mg IV every 12 hours; he put out 2,400 mL by 1900 and had no potassium supplement.",
+        "a": "The provider ordered potassium chloride 10 mEq/h IV by pump for four doses, from 2300 to 0300, and magnesium sulfate 2 g IV for a magnesium of 1.2 mEq/L. No runs of VT since 2330, only occasional PVCs; the palpitations and cramps have gone. At 0400 his potassium was 3.3 mEq/L and magnesium 1.8 mEq/L; he had oral potassium chloride 40 mEq at 0500 and the provider held the 0500 furosemide.",
+        "r": "Repeat potassium is due at 1000; keep him on telemetry. Ask the provider about the furosemide dose and a daily potassium supplement before it restarts."
+      }
+    }
+  ]
+}

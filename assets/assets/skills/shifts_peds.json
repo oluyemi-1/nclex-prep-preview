@@ -1,0 +1,233 @@
+{
+  "shifts": [
+    {
+      "id": "shift_peds_day",
+      "title": "Day shift on a pediatric medical unit",
+      "unit": "Pediatric medical unit, 20 beds",
+      "start": "0700",
+      "category": "peds",
+      "summary": "Four children from the night nurse: an infant working harder to breathe, a dehydrated toddler, a school-age child in a sickle cell crisis and a teenager going home with new type 1 diabetes.",
+      "patients": [
+        {
+          "bed": "Bed 4",
+          "name": "Noah Bennett, 4 months",
+          "problem": "RSV bronchiolitis on high-flow oxygen",
+          "handover": {
+            "s": "Noah Bennett, 4 months, with RSV bronchiolitis on day 3, is working harder to breathe. Since 0400 I have raised his high-flow from 6 to 8 L/min and FiO2 from 30% to 40% to keep SpO2 at 90% or above.",
+            "b": "He was born at term, weighs 6.2 kg and has no other history. He has been NPO since 0430 because his RR stayed above 60, with IV D5 0.9% sodium chloride at 25 mL/h.",
+            "a": "At 0600: RR 66 with subcostal retractions and nasal flaring, HR 176, SpO2 91%, temperature 99.0 °F (37.2 °C). His nose was last suctioned at 0300 and his secretions are thick.",
+            "r": "Please see him first and suction him before you judge his oxygen. The provider wants a call if he needs FiO2 above 50% or starts to tire; his mother is at the bedside."
+          },
+          "tier": "breathing",
+          "why": "His breathing is getting worse despite more and more oxygen support. Breathing comes before Isla's circulation problem, which is still compensated.",
+          "round": {
+            "setting": "0715 assessment",
+            "findings": [
+              {"text": "SpO2 88% on high-flow 8 L/min, FiO2 40%", "flag": true, "critical": true,
+               "why": "Below the 90% target although his oxygen was raised overnight: he is not keeping up. This needs action now, starting with his blocked nose."},
+              {"text": "Thick white secretions bubbling at both nostrils", "flag": true,
+               "why": "Young infants breathe mainly through the nose, so mucus here blocks airflow and drops SpO2. Suctioning is the quickest fix."},
+              {"text": "RR 72/min with subcostal and intercostal retractions and nasal flaring", "flag": true,
+               "why": "Well above the infant range of about 30-53/min. Retractions and flaring show extra effort that a 4-month-old cannot keep up for long."},
+              {"text": "HR 184/min while awake", "flag": true,
+               "why": "Above the awake infant range of about 100-180/min. His heart is compensating for low oxygen and the work of breathing."},
+              {"text": "Temperature 99.1 °F (37.3 °C) axillary", "flag": false,
+               "why": "Normal for an infant. Fever is not what is driving his breathing this morning."},
+              {"text": "Anterior fontanel soft and flat", "flag": false,
+               "why": "Normal for a 4-month-old. A flat fontanel shows his IV fluid is keeping him hydrated while NPO; a sunken one would suggest dehydration."},
+              {"text": "Five wet diapers in the past 12 hours", "flag": false,
+               "why": "Normal urine output for an infant on IV fluids. His circulation and hydration are fine; the problem is his airway and breathing."},
+              {"text": "Capillary refill 2 seconds; lips pink between cries", "flag": false,
+               "why": "Normal perfusion for an infant. Central cyanosis would be a late, more dangerous sign of hypoxemia."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Suction both nostrils, then reassess his SpO2 and work of breathing",
+                "Increase the high-flow rate to 15 L/min without an order",
+                "Give an albuterol nebulizer from the unit stock",
+                "Offer a bottle to settle him and recheck in 30 minutes"
+              ],
+              "why": "Nasal suction clears the blocked airway of an infant who breathes through his nose and often raises SpO2 within minutes; if it stays below 90% or FiO2 nears 50%, call the provider. Albuterol is tempting but is not recommended for bronchiolitis and needs an order; feeding at RR 72 risks aspiration."
+            }
+          },
+          "map": "map_bronchiolitis"
+        },
+        {
+          "bed": "Bed 7",
+          "name": "Isla Moreno, 20 months",
+          "problem": "Dehydration from gastroenteritis on IV fluids",
+          "handover": {
+            "s": "Isla Moreno, 20 months, admitted at 0100 with dehydration from gastroenteritis, has not had a wet diaper since 2300 in the ED.",
+            "b": "She has had 2 days of vomiting and diarrhea and weighs 11.0 kg, down from 11.8 kg last week. She had a 20 mL/kg normal saline bolus (220 mL) in the ED and now has D5 0.9% sodium chloride at 63 mL/h, with potassium chloride 20 mEq/L to be added once she voids.",
+            "a": "At 0600: HR 148, capillary refill 3 seconds, lips dry, sleepy but wakes to voice, BP 92/58. She vomited once at 0400 and had three watery stools; sodium 136 mEq/L, potassium 3.4 mEq/L, bicarbonate 17 mEq/L.",
+            "r": "See her early and check her diaper and perfusion: she may need another bolus. Do not add the potassium until she has voided."
+          },
+          "tier": "circulation",
+          "why": "She is still hypovolemic after one bolus, with no urine for 8 hours: a circulation problem that comes right after Noah's worsening breathing and before the two stable children.",
+          "round": {
+            "setting": "0730 assessment",
+            "findings": [
+              {"text": "Diaper dry at 0730: no urine for 8.5 hours", "flag": true, "critical": true,
+               "why": "Fluid is going in and no urine is coming out: her kidneys are still underperfused after the bolus. The provider needs to know now."},
+              {"text": "HR 146/min", "flag": true,
+               "why": "Above the toddler range of about 98-140/min. With a dry diaper, it shows the bolus has not restored her circulating volume."},
+              {"text": "Capillary refill 3 seconds; hands cool", "flag": true,
+               "why": "Refill over 2 seconds and cool hands show her body is shunting blood away from the skin to protect vital organs."},
+              {"text": "BP 92/58", "flag": false,
+               "why": "Normal for a toddler. Children hold their blood pressure until late in shock, so a normal value here does not cancel the other signs."},
+              {"text": "RR 30/min, unlabored", "flag": false,
+               "why": "Normal for a toddler (about 22-37/min). Fast, deep breathing would suggest her metabolic acidosis is worsening."},
+              {"text": "Temperature 99.0 °F (37.2 °C)", "flag": false,
+               "why": "Normal for a toddler. Fever would add to her fluid losses, but she has none."},
+              {"text": "IV in the left hand: no swelling, pump running at 63 mL/h", "flag": false,
+               "why": "The line works and the rate matches the order, so the problem is her fluid deficit, not the IV."},
+              {"text": "Mother says Isla kept down 30 mL of oral rehydration solution at 0700", "flag": false,
+               "why": "A good sign to build on with small, frequent sips, but oral fluid alone will not correct her deficit this morning."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Report no urine for 8.5 hours, HR 146 and refill 3 seconds to the provider",
+                "Add the potassium chloride to her IV bag",
+                "Increase the IV pump to 120 mL/h to catch up",
+                "Encourage apple juice and recheck her diaper in 2 hours"
+              ],
+              "why": "She is in compensated hypovolemia after one bolus; the provider will likely order a second 20 mL/kg isotonic bolus. Adding potassium is tempting because it is ordered, but the order depends on voiding: potassium without urine output risks hyperkalemia. Changing the rate without an order is outside scope."
+            }
+          },
+          "lesson": "pediatric_dehydration",
+          "ward": "peds_dehydration"
+        },
+        {
+          "bed": "Bed 11",
+          "name": "Jayden Okafor, 8",
+          "problem": "Sickle cell pain crisis on a morphine PCA",
+          "handover": {
+            "s": "Jayden Okafor, 8, with sickle cell disease (HbSS), is on day 2 of a pain crisis in his legs and lower back.",
+            "b": "He weighs 26 kg and has a morphine PCA with no basal rate, IV fluids at 100 mL/h and incentive spirometry ordered 10 breaths every hour while awake. He has used the spirometer only twice since admission.",
+            "a": "His pain fell from 8/10 at 1800 to 3/10 at 0600. At 0600: temperature 99.3 °F (37.4 °C), HR 100, RR 20, SpO2 96% on room air, awake and talking.",
+            "r": "Keep his pain controlled so he can breathe deeply, and push the spirometer. Watch his breathing, temperature and SpO2 closely."
+          },
+          "tier": "actualStable",
+          "why": "His crisis is responding and his vital signs are normal, but a child on an opioid PCA at risk of acute chest syndrome is seen before the teenager whose discharge is planned.",
+          "round": {
+            "setting": "0800 assessment",
+            "findings": [
+              {"text": "Pain 3/10 in both legs on the 0-10 scale", "flag": false,
+               "why": "Controlled: the PCA is working. An 8-year-old can use a numeric pain scale reliably."},
+              {"text": "Shallow breaths; says deep breaths hurt his back; spirometer reaches 500 mL of a 1,000 mL goal", "flag": true, "critical": true,
+               "why": "Splinting causes atelectasis and hypoxia, which trigger sickling in the lungs: acute chest syndrome. Treat his back pain and coach the spirometer now."},
+              {"text": "Mother says she pressed his PCA button twice overnight while he slept", "flag": true,
+               "why": "Only the child presses a PCA button. Proxy dosing removes the safety check of a sleepy child not pressing and can cause oversedation and slow breathing."},
+              {"text": "HR 98/min", "flag": false,
+               "why": "Normal for a school-age child (about 75-118/min). His pain is not driving his heart rate up."},
+              {"text": "RR 22/min", "flag": false,
+               "why": "Normal for a school-age child (about 18-25/min); a slow rate would suggest too much opioid. Depth, not rate, is his problem."},
+              {"text": "SpO2 96% on room air", "flag": false,
+               "why": "Normal and unchanged from 0600. His lungs are still oxygenating well, which is the moment to prevent trouble."},
+              {"text": "Temperature 99.5 °F (37.5 °C)", "flag": false,
+               "why": "Normal. In sickle cell disease, 101.3 °F (38.5 °C) or higher needs urgent review for infection or acute chest syndrome."},
+              {"text": "Sclerae faintly yellow; mother says this is his usual color", "flag": false,
+               "why": "Constant hemolysis in sickle cell disease releases bilirubin, so mildly yellow sclerae are his baseline, not a new problem."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Treat his back pain, then coach 10 spirometer breaths now and every hour",
+                "Let him rest and restart the spirometer once the pain has gone",
+                "Put a cold pack on his lower back to ease the pain",
+                "Show his mother how to press the PCA button when he winces"
+              ],
+              "why": "Deep breaths every hour keep alveoli open and prevent acute chest syndrome, and pain control makes them possible. Waiting until the pain is gone lets atelectasis set in. Cold causes vasoconstriction and more sickling, so use warmth, and only Jayden may press his PCA button."
+            }
+          },
+          "lesson": "sickle_cell_crisis"
+        },
+        {
+          "bed": "Bed 15",
+          "name": "Chloe Garrison, 14",
+          "problem": "New type 1 diabetes, going home today",
+          "handover": {
+            "s": "Chloe Garrison, 14, with newly diagnosed type 1 diabetes, is going home today at 1400 after final teaching.",
+            "b": "She was admitted 3 days ago in DKA, which resolved on day 1. She weighs 50 kg and takes insulin glargine 12 units at 2100 and insulin lispro 1 unit per 15 g of carbohydrate with meals.",
+            "a": "Her glucose was 142 mg/dL at 2100 and 104 mg/dL at 0300, and her vital signs are normal. She has given her own injections correctly twice, and her parents arrive at 0900 for glucagon and sick-day teaching.",
+            "r": "She will check her glucose and give her own lispro for breakfast at 0745; please supervise that dose. Then complete her discharge teaching."
+          },
+          "tier": "actualStable",
+          "why": "Her diabetes is controlled and her discharge is planned, so she is seen last. Going home still needs one careful look.",
+          "round": {
+            "setting": "0830 assessment",
+            "findings": [
+              {"text": "Fingerstick glucose 62 mg/dL; she is sweaty and her hands shake", "flag": true, "critical": true,
+               "why": "Below 70 mg/dL is hypoglycemia, and sweating and tremor are its warning signs. She dosed 4 units of lispro for a 60 g breakfast and ate a quarter of it."},
+              {"text": "HR 92/min", "flag": false,
+               "why": "Normal for an adolescent (about 60-100/min)."},
+              {"text": "RR 16/min", "flag": false,
+               "why": "Normal for an adolescent (about 12-20/min). The deep, fast breathing of her DKA has gone."},
+              {"text": "BP 112/70", "flag": false,
+               "why": "Normal for a 14-year-old. She is not dehydrated now that her DKA has resolved."},
+              {"text": "Temperature 98.4 °F (36.9 °C)", "flag": false,
+               "why": "Normal for an adolescent. No sign of an infection, which would raise her glucose and insulin needs."},
+              {"text": "Gave her own 0745 lispro into her abdomen with correct technique", "flag": false,
+               "why": "A teaching goal met: she can draw up, inject and rotate sites herself."},
+              {"text": "Urine ketones negative this morning", "flag": false,
+               "why": "With insulin she is burning glucose again instead of fat, which confirms her DKA has resolved."},
+              {"text": "Says she is excited to go home and asks when she can play soccer", "flag": false,
+               "why": "Normal for an adolescent focused on friends and sport, and a good opening to teach glucose checks before exercise."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Give 15 g of fast-acting carbohydrate, such as 4 oz of juice, and recheck in 15 minutes",
+                "Give glucagon 1 mg IM now",
+                "Finish the discharge teaching and recheck her glucose before lunch",
+                "Give her a peanut butter sandwich and recheck in an hour"
+              ],
+              "why": "She is alert and can swallow, so the rule of 15 applies: 15 g fast carbohydrate, recheck in 15 minutes, repeat if still under 70 mg/dL, then a snack. Glucagon is for a child who cannot swallow safely, and fat in a sandwich slows sugar absorption. Then tell the provider and reteach dosing."
+            }
+          },
+          "lesson": "dka_mechanism"
+        }
+      ],
+      "tasks": [
+        {"text": "Take hourly vital signs and SpO2 on Noah", "client": "Noah Bennett, 4 months", "rule": "unstable",
+         "why": "It looks like routine UAP work, but Noah is unstable on rising high-flow oxygen. The RN measures and interprets his breathing each hour."},
+        {"text": "Give Isla her IV push ondansetron", "client": "Isla Moreno, 20 months", "rule": "ivPush",
+         "why": "IV push medications stay with the RN, who also checks the IV site and her response."},
+        {"text": "Evaluate Isla's perfusion and urine output after each IV fluid change", "client": "Isla Moreno, 20 months", "rule": "evaluation",
+         "why": "Evaluating response to treatment is RN work, and it decides whether she needs more fluid and when the potassium can go in."},
+        {"text": "Teach Chloe and her parents how to give glucagon", "client": "Chloe Garrison, 14", "rule": "teaching",
+         "why": "New teaching belongs to the RN, who also checks that the family can show it back."},
+        {"text": "Give Jayden his daily oral folic acid", "client": "Jayden Okafor, 8", "rule": "stableMedication",
+         "why": "A routine oral medication for a stable child is within LPN/LVN scope."},
+        {"text": "Reinforce Chloe's teaching on rotating injection sites", "client": "Chloe Garrison, 14", "rule": "reinforceTeaching",
+         "why": "The RN has taught it; an LPN/LVN may reinforce teaching already given."},
+        {"text": "Weigh Isla's diapers and record her intake and output", "client": "Isla Moreno, 20 months", "rule": "intakeOutput",
+         "why": "Measuring and recording is UAP work. The RN interprets the totals and acts on a dry diaper."},
+        {"text": "Help Jayden walk to the bathroom", "client": "Jayden Okafor, 8", "rule": "mobility",
+         "why": "Helping a stable child walk is UAP work and helps his circulation and lungs; the UAP reports any new pain or breathlessness."}
+      ],
+      "event": {
+        "time": "1030",
+        "client": "Jayden Okafor, 8",
+        "title": "My chest hurts",
+        "message": "Jayden's mother calls you: 'He says his chest hurts.' He is sitting up holding his right side, with chest pain 7/10. Temperature 101.8 °F (38.8 °C), HR 132/min, RR 34/min, SpO2 89% on room air, BP 108/66. Crackles at the right lung base; he is awake and frightened.",
+        "options": [
+          "Start oxygen to keep SpO2 at 95% or above and call the rapid response team",
+          "Have him press his PCA button for the chest pain, then reassess",
+          "Give acetaminophen for the fever and recheck in 30 minutes",
+          "Coach 10 incentive spirometer breaths and recheck SpO2 in 15 minutes"
+        ],
+        "why": "Fever, chest pain, new crackles and SpO2 89% in sickle cell disease mean acute chest syndrome. Oxygen treats the hypoxia that drives more sickling, and the team brings a chest x-ray, cultures, antibiotics and possible transfusion. More morphine is tempting, but it treats pain, not hypoxia, and can slow his breathing."
+      },
+      "endHandover": {
+        "client": "Jayden Okafor, 8",
+        "s": "Jayden Okafor, 8, with sickle cell disease, developed acute chest syndrome at 1030: chest pain 7/10, temperature 101.8 °F (38.8 °C), SpO2 89% on room air and crackles at the right base.",
+        "b": "He was admitted yesterday with a pain crisis in his legs and back, on a morphine PCA and IV fluids at 100 mL/h; he weighs 26 kg. He had been splinting and using his spirometer poorly.",
+        "a": "I started oxygen at 2 L/min by nasal cannula and called the rapid response team; his SpO2 is now 96% and RR 26. Chest x-ray shows a new right lower lobe infiltrate; blood cultures were drawn and IV ceftriaxone and azithromycin started. His hemoglobin is 6.8 g/dL, down from 8.1 g/dL, his temperature is 100.6 °F (38.1 °C) after acetaminophen and his chest pain is 4/10.",
+        "r": "Packed red blood cells are ordered; keep him on continuous pulse oximetry and call the provider if SpO2 falls below 95% on oxygen or his breathing works harder. Coach 10 spirometer breaths every hour while awake, and only Jayden presses his PCA button."
+      }
+    }
+  ]
+}

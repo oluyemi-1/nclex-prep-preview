@@ -1,0 +1,219 @@
+{
+  "shifts": [
+    {
+      "id": "shift_mental_health_evening",
+      "title": "Evening shift on an adult mental health unit",
+      "unit": "Adult inpatient mental health unit, 20 beds",
+      "start": "1500",
+      "category": "mental",
+      "summary": "Four clients from the day nurse: one in alcohol withdrawal, one after a suicide attempt, one newly started on an antipsychotic, one going home tomorrow on lithium.",
+      "patients": [
+        {
+          "bed": "Room 2",
+          "name": "Mr. Dawson, 52",
+          "problem": "Alcohol withdrawal, day 2, with a rising CIWA-Ar score",
+          "handover": {
+            "s": "Mr. Dawson's CIWA-Ar score has climbed from 8 at 0600 to 13 at 1000 and 17 at 1400, despite lorazepam 2 mg PO at 1000 and 1400. His next score is due at 1500.",
+            "b": "He drank about a fifth of vodka daily until his last drink at 0200 yesterday, 37 hours ago. He had a withdrawal seizure 3 years ago; thiamine 100 mg PO was given at 0900.",
+            "a": "At 1400 his HR was 108/min and BP 158/94, with a hand tremor and sweating. He was oriented but restless.",
+            "r": "The protocol gives lorazepam 2 mg PO for a score of 10 or more and says to call the provider for a score of 20 or more, hallucinations, disorientation or a seizure. Please see him first; seizure precautions are in place."
+          },
+          "tier": "acuteChange",
+          "why": "His score is rising despite two doses, he is entering the 48-72 hour window for withdrawal delirium and has a seizure history, so a physiological change outranks everyone else.",
+          "round": {
+            "setting": "1515 assessment",
+            "findings": [
+              {"text": "CIWA-Ar score 22", "flag": true, "critical": true,
+               "why": "A score over 20 is severe withdrawal and passes the protocol's call threshold, an hour after a dose that should have lowered it."},
+              {"text": "Picks at the air and says there are insects on the wall; thinks he is in a bus station", "flag": true, "critical": true,
+               "why": "New visual hallucinations with disorientation on day 2 signal withdrawal delirium (delirium tremens), which can kill without medical treatment."},
+              {"text": "HR 118/min, BP 168/98", "flag": true,
+               "why": "Rising heart rate and blood pressure show autonomic hyperactivity getting worse since 1400 (108/min, 158/94)."},
+              {"text": "Temperature 100.2 °F (37.9 °C)", "flag": true,
+               "why": "A new low-grade fever in withdrawal reflects autonomic overactivity and is part of the picture of emerging delirium."},
+              {"text": "RR 20/min, SpO2 97% on room air", "flag": false,
+               "why": "Breathing and oxygenation are adequate, so lorazepam has not depressed his respiration."},
+              {"text": "Capillary glucose 112 mg/dL", "flag": false,
+               "why": "A normal glucose rules out hypoglycemia as the cause of his confusion."},
+              {"text": "Thiamine 100 mg PO given at 0900", "flag": false,
+               "why": "Thiamine protects against Wernicke encephalopathy; it was given on time, so this need is met."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Call the provider now, keep him in sight and keep seizure precautions in place",
+                "Give lorazepam 2 mg PO and recheck the CIWA-Ar score in an hour",
+                "Reorient him and explain that the insects are not real",
+                "Ask the assistant to sit with him and recheck his vital signs in 30 minutes"
+              ],
+              "why": "He meets the protocol's call criteria three ways (score 22, hallucinations, disorientation) and is developing withdrawal delirium, which needs medical treatment such as IV benzodiazepines. Another oral dose by protocol is tempting, but oral doses have already failed and the protocol says to call."
+            }
+          },
+          "lesson": "alcohol_withdrawal_timeline"
+        },
+        {
+          "bed": "Room 5",
+          "name": "Ms. Reyes, 34",
+          "problem": "Major depression, admitted after a suicide attempt",
+          "handover": {
+            "s": "Ms. Reyes is on continuous 1:1 observation after an acetaminophen overdose 4 days ago. She stays in bed and speaks very little.",
+            "b": "She was treated with acetylcysteine on the medical unit and transferred here yesterday; her liver tests are now normal. Sertraline 50 mg daily started 2 days ago.",
+            "a": "She denied suicidal thoughts this morning but would not discuss a plan for going home. She ate about a quarter of her lunch.",
+            "r": "Keep the 1:1 observation in place and reassess her suicide risk this evening, after her sister's visit at 1900."
+          },
+          "tier": "safety",
+          "why": "She is at high risk of a second attempt, a safety priority, but she is physiologically stable and already on 1:1 observation, so she comes after Mr. Dawson's acute change.",
+          "round": {
+            "setting": "1540 assessment; the 1:1 observer hands you a tissue she found in the pillowcase",
+            "findings": [
+              {"text": "The tissue holds two unswallowed sertraline tablets", "flag": true, "critical": true,
+               "why": "Hidden tablets mean she is cheeking medication, which can be stockpiling for another overdose and also stops her treatment."},
+              {"text": "Says quietly, 'I won't be a burden to anyone much longer'", "flag": true, "critical": true,
+               "why": "A statement that she will not be around is a direct warning sign of suicidal intent and must be explored at once."},
+              {"text": "Flat affect, answers in one or two words", "flag": false,
+               "why": "Flat affect and little speech are expected in major depression and match the morning report."},
+              {"text": "Ate about a quarter of her lunch", "flag": false,
+               "why": "Poor appetite is a known symptom of depression and was reported at handover; track it, but it is not urgent."},
+              {"text": "HR 76/min, BP 112/70", "flag": false,
+               "why": "Her vital signs are normal; the risk here is behavioral, not physiological."},
+              {"text": "ALT 32 U/L this morning", "flag": false,
+               "why": "A normal ALT shows her liver has recovered from the acetaminophen overdose."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Ask her directly whether she is thinking of killing herself and how she would do it",
+                "Remind her how upset her sister would be if she died",
+                "Ask the provider to raise her sertraline dose",
+                "Document the tablets and mention them at the end of the shift"
+              ],
+              "why": "Asking directly about suicidal thoughts and a plan does not plant the idea; it measures her risk and guides the next steps, such as a room search and telling the provider. Appealing to her sister's feelings is tempting but adds guilt and blocks honest talk."
+            }
+          },
+          "lesson": "suicide_risk_safety",
+          "map": "map_major_depression"
+        },
+        {
+          "bed": "Room 9",
+          "name": "Mr. Asante, 24",
+          "problem": "First episode of schizophrenia, started on haloperidol yesterday",
+          "handover": {
+            "s": "Mr. Asante is a person living with schizophrenia in his first episode, admitted 3 days ago. He started haloperidol 5 mg PO twice daily yesterday at 0900 and has had three doses.",
+            "b": "He has no previous antipsychotic treatment. Benztropine 2 mg IM once is ordered as needed for acute dystonia.",
+            "a": "He hears voices commenting on what he does, with no commands, and he has stayed calm all day. He attended the 1400 group and is on every-15-minute checks.",
+            "r": "His next haloperidol dose is due at 2100. Watch for side effects, since he is new to the drug."
+          },
+          "tier": "actualStable",
+          "why": "He has an active illness but is calm and stable, so he comes after the two clients with urgent risks; his newness to haloperidol is the reason to keep watching him.",
+          "round": {
+            "setting": "1610 assessment",
+            "findings": [
+              {"text": "Says the voices 'got louder this afternoon'", "flag": true, "critical": true,
+               "why": "A change in hallucinations needs their content assessed now: voices that start giving commands can drive harm to self or others."},
+              {"text": "Moves his neck, jaw and eyes freely; no tremor or stiffness", "flag": false,
+               "why": "No extrapyramidal signs yet; this baseline matters because young men new to haloperidol are at highest risk of acute dystonia."},
+              {"text": "Temperature 98.4 °F (36.9 °C)", "flag": false,
+               "why": "A normal temperature is reassuring on an antipsychotic, where fever with rigidity would suggest neuroleptic malignant syndrome."},
+              {"text": "BP 118/74 sitting, 112/70 standing", "flag": false,
+               "why": "A drop of only 6 mm Hg on standing is not orthostatic hypotension, so his fall risk from haloperidol is low for now."},
+              {"text": "Sat through 20 minutes of the 1400 group", "flag": false,
+               "why": "Joining a group for 20 minutes is good progress for someone in a first episode."},
+              {"text": "Ate about three quarters of his lunch", "flag": false,
+               "why": "His intake is adequate, which tells you the voices are not stopping him from eating."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Ask him what the voices are saying and whether they tell him to do anything",
+                "Tell him the voices are not real and that he should ignore them",
+                "Suggest he rests alone in his room until dinner",
+                "Ask the provider to give his 2100 haloperidol dose early"
+              ],
+              "why": "Asking about the content screens for command hallucinations, the dangerous kind, and shows you take his experience seriously. Telling him the voices are not real argues with the hallucination and ends the conversation without finding out whether he is safe."
+            }
+          },
+          "lesson": "schizophrenia_antipsychotics",
+          "map": "map_schizophrenia"
+        },
+        {
+          "bed": "Room 12",
+          "name": "Ms. Whitfield, 46",
+          "problem": "Bipolar I disorder on lithium, going home tomorrow",
+          "handover": {
+            "s": "Ms. Whitfield is going home tomorrow morning after 12 days on the unit. Her mood has been stable for a week.",
+            "b": "She was admitted with mania and takes lithium carbonate 600 mg PO at 0800 and 2000.",
+            "a": "Her lithium level this morning was 0.9 mEq/L, sodium 139 mEq/L and creatinine 0.8 mg/dL. She is sleeping 7 hours a night and is calm.",
+            "r": "Her discharge teaching is done; she would benefit from going over the lithium points again tonight."
+          },
+          "tier": "potential",
+          "why": "She is the most stable client, with a therapeutic level and a discharge plan; her risks are potential, so she is seen last.",
+          "round": {
+            "setting": "1640 assessment",
+            "findings": [
+              {"text": "Has had four watery stools since 1200 and feels nauseated", "flag": true, "critical": true,
+               "why": "Diarrhea and nausea are early signs of lithium toxicity, and fluid and sodium loss make the kidneys keep more lithium, so the level can climb fast."},
+              {"text": "Fine tremor of both hands when she holds them out", "flag": false,
+               "why": "A fine hand tremor is a common, expected effect at therapeutic levels; a coarse tremor would be the warning."},
+              {"text": "Lithium level 0.9 mEq/L this morning", "flag": false,
+               "why": "0.9 mEq/L sits inside the usual maintenance range of 0.6-1.2 mEq/L."},
+              {"text": "HR 78/min, BP 118/76", "flag": false,
+               "why": "Normal vital signs show she is not yet dehydrated enough to affect her circulation."},
+              {"text": "Calm, talks about staying with her sister after discharge", "flag": false,
+               "why": "A calm mood and a realistic plan show her mania has settled and support discharge."},
+              {"text": "Drank about 2.5 L of fluid yesterday", "flag": false,
+               "why": "Steady intake of 2-3 L a day is what lithium teaching asks for, because it keeps the level stable."}
+            ],
+            "next": {
+              "prompt": "What do you do first?",
+              "options": [
+                "Report the diarrhea and nausea to the provider and ask about a lithium level before the 2000 dose",
+                "Encourage her to drink more water and recheck her in the morning",
+                "Tell her that loose stools are common on lithium and continue the discharge plan",
+                "Advise her to cut down on salt until the diarrhea stops"
+              ],
+              "why": "New GI symptoms can mean her level is rising, so the provider needs to know before another 600 mg dose, and a level will settle it. Pushing fluids and waiting is tempting but leaves the 2000 dose going in blind; cutting salt would raise the level further."
+            }
+          },
+          "lesson": "lithium_sodium_balance",
+          "map": "map_bipolar_disorder"
+        }
+      ],
+      "tasks": [
+        {"text": "Take Mr. Dawson's hourly vital signs and CIWA-Ar score", "client": "Mr. Dawson, 52", "rule": "unstable",
+         "why": "This looks like routine vital signs, but he is unstable and the CIWA-Ar score is an assessment that judges orientation and hallucinations and decides treatment, so it stays with the RN."},
+        {"text": "Stay with Ms. Reyes on continuous 1:1 observation and report anything she says about harming herself", "client": "Ms. Reyes, 34", "rule": "observation",
+         "why": "Continuous observation is a safety task a trained UAP can carry out, as long as the RN states exactly what to report and keeps assessing her risk."},
+        {"text": "Do every-15-minute checks on Mr. Asante and report any stiffness, odd posture or distress", "client": "Mr. Asante, 24", "rule": "observation",
+         "why": "Scheduled safety checks are UAP work; telling the assistant what to report (new muscle spasm, fear, trouble speaking) turns them into early warning."},
+        {"text": "Record Ms. Whitfield's fluid intake, output and number of stools", "client": "Ms. Whitfield, 46", "rule": "intakeOutput",
+         "why": "Measuring and recording intake and output is UAP work; the RN interprets the totals against her lithium risk."},
+        {"text": "Give Ms. Reyes her 2100 oral medications and check her mouth after each dose", "client": "Ms. Reyes, 34", "rule": "stableMedication",
+         "why": "An LPN/LVN can give scheduled oral medications to a physiologically stable client; a mouth check matters because she has been cheeking tablets."},
+        {"text": "Go over Ms. Whitfield's lithium teaching again: fluids, salt and signs of toxicity", "client": "Ms. Whitfield, 46", "rule": "reinforceTeaching",
+         "why": "The RN gave the discharge teaching; an LPN/LVN can reinforce teaching already given, and the RN evaluates what she has learned."},
+        {"text": "Reassess Ms. Reyes's suicide risk after her sister's visit", "client": "Ms. Reyes, 34", "rule": "assessment",
+         "why": "Suicide risk assessment is an RN responsibility that cannot be delegated, and a family visit can change her risk either way."}
+      ],
+      "event": {
+        "time": "1815",
+        "client": "Mr. Asante, 24",
+        "title": "The 15-minute check",
+        "message": "The assistant calls you to Mr. Asante's room. His head is pulled hard to the right, his eyes are fixed upward, and he says 'my tongue is thick' in slurred words, looking terrified. HR 104/min, BP 130/82, RR 20, SpO2 98% on room air, no stridor, Temperature 98.6 °F (37.0 °C). His arms and legs move freely, with no rigidity.",
+        "options": [
+          "Give the PRN benztropine 2 mg IM, stay with him and watch his airway",
+          "Hold tonight's haloperidol dose and recheck him in an hour",
+          "Explain that this is anxiety and coach him in slow breathing",
+          "Call a rapid response for neuroleptic malignant syndrome and start cooling"
+        ],
+        "why": "A twisted neck, eyes fixed upward and a thick tongue a day after starting haloperidol is acute dystonia. IM benztropine relieves it within minutes, and you stay because the spasm can reach the larynx. NMS is tempting, but it needs fever, rigidity and unstable vital signs, which he does not have."
+      },
+      "endHandover": {
+        "client": "Mr. Asante, 24",
+        "s": "Mr. Asante, 24, had an acute dystonic reaction at 1815: his neck pulled to the right, his eyes fixed upward and his tongue felt thick. I gave benztropine 2 mg IM at 1820 and stayed with him.",
+        "b": "He is a person living with schizophrenia in his first episode. Haloperidol 5 mg PO twice daily started yesterday, and he had his third dose at 0900 today.",
+        "a": "By 1845 his neck, eyes and jaw had relaxed and his speech was clear; he had no stridor at any point, SpO2 98%, HR 88/min, Temperature 98.6 °F (37.0 °C). He was frightened and asked if it will happen again, so I explained it is a known, treatable side effect.",
+        "r": "The provider continued haloperidol with benztropine 1 mg PO twice daily and will review the antipsychotic in the morning. Please watch for spasm returning, especially throat tightness or trouble swallowing; report any fever or muscle rigidity at once. Keep the every-15-minute checks going."
+      }
+    }
+  ]
+}
