@@ -131919,8 +131919,6 @@ k.c=a5*0.035
 k.r=B.db(l.r).gh()
 a9.cN(n,2.9845130209103035,2.5132741228718345,!1,k)
 o.restore()
-B.k_(a9,"RV",a7.$2(0.5,0.295),A.J,10,A.bf)
-B.k_(a9,"LV",a7.$2(0.615,0.455),A.J,10,A.bf)
 n=A.xp.gcu()
 n=B.a1(n,B.M(n).j("ai.E"))
 k=n.length
@@ -131941,7 +131939,9 @@ a2.c=f?q:1
 a2.r=(f?A.oF:A.ea.B(0.45)).gh()
 a3=a2.A()
 o.drawLine.apply(o,[b,a0,b+(c-b)*a1,a0+(a-a0)*a1,a3])
-a3.delete()}q=A.xp.gcu()
+a3.delete()}B.k_(a9,"RV",a7.$2(0.5,0.295),A.J,10,A.bf)
+B.k_(a9,"LV",a7.$2(0.615,0.455),A.J,10,A.bf)
+q=A.xp.gcu()
 q=B.a1(q,B.M(q).j("ai.E"))
 n=q.length
 i=0
