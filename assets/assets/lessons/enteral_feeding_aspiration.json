@@ -250,13 +250,13 @@
         "stem": "A client has a nasogastric feeding tube whose position was confirmed by x-ray yesterday. Before giving an intermittent feeding, which action best checks that the tube is still in the stomach?",
         "options": [
           {
+            "text": "Inject 10 mL of air and listen over the stomach for a whoosh",
+            "explanation": "This check is familiar but unreliable. Injected air can be heard over the stomach even when the tube tip sits in the esophagus or lung."
+          },
+          {
             "text": "Confirm the external length mark is unchanged and test the pH of the aspirate",
             "correct": true,
             "explanation": "An unchanged mark shows the tube has not migrated, and an aspirate pH of 5 or less is consistent with stomach contents. Together they are the recommended bedside checks."
-          },
-          {
-            "text": "Inject 10 mL of air and listen over the stomach for a whoosh",
-            "explanation": "This check is familiar but unreliable. Injected air can be heard over the stomach even when the tube tip sits in the esophagus or lung."
           },
           {
             "text": "Place the end of the tube in a cup of water and watch for bubbles",
@@ -302,13 +302,13 @@
         "stem": "A client receives an intermittent bolus feeding through a gastrostomy tube. Which instruction should the nurse give assistive personnel after the feeding is finished?",
         "options": [
           {
+            "text": "Lower the bed flat so the client can rest",
+            "explanation": "Rest is reasonable, but lying flat with a full stomach is when reflux and aspiration are most likely."
+          },
+          {
             "text": "Keep the head of the bed raised at least 30 degrees for 30 to 60 minutes",
             "correct": true,
             "explanation": "The stomach is fullest right after a bolus. Staying upright lets it empty while gravity keeps formula out of the esophagus and airway."
-          },
-          {
-            "text": "Lower the bed flat so the client can rest",
-            "explanation": "Rest is reasonable, but lying flat with a full stomach is when reflux and aspiration are most likely."
           },
           {
             "text": "Turn the client onto the left side, flat, for an hour",

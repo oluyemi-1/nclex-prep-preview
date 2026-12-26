@@ -211,9 +211,9 @@
         "stem": "A client with chronic kidney disease has a potassium of 6.6 mEq/L. Which ECG change should the nurse expect first?",
         "options": [
           {
-            "text": "Tall, peaked T waves",
-            "correct": true,
-            "explanation": "Peaked T waves are usually the earliest ECG change of hyperkalemia, because repolarization speeds up."
+            "text": "ST elevation in two neighboring leads",
+            "correct": false,
+            "explanation": "ST elevation in related leads suggests heart muscle injury such as a myocardial infarction, not an electrolyte problem."
           },
           {
             "text": "Prominent U waves",
@@ -221,9 +221,9 @@
             "explanation": "U waves point to LOW potassium. Hypokalemia flattens the T wave and brings out a U wave, the opposite pattern."
           },
           {
-            "text": "ST elevation in two neighboring leads",
-            "correct": false,
-            "explanation": "ST elevation in related leads suggests heart muscle injury such as a myocardial infarction, not an electrolyte problem."
+            "text": "Tall, peaked T waves",
+            "correct": true,
+            "explanation": "Peaked T waves are usually the earliest ECG change of hyperkalemia, because repolarization speeds up."
           },
           {
             "text": "A short PR interval with a fast rate",

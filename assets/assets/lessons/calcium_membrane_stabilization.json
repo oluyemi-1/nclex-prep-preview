@@ -199,9 +199,9 @@
         "stem": "A client with a potassium of 7.0 mEq/L and wide QRS complexes receives IV calcium gluconate. Thirty minutes later, which finding should the nurse expect?",
         "options": [
           {
-            "text": "The ECG improves while the potassium level stays about the same",
-            "correct": true,
-            "explanation": "Calcium stabilizes the heart muscle membrane, so the rhythm improves, but the potassium level is unchanged."
+            "text": "The client develops hypokalemia",
+            "correct": false,
+            "explanation": "Calcium cannot cause hypokalemia, because it does not change the potassium level."
           },
           {
             "text": "The potassium has fallen to about 5.0 mEq/L",
@@ -214,9 +214,9 @@
             "explanation": "Calcium only buys time. Without shifting or removing potassium, the danger returns as the calcium wears off."
           },
           {
-            "text": "The client develops hypokalemia",
-            "correct": false,
-            "explanation": "Calcium cannot cause hypokalemia, because it does not change the potassium level."
+            "text": "The ECG improves while the potassium level stays about the same",
+            "correct": true,
+            "explanation": "Calcium stabilizes the heart muscle membrane, so the rhythm improves, but the potassium level is unchanged."
           }
         ]
       },
@@ -228,9 +228,9 @@
         "stem": "Which statement about IV calcium gluconate for hyperkalemia is accurate?",
         "options": [
           {
-            "text": "It stabilizes the heart muscle membrane so abnormal firing is less likely",
-            "correct": true,
-            "explanation": "Correct. It raises the threshold potential and restores the gap between resting and threshold."
+            "text": "It can be pushed rapidly through any IV line",
+            "correct": false,
+            "explanation": "Calcium is given slowly with cardiac monitoring. It irritates veins and tissue, and a rapid push can cause bradycardia and low blood pressure."
           },
           {
             "text": "It binds potassium in the gut so it can be excreted",
@@ -243,9 +243,9 @@
             "explanation": "That is how insulin with dextrose, and albuterol, work. Calcium leaves potassium where it is."
           },
           {
-            "text": "It can be pushed rapidly through any IV line",
-            "correct": false,
-            "explanation": "Calcium is given slowly with cardiac monitoring. It irritates veins and tissue, and a rapid push can cause bradycardia and low blood pressure."
+            "text": "It stabilizes the heart muscle membrane so abnormal firing is less likely",
+            "correct": true,
+            "explanation": "Correct. It raises the threshold potential and restores the gap between resting and threshold."
           }
         ]
       },

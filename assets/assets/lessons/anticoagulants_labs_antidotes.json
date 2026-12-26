@@ -229,9 +229,9 @@
         "stem": "A client on a heparin infusion has an aPTT of 112 seconds (control 30 seconds) and is oozing blood from the gums. The infusion has been stopped. Which medication should the nurse prepare?",
         "options": [
           {
-            "text": "Protamine sulfate",
-            "correct": true,
-            "explanation": "Protamine binds heparin and neutralizes it within minutes. The aPTT is nearly 4 times the control, well above the 1.5 to 2.5 target."
+            "text": "Idarucizumab",
+            "correct": false,
+            "explanation": "Idarucizumab is an antibody made to bind dabigatran only. It has no effect on heparin."
           },
           {
             "text": "Vitamin K (phytonadione)",
@@ -239,9 +239,9 @@
             "explanation": "Vitamin K reverses warfarin by helping the liver make new clotting factors. It does not neutralize heparin, which acts through antithrombin."
           },
           {
-            "text": "Idarucizumab",
-            "correct": false,
-            "explanation": "Idarucizumab is an antibody made to bind dabigatran only. It has no effect on heparin."
+            "text": "Protamine sulfate",
+            "correct": true,
+            "explanation": "Protamine binds heparin and neutralizes it within minutes. The aPTT is nearly 4 times the control, well above the 1.5 to 2.5 target."
           },
           {
             "text": "Andexanet alfa",
@@ -258,14 +258,14 @@
         "stem": "A client with atrial fibrillation takes warfarin, and today's INR is 2.4. The client asks about eating salads. Which response by the nurse is best?",
         "options": [
           {
-            "text": "\"Keep the amount of leafy greens you eat about the same each day.\"",
-            "correct": true,
-            "explanation": "Leafy greens are rich in vitamin K. A steady intake keeps the INR steady, and the warfarin dose is set around the usual diet."
-          },
-          {
             "text": "\"Stop eating all green leafy vegetables while on warfarin.\"",
             "correct": false,
             "explanation": "Strict avoidance is not needed, and stopping suddenly would raise the INR. Consistency is the goal."
+          },
+          {
+            "text": "\"Keep the amount of leafy greens you eat about the same each day.\"",
+            "correct": true,
+            "explanation": "Leafy greens are rich in vitamin K. A steady intake keeps the INR steady, and the warfarin dose is set around the usual diet."
           },
           {
             "text": "\"Eat extra spinach on days you feel you are bruising.\"",
@@ -287,14 +287,14 @@
         "stem": "The nurse teaches a client starting apixaban. Which statement shows that more teaching is needed?",
         "options": [
           {
-            "text": "\"I will take ibuprofen when my arthritis flares up.\"",
-            "correct": true,
-            "explanation": "NSAIDs such as ibuprofen impair platelets and irritate the stomach, so they raise the bleeding risk. The client should ask the provider about a safer pain reliever."
-          },
-          {
             "text": "\"I will switch to an electric razor.\"",
             "correct": false,
             "explanation": "This is correct teaching. An electric razor reduces cuts."
+          },
+          {
+            "text": "\"I will take ibuprofen when my arthritis flares up.\"",
+            "correct": true,
+            "explanation": "NSAIDs such as ibuprofen impair platelets and irritate the stomach, so they raise the bleeding risk. The client should ask the provider about a safer pain reliever."
           },
           {
             "text": "\"I will tell my dentist that I take a blood thinner.\"",

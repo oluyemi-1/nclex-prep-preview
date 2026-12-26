@@ -300,9 +300,9 @@
         "stem": "Which action should the nurse avoid for a client with increased ICP?",
         "options": [
           {
-            "text": "Positioning the client with the hips flexed to 90 degrees",
-            "correct": true,
-            "explanation": "Sharp hip flexion raises abdominal and chest pressure and slows venous drainage from the brain, which raises ICP."
+            "text": "Keeping the neck in a neutral, midline position",
+            "correct": false,
+            "explanation": "A midline neck keeps the jugular veins open. This is correct care."
           },
           {
             "text": "Keeping the head of the bed at 30 degrees",
@@ -315,9 +315,9 @@
             "explanation": "Preventing straining stops ICP from spiking, so this is appropriate."
           },
           {
-            "text": "Keeping the neck in a neutral, midline position",
-            "correct": false,
-            "explanation": "A midline neck keeps the jugular veins open. This is correct care."
+            "text": "Positioning the client with the hips flexed to 90 degrees",
+            "correct": true,
+            "explanation": "Sharp hip flexion raises abdominal and chest pressure and slows venous drainage from the brain, which raises ICP."
           }
         ]
       },

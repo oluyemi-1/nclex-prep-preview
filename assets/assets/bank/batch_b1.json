@@ -191,13 +191,13 @@
       "difficulty": 1,
       "stem": "A client says, \"I am terrified that the biopsy will show cancer.\" Which response by the nurse is best?",
       "options": [
-        "\"Tell me what worries you most about the biopsy result.\"",
-        "\"You should try not to think about it.\"",
         "\"Everything will probably be fine.\"",
+        "\"You should try not to think about it.\"",
+        "\"Tell me what worries you most about the biopsy result.\"",
         "\"I know exactly how you feel.\""
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "An open-ended response explores the client's concern without false reassurance or shifting focus."
     },
@@ -318,12 +318,12 @@
       "stem": "An arterial blood gas shows pH 7.30, PaCO2 52 mm Hg, and HCO3- 24 mEq/L. How should the nurse interpret these results?",
       "options": [
         "Metabolic acidosis",
-        "Respiratory acidosis",
+        "Respiratory alkalosis",
         "Metabolic alkalosis",
-        "Respiratory alkalosis"
+        "Respiratory acidosis"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "The pH is acidotic and PaCO2 is elevated while bicarbonate is normal, indicating uncompensated respiratory acidosis."
     },
@@ -1244,12 +1244,12 @@
       "stem": "Which finding is expected in early hypovolemic shock?",
       "options": [
         "Bradycardia with bounding pulses",
-        "Tachycardia with cool skin and decreasing urine output",
+        "Polyuria with slow pulse",
         "Hypertension with warm dry skin in every case",
-        "Polyuria with slow pulse"
+        "Tachycardia with cool skin and decreasing urine output"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Compensatory sympathetic activation commonly causes tachycardia and peripheral vasoconstriction; renal perfusion and urine output fall."
     },
@@ -1265,12 +1265,12 @@
       "stem": "A client has facial burns, soot around the mouth, and hoarseness after a house fire. Which action is the priority?",
       "options": [
         "Delay airway assessment until edema develops",
-        "Prepare for early airway management",
+        "Give oral fluids immediately",
         "Apply lotion to the burns",
-        "Give oral fluids immediately"
+        "Prepare for early airway management"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Facial burns, soot, and hoarseness suggest inhalation injury; airway edema can progress rapidly, so early airway management is critical."
     },
@@ -1501,13 +1501,13 @@
       "difficulty": 1,
       "stem": "A 24-year-old client reports crushing substernal chest pressure with diaphoresis and nausea. Which action has the highest priority?",
       "options": [
-        "Rapidly assess vital signs and initiate the facility's acute chest-pain/ACS protocol",
+        "Offer food",
         "Encourage ambulation",
         "Schedule discharge teaching",
-        "Offer food"
+        "Rapidly assess vital signs and initiate the facility's acute chest-pain/ACS protocol"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Possible acute coronary syndrome requires immediate assessment and time-sensitive emergency management."
     },
@@ -2349,12 +2349,12 @@
       "stem": "A 67-year-old client has hematemesis, dizziness, and a blood pressure of 84/50 mm Hg. Which action is the priority?",
       "options": [
         "Administer a laxative",
-        "Support circulation and activate urgent evaluation for hemorrhage",
+        "Offer clear liquids",
         "Ambulate the client",
-        "Offer clear liquids"
+        "Support circulation and activate urgent evaluation for hemorrhage"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Hematemesis with hypotension indicates possible hemorrhagic shock; circulation and emergency stabilization are priorities."
     },
@@ -2369,13 +2369,13 @@
       "difficulty": 3,
       "stem": "A client says, 'Everyone would be better off without me.' What should the nurse do first?",
       "options": [
-        "Ask directly about suicidal thoughts, plan, means, and intent",
+        "Leave the client alone to rest",
         "Promise to keep the statement secret",
         "Change the subject to reduce anxiety",
-        "Leave the client alone to rest"
+        "Ask directly about suicidal thoughts, plan, means, and intent"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Direct suicide assessment is necessary and does not increase suicidal behavior; safety planning follows the risk assessment."
     },
@@ -3345,13 +3345,13 @@
       "difficulty": 2,
       "stem": "A 45-year-old client has facial burns, soot around the mouth, and hoarseness after a house fire. Which action is the priority?",
       "options": [
-        "Prepare for early airway management",
-        "Delay airway assessment until edema develops",
         "Give oral fluids immediately",
+        "Delay airway assessment until edema develops",
+        "Prepare for early airway management",
         "Apply lotion to the burns"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Facial burns, soot, and hoarseness suggest inhalation injury; airway edema can progress rapidly, so early airway management is critical."
     },
@@ -3918,13 +3918,13 @@
       "difficulty": 2,
       "stem": "A 45-year-old client develops sudden facial droop, arm weakness, and speech difficulty. Which action should the nurse take first?",
       "options": [
-        "Activate the stroke response and determine the last-known-well time",
+        "Give oral fluids",
         "Administer a sedative",
         "Allow the client to sleep",
-        "Give oral fluids"
+        "Activate the stroke response and determine the last-known-well time"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Acute focal neurologic deficits require immediate stroke activation; last-known-well time guides time-sensitive treatment eligibility."
     },
@@ -4056,12 +4056,12 @@
       "stem": "A 24-year-old client suddenly develops severe dyspnea, hypotension, and absent breath sounds on one side. Which complication should the nurse suspect?",
       "options": [
         "Chronic bronchitis",
-        "Tension pneumothorax",
+        "Stable atelectasis",
         "Pleural effusion",
-        "Stable atelectasis"
+        "Tension pneumothorax"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Severe respiratory distress, hypotension, and unilateral absent breath sounds are emergency cues for tension pneumothorax."
     },
@@ -4315,12 +4315,12 @@
       "stem": "A 58-year-old client develops sudden facial droop, arm weakness, and speech difficulty. Which action should the nurse take first?",
       "options": [
         "Give oral fluids",
-        "Activate the stroke response and determine the last-known-well time",
+        "Administer a sedative",
         "Allow the client to sleep",
-        "Administer a sedative"
+        "Activate the stroke response and determine the last-known-well time"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Acute focal neurologic deficits require immediate stroke activation; last-known-well time guides time-sensitive treatment eligibility."
     },
@@ -4795,13 +4795,13 @@
       "caseStep": 3,
       "stem": "Which complication is the nurse most concerned about?",
       "options": [
-        "Seizure and maternal/fetal deterioration",
+        "Seasonal allergies",
         "Dental caries",
         "Mild constipation",
-        "Seasonal allergies"
+        "Seizure and maternal/fetal deterioration"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Severe preeclampsia can progress to eclampsia and other life-threatening complications."
     },

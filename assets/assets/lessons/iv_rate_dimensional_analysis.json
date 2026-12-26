@@ -235,9 +235,9 @@
         "stem": "The nurse must infuse 500 mL over 4 hours by gravity, with tubing that delivers 20 gtt/mL. How many drops per minute?",
         "options": [
           {
-            "text": "42 gtt/min",
-            "correct": true,
-            "explanation": "500 mL over 4 hours is 125 mL/h. 125 times 20, divided by 60, is 41.7, which rounds to 42 drops per minute."
+            "text": "31 gtt/min",
+            "correct": false,
+            "explanation": "This uses a 15 drop factor. Always use the factor printed on the tubing being used, here 20."
           },
           {
             "text": "125 gtt/min",
@@ -250,9 +250,9 @@
             "explanation": "This multiplies by the drop factor but forgets to divide by 60 minutes. A rate that high would empty the bag in minutes."
           },
           {
-            "text": "31 gtt/min",
-            "correct": false,
-            "explanation": "This uses a 15 drop factor. Always use the factor printed on the tubing being used, here 20."
+            "text": "42 gtt/min",
+            "correct": true,
+            "explanation": "500 mL over 4 hours is 125 mL/h. 125 times 20, divided by 60, is 41.7, which rounds to 42 drops per minute."
           }
         ]
       }
@@ -293,14 +293,14 @@
         "stem": "An antibiotic of 50 mL is to infuse over 20 minutes by pump. What rate should the nurse program?",
         "options": [
           {
-            "text": "150 mL/h",
-            "correct": true,
-            "explanation": "Pumps run per hour. 50 mL in 20 minutes is 2.5 mL each minute, times 60 is 150 mL/h."
-          },
-          {
             "text": "50 mL/h",
             "correct": false,
             "explanation": "At 50 mL/h the dose would take a full hour, three times longer than ordered."
+          },
+          {
+            "text": "150 mL/h",
+            "correct": true,
+            "explanation": "Pumps run per hour. 50 mL in 20 minutes is 2.5 mL each minute, times 60 is 150 mL/h."
           },
           {
             "text": "2.5 mL/h",

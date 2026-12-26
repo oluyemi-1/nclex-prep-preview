@@ -235,14 +235,14 @@
         "stem": "A 9-month-old with diarrhea is irritable, with dry mucous membranes, few tears, a sunken fontanel and capillary refill of 3 seconds. The infant is taking small sips. Which intervention should the nurse expect?",
         "options": [
           {
-            "text": "Oral rehydration solution, 5 mL every 1 to 2 minutes by syringe",
-            "correct": true,
-            "explanation": "These are signs of moderate dehydration in an infant who can still drink. Small, frequent amounts of oral rehydration solution are the first-line treatment."
-          },
-          {
             "text": "Diluted apple juice as often as the infant will take it",
             "correct": false,
             "explanation": "Juice seems gentle, but its sugar draws water into the bowel and worsens diarrhea, and it has too little sodium."
+          },
+          {
+            "text": "Oral rehydration solution, 5 mL every 1 to 2 minutes by syringe",
+            "correct": true,
+            "explanation": "These are signs of moderate dehydration in an infant who can still drink. Small, frequent amounts of oral rehydration solution are the first-line treatment."
           },
           {
             "text": "Nothing by mouth for 24 hours to rest the bowel",
@@ -264,14 +264,14 @@
         "stem": "A 12-kg toddler being rehydrated produced 36 mL of urine over 4 hours. Which interpretation is correct?",
         "options": [
           {
-            "text": "0.75 mL/kg/h, below the goal of 1 mL/kg/h; report it",
-            "correct": true,
-            "explanation": "36 divided by 12 kilograms, divided by 4 hours, is 0.75. That is below the 1 milliliter per kilogram per hour goal for a child."
-          },
-          {
             "text": "3 mL/kg/h, which is adequate",
             "correct": false,
             "explanation": "This divides by weight but forgets the hours. Urine output goals are per kilogram per hour."
+          },
+          {
+            "text": "0.75 mL/kg/h, below the goal of 1 mL/kg/h; report it",
+            "correct": true,
+            "explanation": "36 divided by 12 kilograms, divided by 4 hours, is 0.75. That is below the 1 milliliter per kilogram per hour goal for a child."
           },
           {
             "text": "0.75 mL/kg/h, adequate because it is above 0.5",

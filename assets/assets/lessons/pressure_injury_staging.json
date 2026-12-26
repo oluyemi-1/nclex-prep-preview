@@ -246,17 +246,17 @@
         "stem": "The nurse assesses the sacrum of a client on bed rest and finds a shallow open wound with a moist, pink wound bed and no slough. How should the nurse document this?",
         "options": [
           {
-            "text": "Stage 2 pressure injury",
-            "correct": true,
-            "explanation": "A shallow, partial-thickness wound with a pink, moist bed and no slough is stage 2. The dermis is exposed but fat is not."
+            "text": "Stage 3 pressure injury",
+            "explanation": "Stage 3 is full-thickness loss, where fat may be visible and the wound may tunnel. A shallow pink bed has not reached that depth."
           },
           {
             "text": "Stage 1 pressure injury",
             "explanation": "Stage 1 is intact skin with redness that does not blanch. Once the skin is open, the injury is at least stage 2."
           },
           {
-            "text": "Stage 3 pressure injury",
-            "explanation": "Stage 3 is full-thickness loss, where fat may be visible and the wound may tunnel. A shallow pink bed has not reached that depth."
+            "text": "Stage 2 pressure injury",
+            "correct": true,
+            "explanation": "A shallow, partial-thickness wound with a pink, moist bed and no slough is stage 2. The dermis is exposed but fat is not."
           },
           {
             "text": "Unstageable pressure injury",
@@ -272,17 +272,17 @@
         "stem": "An older adult who is incontinent and eats about half of each meal has a Braden score of 11. Which intervention should the nurse include in the plan of care?",
         "options": [
           {
-            "text": "Reposition at least every 2 hours and float the heels with a pillow under the calves",
-            "correct": true,
-            "explanation": "A Braden score of 11 means high risk. Regular repositioning relieves pressure, and floating the heels removes weight from one of the most common injury sites."
+            "text": "Seat the client on a donut-shaped cushion when out of bed",
+            "explanation": "A donut cushion looks like it lifts the sacrum, but it presses a ring of tissue and cuts off blood flow to the center. A pressure-redistribution cushion is used instead."
           },
           {
             "text": "Massage reddened areas over the hips at each turn",
             "explanation": "Massage seems like it would bring blood to the area, but rubbing damages already-fragile tissue and vessels. Red bony areas should be offloaded, not massaged."
           },
           {
-            "text": "Seat the client on a donut-shaped cushion when out of bed",
-            "explanation": "A donut cushion looks like it lifts the sacrum, but it presses a ring of tissue and cuts off blood flow to the center. A pressure-redistribution cushion is used instead."
+            "text": "Reposition at least every 2 hours and float the heels with a pillow under the calves",
+            "correct": true,
+            "explanation": "A Braden score of 11 means high risk. Regular repositioning relieves pressure, and floating the heels removes weight from one of the most common injury sites."
           },
           {
             "text": "Keep the head of the bed at 60 degrees between meals",

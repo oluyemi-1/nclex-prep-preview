@@ -197,9 +197,9 @@
         "stem": "An hour after insulin and dextrose, the potassium falls from 6.8 to 5.4 mEq/L. The client asks if the problem is fixed. What is the best response?",
         "options": [
           {
-            "text": "The potassium has moved into your cells for now; another treatment is still needed to remove it",
-            "correct": true,
-            "explanation": "Correct. Insulin shifts potassium; it does not remove it. A binder, a diuretic or dialysis is still needed."
+            "text": "The level dropped because the dextrose diluted your blood",
+            "correct": false,
+            "explanation": "Dilution plays almost no part. The fall comes from insulin driving potassium into the cells."
           },
           {
             "text": "Yes, the insulin removed the extra potassium",
@@ -212,9 +212,9 @@
             "explanation": "Shifting is temporary. Dialysis or a binder is still needed to remove potassium, especially in kidney failure."
           },
           {
-            "text": "The level dropped because the dextrose diluted your blood",
-            "correct": false,
-            "explanation": "Dilution plays almost no part. The fall comes from insulin driving potassium into the cells."
+            "text": "The potassium has moved into your cells for now; another treatment is still needed to remove it",
+            "correct": true,
+            "explanation": "Correct. Insulin shifts potassium; it does not remove it. A binder, a diuretic or dialysis is still needed."
           }
         ]
       },

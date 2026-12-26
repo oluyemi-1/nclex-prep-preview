@@ -213,9 +213,9 @@
         "stem": "A client started on haloperidol 4 days ago has a temperature of 104.2°F, rigid arms, heavy sweating and BP swinging from 168/98 to 104/60 mm Hg. What should the nurse do first?",
         "options": [
           {
-            "text": "Withhold the haloperidol and notify the provider immediately",
-            "correct": true,
-            "explanation": "Fever, lead-pipe rigidity and unstable vital signs on an antipsychotic point to neuroleptic malignant syndrome. Stopping the drug and getting emergency treatment started comes first."
+            "text": "Reassure the client that stiffness is an expected effect",
+            "correct": false,
+            "explanation": "Mild stiffness can occur, but stiffness with a high fever and swinging blood pressure is an emergency, not an expected effect."
           },
           {
             "text": "Give the PRN benztropine and recheck in 1 hour",
@@ -228,9 +228,9 @@
             "explanation": "This treats the fever as an ordinary infection. The heat comes from the drug's effect on temperature control and rigid muscles, so the antipsychotic must be stopped first."
           },
           {
-            "text": "Reassure the client that stiffness is an expected effect",
-            "correct": false,
-            "explanation": "Mild stiffness can occur, but stiffness with a high fever and swinging blood pressure is an emergency, not an expected effect."
+            "text": "Withhold the haloperidol and notify the provider immediately",
+            "correct": true,
+            "explanation": "Fever, lead-pipe rigidity and unstable vital signs on an antipsychotic point to neuroleptic malignant syndrome. Stopping the drug and getting emergency treatment started comes first."
           }
         ]
       }
@@ -242,9 +242,9 @@
         "stem": "A client taking clozapine reports a sore throat and a temperature of 101.3°F. Which action is best?",
         "options": [
           {
-            "text": "Hold the next dose, report it, and expect an absolute neutrophil count",
-            "correct": true,
-            "explanation": "Fever and sore throat can be the first sign of clozapine-induced agranulocytosis. Without neutrophils an ordinary infection becomes life-threatening, so the count is checked before another dose."
+            "text": "Tell the client this is a common, harmless side effect",
+            "correct": false,
+            "explanation": "Some clozapine effects, such as drooling, are common and harmless. Fever and sore throat are not; they are warning signs to report."
           },
           {
             "text": "Give the dose and offer throat lozenges",
@@ -257,9 +257,9 @@
             "explanation": "Waiting a day could let severe neutropenia progress to sepsis. The count needs checking now."
           },
           {
-            "text": "Tell the client this is a common, harmless side effect",
-            "correct": false,
-            "explanation": "Some clozapine effects, such as drooling, are common and harmless. Fever and sore throat are not; they are warning signs to report."
+            "text": "Hold the next dose, report it, and expect an absolute neutrophil count",
+            "correct": true,
+            "explanation": "Fever and sore throat can be the first sign of clozapine-induced agranulocytosis. Without neutrophils an ordinary infection becomes life-threatening, so the count is checked before another dose."
           }
         ]
       }
@@ -271,14 +271,14 @@
         "stem": "The nurse is assessing a client with schizophrenia. Which finding is a negative symptom?",
         "options": [
           {
-            "text": "Speaks only a few words and shows little facial expression",
-            "correct": true,
-            "explanation": "Alogia and flat affect are abilities taken away, which is what makes a symptom negative."
-          },
-          {
             "text": "Hears a voice commenting on everything the client does",
             "correct": false,
             "explanation": "Hallucinations are added experiences, so they are positive symptoms. Negative does not mean unpleasant."
+          },
+          {
+            "text": "Speaks only a few words and shows little facial expression",
+            "correct": true,
+            "explanation": "Alogia and flat affect are abilities taken away, which is what makes a symptom negative."
           },
           {
             "text": "Believes the television is sending private messages",

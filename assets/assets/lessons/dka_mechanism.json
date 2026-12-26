@@ -225,14 +225,14 @@
         "stem": "A client in DKA had a potassium of 5.4 mEq/L on admission. After 4 hours of an insulin infusion, which finding concerns the nurse most?",
         "options": [
           {
-            "text": "Potassium 3.1 mEq/L with flattened T waves",
-            "correct": true,
-            "explanation": "Insulin and correcting the acidosis drive potassium back into the cells. With depleted body stores, hypokalemia and dysrhythmias are the danger."
-          },
-          {
             "text": "Glucose fell from 520 to 380 mg/dL",
             "correct": false,
             "explanation": "A steady fall of about 50 to 75 mg/dL an hour is the goal. This is expected progress."
+          },
+          {
+            "text": "Potassium 3.1 mEq/L with flattened T waves",
+            "correct": true,
+            "explanation": "Insulin and correcting the acidosis drive potassium back into the cells. With depleted body stores, hypokalemia and dysrhythmias are the danger."
           },
           {
             "text": "Respirations slowed from 32 to 22 per minute",

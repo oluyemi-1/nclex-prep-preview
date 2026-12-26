@@ -197,9 +197,9 @@
         "stem": "A client with pneumonia had a temperature of 102.6°F, warm flushed skin and bounding pulses. Four hours later, which finding best shows the shock is progressing?",
         "options": [
           {
-            "text": "Cool, mottled knees with a capillary refill of 4 seconds",
-            "correct": true,
-            "explanation": "Mottling and slow refill mean the body is clamping down its vessels: the move from warm to cold shock, a late and dangerous sign."
+            "text": "Temperature now 101.1°F",
+            "correct": false,
+            "explanation": "A lower fever says little about perfusion. The skin, pulses, refill and urine output show which way the shock is going."
           },
           {
             "text": "Heart rate 112/min with warm, dry skin",
@@ -212,9 +212,9 @@
             "explanation": "That pressure is adequate, and its wide pulse pressure fits the early warm phase."
           },
           {
-            "text": "Temperature now 101.1°F",
-            "correct": false,
-            "explanation": "A lower fever says little about perfusion. The skin, pulses, refill and urine output show which way the shock is going."
+            "text": "Cool, mottled knees with a capillary refill of 4 seconds",
+            "correct": true,
+            "explanation": "Mottling and slow refill mean the body is clamping down its vessels: the move from warm to cold shock, a late and dangerous sign."
           }
         ]
       },
@@ -226,9 +226,9 @@
         "stem": "An 82-year-old client with a urinary tract infection is newly confused. Temperature 96.5°F, heart rate 108/min, respirations 24/min, BP 98/58 mm Hg. What should the nurse do first?",
         "options": [
           {
-            "text": "Report the findings to the provider as possible sepsis",
-            "correct": true,
-            "explanation": "Infection with a fast pulse and breathing, a low temperature, a low BP and new confusion are sepsis cues. Older adults are often cold rather than febrile. Escalate now so the first-hour bundle can start."
+            "text": "Encourage 240 mL (8 oz) of oral fluid every hour",
+            "correct": false,
+            "explanation": "A confused, hypotensive client needs IV resuscitation ordered by the provider, and oral fluids risk aspiration."
           },
           {
             "text": "Reorient the client and turn on the bed alarm",
@@ -241,9 +241,9 @@
             "explanation": "A low temperature in sepsis is a worse sign, not a reassuring one. Waiting an hour delays antibiotics, and every hour of delay raises the risk of death."
           },
           {
-            "text": "Encourage 240 mL (8 oz) of oral fluid every hour",
-            "correct": false,
-            "explanation": "A confused, hypotensive client needs IV resuscitation ordered by the provider, and oral fluids risk aspiration."
+            "text": "Report the findings to the provider as possible sepsis",
+            "correct": true,
+            "explanation": "Infection with a fast pulse and breathing, a low temperature, a low BP and new confusion are sepsis cues. Older adults are often cold rather than febrile. Escalate now so the first-hour bundle can start."
           }
         ]
       },

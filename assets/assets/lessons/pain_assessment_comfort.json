@@ -235,9 +235,8 @@
         "stem": "A postoperative client rates pain as 8 on a 0 to 10 scale but is watching television, laughing, and has a heart rate of 78/min. Which conclusion by the nurse is best?",
         "options": [
           {
-            "text": "The client's report of 8 out of 10 is the most reliable measure of the pain",
-            "correct": true,
-            "explanation": "Pain is what the client says it is. Distraction, coping styles and the body's adaptation can hide pain from observers, so the nurse acts on the reported score."
+            "text": "The nurse should ask a family member to confirm the rating",
+            "explanation": "A family member's estimate is less reliable than the client's own report when the client can communicate."
           },
           {
             "text": "The normal heart rate shows the pain is less severe than reported",
@@ -248,8 +247,9 @@
             "explanation": "Television and laughter are forms of distraction, which some clients use to cope. Behavior that looks comfortable does not cancel the client's report."
           },
           {
-            "text": "The nurse should ask a family member to confirm the rating",
-            "explanation": "A family member's estimate is less reliable than the client's own report when the client can communicate."
+            "text": "The client's report of 8 out of 10 is the most reliable measure of the pain",
+            "correct": true,
+            "explanation": "Pain is what the client says it is. Distraction, coping styles and the body's adaptation can hide pain from observers, so the nurse acts on the reported score."
           }
         ]
       }
@@ -261,17 +261,17 @@
         "stem": "A client twisted an ankle 2 hours ago, and the ankle is swollen and painful. The client asks for a heating pad. Which response by the nurse is best?",
         "options": [
           {
-            "text": "\"Cold is better for now. It narrows the blood vessels and limits the swelling.\"",
-            "correct": true,
-            "explanation": "A fresh injury needs cold for the first 24 to 48 hours. Vasoconstriction limits swelling and bleeding and numbs the pain."
+            "text": "\"Alternate heat and cold every 10 minutes for the first day.\"",
+            "explanation": "Alternating sends heat to a fresh injury half the time, adding to the swelling. Cold alone is used at first."
           },
           {
             "text": "\"Heat will bring blood to the ankle and speed healing.\"",
             "explanation": "Heat does increase blood flow, which is exactly why it worsens swelling in a fresh injury. It is for later stiffness, not the first day."
           },
           {
-            "text": "\"Alternate heat and cold every 10 minutes for the first day.\"",
-            "explanation": "Alternating sends heat to a fresh injury half the time, adding to the swelling. Cold alone is used at first."
+            "text": "\"Cold is better for now. It narrows the blood vessels and limits the swelling.\"",
+            "correct": true,
+            "explanation": "A fresh injury needs cold for the first 24 to 48 hours. Vasoconstriction limits swelling and bleeding and numbs the pain."
           },
           {
             "text": "\"Keep the heating pad on low overnight so it works longer.\"",

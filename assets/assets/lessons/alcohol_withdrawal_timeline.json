@@ -245,13 +245,13 @@
         "stem": "A client who drinks heavily every day had the last drink 30 hours ago. The client is tremulous and sweating, with HR 122/min, BP 172/100 mm Hg, and a rising CIWA-Ar score. Which action should the nurse take?",
         "options": [
           {
+            "text": "Give the prescribed PRN haloperidol for agitation",
+            "explanation": "An antipsychotic may seem to fit agitation, but it does not treat the cause and can lower the seizure threshold. Benzodiazepines are the treatment for withdrawal."
+          },
+          {
             "text": "Give the prescribed benzodiazepine and maintain seizure precautions",
             "correct": true,
             "explanation": "The client is in worsening withdrawal and entering the seizure window. A benzodiazepine replaces the missing GABA effect, and seizure precautions protect the client meanwhile."
-          },
-          {
-            "text": "Give the prescribed PRN haloperidol for agitation",
-            "explanation": "An antipsychotic may seem to fit agitation, but it does not treat the cause and can lower the seizure threshold. Benzodiazepines are the treatment for withdrawal."
           },
           {
             "text": "Recheck the CIWA-Ar score in 4 hours before medicating",
@@ -271,13 +271,13 @@
         "stem": "A malnourished client with alcohol use disorder has prescriptions for IV dextrose 5% in water and IV thiamine. Which action should the nurse take?",
         "options": [
           {
+            "text": "Start the dextrose first to correct low blood glucose",
+            "explanation": "Correcting glucose seems urgent, but in a thiamine-deficient client glucose alone can precipitate Wernicke encephalopathy. Thiamine goes first or with it."
+          },
+          {
             "text": "Give the thiamine before starting the dextrose infusion",
             "correct": true,
             "explanation": "Brain cells need thiamine to use glucose. Giving it first prevents a glucose load from triggering Wernicke encephalopathy."
-          },
-          {
-            "text": "Start the dextrose first to correct low blood glucose",
-            "explanation": "Correcting glucose seems urgent, but in a thiamine-deficient client glucose alone can precipitate Wernicke encephalopathy. Thiamine goes first or with it."
           },
           {
             "text": "Give both at the same time through the same line without regard to order",
@@ -297,9 +297,8 @@
         "stem": "Three days after admission, a client in alcohol withdrawal is disoriented to place and time, picking at the air, with a temperature of 101.8°F and HR 134/min. What does the nurse recognize?",
         "options": [
           {
-            "text": "Delirium tremens, a medical emergency",
-            "correct": true,
-            "explanation": "Confusion and disorientation with fever and severe tachycardia, 2 to 4 days after the last drink, is the picture of delirium tremens."
+            "text": "A sign that the withdrawal is over and the client is sleep-deprived",
+            "explanation": "Day 3 is the peak time for delirium tremens, not the end of withdrawal. Calling it sleep loss delays emergency treatment."
           },
           {
             "text": "Early, minor withdrawal that will resolve on its own",
@@ -310,8 +309,9 @@
             "explanation": "Alcoholic hallucinosis can involve seeing things, but the client stays oriented. This client is disoriented and febrile, which points to delirium tremens."
           },
           {
-            "text": "A sign that the withdrawal is over and the client is sleep-deprived",
-            "explanation": "Day 3 is the peak time for delirium tremens, not the end of withdrawal. Calling it sleep loss delays emergency treatment."
+            "text": "Delirium tremens, a medical emergency",
+            "correct": true,
+            "explanation": "Confusion and disorientation with fever and severe tachycardia, 2 to 4 days after the last drink, is the picture of delirium tremens."
           }
         ]
       }

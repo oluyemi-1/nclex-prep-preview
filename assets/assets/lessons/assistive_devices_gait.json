@@ -278,9 +278,8 @@
         "stem": "A client using axillary crutches reports numbness and tingling in both hands. Which action should the nurse take?",
         "options": [
           {
-            "text": "Check that 2 to 3 finger-widths fit below the armpit and reteach weight-bearing on the hands",
-            "correct": true,
-            "explanation": "Numbness and tingling suggest pressure on the brachial plexus from crutches that are too long or from leaning on the armpits. Correct fit and hand weight-bearing relieve it."
+            "text": "Reassure the client that numbness is expected for the first week",
+            "explanation": "Numbness is a warning sign of nerve compression, not an expected adjustment. It needs correcting now."
           },
           {
             "text": "Pad the crutch tops so the client can rest the armpits on them",
@@ -291,8 +290,9 @@
             "explanation": "Longer crutches push higher into the armpits and worsen the nerve pressure."
           },
           {
-            "text": "Reassure the client that numbness is expected for the first week",
-            "explanation": "Numbness is a warning sign of nerve compression, not an expected adjustment. It needs correcting now."
+            "text": "Check that 2 to 3 finger-widths fit below the armpit and reteach weight-bearing on the hands",
+            "correct": true,
+            "explanation": "Numbness and tingling suggest pressure on the brachial plexus from crutches that are too long or from leaning on the armpits. Correct fit and hand weight-bearing relieve it."
           }
         ]
       }

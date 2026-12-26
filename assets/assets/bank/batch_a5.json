@@ -1158,13 +1158,13 @@
       "caseStep": 3,
       "stem": "If the chest pain protocol is carried out exactly as written, which outcome is the client at greatest risk for?",
       "options": [
-        "Severe hypotension from nitroglycerin given within 48 hours of tadalafil",
-        "Hypoxemia from withholding oxygen at an SpO2 of 96%",
         "Gastrointestinal bleeding from a single dose of chewed aspirin",
+        "Hypoxemia from withholding oxygen at an SpO2 of 96%",
+        "Severe hypotension from nitroglycerin given within 48 hours of tadalafil",
         "An allergic reaction to aspirin because of the penicillin allergy"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "The protocol's only safety check for nitroglycerin is a systolic BP of 90 mm Hg or higher, which this client meets, so the nurse could give it despite the tadalafil and cause profound hypotension that worsens coronary perfusion. One dose of aspirin carries little bleeding risk and is strongly indicated. Oxygen is not indicated at an SpO2 of 96% and withholding it causes no harm. A penicillin allergy does not cross-react with aspirin."
     },
@@ -1612,13 +1612,13 @@
       "difficulty": 3,
       "stem": "A client is brought to the emergency department after taking a large number of propranolol tablets. HR 38/min, BP 72/40 mm Hg, glucose 52 mg/dL. Atropine has had little effect. Which medication should the nurse anticipate as a specific treatment for beta-blocker overdose?",
       "options": [
-        "Glucagon IV",
-        "Protamine sulfate IV",
         "Flumazenil IV",
+        "Protamine sulfate IV",
+        "Glucagon IV",
         "Naloxone IV"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Glucagon raises intracellular cAMP through its own receptor, bypassing the blocked beta receptors to increase heart rate and contractility, and it also raises glucose; vomiting is common, so airway protection is planned. Naloxone reverses opioids, flumazenil reverses benzodiazepines, and protamine reverses heparin, so none treats beta blockade."
     },
@@ -1774,12 +1774,12 @@
       "stem": "A client in the intensive care unit is receiving an esmolol infusion for rate control. The BP falls to 80/46 mm Hg and the client reports lightheadedness. Which action should the nurse take first?",
       "options": [
         "Reduce the infusion by half and recheck in 1 hour",
-        "Stop the esmolol infusion",
         "Give glucagon IV",
+        "Stop the esmolol infusion",
         "Place the client in high Fowler's position"
       ],
       "correct": [
-        1
+        2
       ],
       "rationale": "Esmolol has a half-life of about 9 minutes, so stopping the infusion reverses its effects within 10 to 30 minutes; the nurse then notifies the provider. Glucagon is for severe beta-blocker toxicity that does not resolve and is not needed first for a drug that wears off this quickly. High Fowler's position worsens hypotension. Halving the infusion and waiting an hour leaves a symptomatic client hypotensive."
     },

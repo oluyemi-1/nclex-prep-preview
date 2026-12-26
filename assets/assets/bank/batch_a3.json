@@ -378,13 +378,13 @@
       "difficulty": 1,
       "stem": "A nurse assists an older adult who is blind to eat lunch on a rehabilitation unit. Which action best supports the client's independence?",
       "options": [
-        "Describe the position of each food using the face of a clock and guide the client's hands to the utensils and cup",
-        "Set the tray down and leave the room so that the client can eat privately without being watched",
         "Arrange for a family member to come to every meal to feed the client so that intake is recorded",
+        "Set the tray down and leave the room so that the client can eat privately without being watched",
+        "Describe the position of each food using the face of a clock and guide the client's hands to the utensils and cup",
         "Cut all of the food and feed the client each bite so that the meal is eaten while it is still warm"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "The clock method gives the client the spatial information sight would normally supply, and placing the hands on the utensils and cup lets the client locate them without searching. Feeding a client who can self-feed removes control and dignity for no clinical reason. Leaving the room without orienting the client to the tray leads to spills and poor intake, and family feeding creates dependence rather than skill."
     },
@@ -481,11 +481,11 @@
       "options": [
         "Lower the bed flat and rinse the mouth with a large volume of mouthwash to loosen debris quickly",
         "Swab the mouth with lemon-glycerin sponges every two hours to stimulate saliva",
-        "Instill 30 mL of normal saline into the mouth with a syringe and let the fluid drain onto a towel",
-        "Elevate the head of the bed, turn the client's head to the side, brush with a soft suction toothbrush and suction secretions as they pool"
+        "Elevate the head of the bed, turn the client's head to the side, brush with a soft suction toothbrush and suction secretions as they pool",
+        "Instill 30 mL of normal saline into the mouth with a syringe and let the fluid drain onto a towel"
       ],
       "correct": [
-        3
+        2
       ],
       "rationale": "An unconscious client cannot protect the airway, so oral care is given with the head elevated and turned to the side while a suction toothbrush removes plaque and pooled secretions, which lowers the risk of ventilator-associated pneumonia. Large volumes of saline or mouthwash flood the pharynx and are aspirated, lying flat removes gravity's protection, and lemon-glycerin swabs dry and erode the mucosa."
     },
@@ -5759,13 +5759,13 @@
       "difficulty": 1,
       "stem": "A nurse enters a room and finds the spouse of a postoperative client pressing the patient-controlled analgesia button while the client sleeps, saying \"I want to stay ahead of the pain.\" Which action should the nurse take first?",
       "options": [
-        "Assess the client's level of sedation and respiratory rate, then teach that only the client may press the button",
-        "Thank the spouse for helping and document the family's participation in pain management",
         "Increase the lockout interval on the pump so extra doses cannot be delivered",
+        "Thank the spouse for helping and document the family's participation in pain management",
+        "Assess the client's level of sedation and respiratory rate, then teach that only the client may press the button",
         "Remove the pump and request an order for intramuscular analgesia"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "The safety feature of patient-controlled analgesia is that a client too sedated to press the button cannot dose again, and analgesia by proxy defeats it, so the nurse first checks sedation and respiratory rate for early opioid-induced respiratory depression and then teaches the family why only the client presses. Praising the behavior reinforces the hazard, and changing pump settings or the route of a medication requires a provider order."
     },
@@ -13417,13 +13417,13 @@
       "difficulty": 2,
       "stem": "A 78-year-old client with diabetes, heart failure and a baseline serum creatinine of 1.8 mg/dL is scheduled for contrast angiography. Which prescription should the nurse anticipate to reduce the risk of contrast-induced kidney injury?",
       "options": [
-        "Intravenous isotonic sodium chloride before and after the procedure",
-        "A fluid restriction of 500 mL for 12 hours before the procedure",
         "The client's usual ibuprofen given with the preprocedure sedative",
+        "A fluid restriction of 500 mL for 12 hours before the procedure",
+        "Intravenous isotonic sodium chloride before and after the procedure",
         "An intravenous loop diuretic given just before the contrast is injected"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Contrast injures the kidney through renal vasoconstriction and direct tubular toxicity, and volume expansion with isotonic saline around the procedure maintains renal perfusion and dilutes the contrast in the tubules, which is the best supported preventive measure. Fluid restriction and a diuretic cause the volume depletion that makes injury more likely, and an NSAID adds a second nephrotoxin by blocking the prostaglandins that keep afferent arterioles dilated."
     },
@@ -13438,13 +13438,13 @@
       "difficulty": 1,
       "stem": "On the first day after upper abdominal surgery a client has a temperature of 38.1 C (100.6 F), diminished breath sounds at both bases and shallow respirations while splinting the incision. Which action should the nurse take first?",
       "options": [
-        "Medicate for pain, then coach incentive spirometry hourly while awake with a splinting pillow",
-        "Restrict oral fluids to reduce pulmonary secretions",
         "Keep the client on strict bed rest until the temperature is normal",
+        "Restrict oral fluids to reduce pulmonary secretions",
+        "Medicate for pain, then coach incentive spirometry hourly while awake with a splinting pillow",
         "Draw blood cultures from two sites and prepare to start antibiotics"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "A low-grade fever with basilar crackles or diminished sounds on the first postoperative day is usually atelectasis from shallow, pain-limited breathing, and it resolves with analgesia followed by deep breathing, incentive spirometry, splinting and early mobility. Cultures and antibiotics treat an infection that has not developed yet, fluids are encouraged to keep secretions thin, and bed rest worsens the collapse the client already has."
     },
@@ -19066,11 +19066,11 @@
       "options": [
         "Return the employee to full duty and rely on them to avoid lifting anything heavy",
         "Tell the employee to stay off work until the provider releases them with no restrictions at all",
-        "Send the supervisor a copy of the medical record so that the restrictions are understood in context",
-        "Meet with the employee and the supervisor to match the written restrictions to available modified duty, and document the plan and the review date"
+        "Meet with the employee and the supervisor to match the written restrictions to available modified duty, and document the plan and the review date",
+        "Send the supervisor a copy of the medical record so that the restrictions are understood in context"
       ],
       "correct": [
-        3
+        2
       ],
       "rationale": "Return-to-work coordination translates clinical restrictions into specific tasks the employee may do, agreed with the supervisor and written down with a date to review, which is what keeps the worker safe and employed. The supervisor is entitled to the restrictions and capabilities only; the diagnosis and medical record stay confidential in occupational health. Keeping a worker off entirely delays recovery, and relying on the employee to self-limit puts the injury and the employer's obligation at risk."
     },

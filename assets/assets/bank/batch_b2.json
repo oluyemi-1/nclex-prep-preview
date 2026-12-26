@@ -16,12 +16,12 @@
       "stem": "An older adult becomes acutely confused and repeatedly tries to climb out of bed. Which action should the nurse take first?",
       "options": [
         "Apply wrist restraints",
-        "Assess for hypoxia, pain, urinary retention, infection, and medication effects",
+        "Administer a PRN sedative",
         "Ask the family to remain at bedside continuously",
-        "Administer a PRN sedative"
+        "Assess for hypoxia, pain, urinary retention, infection, and medication effects"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Acute confusion can signal a reversible physiologic problem. The nurse first assesses for common causes before using restraints or sedatives."
     },
@@ -57,13 +57,13 @@
       "difficulty": 2,
       "stem": "Before administering digoxin, which finding should cause the nurse to hold the dose and obtain further evaluation?",
       "options": [
-        "Apical pulse 54/min",
-        "Blood pressure 138/76 mm Hg",
         "Respiratory rate 18/min",
+        "Blood pressure 138/76 mm Hg",
+        "Apical pulse 54/min",
         "Potassium 4.2 mEq/L"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Bradycardia is a key reason to withhold digoxin and follow prescribed parameters because digoxin slows AV conduction."
     },
@@ -125,12 +125,12 @@
       "stem": "A child with high fever, drooling, tripod positioning, and inspiratory stridor is suspected of having epiglottitis. Which action is most appropriate?",
       "options": [
         "Inspect the throat with a tongue depressor",
-        "Keep the child calm and prepare for controlled airway management",
+        "Obtain a throat swab at the bedside",
         "Force oral fluids",
-        "Obtain a throat swab at the bedside"
+        "Keep the child calm and prepare for controlled airway management"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Airway obstruction can worsen rapidly. Avoid upsetting the child or manipulating the throat; prioritize controlled airway management."
     },
@@ -166,13 +166,13 @@
       "difficulty": 3,
       "stem": "Which hemodynamic pattern is most consistent with hypovolemic shock?",
       "options": [
-        "Low preload with tachycardia and cool skin",
-        "High preload with bounding pulses",
         "Bradycardia with warm dry skin after spinal injury",
+        "High preload with bounding pulses",
+        "Low preload with tachycardia and cool skin",
         "Severe hypertension with bradycardia"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Loss of circulating volume lowers preload and triggers sympathetic compensation, often causing tachycardia and cool clammy skin."
     },
@@ -187,13 +187,13 @@
       "difficulty": 2,
       "stem": "Which action is most important for a client with severe neutropenia?",
       "options": [
-        "Promptly evaluate fever or signs of infection",
-        "Avoid all cooked foods",
         "Administer rectal suppositories for constipation",
+        "Avoid all cooked foods",
+        "Promptly evaluate fever or signs of infection",
         "Delay hand hygiene until after care"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Fever in severe neutropenia may represent a medical emergency. Infection prevention and rapid evaluation of fever are priorities."
     },
@@ -433,12 +433,12 @@
       "stem": "Which task is appropriate for the RN to delegate to an experienced UAP?",
       "options": [
         "Reinforce teaching about incentive spirometry",
-        "Ambulate a stable postoperative client who has already been assessed",
+        "Assess skin breakdown beneath an oxygen device",
         "Evaluate a client's response to a blood transfusion",
-        "Assess skin breakdown beneath an oxygen device"
+        "Ambulate a stable postoperative client who has already been assessed"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Ambulation of a stable, assessed client is a routine task that may be delegated. Assessment, evaluation, and teaching require licensed nursing judgment."
     },
@@ -474,13 +474,13 @@
       "difficulty": 3,
       "stem": "Which change is most concerning in a client with increased intracranial pressure?",
       "options": [
-        "Increasing drowsiness and decreasing level of consciousness",
-        "Headache rated 4/10",
         "Nausea after medication",
+        "Headache rated 4/10",
+        "Increasing drowsiness and decreasing level of consciousness",
         "Temperature 37.4 C"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "A declining level of consciousness is an early and important sign of worsening neurologic status and increased ICP."
     },
@@ -496,12 +496,12 @@
       "stem": "Which finding is expected in untreated diabetes insipidus?",
       "options": [
         "Low urine output and weight gain",
-        "Large volumes of dilute urine and intense thirst",
+        "Generalized edema",
         "Hyponatremia with concentrated urine",
-        "Generalized edema"
+        "Large volumes of dilute urine and intense thirst"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Insufficient ADH effect causes inability to concentrate urine, producing polyuria, polydipsia, and risk of dehydration/hypernatremia."
     },
@@ -538,12 +538,12 @@
       "stem": "Which newborn finding requires prompt follow-up rather than routine reassurance?",
       "options": [
         "Acrocyanosis shortly after birth",
-        "Central cyanosis",
+        "Vernix on the skin",
         "Transient molding of the head",
-        "Vernix on the skin"
+        "Central cyanosis"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Central cyanosis indicates inadequate oxygenation and requires prompt assessment and intervention."
     },
@@ -558,13 +558,13 @@
       "difficulty": 2,
       "stem": "Which medication is used to reverse the anticoagulant effect of warfarin when reversal is indicated?",
       "options": [
-        "Vitamin K",
-        "Protamine sulfate",
         "Naloxone",
+        "Protamine sulfate",
+        "Vitamin K",
         "Atropine"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Vitamin K is used for warfarin reversal; the urgency and additional products depend on bleeding severity and INR."
     },
@@ -685,13 +685,13 @@
       "difficulty": 2,
       "stem": "Which finding is most consistent with a mechanical small-bowel obstruction?",
       "options": [
-        "Crampy abdominal pain, vomiting, and distention",
+        "Polyuria and thirst",
         "Painless rectal bleeding only",
         "Bradycardia with increased appetite",
-        "Polyuria and thirst"
+        "Crampy abdominal pain, vomiting, and distention"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Mechanical bowel obstruction commonly causes colicky pain, vomiting, abdominal distention, and altered bowel sounds."
     },
@@ -706,13 +706,13 @@
       "difficulty": 2,
       "stem": "Which finding is classically associated with intussusception in a young child?",
       "options": [
-        "Intermittent severe abdominal pain with episodes of drawing the knees up",
+        "Bilateral ear drainage",
         "Persistent painless jaundice",
         "Polyuria and polydipsia",
-        "Bilateral ear drainage"
+        "Intermittent severe abdominal pain with episodes of drawing the knees up"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Intussusception often presents with episodic severe abdominal pain, vomiting, and later blood/mucus stool."
     },
@@ -727,13 +727,13 @@
       "difficulty": 3,
       "stem": "Which finding in a client with anorexia nervosa requires the most urgent attention?",
       "options": [
-        "Heart rate 42/min",
-        "Dry skin",
         "Lanugo",
+        "Dry skin",
+        "Heart rate 42/min",
         "Concern about body image"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Marked bradycardia can reflect severe physiologic compromise and requires prompt medical assessment."
     },
@@ -848,13 +848,13 @@
       "difficulty": 3,
       "stem": "A 28-year-old client with acute kidney injury has potassium 6.4 mEq/L and peaked T waves. Which problem is the priority?",
       "options": [
-        "Risk for dysrhythmia",
-        "Constipation",
         "Activity intolerance",
+        "Constipation",
+        "Risk for dysrhythmia",
         "Imbalanced nutrition"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Severe hyperkalemia with ECG changes can cause lethal dysrhythmias and requires immediate intervention."
     },
@@ -912,12 +912,12 @@
       "stem": "A 49-year-old client says, 'The voices are telling me to hurt my roommate.' What should the nurse do first?",
       "options": [
         "Tell the client the voices are not real",
-        "Assess the content, intent, plan, and ability to resist the command",
+        "Ask the roommate to confront the client",
         "Leave the client alone to decrease stimulation",
-        "Ask the roommate to confront the client"
+        "Assess the content, intent, plan, and ability to resist the command"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Command hallucinations with violent content require immediate safety assessment, including intent, plan, means, and ability to resist."
     },
@@ -953,13 +953,13 @@
       "difficulty": 3,
       "stem": "Which manifestation is most concerning in severe acute hyponatremia?",
       "options": [
-        "Seizure",
+        "Constipation",
         "Dry skin",
         "Mild thirst",
-        "Constipation"
+        "Seizure"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Severe acute hyponatremia can cause cerebral edema, seizures, altered consciousness, and respiratory arrest."
     },
@@ -1050,12 +1050,12 @@
       "stem": "A 22-year-old client is admitted with suspected bacterial meningitis. Which precaution should the nurse initiate?",
       "options": [
         "Airborne precautions",
-        "Droplet precautions",
+        "Contact precautions only",
         "Protective isolation",
-        "Contact precautions only"
+        "Droplet precautions"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Suspected bacterial meningitis requires droplet precautions initially in addition to standard precautions."
     },
@@ -1117,12 +1117,12 @@
       "stem": "A 41-year-old client says, 'I don't see any reason to keep going.' Which response by the nurse is best?",
       "options": [
         "'You have so much to live for.'",
-        "'Are you thinking about killing yourself?'",
+        "'Your family would be devastated.'",
         "'Try not to think that way.'",
-        "'Your family would be devastated.'"
+        "'Are you thinking about killing yourself?'"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Directly asking about suicidal thoughts is therapeutic and necessary for safety assessment; it does not increase suicide risk."
     },
@@ -1214,13 +1214,13 @@
       "difficulty": 3,
       "stem": "ABG results are pH 7.29, PaCO2 55 mm Hg, HCO3- 25 mEq/L. How should the nurse interpret these findings?",
       "options": [
-        "Respiratory acidosis",
-        "Respiratory alkalosis",
         "Metabolic acidosis",
+        "Respiratory alkalosis",
+        "Respiratory acidosis",
         "Metabolic alkalosis"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "The pH is acidotic and PaCO2 is elevated while bicarbonate is near normal, indicating uncompensated respiratory acidosis."
     },
@@ -1261,12 +1261,12 @@
       "stem": "Which laboratory pattern is most consistent with SIADH?",
       "options": [
         "Hypernatremia with dilute urine",
-        "Hyponatremia with concentrated urine",
+        "High serum osmolality with dilute urine",
         "Hyperkalemia with polyuria",
-        "High serum osmolality with dilute urine"
+        "Hyponatremia with concentrated urine"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Excess ADH causes water retention, dilutional hyponatremia, low serum osmolality, and inappropriately concentrated urine."
     },
@@ -1417,13 +1417,13 @@
       "difficulty": 3,
       "stem": "An 81-year-old client with diabetes has glucose 520 mg/dL, pH 7.22, bicarbonate 14 mEq/L, and positive ketones. Which condition is most consistent with these findings?",
       "options": [
-        "Diabetic ketoacidosis",
-        "Hyperosmolar hyperglycemic state without acidosis",
         "SIADH",
+        "Hyperosmolar hyperglycemic state without acidosis",
+        "Diabetic ketoacidosis",
         "Diabetes insipidus"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Marked hyperglycemia with metabolic acidosis and ketones is characteristic of diabetic ketoacidosis."
     },
@@ -1502,12 +1502,12 @@
       "stem": "A 22-year-old client receiving magnesium sulfate for preeclampsia has respirations 10/min, absent patellar reflexes, and urine output 20 mL/hr. What should the nurse suspect?",
       "options": [
         "Therapeutic effect",
-        "Magnesium toxicity",
+        "Normal labor progression",
         "Oxytocin toxicity",
-        "Normal labor progression"
+        "Magnesium toxicity"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Respiratory depression, loss of deep tendon reflexes, and reduced urine output are warning signs of magnesium toxicity."
     },
@@ -1569,12 +1569,12 @@
       "stem": "A 63-year-old client develops sudden facial droop and unilateral arm weakness. Which nursing action has the highest priority?",
       "options": [
         "Give oral aspirin immediately",
-        "Determine the exact time the client was last known well and activate the stroke pathway",
+        "Place the client flat and wait for the provider",
         "Offer oral fluids",
-        "Place the client flat and wait for the provider"
+        "Determine the exact time the client was last known well and activate the stroke pathway"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Rapid stroke recognition and establishing last-known-well time are critical for time-sensitive imaging and reperfusion decisions."
     },
@@ -1589,13 +1589,13 @@
       "difficulty": 3,
       "stem": "A 28-year-old client with facial burns has soot around the mouth and progressive hoarseness. What is the priority concern?",
       "options": [
-        "Airway edema",
-        "Constipation",
         "Urinary retention",
+        "Constipation",
+        "Airway edema",
         "Pressure injury"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Soot and progressive hoarseness after a burn suggest inhalation injury and impending airway edema, which can progress rapidly."
     },
@@ -1631,13 +1631,13 @@
       "difficulty": 3,
       "stem": "A 63-year-old client with acute kidney injury has potassium 6.4 mEq/L and peaked T waves. Which problem is the priority?",
       "options": [
-        "Risk for dysrhythmia",
+        "Imbalanced nutrition",
         "Constipation",
         "Activity intolerance",
-        "Imbalanced nutrition"
+        "Risk for dysrhythmia"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Severe hyperkalemia with ECG changes can cause lethal dysrhythmias and requires immediate intervention."
     },
@@ -1674,12 +1674,12 @@
       "stem": "An 81-year-old client says, 'The voices are telling me to hurt my roommate.' What should the nurse do first?",
       "options": [
         "Tell the client the voices are not real",
-        "Assess the content, intent, plan, and ability to resist the command",
+        "Ask the roommate to confront the client",
         "Leave the client alone to decrease stimulation",
-        "Ask the roommate to confront the client"
+        "Assess the content, intent, plan, and ability to resist the command"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Command hallucinations with violent content require immediate safety assessment, including intent, plan, means, and ability to resist."
     },
@@ -1808,13 +1808,13 @@
       "difficulty": 3,
       "stem": "A 74-year-old postoperative client who received IV opioid medication is difficult to arouse and has respirations 7/min. Which medication should the nurse anticipate administering?",
       "options": [
-        "Naloxone",
-        "Flumazenil",
         "Vitamin K",
+        "Flumazenil",
+        "Naloxone",
         "Protamine sulfate"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Naloxone is an opioid antagonist used for clinically significant opioid-induced respiratory depression."
     }

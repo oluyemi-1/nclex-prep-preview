@@ -264,9 +264,9 @@
         "stem": "A client with suspected bacterial meningitis is confused. Blood cultures have been drawn, and the CT scanner will be free in 2 hours. What should the nurse do next?",
         "options": [
           {
-            "text": "Give the first dose of the prescribed antibiotics now",
-            "correct": true,
-            "explanation": "Antibiotics are given within the hour, after blood cultures. They are never held for imaging or the lumbar puncture, because each hour of delay worsens the outcome."
+            "text": "Wait for the CT result, then give the antibiotics",
+            "correct": false,
+            "explanation": "The CT is needed before the lumbar puncture because of the confusion, but it should not delay treatment. Bacteria keep multiplying during the wait."
           },
           {
             "text": "Hold the antibiotics until the lumbar puncture is done",
@@ -274,9 +274,9 @@
             "explanation": "Getting spinal fluid before antibiotics helps identify the organism, but not at the cost of hours. Blood cultures are already drawn, so the antibiotic should start now."
           },
           {
-            "text": "Wait for the CT result, then give the antibiotics",
-            "correct": false,
-            "explanation": "The CT is needed before the lumbar puncture because of the confusion, but it should not delay treatment. Bacteria keep multiplying during the wait."
+            "text": "Give the first dose of the prescribed antibiotics now",
+            "correct": true,
+            "explanation": "Antibiotics are given within the hour, after blood cultures. They are never held for imaging or the lumbar puncture, because each hour of delay worsens the outcome."
           },
           {
             "text": "Give acetaminophen and recheck the client in 1 hour",
@@ -293,9 +293,9 @@
         "stem": "Which cerebrospinal fluid result is most consistent with bacterial meningitis?",
         "options": [
           {
-            "text": "Cloudy fluid with high protein and low glucose",
-            "correct": true,
-            "explanation": "White cells and protein make the fluid cloudy, and bacteria consume glucose, so the glucose falls."
+            "text": "Clear fluid with normal protein and normal glucose",
+            "correct": false,
+            "explanation": "These are normal spinal fluid findings. They make bacterial meningitis unlikely."
           },
           {
             "text": "Clear fluid with lymphocytes and a normal glucose",
@@ -303,9 +303,9 @@
             "explanation": "This pattern fits viral meningitis. Viruses do not consume glucose the way bacteria do."
           },
           {
-            "text": "Clear fluid with normal protein and normal glucose",
-            "correct": false,
-            "explanation": "These are normal spinal fluid findings. They make bacterial meningitis unlikely."
+            "text": "Cloudy fluid with high protein and low glucose",
+            "correct": true,
+            "explanation": "White cells and protein make the fluid cloudy, and bacteria consume glucose, so the glucose falls."
           },
           {
             "text": "Low protein with a high glucose",

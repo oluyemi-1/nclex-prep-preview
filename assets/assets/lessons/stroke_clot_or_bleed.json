@@ -223,9 +223,9 @@
         "stem": "A client was last known well 2 hours ago. The CT shows no bleeding, and the provider plans alteplase. BP is 196/114 mm Hg. Which action does the nurse anticipate first?",
         "options": [
           {
-            "text": "Give the prescribed IV antihypertensive to bring the BP below 185/110",
-            "correct": true,
-            "explanation": "Alteplase is not started until the pressure is below 185 over 110. A higher pressure raises the risk that the drug causes bleeding in the brain."
+            "text": "Hold all BP medication unless the pressure rises above 220/120",
+            "correct": false,
+            "explanation": "Allowing up to 220 over 120 applies to ischemic strokes that are not getting alteplase. A client about to receive alteplase needs a lower pressure."
           },
           {
             "text": "Start the alteplase now, since the client is within the time window",
@@ -233,9 +233,9 @@
             "explanation": "Being inside the window is necessary but not enough. With the pressure above 185 over 110, the bleeding risk is too high until it is lowered."
           },
           {
-            "text": "Hold all BP medication unless the pressure rises above 220/120",
-            "correct": false,
-            "explanation": "Allowing up to 220 over 120 applies to ischemic strokes that are not getting alteplase. A client about to receive alteplase needs a lower pressure."
+            "text": "Give the prescribed IV antihypertensive to bring the BP below 185/110",
+            "correct": true,
+            "explanation": "Alteplase is not started until the pressure is below 185 over 110. A higher pressure raises the risk that the drug causes bleeding in the brain."
           },
           {
             "text": "Give aspirin 325 mg by mouth before the infusion",
@@ -252,9 +252,9 @@
         "stem": "A client admitted 3 hours ago with an ischemic stroke is alert and asks for a drink of water. The swallow screen has not been done. What should the nurse do?",
         "options": [
           {
-            "text": "Keep the client NPO and perform or arrange the bedside swallow screen",
-            "correct": true,
-            "explanation": "Stroke can weaken swallowing without obvious signs, so aspiration can be silent. Nothing goes by mouth, not even pills, until the screen is passed."
+            "text": "Offer ice chips, since they are not a full drink",
+            "correct": false,
+            "explanation": "Ice chips melt into water, so they carry the same aspiration risk. Any oral intake waits for the screen."
           },
           {
             "text": "Give small sips of water through a straw",
@@ -267,9 +267,9 @@
             "explanation": "Thickened liquids are chosen after a swallow evaluation shows they are needed. They are not a way to skip the screen."
           },
           {
-            "text": "Offer ice chips, since they are not a full drink",
-            "correct": false,
-            "explanation": "Ice chips melt into water, so they carry the same aspiration risk. Any oral intake waits for the screen."
+            "text": "Keep the client NPO and perform or arrange the bedside swallow screen",
+            "correct": true,
+            "explanation": "Stroke can weaken swallowing without obvious signs, so aspiration can be silent. Nothing goes by mouth, not even pills, until the screen is passed."
           }
         ]
       }
@@ -281,9 +281,9 @@
         "stem": "Forty minutes into an alteplase infusion, a client reports a sudden severe headache and vomits. What is the nurse's first action?",
         "options": [
           {
-            "text": "Stop the alteplase infusion",
-            "correct": true,
-            "explanation": "A sudden headache, vomiting or a drop in neuro status during alteplase suggests bleeding in the brain. Stop the infusion first, then notify the provider and expect an emergency CT."
+            "text": "Slow the infusion to half the rate",
+            "correct": false,
+            "explanation": "Any amount of drug still running keeps dissolving clots. If a bleed is suspected, the infusion must stop completely."
           },
           {
             "text": "Give the prescribed acetaminophen for the headache",
@@ -291,9 +291,9 @@
             "explanation": "Treating the headache as ordinary pain misses its meaning. Here it is a warning sign of brain bleeding."
           },
           {
-            "text": "Slow the infusion to half the rate",
-            "correct": false,
-            "explanation": "Any amount of drug still running keeps dissolving clots. If a bleed is suspected, the infusion must stop completely."
+            "text": "Stop the alteplase infusion",
+            "correct": true,
+            "explanation": "A sudden headache, vomiting or a drop in neuro status during alteplase suggests bleeding in the brain. Stop the infusion first, then notify the provider and expect an emergency CT."
           },
           {
             "text": "Recheck the neuro status in 15 minutes",

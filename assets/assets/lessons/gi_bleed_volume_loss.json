@@ -232,14 +232,14 @@
         "stem": "A client vomited about 500 mL of bright red blood 30 minutes ago. Heart rate is 124/min, up from 82/min, and BP is 112/70 mm Hg. Hemoglobin is 12.8 g/dL. How should the nurse interpret these data?",
         "options": [
           {
-            "text": "The heart rate shows significant loss; the hemoglobin has not yet fallen",
-            "correct": true,
-            "explanation": "In an acute bleed, whole blood is lost, so the hemoglobin stays near normal at first. The rising heart rate is the earliest and most reliable sign of volume loss."
-          },
-          {
             "text": "The bleed is minor, because the hemoglobin and BP are normal",
             "correct": false,
             "explanation": "A normal pressure reflects compensation, and the hemoglobin lags behind acute loss. Both can look normal while the client is losing a large volume."
+          },
+          {
+            "text": "The heart rate shows significant loss; the hemoglobin has not yet fallen",
+            "correct": true,
+            "explanation": "In an acute bleed, whole blood is lost, so the hemoglobin stays near normal at first. The rising heart rate is the earliest and most reliable sign of volume loss."
           },
           {
             "text": "The fast heart rate is most likely from anxiety about vomiting blood",
@@ -261,9 +261,9 @@
         "stem": "A client with a bleeding duodenal ulcer is receiving IV pantoprazole. Which statement best explains its purpose?",
         "options": [
           {
-            "text": "It raises the gastric pH so the clot over the ulcer stays stable",
-            "correct": true,
-            "explanation": "Acid and pepsin break down fresh clots. Suppressing acid lets the clot hold, which lowers the risk of rebleeding."
+            "text": "It neutralizes the acid already in the stomach on contact",
+            "correct": false,
+            "explanation": "That describes an antacid. A proton pump inhibitor stops the parietal cells from making new acid."
           },
           {
             "text": "It constricts the bleeding vessels in the stomach wall",
@@ -276,9 +276,9 @@
             "explanation": "Coating the ulcer describes sucralfate, not a proton pump inhibitor."
           },
           {
-            "text": "It neutralizes the acid already in the stomach on contact",
-            "correct": false,
-            "explanation": "That describes an antacid. A proton pump inhibitor stops the parietal cells from making new acid."
+            "text": "It raises the gastric pH so the clot over the ulcer stays stable",
+            "correct": true,
+            "explanation": "Acid and pepsin break down fresh clots. Suppressing acid lets the clot hold, which lowers the risk of rebleeding."
           }
         ]
       }
@@ -290,14 +290,14 @@
         "stem": "Ten minutes into a unit of packed red cells, a client with a GI bleed reports chills and low back pain. Temperature has risen from 98.8 to 100.9°F. What is the nurse's first action?",
         "options": [
           {
-            "text": "Stop the transfusion",
-            "correct": true,
-            "explanation": "Chills, fever and back pain early in a transfusion suggest a hemolytic reaction. Stop the blood first, then keep the vein open with saline and notify the provider."
-          },
-          {
             "text": "Slow the transfusion and recheck in 15 minutes",
             "correct": false,
             "explanation": "Any more of an incompatible unit worsens the reaction. The transfusion must stop, not slow."
+          },
+          {
+            "text": "Stop the transfusion",
+            "correct": true,
+            "explanation": "Chills, fever and back pain early in a transfusion suggest a hemolytic reaction. Stop the blood first, then keep the vein open with saline and notify the provider."
           },
           {
             "text": "Give acetaminophen and continue the transfusion",

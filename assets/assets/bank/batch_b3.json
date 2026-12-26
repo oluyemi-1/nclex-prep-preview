@@ -178,13 +178,13 @@
       "difficulty": 2,
       "stem": "A client with severe pneumonia has worsening hypoxemia despite supplemental oxygen and bilateral diffuse infiltrates. Which complication is the priority concern?",
       "options": [
-        "ARDS",
-        "Chronic bronchitis",
         "Stable pleural effusion",
+        "Chronic bronchitis",
+        "ARDS",
         "Sinusitis"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Refractory hypoxemia with diffuse bilateral pulmonary involvement after a major insult is consistent with ARDS."
     },
@@ -220,13 +220,13 @@
       "difficulty": 2,
       "stem": "Which intervention is most appropriate for a client with COPD who becomes short of breath during activity?",
       "options": [
-        "Teach pursed-lip breathing and pace activities",
         "Encourage rapid shallow breathing",
+        "Teach pursed-lip breathing and pace activities",
         "Keep the client flat in bed",
         "Avoid rest periods"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Pursed-lip breathing prolongs exhalation and activity pacing reduces ventilatory demand."
     },
@@ -241,13 +241,13 @@
       "difficulty": 2,
       "stem": "ABG results are pH 7.30, PaCO2 52 mmHg, HCO3 25 mEq/L. How should the nurse interpret these values?",
       "options": [
-        "Uncompensated respiratory acidosis",
         "Uncompensated respiratory alkalosis",
+        "Uncompensated respiratory acidosis",
         "Metabolic acidosis",
         "Metabolic alkalosis"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "The pH is acidotic and PaCO2 is elevated while bicarbonate is near normal, indicating uncompensated respiratory acidosis."
     },
@@ -262,13 +262,13 @@
       "difficulty": 2,
       "stem": "Which assessment is the most sensitive routine indicator of changing fluid volume in a client with heart failure?",
       "options": [
-        "Daily weight under consistent conditions",
         "Height once weekly",
+        "Daily weight under consistent conditions",
         "Pupil size",
         "Hand grip strength"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Daily weight trends are a sensitive practical measure of fluid gain or loss."
     },
@@ -283,13 +283,13 @@
       "difficulty": 2,
       "stem": "A client reports crushing substernal chest pressure with diaphoresis and nausea. Which nursing action is the priority?",
       "options": [
-        "Obtain rapid assessment, ECG and initiate the acute chest-pain protocol",
+        "Delay assessment until pain has lasted 30 minutes",
         "Schedule diet teaching",
         "Encourage ambulation",
-        "Delay assessment until pain has lasted 30 minutes"
+        "Obtain rapid assessment, ECG and initiate the acute chest-pain protocol"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Possible acute coronary syndrome requires immediate assessment and time-sensitive evaluation/treatment."
     },
@@ -304,13 +304,13 @@
       "difficulty": 2,
       "stem": "A client after cardiac surgery develops hypotension, JVD and muffled heart sounds. Which complication should the nurse suspect?",
       "options": [
-        "Cardiac tamponade",
+        "Pneumonia",
         "Left-sided heart failure only",
         "Hypoglycemia",
-        "Pneumonia"
+        "Cardiac tamponade"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Hypotension, jugular venous distention and muffled heart sounds are classic cues associated with cardiac tamponade."
     },
@@ -325,13 +325,13 @@
       "difficulty": 3,
       "stem": "The monitor shows ventricular tachycardia. The client is unresponsive and has no palpable pulse. What should the nurse do first?",
       "options": [
-        "Begin CPR and activate the resuscitation response",
-        "Obtain a routine 12-lead ECG before intervening",
         "Give oral fluids",
+        "Obtain a routine 12-lead ECG before intervening",
+        "Begin CPR and activate the resuscitation response",
         "Place the client in Trendelenburg and reassess in 30 minutes"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Pulseless ventricular tachycardia is cardiac arrest; immediate high-quality CPR and resuscitation are required."
     },
@@ -389,13 +389,13 @@
       "difficulty": 2,
       "stem": "Which intervention is appropriate for a client with increased intracranial pressure?",
       "options": [
-        "Keep head and neck in neutral alignment with the head of bed elevated as prescribed",
         "Cluster all care with repeated Valsalva maneuvers",
+        "Keep head and neck in neutral alignment with the head of bed elevated as prescribed",
         "Place the client flat with hips sharply flexed",
         "Encourage forceful coughing every 5 minutes"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Neutral alignment and appropriate head elevation promote venous drainage and help limit further ICP elevation."
     },
@@ -411,13 +411,13 @@
       "difficulty": 2,
       "stem": "A hospitalized client begins a generalized tonic-clonic seizure. Which action should the nurse take?",
       "options": [
-        "Protect the head, clear nearby hazards, and turn the client to the side when possible",
+        "Force oral medication between the teeth",
         "Insert a tongue blade",
         "Restrain the extremities",
-        "Force oral medication between the teeth"
+        "Protect the head, clear nearby hazards, and turn the client to the side when possible"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "During a seizure, protect from injury and support airway drainage; do not restrain or place objects in the mouth."
     },
@@ -454,13 +454,13 @@
       "difficulty": 2,
       "stem": "A client is admitted with suspected bacterial meningitis. Which infection-control action is most appropriate initially?",
       "options": [
-        "Implement indicated transmission-based precautions promptly",
         "Use only standard precautions regardless of organism",
+        "Implement indicated transmission-based precautions promptly",
         "Place the client in a positive-pressure room",
         "Delay precautions until culture results are final"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Suspected bacterial meningitis requires prompt appropriate transmission-based precautions while the cause is clarified."
     },
@@ -476,13 +476,13 @@
       "difficulty": 2,
       "stem": "A client with DKA has glucose 620 mg/dL, K 5.4 mEq/L, BP 88/52 mmHg and dry mucous membranes. Which intervention is generally the initial priority?",
       "options": [
-        "Begin prescribed isotonic IV fluid replacement",
-        "Give long-acting insulin only",
         "Restrict fluids",
+        "Give long-acting insulin only",
+        "Begin prescribed isotonic IV fluid replacement",
         "Administer sodium bicarbonate routinely before fluids"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Severe dehydration and poor perfusion are major immediate problems in DKA; isotonic fluid resuscitation is a key initial intervention."
     },
@@ -498,13 +498,13 @@
       "difficulty": 2,
       "stem": "During treatment of DKA, which finding requires especially close monitoring because therapy can rapidly change it?",
       "options": [
-        "Serum potassium",
         "Hair color",
+        "Serum potassium",
         "Visual acuity only",
         "Height"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Insulin and correction of acidosis shift potassium into cells, so serum potassium can fall rapidly during DKA treatment."
     },
@@ -519,13 +519,13 @@
       "difficulty": 2,
       "stem": "An older adult with type 2 diabetes has glucose 980 mg/dL, profound dehydration, altered mental status and minimal ketones. Which condition is most likely?",
       "options": [
-        "HHS",
-        "DKA with marked ketosis",
         "SIADH",
+        "DKA with marked ketosis",
+        "HHS",
         "Addisonian crisis"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Extreme hyperglycemia, hyperosmolar dehydration and neurologic changes with little ketosis are characteristic of HHS."
     },
@@ -540,13 +540,13 @@
       "difficulty": 2,
       "stem": "A conscious client taking insulin is shaky and diaphoretic; bedside glucose is 52 mg/dL and the client can swallow safely. What should the nurse do first?",
       "options": [
-        "Give a fast-acting carbohydrate according to protocol",
-        "Administer additional rapid-acting insulin",
         "Restrict oral intake",
+        "Administer additional rapid-acting insulin",
+        "Give a fast-acting carbohydrate according to protocol",
         "Encourage exercise"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "A conscious client with symptomatic hypoglycemia who can swallow should receive prompt fast-acting carbohydrate."
     },
@@ -561,13 +561,13 @@
       "difficulty": 2,
       "stem": "Which laboratory pattern is most consistent with SIADH?",
       "options": [
-        "Low serum sodium with concentrated urine",
+        "High glucose with ketones",
         "High serum sodium with very dilute urine",
         "Hypercalcemia with polyuria",
-        "High glucose with ketones"
+        "Low serum sodium with concentrated urine"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Excess ADH promotes water retention, dilutional hyponatremia and inappropriately concentrated urine."
     },
@@ -582,13 +582,13 @@
       "difficulty": 2,
       "stem": "Which finding is most consistent with diabetes insipidus?",
       "options": [
-        "Large volumes of dilute urine and rising serum sodium",
-        "Oliguria with dilutional hyponatremia",
         "Generalized edema with concentrated serum",
+        "Oliguria with dilutional hyponatremia",
+        "Large volumes of dilute urine and rising serum sodium",
         "Severe hypoglycemia after meals"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Deficient ADH effect causes inability to concentrate urine, producing polyuria, dehydration and possible hypernatremia."
     },
@@ -603,13 +603,13 @@
       "difficulty": 2,
       "stem": "Which findings are expected with primary adrenal insufficiency?",
       "options": [
-        "Hypotension and hyperkalemia",
-        "Hypertension and hypokalemia",
         "Moon face and hyperglycemia only",
+        "Hypertension and hypokalemia",
+        "Hypotension and hyperkalemia",
         "Severe fluid retention and hypernatremia"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Loss of adrenal cortical hormones can cause hypotension, sodium loss and hyperkalemia."
     },
@@ -624,13 +624,13 @@
       "difficulty": 3,
       "stem": "A client with hyperthyroidism develops fever 40 C, severe tachycardia and agitation. What should the nurse suspect?",
       "options": [
-        "Thyroid storm",
+        "SIADH",
         "Myxedema coma",
         "Stable hypothyroidism",
-        "SIADH"
+        "Thyroid storm"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "High fever, marked tachycardia and CNS excitation in hyperthyroidism are emergency cues for thyroid storm."
     },
@@ -645,13 +645,13 @@
       "difficulty": 2,
       "stem": "A client with AKI has potassium 6.4 mEq/L and peaked T waves. Which problem is the immediate priority?",
       "options": [
-        "Risk for life-threatening dysrhythmia",
-        "Constipation",
         "Sleep disturbance",
+        "Constipation",
+        "Risk for life-threatening dysrhythmia",
         "Impaired skin pigmentation"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Severe hyperkalemia with ECG changes threatens cardiac conduction and requires urgent treatment."
     },
@@ -666,13 +666,13 @@
       "difficulty": 2,
       "stem": "Before using an arteriovenous fistula for hemodialysis, what should the nurse assess?",
       "options": [
-        "Presence of a thrill and bruit",
+        "Pupil response",
         "Capillary glucose only",
         "Bowel sounds",
-        "Pupil response"
+        "Presence of a thrill and bruit"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "A palpable thrill and audible bruit indicate blood flow through the vascular access."
     },
@@ -708,13 +708,13 @@
       "difficulty": 2,
       "stem": "A client with cirrhosis becomes confused and develops asterixis. Which complication is most likely?",
       "options": [
-        "Hepatic encephalopathy",
+        "Renal calculus",
         "Simple fatigue",
         "Stable ascites only",
-        "Renal calculus"
+        "Hepatic encephalopathy"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Altered cognition and asterixis in advanced liver disease are classic cues of hepatic encephalopathy."
     },
@@ -751,13 +751,13 @@
       "difficulty": 2,
       "stem": "Which assessment is most consistent with acute pancreatitis?",
       "options": [
-        "Severe epigastric pain radiating to the back with nausea",
         "Painless hematuria",
+        "Severe epigastric pain radiating to the back with nausea",
         "Productive cough only",
         "Unilateral calf swelling only"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Acute pancreatitis commonly causes severe upper abdominal/epigastric pain that may radiate to the back."
     },
@@ -773,13 +773,13 @@
       "difficulty": 2,
       "stem": "Which finding is most concerning for bowel obstruction?",
       "options": [
-        "Abdominal distention, vomiting and inability to pass stool or flatus",
-        "Mild seasonal rhinitis",
         "Isolated sore throat",
+        "Mild seasonal rhinitis",
+        "Abdominal distention, vomiting and inability to pass stool or flatus",
         "Bradycardia after sleep"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Distention, vomiting and obstipation are key obstruction cues."
     },
@@ -816,13 +816,13 @@
       "difficulty": 2,
       "stem": "A critically ill client has oozing from IV sites, petechiae, prolonged coagulation tests and falling platelets. Which complication should the nurse suspect?",
       "options": [
-        "DIC",
+        "Stable thrombocytosis",
         "Polycythemia",
         "Iron deficiency only",
-        "Stable thrombocytosis"
+        "DIC"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Simultaneous abnormal clotting and bleeding with thrombocytopenia in critical illness is consistent with DIC."
     },
@@ -838,13 +838,13 @@
       "difficulty": 2,
       "stem": "Which instruction is most appropriate for a client with severe neutropenia?",
       "options": [
-        "Report fever promptly and avoid exposure to people who are ill",
+        "Share personal hygiene items",
         "Use rectal thermometers daily",
         "Eat raw eggs for protein",
-        "Share personal hygiene items"
+        "Report fever promptly and avoid exposure to people who are ill"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "With severe neutropenia, infection can progress rapidly; fever requires prompt reporting and infection exposure should be minimized."
     },
@@ -860,13 +860,13 @@
       "difficulty": 2,
       "stem": "Fifteen minutes after a blood transfusion begins, a client develops chills, dyspnea and back pain. What should the nurse do first?",
       "options": [
-        "Stop the transfusion and maintain IV access with appropriate compatible fluid per protocol",
+        "Give the next unit",
         "Increase the transfusion rate",
         "Discard the blood bag immediately before notifying anyone",
-        "Give the next unit"
+        "Stop the transfusion and maintain IV access with appropriate compatible fluid per protocol"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "A suspected transfusion reaction requires immediate cessation of the blood product while maintaining IV access and initiating the facility reaction protocol."
     },
@@ -881,13 +881,13 @@
       "difficulty": 2,
       "stem": "A client receiving heparin develops a major platelet decline and new thrombosis. Which adverse effect should the nurse suspect?",
       "options": [
-        "Heparin-induced thrombocytopenia",
+        "Hyperthyroidism",
         "Expected therapeutic response",
         "Iron deficiency",
-        "Hyperthyroidism"
+        "Heparin-induced thrombocytopenia"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "A substantial platelet fall with thrombosis during heparin exposure is concerning for HIT."
     },
@@ -902,13 +902,13 @@
       "difficulty": 2,
       "stem": "A client taking digoxin reports nausea and new visual color changes and has bradycardia. What should the nurse suspect?",
       "options": [
-        "Digoxin toxicity",
-        "Expected therapeutic effect",
         "Acute asthma",
+        "Expected therapeutic effect",
+        "Digoxin toxicity",
         "Iron deficiency"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "GI symptoms, visual disturbances and bradyarrhythmias are important toxicity cues with digoxin."
     },
@@ -923,13 +923,13 @@
       "difficulty": 2,
       "stem": "A postoperative client who received an opioid is difficult to arouse, RR 6/min and oxygen saturation is falling. What is the priority?",
       "options": [
-        "Support ventilation and administer naloxone as prescribed",
+        "Encourage oral fluids only",
         "Give another opioid dose",
         "Leave the client sleeping",
-        "Encourage oral fluids only"
+        "Support ventilation and administer naloxone as prescribed"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Severe opioid-induced respiratory depression is an airway/breathing emergency; ventilatory support and opioid reversal may be required."
     },
@@ -944,13 +944,13 @@
       "difficulty": 2,
       "stem": "The nurse notices that a medication dose appears unusually high compared with the client’s usual prescription. What is the safest action?",
       "options": [
-        "Hold the dose and clarify the prescription before administration",
+        "Give half without clarification",
         "Administer it because it is in the electronic record",
         "Ask the client to decide whether the dose is safe",
-        "Give half without clarification"
+        "Hold the dose and clarify the prescription before administration"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "A questionable prescription should be verified before administration to prevent medication error."
     },
@@ -965,13 +965,13 @@
       "difficulty": 2,
       "stem": "When preparing compatible regular and NPH insulin in the same syringe, which sequence is appropriate?",
       "options": [
-        "Draw up clear regular insulin before cloudy NPH insulin",
-        "Draw cloudy NPH before clear regular insulin",
         "Shake both vials vigorously",
+        "Draw cloudy NPH before clear regular insulin",
+        "Draw up clear regular insulin before cloudy NPH insulin",
         "Mix glargine with NPH"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "For compatible regular and NPH insulin, clear regular insulin is drawn before cloudy NPH to reduce contamination of regular insulin."
     },
@@ -1028,13 +1028,13 @@
       "difficulty": 2,
       "stem": "The fetal monitor shows recurrent late decelerations. What do these decelerations most commonly suggest?",
       "options": [
-        "Uteroplacental insufficiency",
-        "Head compression",
         "Normal fetal sleep only",
+        "Head compression",
+        "Uteroplacental insufficiency",
         "Maternal hunger"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Late decelerations are associated with reduced uteroplacental oxygen exchange."
     },
@@ -1091,13 +1091,13 @@
       "difficulty": 2,
       "stem": "Which newborn finding requires immediate evaluation?",
       "options": [
-        "Central cyanosis",
-        "Acrocyanosis shortly after birth",
         "Transient sneezing",
+        "Acrocyanosis shortly after birth",
+        "Central cyanosis",
         "Irregular respirations with brief pauses and no color change"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Central cyanosis can indicate inadequate oxygenation and requires prompt assessment."
     },
@@ -1135,13 +1135,13 @@
       "difficulty": 2,
       "stem": "Which assessment is most consistent with croup?",
       "options": [
-        "Barking cough and inspiratory stridor",
-        "Drooling with tripod positioning and no cough",
         "Sudden unilateral leg swelling",
+        "Drooling with tripod positioning and no cough",
+        "Barking cough and inspiratory stridor",
         "Coffee-ground emesis"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Croup commonly presents with a barking cough, hoarseness and inspiratory stridor."
     },
@@ -1178,13 +1178,13 @@
       "difficulty": 2,
       "stem": "An infant has episodic severe abdominal pain, draws the knees to the chest, and later passes red mucus-like stool. Which condition is most likely?",
       "options": [
-        "Intussusception",
         "Croup",
+        "Intussusception",
         "Nephrotic syndrome",
         "Otitis media"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Intermittent colicky pain with characteristic bloody mucus stool is a classic intussusception pattern."
     },
@@ -1200,13 +1200,13 @@
       "difficulty": 2,
       "stem": "A young infant has progressive projectile nonbilious vomiting after feeds and remains hungry afterward. Which condition should the nurse suspect?",
       "options": [
-        "Pyloric stenosis",
-        "Hirschsprung disease",
         "Bronchiolitis",
+        "Hirschsprung disease",
+        "Pyloric stenosis",
         "Meningitis"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Projectile nonbilious vomiting with persistent hunger is characteristic of pyloric outlet obstruction."
     },
@@ -1222,13 +1222,13 @@
       "difficulty": 2,
       "stem": "A client says, \"I have a gun at home and plan to use it tonight.\" What is the nurse’s priority response?",
       "options": [
-        "Initiate immediate suicide-safety precautions and obtain urgent evaluation",
-        "Promise to keep the statement secret",
         "Leave the client alone to reduce stimulation",
+        "Promise to keep the statement secret",
+        "Initiate immediate suicide-safety precautions and obtain urgent evaluation",
         "Discuss long-term career goals before addressing safety"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "A specific plan with access to lethal means indicates acute suicide risk; immediate safety measures take priority."
     },
@@ -1243,13 +1243,13 @@
       "difficulty": 2,
       "stem": "A grieving client says, \"I cannot believe this happened.\" Which response is most therapeutic?",
       "options": [
-        "\"Tell me what feels hardest for you right now.\"",
-        "\"Everything happens for a reason.\"",
         "\"You need to be strong.\"",
+        "\"Everything happens for a reason.\"",
+        "\"Tell me what feels hardest for you right now.\"",
         "\"At least your family member lived a long life.\""
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "An open invitation to express feelings acknowledges the client’s experience without minimizing or giving false reassurance."
     },
@@ -1264,13 +1264,13 @@
       "difficulty": 2,
       "stem": "A client says, \"The voices are telling me to hurt myself.\" What should the nurse do first?",
       "options": [
-        "Assess the content, intent, ability to resist, and immediate safety risk",
+        "Leave the client alone until the voices stop",
         "Tell the client the voices are real",
         "Argue that hallucinations are impossible",
-        "Leave the client alone until the voices stop"
+        "Assess the content, intent, ability to resist, and immediate safety risk"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Command hallucinations require immediate focused safety assessment and protective intervention as needed."
     },
@@ -1306,13 +1306,13 @@
       "difficulty": 2,
       "stem": "Which task is most appropriate for the RN to delegate to trained UAP for a stable client?",
       "options": [
-        "Obtain routine vital signs",
+        "Teach a newly diagnosed client how to self-inject insulin",
         "Perform the initial nursing assessment",
         "Develop the nursing care plan",
-        "Teach a newly diagnosed client how to self-inject insulin"
+        "Obtain routine vital signs"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Routine data collection on a stable client can be delegated; assessment, planning and initial teaching remain RN responsibilities."
     },
@@ -1327,13 +1327,13 @@
       "difficulty": 3,
       "stem": "Which client should the nurse assess first?",
       "options": [
-        "A client with new stridor after neck surgery",
         "A client requesting a routine stool softener",
+        "A client with new stridor after neck surgery",
         "A stable client awaiting discharge papers",
         "A client with chronic knee pain rated 3/10"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "New stridor signals potential airway obstruction and takes priority under ABC principles."
     },
@@ -1369,13 +1369,13 @@
       "difficulty": 2,
       "stem": "Which intervention best helps prevent pressure injury in an immobile client?",
       "options": [
-        "Regularly reposition, offload pressure, manage moisture, and optimize nutrition",
         "Massage reddened bony prominences vigorously",
+        "Regularly reposition, offload pressure, manage moisture, and optimize nutrition",
         "Use donut-shaped rings under the sacrum routinely",
         "Keep damp linens in place to reduce friction"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Pressure redistribution, moisture control, skin surveillance and adequate nutrition are core prevention strategies."
     },
@@ -1411,13 +1411,13 @@
       "difficulty": 2,
       "stem": "During mass-casualty triage, which client is generally tagged for immediate treatment?",
       "options": [
-        "A client with compromised breathing/perfusion who is likely to survive with rapid intervention",
         "A walking client with a minor wrist sprain",
+        "A client with compromised breathing/perfusion who is likely to survive with rapid intervention",
         "A client with superficial abrasions only",
         "A client with injuries incompatible with survival despite available resources"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Disaster triage prioritizes immediate resources for life-threatening but potentially survivable problems."
     },
@@ -1475,13 +1475,13 @@
       "difficulty": 2,
       "stem": "A trauma client is unconscious and has snoring respirations after a high-speed collision. What is the priority?",
       "options": [
-        "Open and protect the airway while maintaining cervical spine precautions",
+        "Delay airway intervention until imaging is complete",
         "Complete a detailed dietary history",
         "Assess bowel habits",
-        "Delay airway intervention until imaging is complete"
+        "Open and protect the airway while maintaining cervical spine precautions"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Airway is the first trauma priority, with cervical spine protection when injury is possible."
     },
@@ -1901,13 +1901,13 @@
       "caseStep": 1,
       "stem": "Which findings are most concerning for systemic deterioration?",
       "options": [
-        "Fever, tachycardia, tachypnea, hypotension, confusion and oliguria",
+        "Room assignment",
         "Age 72 years alone",
         "Pneumonia diagnosis alone",
-        "Room assignment"
+        "Fever, tachycardia, tachypnea, hypotension, confusion and oliguria"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "The combined abnormal vital signs, altered mentation and low urine output suggest systemic illness with impaired perfusion."
     },
@@ -1947,13 +1947,13 @@
       "caseStep": 3,
       "stem": "Which hypothesis is highest priority?",
       "options": [
-        "Sepsis with evolving shock",
+        "Knowledge deficit about television controls",
         "Risk for boredom",
         "Chronic skin dryness",
-        "Knowledge deficit about television controls"
+        "Sepsis with evolving shock"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Hemodynamic instability and organ dysfunction are immediately life-threatening."
     },
@@ -1970,13 +1970,13 @@
       "caseStep": 4,
       "stem": "Which plan best addresses the priority problem?",
       "options": [
-        "Prompt sepsis treatment, perfusion support, oxygenation assessment and close reassessment",
         "Delay treatment until all cultures finalize",
+        "Prompt sepsis treatment, perfusion support, oxygenation assessment and close reassessment",
         "Restrict all fluids regardless of hemodynamics",
         "Focus only on fever comfort measures"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Management targets infection, oxygenation and perfusion while monitoring response."
     },
@@ -1993,13 +1993,13 @@
       "caseStep": 5,
       "stem": "Blood cultures are obtained. Which action should occur next without unnecessary delay?",
       "options": [
-        "Initiate prescribed antibiotics and resuscitative therapy",
-        "Wait 24 hours for culture identification",
         "Ambulate the client in the hallway",
+        "Wait 24 hours for culture identification",
+        "Initiate prescribed antibiotics and resuscitative therapy",
         "Provide a large meal"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Time-sensitive therapy should follow appropriate cultures without waiting for final results."
     },
@@ -2016,13 +2016,13 @@
       "caseStep": 6,
       "stem": "Which change best indicates improving perfusion?",
       "options": [
-        "MAP and mentation improve and urine output rises",
         "Urine output falls further",
+        "MAP and mentation improve and urine output rises",
         "Confusion worsens",
         "Skin becomes mottled"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Improving blood pressure, cognition and urine output indicate better organ perfusion."
     },
@@ -2062,13 +2062,13 @@
       "caseStep": 2,
       "stem": "Why can the initial serum potassium be elevated despite total-body potassium depletion?",
       "options": [
-        "Acidosis and insulin deficiency shift potassium out of cells while osmotic diuresis causes total losses",
+        "The client has eaten too much potassium only",
         "The kidneys always retain all potassium in DKA",
         "Potassium is unrelated to DKA",
-        "The client has eaten too much potassium only"
+        "Acidosis and insulin deficiency shift potassium out of cells while osmotic diuresis causes total losses"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Extracellular shifts can raise measured potassium even while urinary losses deplete total-body stores."
     },
@@ -2085,13 +2085,13 @@
       "caseStep": 3,
       "stem": "Which immediate problem is highest priority?",
       "options": [
-        "Severe dehydration with metabolic derangement",
         "Long-term foot-care teaching",
+        "Severe dehydration with metabolic derangement",
         "Sleep hygiene",
         "Routine vaccination planning"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Circulatory volume depletion and metabolic abnormalities require immediate stabilization."
     },
@@ -2131,13 +2131,13 @@
       "caseStep": 5,
       "stem": "After fluids are started and insulin therapy begins, which laboratory value needs especially close serial monitoring?",
       "options": [
-        "Potassium",
         "Hair color",
+        "Potassium",
         "Height",
         "Visual acuity only"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Insulin and correction of acidosis can rapidly lower serum potassium."
     },
@@ -2154,13 +2154,13 @@
       "caseStep": 6,
       "stem": "Which findings suggest DKA is resolving?",
       "options": [
-        "Improving acidosis/anion gap, hydration and mental status",
         "Increasing ketones and worsening acidosis",
+        "Improving acidosis/anion gap, hydration and mental status",
         "Falling blood pressure and urine output",
         "Increasing respiratory distress"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Resolution is reflected by correction of metabolic acidosis and improved clinical perfusion/hydration."
     },
@@ -2223,13 +2223,13 @@
       "caseStep": 3,
       "stem": "Which problem is highest priority?",
       "options": [
-        "Acute blood loss with risk of shock",
         "Knowledge deficit about infant bathing",
+        "Acute blood loss with risk of shock",
         "Sleep pattern disturbance",
         "Constipation risk"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Ongoing hemorrhage threatens circulation and life."
     },
@@ -2269,13 +2269,13 @@
       "caseStep": 5,
       "stem": "What should the nurse do immediately for the boggy uterus?",
       "options": [
-        "Massage the fundus while summoning/continuing hemorrhage support",
-        "Place the client prone and leave the room",
         "Offer solid food",
+        "Place the client prone and leave the room",
+        "Massage the fundus while summoning/continuing hemorrhage support",
         "Apply a heating pad to the calf"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Fundal massage is an immediate action for suspected uterine atony."
     },
@@ -2315,13 +2315,13 @@
       "caseStep": 1,
       "stem": "Which cues are most concerning?",
       "options": [
-        "Sudden dyspnea, hypoxemia, tachycardia and pleuritic chest pain",
+        "Need for sleep",
         "Incisional soreness alone",
         "Poor appetite",
-        "Need for sleep"
+        "Sudden dyspnea, hypoxemia, tachycardia and pleuritic chest pain"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "The abrupt cardiopulmonary changes are classic warning cues for PE."
     },
@@ -2338,13 +2338,13 @@
       "caseStep": 2,
       "stem": "Which condition best explains the presentation?",
       "options": [
-        "Pulmonary embolism",
+        "Constipation",
         "Stable atelectasis only",
         "Chronic sinusitis",
-        "Constipation"
+        "Pulmonary embolism"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "The sudden onset and severity after surgery strongly support PE."
     },
@@ -2361,13 +2361,13 @@
       "caseStep": 3,
       "stem": "Which threat is highest priority?",
       "options": [
-        "Impaired oxygenation and hemodynamic compromise",
+        "Mild incisional pain",
         "Knowledge deficit",
         "Insomnia",
-        "Mild incisional pain"
+        "Impaired oxygenation and hemodynamic compromise"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "PE can rapidly impair gas exchange and circulation."
     },
@@ -2407,13 +2407,13 @@
       "caseStep": 5,
       "stem": "What should the nurse do first?",
       "options": [
-        "Stay with the client, support oxygenation and activate urgent assistance",
-        "Send the client to shower",
         "Offer oral fluids and reassess in two hours",
+        "Send the client to shower",
+        "Stay with the client, support oxygenation and activate urgent assistance",
         "Turn off monitoring alarms"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "The client is unstable; immediate ABC support and urgent response are required."
     },

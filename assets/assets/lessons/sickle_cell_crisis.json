@@ -247,9 +247,9 @@
         "stem": "A client in vaso-occlusive crisis rates pain 9 out of 10 on arrival in the emergency department. Which action is the priority?",
         "options": [
           {
-            "text": "Give the prescribed IV opioid promptly",
-            "correct": true,
-            "explanation": "Severe crisis pain needs an IV opioid within an hour of arrival. Fast, adequate analgesia is the core of crisis care."
+            "text": "Try distraction before giving medication",
+            "correct": false,
+            "explanation": "Distraction can support, but not replace, an opioid for pain this severe. Delaying analgesia is undertreatment."
           },
           {
             "text": "Apply ice packs to the painful joints",
@@ -257,9 +257,9 @@
             "explanation": "Cold narrows the vessels and increases sickling. Use warmth instead."
           },
           {
-            "text": "Try distraction before giving medication",
-            "correct": false,
-            "explanation": "Distraction can support, but not replace, an opioid for pain this severe. Delaying analgesia is undertreatment."
+            "text": "Give the prescribed IV opioid promptly",
+            "correct": true,
+            "explanation": "Severe crisis pain needs an IV opioid within an hour of arrival. Fast, adequate analgesia is the core of crisis care."
           },
           {
             "text": "Ask about drug-seeking, since the client visits often",

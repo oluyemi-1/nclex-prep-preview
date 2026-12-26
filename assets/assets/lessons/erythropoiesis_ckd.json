@@ -246,9 +246,9 @@
         "stem": "A client receiving epoetin alfa has a blood pressure of 168/98 mm Hg and a hemoglobin of 11.8 g/dL. What is the priority action?",
         "options": [
           {
-            "text": "Hold the dose and notify the provider",
-            "correct": true,
-            "explanation": "A hemoglobin above about 11 g/dL with rising blood pressure increases the risk of hypertension, clots and stroke. The dose needs review."
+            "text": "Encourage extra fluids to thin the blood",
+            "correct": false,
+            "explanation": "In kidney disease, extra fluid risks overload, and it does nothing about the ESA-driven rise."
           },
           {
             "text": "Give the dose and recheck the blood pressure in 4 hours",
@@ -261,9 +261,9 @@
             "explanation": "Iron supports red cell production. More is not the answer when the hemoglobin is already above target."
           },
           {
-            "text": "Encourage extra fluids to thin the blood",
-            "correct": false,
-            "explanation": "In kidney disease, extra fluid risks overload, and it does nothing about the ESA-driven rise."
+            "text": "Hold the dose and notify the provider",
+            "correct": true,
+            "explanation": "A hemoglobin above about 11 g/dL with rising blood pressure increases the risk of hypertension, clots and stroke. The dose needs review."
           }
         ]
       },

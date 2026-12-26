@@ -247,14 +247,14 @@
         "stem": "The nurse teaches a client starting lithium. Which statement shows the teaching was understood?",
         "options": [
           {
-            "text": "\"I'll drink 2 to 3 liters of fluid a day and keep my salt intake steady.\"",
-            "correct": true,
-            "explanation": "Steady water and salt keep the kidney from holding on to extra lithium. This is the core teaching point."
-          },
-          {
             "text": "\"I'll cut out salt completely to protect my blood pressure.\"",
             "correct": false,
             "explanation": "Cutting salt sharply makes the kidney save sodium, and it saves lithium too. The level can rise into the toxic range."
+          },
+          {
+            "text": "\"I'll drink 2 to 3 liters of fluid a day and keep my salt intake steady.\"",
+            "correct": true,
+            "explanation": "Steady water and salt keep the kidney from holding on to extra lithium. This is the core teaching point."
           },
           {
             "text": "\"I can take ibuprofen whenever my back hurts.\"",

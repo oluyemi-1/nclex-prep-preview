@@ -272,9 +272,9 @@
         "stem": "Which client receiving opioids is at highest risk for respiratory depression?",
         "options": [
           {
-            "text": "An opioid-naive adult with sleep apnea, on the first postoperative night, also receiving lorazepam",
-            "correct": true,
-            "explanation": "This client has several risks together: no tolerance, the first 24 hours, an airway that collapses in sleep, and a second sedative."
+            "text": "An alert adult on oral oxycodone on day 4 after surgery",
+            "correct": false,
+            "explanation": "The highest risk is in the first 24 hours. An alert client on an established oral dose is lower risk."
           },
           {
             "text": "An adult on long-term opioids for cancer pain taking the usual dose",
@@ -282,9 +282,9 @@
             "explanation": "Regular use builds tolerance to the breathing effects. The risk rises with a dose change, not the usual dose."
           },
           {
-            "text": "An alert adult on oral oxycodone on day 4 after surgery",
-            "correct": false,
-            "explanation": "The highest risk is in the first 24 hours. An alert client on an established oral dose is lower risk."
+            "text": "An opioid-naive adult with sleep apnea, on the first postoperative night, also receiving lorazepam",
+            "correct": true,
+            "explanation": "This client has several risks together: no tolerance, the first 24 hours, an airway that collapses in sleep, and a second sedative."
           },
           {
             "text": "A young adult receiving ibuprofen and acetaminophen",

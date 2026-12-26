@@ -213,9 +213,9 @@
         "stem": "Four hours after coronary artery bypass surgery, a client's chest tube drained 150 mL/h but has drained nothing in the last 45 minutes. BP is 82/60 mm Hg, neck veins are distended and heart sounds are muffled. What should the nurse do first?",
         "options": [
           {
-            "text": "Notify the surgeon immediately of suspected cardiac tamponade",
-            "correct": true,
-            "explanation": "Sudden loss of chest tube drainage with hypotension, distended neck veins and muffled heart sounds suggests blood collecting around the heart. It needs urgent decompression, often a return to surgery."
+            "text": "Increase the IV rate and recheck the BP in 30 minutes",
+            "correct": false,
+            "explanation": "Fluid may support filling briefly, but waiting 30 minutes delays the only real fix, which is removing the fluid."
           },
           {
             "text": "Document that the bleeding has stopped",
@@ -223,9 +223,9 @@
             "explanation": "Drainage that stops suddenly while the client deteriorates is not a sign of improvement. The tube is likely blocked and blood is collecting around the heart."
           },
           {
-            "text": "Increase the IV rate and recheck the BP in 30 minutes",
-            "correct": false,
-            "explanation": "Fluid may support filling briefly, but waiting 30 minutes delays the only real fix, which is removing the fluid."
+            "text": "Notify the surgeon immediately of suspected cardiac tamponade",
+            "correct": true,
+            "explanation": "Sudden loss of chest tube drainage with hypotension, distended neck veins and muffled heart sounds suggests blood collecting around the heart. It needs urgent decompression, often a return to surgery."
           },
           {
             "text": "Place the client flat and elevate the legs",
@@ -242,14 +242,14 @@
         "stem": "A client with a pericardial effusion has a systolic pressure of 120 mm Hg when sounds are first heard on expiration, and 104 mm Hg when sounds are heard with every beat. How should the nurse interpret this?",
         "options": [
           {
-            "text": "A 16 mm Hg pulsus paradoxus, consistent with tamponade",
-            "correct": true,
-            "explanation": "A fall of more than 10 during inspiration means the left heart fills less when the client breathes in, because the sac leaves no room to expand."
-          },
-          {
             "text": "A normal respiratory variation",
             "correct": false,
             "explanation": "A small fall in systolic pressure with breathing is normal, but it is under 10. Sixteen is abnormal."
+          },
+          {
+            "text": "A 16 mm Hg pulsus paradoxus, consistent with tamponade",
+            "correct": true,
+            "explanation": "A fall of more than 10 during inspiration means the left heart fills less when the client breathes in, because the sac leaves no room to expand."
           },
           {
             "text": "A cuff that is too small for the arm",
@@ -271,9 +271,9 @@
         "stem": "Why does a client with cardiac tamponade develop distended neck veins?",
         "options": [
           {
-            "text": "Blood returning to the heart cannot enter the compressed right side",
-            "correct": true,
-            "explanation": "The fluid around the heart stops the right atrium and ventricle filling, so returning blood backs up into the veins of the neck."
+            "text": "IV fluids have overloaded the circulation",
+            "correct": false,
+            "explanation": "Distended neck veins appear in tamponade even without IV fluids. The cause is blocked filling, not extra volume."
           },
           {
             "text": "The left ventricle fails and pushes fluid back into the lungs",
@@ -281,9 +281,9 @@
             "explanation": "That describes left-sided heart failure, which causes crackles. In tamponade the muscle is not failing; it is squeezed from outside."
           },
           {
-            "text": "IV fluids have overloaded the circulation",
-            "correct": false,
-            "explanation": "Distended neck veins appear in tamponade even without IV fluids. The cause is blocked filling, not extra volume."
+            "text": "Blood returning to the heart cannot enter the compressed right side",
+            "correct": true,
+            "explanation": "The fluid around the heart stops the right atrium and ventricle filling, so returning blood backs up into the veins of the neck."
           },
           {
             "text": "The neck veins constrict in response to low BP",

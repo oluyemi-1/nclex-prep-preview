@@ -2333,13 +2333,13 @@
       "difficulty": 2,
       "stem": "An 82-year-old client receiving magnesium sulfate has RR 9/min, absent deep tendon reflexes and decreasing urine output. What should the nurse suspect?",
       "options": [
-        "Magnesium toxicity",
-        "Hypomagnesemia",
         "Expected therapeutic response",
+        "Hypomagnesemia",
+        "Magnesium toxicity",
         "Normal labor progression"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Respiratory depression, loss of reflexes and reduced renal clearance are major toxicity cues."
     },
@@ -3393,13 +3393,13 @@
       "difficulty": 2,
       "stem": "A 67-year-old client receiving magnesium sulfate has RR 9/min, absent deep tendon reflexes and decreasing urine output. What should the nurse suspect?",
       "options": [
-        "Magnesium toxicity",
         "Normal labor progression",
+        "Magnesium toxicity",
         "Expected therapeutic response",
         "Hypomagnesemia"
       ],
       "correct": [
-        0
+        1
       ],
       "rationale": "Respiratory depression, loss of reflexes and reduced renal clearance are major toxicity cues."
     },
@@ -4086,13 +4086,13 @@
       "difficulty": 2,
       "stem": "A 27-year-old client with AKI has potassium 6.4 mEq/L and peaked T waves. Which problem is the immediate priority?",
       "options": [
-        "Risk for life-threatening dysrhythmia",
+        "Constipation",
         "Impaired skin pigmentation",
         "Sleep disturbance",
-        "Constipation"
+        "Risk for life-threatening dysrhythmia"
       ],
       "correct": [
-        0
+        3
       ],
       "rationale": "Severe hyperkalemia with ECG changes threatens cardiac conduction and requires urgent treatment."
     },

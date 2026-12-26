@@ -223,9 +223,9 @@
         "stem": "A client with left-sided heart failure reports waking up breathless at night. Which finding best supports the cause?",
         "options": [
           {
-            "text": "Crackles in both lung bases",
-            "correct": true,
-            "explanation": "Left-sided failure backs blood into the lungs and pushes fluid into the alveoli, so crackles and orthopnea follow."
+            "text": "Jugular venous distention at 45 degrees",
+            "correct": false,
+            "explanation": "JVD reflects right-sided congestion in the systemic veins, not fluid in the lungs."
           },
           {
             "text": "3+ pitting edema of both ankles",
@@ -233,9 +233,9 @@
             "explanation": "Dependent edema points to right-sided failure, where blood backs up into the systemic veins."
           },
           {
-            "text": "Jugular venous distention at 45 degrees",
-            "correct": false,
-            "explanation": "JVD reflects right-sided congestion in the systemic veins, not fluid in the lungs."
+            "text": "Crackles in both lung bases",
+            "correct": true,
+            "explanation": "Left-sided failure backs blood into the lungs and pushes fluid into the alveoli, so crackles and orthopnea follow."
           },
           {
             "text": "An enlarged, tender liver",
@@ -252,14 +252,14 @@
         "stem": "Which finding in a client with heart failure should the nurse report first?",
         "options": [
           {
-            "text": "A weight gain of 3 lb (1.4 kg) since yesterday",
-            "correct": true,
-            "explanation": "A rapid gain is fluid, not fat. More than 2 to 3 pounds in a day signals worsening failure, often before symptoms peak."
-          },
-          {
             "text": "A potassium of 4.2 mEq/L while taking furosemide",
             "correct": false,
             "explanation": "That is within the normal range of 3.5 to 5.0. Keep monitoring, but there is nothing to report."
+          },
+          {
+            "text": "A weight gain of 3 lb (1.4 kg) since yesterday",
+            "correct": true,
+            "explanation": "A rapid gain is fluid, not fat. More than 2 to 3 pounds in a day signals worsening failure, often before symptoms peak."
           },
           {
             "text": "Mild ankle swelling at the end of the day that is gone by morning",

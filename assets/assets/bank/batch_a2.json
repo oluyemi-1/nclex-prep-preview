@@ -9041,12 +9041,12 @@
       "stem": "A nurse wearing a gown, gloves, N95 respirator and face shield is preparing to leave the room of a client on airborne and contact precautions. Which item should the nurse remove first?",
       "options": [
         "N95 respirator",
-        "Gloves",
+        "Face shield",
         "Gown",
-        "Face shield"
+        "Gloves"
       ],
       "correct": [
-        1
+        3
       ],
       "rationale": "Gloves are the most contaminated item and come off first, followed by the face shield and the gown; the respirator comes off last, after leaving the room, and hand hygiene follows. Removing the face shield or gown while still gloved transfers contamination to the face and hair, and the respirator is never removed inside an airborne isolation room because the air remains infectious."
     },
@@ -15364,13 +15364,13 @@
       "difficulty": 3,
       "stem": "A client receiving continuous epidural analgesia after an abdominal aortic aneurysm repair reports increasing numbness in both legs and new severe back pain 20 hours after the catheter was placed. Which action should the nurse take first?",
       "options": [
-        "Stop the epidural infusion and notify the anesthesia provider immediately",
-        "Reposition the client on the side and reassess in 1 hour",
         "Document the findings as expected effects of the local anesthetic",
+        "Reposition the client on the side and reassess in 1 hour",
+        "Stop the epidural infusion and notify the anesthesia provider immediately",
         "Increase the infusion rate to relieve the back pain"
       ],
       "correct": [
-        0
+        2
       ],
       "rationale": "Progressive bilateral leg numbness with new back pain during epidural analgesia are the earliest signs of an epidural hematoma compressing the spinal cord, particularly in a client who received anticoagulation during vascular surgery; permanent paralysis develops within hours without emergency MRI and decompression, so the infusion stops and anesthesia is called at once. Expected sensory effects are mild and stable rather than progressive with pain, and increasing the rate delays diagnosis."
     },

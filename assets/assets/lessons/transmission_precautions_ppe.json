@@ -226,9 +226,9 @@
         "stem": "A client is admitted with suspected pulmonary tuberculosis. Which action should the nurse take?",
         "options": [
           {
-            "text": "Place the client in a negative-pressure room and wear a fit-tested N95 respirator",
-            "correct": true,
-            "explanation": "TB travels on tiny airborne particles that float through a room. Negative pressure keeps them from escaping, and an N95 filters them."
+            "text": "Share a room with another client who has pneumonia",
+            "correct": false,
+            "explanation": "Clients are grouped only when they have the same confirmed germ. Pneumonia has many causes, and TB needs its own negative-pressure room."
           },
           {
             "text": "Place the client in a private room and wear a surgical mask",
@@ -241,9 +241,9 @@
             "explanation": "Gown and gloves block germs spread by touch. TB is breathed in, so these alone do not protect the nurse."
           },
           {
-            "text": "Share a room with another client who has pneumonia",
-            "correct": false,
-            "explanation": "Clients are grouped only when they have the same confirmed germ. Pneumonia has many causes, and TB needs its own negative-pressure room."
+            "text": "Place the client in a negative-pressure room and wear a fit-tested N95 respirator",
+            "correct": true,
+            "explanation": "TB travels on tiny airborne particles that float through a room. Negative pressure keeps them from escaping, and an N95 filters them."
           }
         ]
       }
@@ -255,9 +255,9 @@
         "stem": "The nurse is leaving the room of a client on contact precautions, wearing gloves, a gown, a mask and goggles. Which item is removed first?",
         "options": [
           {
-            "text": "Gloves",
-            "correct": true,
-            "explanation": "The gloves are the most contaminated item, so they come off first. Then goggles, gown and mask, followed by hand hygiene."
+            "text": "Gown",
+            "correct": false,
+            "explanation": "In the standard order, the gown comes after the gloves and goggles. Pulling it off with soiled gloves still on spreads contamination, unless gown and gloves are peeled off together as one bundle."
           },
           {
             "text": "Mask",
@@ -270,9 +270,9 @@
             "explanation": "Goggles come off second. Taking them off with soiled gloves on would contaminate the headband and the face."
           },
           {
-            "text": "Gown",
-            "correct": false,
-            "explanation": "In the standard order, the gown comes after the gloves and goggles. Pulling it off with soiled gloves still on spreads contamination, unless gown and gloves are peeled off together as one bundle."
+            "text": "Gloves",
+            "correct": true,
+            "explanation": "The gloves are the most contaminated item, so they come off first. Then goggles, gown and mask, followed by hand hygiene."
           }
         ]
       }
