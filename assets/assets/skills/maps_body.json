@@ -311,7 +311,7 @@
           "A silent chest (no wheeze, little air movement) means near-total obstruction: an emergency."
         ],
         "tests": [
-          "Peak flow zones: green 80-100% of personal best, yellow 50-79%, red under 50%.",
+          "Peak flow zones: green 80% or more of personal best, yellow 50% to less than 80%, red under 50%.",
           "Spirometry: FEV1 rises 12% or more after a bronchodilator, confirming reversibility.",
           "ABG early in an attack: respiratory alkalosis (PaCO2 under 35 mm Hg) from rapid breathing.",
           "A normal or rising PaCO2 (40 mm Hg or more) during an attack means the client is tiring."
