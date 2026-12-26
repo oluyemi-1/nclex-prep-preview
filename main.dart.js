@@ -132888,13 +132888,15 @@ m=q.c
 m=m>=0?new B.w(s+m,r.gI()):B.aa(B.aT())
 n.a=null
 l=n.a=m.b
-k=h.y
-j=l.a
-if(k)j=j+"\n"+l.c
-k=k?l.b===p.k(0,l):g
+k=l.a
+if(h.y){j=p.k(0,l)
+if(l.b)j=j?"Well spotted.":"You missed this."
+else j=j?"Not one to choose.":"Rightly left out."
+j=k+"\n"+j+" "+l.c
+k=j}j=h.y?l.b===p.k(0,l):g
 i=p.k(0,l)
 n=h.y?g:new B.bd7(n,h)
-f.push(new B.O(A.aM,new B.Hr(j,k,n,i,new B.ag("detective-cue-"+m.a,o)),g))}if(!h.y)f.push(B.d0(A.axe,A.jnz,p.a===0?g:new B.bd8(h,b),g))
+f.push(new B.O(A.aM,new B.Hr(k,j,n,i,new B.ag("detective-cue-"+m.a,o)),g))}if(!h.y)f.push(B.d0(A.axe,A.jnz,p.a===0?g:new B.bd8(h,b),g))
 return f},
 aVg(a,b){var s=B.b([this.IK(a,b.d)],t.p),r=this.as
 if(r==null)s.push(B.e_(A.BJ,null,A.joX,A.axt,new B.bdf(this,b),null))
