@@ -311,11 +311,11 @@ c88(a){var s,r,q,p=new Float32Array(16)
 for(s=0;s<4;++s)for(r=s*4,q=0;q<4;++q)p[q*4+s]=a[r+q]
 return p},
 aya(a){var s,r,q,p=new Float32Array(9)
-for(s=a.length,r=0;r<9;++r){q=A.a7c[r]
+for(s=a.length,r=0;r<9;++r){q=A.a7b[r]
 if(q<s)p[r]=a[q]
 else p[r]=0}return p},
 c89(a){var s,r,q,p=new Float32Array(9)
-for(s=a.length,r=0;r<9;++r){q=A.a7c[r]
+for(s=a.length,r=0;r<9;++r){q=A.a7b[r]
 if(q<s)p[r]=a[q]
 else p[r]=0}return p},
 ayb(a){var s=new Float32Array(2)
@@ -1035,7 +1035,7 @@ p.az3()
 return p},
 cr_(a){return new B.aH5($.b6,a)},
 c3D(){var s,r,q,p,o=v.G,n=o.window,m=B.cqq(n.navigator)
-if(m==null||m.length===0)return A.a7M
+if(m==null||m.length===0)return A.a7L
 s=B.b([],t.ss)
 for(n=m.length,r=0;r<m.length;m.length===n||(0,B.K)(m),++r){q=m[r]
 p=new o.Intl.Locale(q)
@@ -1594,10 +1594,10 @@ return s},
 c66(a){var s=!1
 if($.dG().gep()===A.fu||$.dG().gep()===A.jX)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
-cfR(){if(B.ciZ())return A.a7t
+cfR(){if(B.ciZ())return A.a7s
 if($.dG().gep()===A.fu||$.dG().gep()===A.jX)return A.cwZ
 throw B.I(B.bx("Should only be called on Mac or iOS."))},
-cDz(){if(B.ciZ())return A.a7t
+cDz(){if(B.ciZ())return A.a7s
 if($.dG().gep()===A.fu||$.dG().gep()===A.jX)return B.cfR()
 return A.cw2},
 chA(a,b){var s,r,q,p,o=new B.eF("")
@@ -8771,9 +8771,9 @@ r=a<2.5?(a-2)*10:(a-2.5)*2+6-1
 q=A.o.J(A.e.dl(r),0,9)
 p=r-q
 s=1-p
-o=A.a7o[q]
+o=A.a7n[q]
 n=o[0]
-m=A.a7o[q+1]
+m=A.a7n[q+1]
 return new B.v(s*n+p*m[0],1-1/(s*o[1]+p*m[1]))},
 aqV(a,b,c,d){var s,r=b.Y(0,a),q=new B.af(Math.abs(c.a),Math.abs(c.b)),p=q.geJ(),o=p===0?A.Gg:q.cW(0,p),n=r.a,m=Math.abs(n)/o.a,l=r.b,k=Math.abs(l)/o.b
 n/=m
@@ -13610,8 +13610,8 @@ break
 case 4:s=l.a
 s===$&&B.e()
 s=B.e3(s,200)
-r=B.e3(B.aFy(l,A.a7N,A.cxX),24)
-q=B.e3(B.aFy(l,A.a7N,A.deF),32)
+r=B.e3(B.aFy(l,A.a7M,A.cxX),24)
+q=B.e3(B.aFy(l,A.a7M,A.deF),32)
 p=B.e3(l.a,10)
 o=B.e3(l.a,12)
 l.d===$&&B.e()
@@ -13621,8 +13621,8 @@ break
 case 5:s=l.a
 s===$&&B.e()
 s=B.e3(B.Ta(s+240),40)
-r=B.e3(B.aFy(l,A.a7X,A.dJ2),24)
-q=B.e3(B.aFy(l,A.a7X,A.dJz),32)
+r=B.e3(B.aFy(l,A.a7W,A.dJ2),24)
+q=B.e3(B.aFy(l,A.a7W,A.dJz),32)
 p=B.e3(l.a+15,8)
 o=B.e3(l.a+15,12)
 l.d===$&&B.e()
@@ -14641,7 +14641,7 @@ caN(a,b,c){if(b!=null&&!b.m(0,A.ai))return B.PE(b.bi(B.cqS(c)),a)
 return a},
 cqS(a){var s,r,q,p,o,n
 if(a<0)return 0
-for(s=0;r=A.a7Q[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=A.a7Q[s-1]
+for(s=0;r=A.a7P[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=A.a7P[s-1]
 o=p.a
 n=p.b
 return n+(a-o)/(q-o)*(r.b-n)},
@@ -32367,11 +32367,11 @@ else n=o<=20?"(100 \xd7 10) + (50 \xd7 "+B.fk(o-10)+")":"(100 \xd7 10) + (50 \xd
 j.push(new B.kS("gen_maint_"+p.a,A.l9,3,"Using the standard pediatric maintenance formula (100 mL/kg for the first 10 kg, 50 mL/kg for the next 10 kg, 20 mL/kg for each kg above 20), calculate the 24-hour maintenance fluid requirement for a child weighing "+l+" kg. (Round to the nearest whole number.)",A.A,A.aE,m,"mL/day","For "+k+" kg: "+n+" = "+B.fk(m)+" mL over 24 hours."))}return j},
 cEG(){var s,r,q,p,o,n,m,l,k,j,i=B.b([],t.mW)
 for(s=t.N4,r=t.XN,q=r.j("aj.E"),p=0,o=0;o<5;++o)for(n=0;n<16;++n){m={}
-l=A.a7P[n]
+l=A.a7O[n]
 m.a=null
 k=l.a
 m.a=l.b
-j=B.a2(new B.i2(new B.aI(A.a7P,new B.bZL(m),s),new B.bZM(),r),q)
+j=B.a2(new B.i2(new B.aI(A.a7O,new B.bZL(m),s),new B.bZM(),r),q)
 m=m.a
 i.push(B.Ny("pharm",m,1,j,"gen_suffix_"+p,'The suffix "'+k+'" marks the '+m+" class. "+l.c,p*31+7,'A medication name ends in "'+k+'". To which drug class does it most likely belong?'));++p}return i},
 cz4(){var s,r,q,p,o,n,m,l,k,j,i=B.b([],t.mW)
@@ -32394,11 +32394,11 @@ n=n.a
 j.push(B.Ny("safety",n,1,k,"gen_precaution_"+q,"The required precaution for "+l+" is "+n+". Remember the airborne trio (TB, measles, varicella) needs an N95 and negative-pressure room, while large-droplet organisms need a surgical mask within 3 feet.",q*41+13,"A client is admitted with "+l+". Which isolation precautions should the nurse implement?"));++q}return j},
 cDD(){var s,r,q,p,o,n,m,l,k,j,i=B.b([],t.mW)
 for(s=t.aq,r=t.KV,q=r.j("aj.E"),p=0,o=0;o<4;++o)for(n=0;n<14;++n){m={}
-l=A.a7l[n]
+l=A.a7k[n]
 m.a=null
 k=l.a
 m.a=l.b
-j=B.a2(new B.i2(new B.aI(A.a7l,new B.bYl(m),s),new B.bYm(),r),q)
+j=B.a2(new B.i2(new B.aI(A.a7k,new B.bYl(m),s),new B.bYm(),r),q)
 m=m.a
 i.push(B.Ny("fundamentals",m,2,j,"gen_position_"+p,"The correct position "+k+" is: "+m+". Positioning questions reward linking the position to the physiologic goal, not memorizing in isolation.",p*43+17,"How should the nurse position a client "+k+"?"));++p}return i},
 cCJ(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=B.b([],t.mW)
@@ -32895,7 +32895,7 @@ else r=(i==="right"?l:k)+" shoulder area"
 return r}if(p>7.5){if(b>0.95)r="Lower "+i+" abdomen"
 else r=(i==="right"?l:k)+" upper abdomen"
 return r}o=A.o.J(A.e.E(p),1,7)
-n=Math.abs(p-o)>0.3?"Over the "+A.a8r[A.o.J(A.e.e6(p),2,7)].toLowerCase()+" rib":A.a8r[o]+" intercostal space"
+n=Math.abs(p-o)>0.3?"Over the "+A.a8q[A.o.J(A.e.e6(p),2,7)].toLowerCase()+" rib":A.a8q[o]+" intercostal space"
 if(q<0.03)m="over the sternum"
 else if(q<0.09){r=i+" edge of the sternum"
 m=r}else{if(q<0.15)r="between the sternum and the "+i+j
@@ -33088,9 +33088,9 @@ switch(a.a){case 0:return B.bVy(A.e.L(b,0.72)/0.72,!0,0)
 case 3:return B.bVy(A.e.L(b,1.58)/1.58,!0,0)
 case 4:return B.bVy(A.e.L(b,1.03)/1.03,!0,0.22)
 case 1:return 0.012*Math.sin(3.7699111843077517*b)
-case 2:s=A.e.L(b,A.f.hq(A.a84,new B.c2d()))
+case 2:s=A.e.L(b,A.f.hq(A.a83,new B.c2d()))
 r=0.05*Math.sin(45.867252742410976*b)+0.04*Math.sin(74.76990515543707*b+1.1)
-for(q=0;q<8;++q){p=A.a84[q]
+for(q=0;q<8;++q){p=A.a83[q]
 if(s<p)return r+B.bVy(s/p,!1,0)
 s-=p}return r}},
 PI:function PI(a,b,c,d,e,f){var _=this
@@ -34314,7 +34314,7 @@ aQL:function aQL(){},
 LP:function LP(a,b){this.c=a
 this.a=b},
 bfT:function bfT(a){this.a=a},
-c43(a){return A.f.dV(A.a7p,new B.aLv(a))},
+c43(a){return A.f.dV(A.a7o,new B.aLv(a))},
 c37(a){var s=t.N
 return new B.lD(B.aJ(a.i(0,"id")),B.aJ(a.i(0,"title")),B.aJ(a.i(0,"category")),B.kk(t.f.a(a.i(0,"tabs")),s,s))},
 c9B(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3){return new B.jl(s,a,b1,p,j,l,a8,k,q,h,i,b3,a7,a5,o,a4,b2,a2,a0,a1,e,d,b,c,f,g,n,m,r,a9,b0,a6,a3)},
@@ -34341,12 +34341,12 @@ d=a7.$1("bowtieActionsCorrect")
 c=a6.$1("bowtieParams")
 a7=a7.$1("bowtieParamsCorrect")
 b=B.c4(b6.i(0,"clozeText"))
-if(b6.i(0,a3)==null)a=A.a8L
+if(b6.i(0,a3)==null)a=A.a8K
 else{a=J.fE(t.j.a(b6.i(0,a3)),new B.aAF(),t.VZ)
-a=B.a2(a,a.$ti.j("aP.E"))}if(b6.i(0,a4)==null)a0=A.a8M
+a=B.a2(a,a.$ti.j("aP.E"))}if(b6.i(0,a4)==null)a0=A.a8L
 else{a0=J.fE(t.j.a(b6.i(0,a4)),new B.aAG(),t.t5)
 a0=B.a2(a0,a0.$ti.j("aP.E"))}a6=a6.$1("trendHeaders")
-if(b6.i(0,a5)==null)a1=A.a8N
+if(b6.i(0,a5)==null)a1=A.a8M
 else{a1=J.fE(t.j.a(b6.i(0,a5)),new B.aAH(),t.yp)
 a1=B.a2(a1,a1.$ti.j("aP.E"))}a2=B.aJ(b6.i(0,"rationale"))
 return B.c9B(a9,e,d,f,g,c,a7,r,q,b2,b5,b3,a,b,m,b1,s,a0,a8,i,h,j,B.c4(b6.i(0,"mockExam")),l,n,a2,o,b4,a6,a1,b0,k,p)},
@@ -34519,10 +34519,10 @@ n=n.a(a.i(0,"cjSteps"))
 return new B.l4(m,r,q,p,o,B.i1(n==null?A.fr:n,s))},
 aHq(a,b,c,d,e,f,g,h,i,j,k){var s=j==null?B.T(t.N,t.K3):j
 return new B.la(g,a,h,s,f==null?B.aL(t.N):f,k,e,d,b,c,i)},
-c3H(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g="timeLimitMs",f="finishedAt",e=B.aJ(a2.i(0,"id")),d=t.a,c=d.a(a2.i(0,"config")),b=B.aJ(c.i(0,"title")),a=B.lM(A.a7A,B.aJ(c.i(0,"mode"))),a0=B.c8(c.i(0,"length")),a1=B.ea(c.i(0,"caseCount"))
+c3H(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g="timeLimitMs",f="finishedAt",e=B.aJ(a2.i(0,"id")),d=t.a,c=d.a(a2.i(0,"config")),b=B.aJ(c.i(0,"title")),a=B.lM(A.a7z,B.aJ(c.i(0,"mode"))),a0=B.c8(c.i(0,"length")),a1=B.ea(c.i(0,"caseCount"))
 if(a1==null)a1=0
 s=B.c4(c.i(0,"source"))
-s=B.lM(A.a7T,s==null?"all":s)
+s=B.lM(A.a7S,s==null?"all":s)
 r=t.nA.a(c.i(0,"filter"))
 r=B.coD(r==null?A.xI:r)
 q=c.i(0,g)==null?null:B.dI(0,0,B.c8(c.i(0,g)),0,0)
@@ -35577,7 +35577,7 @@ a0k:function a0k(){this.d=0
 this.c=this.a=null},
 bpJ:function bpJ(a,b){this.a=a
 this.b=b},
-cNM(a){return A.f.dV(A.a74,new B.c2f(a))},
+cNM(a){return A.f.dV(A.a73,new B.c2f(a))},
 c2f:function c2f(a){this.a=a},
 CL:function CL(a){this.a=a},
 a0A:function a0A(a){var _=this
@@ -36102,7 +36102,7 @@ b.push(new B.tY([""+n.x+" min lesson","Clinical Tutor",new B.aXg(n),m]))}for(c=J
 m=n.b
 b.push(new B.tY([A.f.aa(n.c,", ")+" \xb7 "+n.d,"Drug cards",new B.aXh(n),m]))}for(c=B.x9(),n=c.length,p=0;p<c.length;c.length===n||(0,B.K)(c),++p){h=c[p]
 m=h.a
-b.push(new B.tY([m.c,"Simulations",new B.aXi(h),m.b]))}for(p=0;p<25;++p){g=A.a8W[p]
+b.push(new B.tY([m.c,"Simulations",new B.aXi(h),m.b]))}for(p=0;p<25;++p){g=A.a8V[p]
 b.push(new B.tY([B.Q(g.c)+"-"+B.Q(g.d)+" "+g.e,"Lab values",new B.aXj(),g.a]))}for(p=0;p<134;++p){f=A.Ov[p]
 b.push(new B.tY([A.f.gR(f.d.split("\n")),"Flashcards",new B.aXk(),f.c]))}q=new B.Kf(b)
 s=1
@@ -36587,7 +36587,7 @@ this.b=b},
 bsV:function bsV(){},
 bsX:function bsX(a){this.a=a},
 a6p:function a6p(){},
-cjP(a){return new B.FZ(A.f.dV(A.a7v,new B.c25(a)),null)},
+cjP(a){return new B.FZ(A.f.dV(A.a7u,new B.c25(a)),null)},
 jw:function jw(a,b,c,d){var _=this
 _.a=a
 _.b=b
@@ -36971,7 +36971,7 @@ a=B.b([],b2)
 for(b3=t.j,b4=J.ai(b3.a(c4.i(0,"attempts"))),b5=t.a,b6=t.N,b7=t.X;b4.q();){a0=b4.gI()
 b8=B.aJ(J.cg(a0,"item_id"))
 b9=B.c4(J.cg(a0,"session_id"))
-c0=B.lM(A.a7A,B.aJ(J.cg(a0,"mode")))
+c0=B.lM(A.a7z,B.aJ(J.cg(a0,"mode")))
 c1=B.c8(J.cg(a0,"correct"))===1?1:0
 J.fl(a,B.aU(["item_id",b8,"session_id",b9,"mode",c0.b,"correct",c1,"earned",B.c8(J.cg(a0,"earned")),"max",B.c8(J.cg(a0,"max")),"response",A.aV.f5(B.cbw(b5.a(A.aV.dF(B.aJ(J.cg(a0,"response")),null))),null),"at",B.c8(J.cg(a0,"at")),"duration_ms",B.ea(J.cg(a0,"duration_ms"))],b6,b7))}p=a
 a1=B.b([],b2)
@@ -37750,12 +37750,12 @@ s=a-0.5
 r=1-Math.exp(-s/7)
 return 6+2394*r*r*Math.exp(-Math.max(0,s-24)/60)},
 cJL(a){var s
-switch(a.a){case 0:s=A.a8B
+switch(a.a){case 0:s=A.a8A
 break
-case 1:s=A.a8U
+case 1:s=A.a8T
 break
-case 2:s=B.a2(A.a8B,t.N)
-A.f.C(s,A.a8U)
+case 2:s=B.a2(A.a8A,t.N)
+A.f.C(s,A.a8T)
 break
 default:s=null}return s},
 c8c(a,b,c){var s
@@ -39300,7 +39300,7 @@ AI(a){var s
 if(a<24)s=""+a+" months"
 else s=A.o.L(a,12)===0?""+A.o.b1(a,12)+" years":""+a+" months"
 return s},
-axV(a){return A.f.dV(A.a88,new B.c0U(a))},
+axV(a){return A.f.dV(A.a87,new B.c0U(a))},
 cGN(a){var s,r,q
 for(s=null,r=0;r<12;++r){q=A.a9E[r]
 if(q<=a)s=q}return s},
@@ -39965,11 +39965,11 @@ q.n(new B.cx(r.$2(0.44,0.1).a,r.$2(0.44,0.1).b,r.$2(0.36,0.12).a,r.$2(0.36,0.12)
 q.n(new B.bt())
 return q},
 cpv(a){var s
-switch(a.a){case 0:s=A.a8c
+switch(a.a){case 0:s=A.a8b
 break
-case 1:s=A.a7h
+case 1:s=A.a7g
 break
-case 2:s=A.a7q
+case 2:s=A.a7p
 break
 default:s=null}return s},
 cpu(a){var s
@@ -41500,7 +41500,7 @@ break A}if(A.az5===a&&b){s="Asthma: carboprost (a prostaglandin F2-alpha) can ca
 break A}s=null
 break A}return s},
 cO7(a,b){var s,r,q=B.b([],t.LL)
-for(s=0;s<4;++s){r=A.a7j[s]
+for(s=0;s<4;++s){r=A.a7i[s]
 if(B.ck2(r,a,b)==null)q.push(r)}return q},
 axu(a){var s,r,q,p,o
 for(s=0,r=0;r<5;++r){q=A.O5[r]
@@ -44337,7 +44337,7 @@ cEY(){return A.aXI},
 cCV(){return A.c9Z},
 cBB(){return A.yY},
 cBD(){return A.M3},
-cEI(){return new B.pF(A.afY,B.b([A.f.dV(A.a8T,new B.bZN())],t.h),A.jr,null)},
+cEI(){return new B.pF(A.afY,B.b([A.f.dV(A.a8S,new B.bZN())],t.h),A.jr,null)},
 axO(a){return A.xc[B.cu(a)-1]+" "+B.di(a)+", "+B.cc(a)},
 bZN:function bZN(){},
 RD:function RD(a){this.a=a},
@@ -44448,7 +44448,7 @@ cEA(){return A.jac},
 cD5(){return A.aFa},
 cA9(){return A.G1},
 cFc(){return new B.ks(B.AR("heart_failure_edema"),null,null)},
-czD(){return new B.pF(A.PI,B.b([A.f.dV(A.a7x,new B.bVX())],t.h),A.jr,null)},
+czD(){return new B.pF(A.PI,B.b([A.f.dV(A.a7w,new B.bVX())],t.h),A.jr,null)},
 bYZ(a,b,c){var s=null
 return new B.aK(B.P(B.b([B.f(a,s,s,s,s,B.G(s,s,c,s,s,s,s,s,s,s,s,17,s,s,A.O,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),A.Z,B.f(b,s,s,s,s,A.e9,s,s,s)],t.p),A.y,s,A.j,A.k),s,A.W,s)},
 bVX:function bVX(){},
@@ -44906,7 +44906,7 @@ a78:function a78(){},
 czS(){return A.bXK},
 cDf(){return A.UM},
 cDT(){return A.UL},
-cD9(){return new B.pF(A.Ps,B.b([A.f.dV(A.a8m,new B.bXL())],t.h),A.jr,null)},
+cD9(){return new B.pF(A.Ps,B.b([A.f.dV(A.a8l,new B.bXL())],t.h),A.jr,null)},
 bXL:function bXL(){},
 cj2(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=A.n.ck(a).toLowerCase()
 if(g.length===0)return null
@@ -45061,7 +45061,7 @@ a6c:function a6c(){},
 czn(){return A.aTV},
 cEO(){return A.jdm},
 cFd(){return new B.ks(B.AR("dka_type1"),null,null)},
-cDE(){return new B.pF(A.Pq,B.b([A.f.dV(A.a7B,new B.bYn())],t.h),A.jr,null)},
+cDE(){return new B.pF(A.Pq,B.b([A.f.dV(A.a7A,new B.bYn())],t.h),A.jr,null)},
 bYn:function bYn(){},
 PS:function PS(a){this.a=a},
 ald:function ald(a){var _=this
@@ -46325,7 +46325,7 @@ for(s=0;s<26;++s)for(r=A.xm[s].d,q=r.length,p=0;p<q;++p){o=r[p]
 if(o.a===b)l.push(o)}n=B.j_(l)
 if(n==null)return
 l=B.b([],t.VA)
-for(s=0;s<118;++s){m=A.a7z[s]
+for(s=0;s<118;++s){m=A.a7y[s]
 if(m.b===b)l.push(m)}$.z().F(b+". "+A.f.aa(n.b," "))
 B.xa(new B.c1Z(b,n,l),a,!0,!0,t.H)},
 ahb:function ahb(a,b,c){this.c=a
@@ -46854,7 +46854,7 @@ if(n===A.BR)r.push("The scar is weaker than the original skin: protect it from p
 p=B.aC([n.b],t.N)
 return new B.bz(B.bW(0,0,0,0,0,0,!1,0,o,o,o,1,o,o,o,o,o,o,75,o,o,o,o,0,o,o,o,o,o,o,0,o,o,o,o,o,!1,o,0,o,0,A.i,s),q,r,p)},
 cIP(a,b){var s,r,q,p,o,n,m,l,k=null,j=B.cHc(a,b),i=j===A.a_Z,h=j.c,g=B.Lz(A.bs,A.bq,i,A.bQ,A.bG,30,!1,A.bd,0,"ABI "+A.e.a5(b,2)+" \xb7 "+h,!1,0,0,A.qA,!0,0,k,k,a),f=t.s,e=B.b([],f)
-for(s=a===A.CI,r=!s,q=a===A.aY,p=0;p<7;++p){o=A.a8R[p]
+for(s=a===A.CI,r=!s,q=a===A.aY,p=0;p<7;++p){o=A.a8Q[p]
 n=o.b
 m=o.c
 if(r){l=q?n:m
@@ -47274,7 +47274,7 @@ e=B.aJ(f.i(0,"s"))
 d=B.aJ(f.i(0,"b"))
 c=B.aJ(f.i(0,"a"))
 f=B.aJ(f.i(0,"r"))
-b=B.lM(A.a7J,B.aJ(k.i(0,"tier")))
+b=B.lM(A.a7I,B.aJ(k.i(0,"tier")))
 a=B.aJ(k.i(0,"why"))
 a0=B.Q(k.i(0,"bed"))
 a1=B.Q(k.i(0,"name"))
@@ -47296,7 +47296,7 @@ p=B.aJ(b5.i(0,"start"))
 n=B.aJ(b5.i(0,"summary"))
 m=B.b([],t.nS)
 for(l=J.ai(s.a(b5.i(0,"tasks")));l.q();){i=o.a(l.gI())
-m.push(new B.dw(B.aJ(i.i(0,"text")),B.aJ(i.i(0,"client")),B.lM(A.a8H,B.aJ(i.i(0,"rule"))),B.aJ(i.i(0,"why"))))}o=B.aJ(b0.i(0,"time"))
+m.push(new B.dw(B.aJ(i.i(0,"text")),B.aJ(i.i(0,"client")),B.lM(A.a8G,B.aJ(i.i(0,"rule"))),B.aJ(i.i(0,"why"))))}o=B.aJ(b0.i(0,"time"))
 l=B.aJ(b0.i(0,"client"))
 i=B.aJ(b0.i(0,"title"))
 h=B.aJ(b0.i(0,"message"))
@@ -51187,7 +51187,7 @@ if(i)q.push("An inhaled steroid alone does not relieve an attack: use the reliev
 if(m===A.al4)q.push("Red zone: reliever now and emergency help if not improving.")
 if(r)q.push("Too breathless to blow, a quiet chest or drowsiness: call 911.")
 return new B.bz(o,h,q,p)},
-cAt(a,b,c){return B.ay5(A.aqK,a,A.a8i,b)},
+cAt(a,b,c){return B.ay5(A.aqK,a,A.a8h,b)},
 cAu(a,b,c){return B.NI(a,b,A.k3)},
 cAv(a,b,c){var s,r,q,p,o,n,m=null,l=b===A.fl,k=a.d===A.Fr,j=l?0.9:0.65
 if(k)s=l?0.45:0.1
@@ -51312,7 +51312,7 @@ f=B.b([],f)
 if(i)f.push("Hypoxemic on room air: give oxygen now. Never withhold it for fear of CO\u2082.")
 if(j)f.push("Above target in a CO\u2082 retainer: watch for drowsiness and a falling rate; titrate down, never simply remove.")
 return new B.bz(h,e,f,g)},
-cAE(a,b,c){return B.ay5(A.aqH,a,A.f.hx(A.a8l,1),b)},
+cAE(a,b,c){return B.ay5(A.aqH,a,A.f.hx(A.a8k,1),b)},
 cNy(a){var s,r,q,p,o,n=B.b([],t.Bf)
 for(s=a.length,r=0;r<a.length;a.length===s||(0,B.K)(a),++r){q=a[r]
 p=q.c
@@ -51554,10 +51554,10 @@ A.f.C(p,a.e)
 return new B.bz(q,p,A.dpa,r.b)},
 cBd(a,b,c){return B.NH(A.a3x,a)},
 cBe(a,b,c){return A.f.gR(A.a92).gGC()},
-cBf(a,b,c){return A.f.gR(A.a76).gGC()},
-cBg(a,b,c){return A.f.gR(A.a7W).gGC()},
-cBh(a,b,c){return A.f.gR(A.a8D).gGC()},
-cBj(a,b,c){return A.f.gR(A.a7f).gGC()},
+cBf(a,b,c){return A.f.gR(A.a75).gGC()},
+cBg(a,b,c){return A.f.gR(A.a7V).gGC()},
+cBh(a,b,c){return A.f.gR(A.a8C).gGC()},
+cBj(a,b,c){return A.f.gR(A.a7e).gGC()},
 cIJ(a,b,c){var s,r,q,p,o,n,m,l=null,k="Anticoagulation has no role here.",j=b.k(0,"oxygen"),i=b.k(0,"anticoag"),h=b.k(0,"decompress"),g=j?0.4:0.21
 switch(a){case"pe":s=i?0.45:0.25
 r=B.aL(t.BQ)
@@ -51605,7 +51605,7 @@ o=r}s=B.bW(0,0,0,0,0,0,!1,0,l,l,l,1,l,l,l,l,l,l,75,l,l,l,l,0,l,l,l,l,l,l,0,l,l,l
 r=B.aC([a==="pe"?"pulmonaryArtery":"pleura"],t.N)
 if(a==="tension"&&!h)r.G(0,"trachea")
 return new B.bz(s,o,p,r)},
-cBk(a,b,c){return B.ay5(A.aqJ,a,A.a7G,b)},
+cBk(a,b,c){return B.ay5(A.aqJ,a,A.a7F,b)},
 ciq(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f=B.mp(a)<=B.mp("T6")
 if(c)s=f?82:112
 else s=f&&b!==A.KD?188:104
@@ -51712,7 +51712,7 @@ cBs(a,b,c){return B.NG(A.a0B,null)},
 cBu(a,b,c){return B.ci6(7)},
 cBv(a,b,c){return B.ci4(A.bq,!1,A.pi,!1,!1)},
 cic(a,b,c){var s,r,q,p,o,n,m,l,k,j=null,i=B.cHy(a,c),h=B.c81(i),g=B.cGN(i),f=B.b([],t.gY)
-for(s=b==null,r=!s,q=0;q<43;++q){p=A.a88[q]
+for(s=b==null,r=!s,q=0;q<43;++q){p=A.a87[q]
 if(p.b===g)o=!r||p.c===b
 else o=!1
 if(o)f.push(p)}n=c<37&&a<24
@@ -51725,10 +51725,10 @@ m.push(l?"Before 2 months: watch feeding, alertness, response to sound and a soc
 for(k=f.length,q=0;q<f.length;f.length===k||(0,B.K)(f),++q){p=f[q]
 m.push(p.c.c+": "+p.d+".")}m.push(h.r+" (Erikson). "+h.w+" (Piaget).")
 f=B.b([],o)
-if(!l)o=A.f.k(A.a7n,g)||A.f.k(A.a6X,g)
+if(!l)o=A.f.k(A.a7m,g)||A.f.k(A.a6X,g)
 else o=!1
 if(o){o=B.AI(g)
-if(A.f.k(A.a6X,g))l="autism"+(A.f.k(A.a7n,g)?" and developmental":"")
+if(A.f.k(A.a6X,g))l="autism"+(A.f.k(A.a7m,g)?" and developmental":"")
 else l="developmental"
 f.push("The "+o+" visit includes standardized "+l+" screening.")}f.push("Any missing milestone or lost skill: tell the provider and screen now; do not wait and see.")
 o=B.aC([h.b,"marker"],t.N)
@@ -63214,10 +63214,10 @@ if(n)throw B.I(B.dl(a8,a6))
 a5.e=3}break
 case 1:m=a5.f
 m.toString
-if(m<4&&i===A.a7i[m])a5.f=m+1
+if(m<4&&i===A.a7h[m])a5.f=m+1
 else if(m===4&&i===47){a5.f=m+1
 if(o)throw B.I(B.dl("Invalid request line",a6))
-a5.e=2}else{for(h=0;h<m;++h){l=A.a7i[h]
+a5.e=2}else{for(h=0;h<m;++h){l=A.a7h[h]
 if(++a5.at<1048576)p.push(l)
 else a5.lK()}if(i===32)a5.e=4
 else{if(++a5.at<1048576)p.push(i)
@@ -76494,7 +76494,7 @@ r=n.e
 n=n.cx
 q=p.gaQL()
 p.a.toString
-return new B.Yp(o,o,o,new B.bvp(),o,o,o,o,o,r,A.e1X,o,o,o,m,p.gaQX(),n,o,A.jh1,s,o,q,o,o,A.a7M,!1,!1,o,o,o,new B.lQ(p,t.bT))},
+return new B.Yp(o,o,o,new B.bvp(),o,o,o,o,o,r,A.e1X,o,o,o,m,p.gaQX(),n,o,A.jh1,s,o,q,o,o,A.a7L,!1,!1,o,o,o,new B.lQ(p,t.bT))},
 D(a){var s,r=this.aBT(a)
 this.a.toString
 s=this.d
@@ -90364,7 +90364,7 @@ gPr(){return 14},
 gayW(){return 48},
 gayX(){return 40},
 ga5_(){return 52},
-gPZ(){return A.a8I},
+gPZ(){return A.a8H},
 gAN(){return 32},
 gAP(){return 52},
 gQ5(){return A.j8X},
@@ -95176,8 +95176,8 @@ s=r.aw
 r.eP=s==null?null:s.gHI()
 a.a=!1},
 pJ(a,b,c){var s,r,q,p,o=this
-o.m5=B.cd0(o.m5,A.a8O)
-o.kn=B.cd0(o.kn,A.a8O)
+o.m5=B.cd0(o.m5,A.a8N)
+o.kn=B.cd0(o.kn,A.a8N)
 s=o.m5
 r=s!=null&&!s.gah(s)
 s=o.kn
@@ -115962,7 +115962,7 @@ gAB(){var s=this.a,r=this.b
 if(r==null)s=null
 else{r.a.toString
 s=!0}return s===!0},
-gGD(){return A.a8J},
+gGD(){return A.a8I},
 qj(){},
 te(){var s=B.c5_()
 s.bw(new B.aW4(this),t.H)
@@ -116638,7 +116638,7 @@ D(a){var s,r,q=this,p=null,o=q.gaN8(),n=B.rS(a),m=q.cp$,l=q.d
 l===$&&B.e()
 s=q.a.ay
 if(l.gam()==null){r=q.ga5s()
-r=J.rZ(r.slice(0),B.at(r).c)}else r=A.a8J
+r=J.rZ(r.slice(0),B.at(r).c)}else r=A.a8I
 return B.cbg(new B.hm(new B.aQI(q,a),B.yk(A.hx,new B.a8c(!1,B.c3L(B.rR(!0,p,B.Y8(m,new B.Jb(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),p,o,q.gaRF(),p,p,o),p,t.w3))}}
 B.aQD.prototype={
 $1(a){var s,r=this.a
@@ -128037,7 +128037,7 @@ break}a0=a.bh
 a0=a0.e.b!==A.be?a0.gh():null
 a0.toString
 s=18
-return B.p(a1.mt(new B.aZr(A.a8p[a0.a])),$async$$0)
+return B.p(a1.mt(new B.aZr(A.a8o[a0.a])),$async$$0)
 case 18:if(a2.$0()){q=b.$1(a1)
 s=1
 break}a0=a.M
@@ -128794,7 +128794,7 @@ s=B.hu(a.i(0,"playing"))
 r=B.pY(a.i(0,"volume"))
 q=B.pY(a.i(0,"speed"))
 p=B.pY(a.i(0,"pitch"))
-o=a.i(0,n)!=null?A.a8p[B.c8(a.i(0,n))]:null
+o=a.i(0,n)!=null?A.a8o[B.c8(a.i(0,n))]:null
 return new B.tm(s,r,q,p,o,a.i(0,m)!=null?A.cQ5[B.c8(a.i(0,m))]:null)},
 $S:720}
 B.aLG.prototype={
@@ -130100,7 +130100,7 @@ if(r==null){r=J.fE(s.e.$0(),s.gagS(),t.Cc)
 r=B.a2(r,r.$ti.j("aP.E"))
 s.f=r}return r},
 b3m(a){var s=null,r=a.c===A.l9,q=r?A.nx:A.wT,p=this.d
-return B.c9B("gen",A.A,A.aE,0,A.A,A.A,A.aE,s,s,p,"",B.cH0(p,r),A.a8L,s,a.r,s,a.d,A.a8M,a.a,A.A,A.aE,A.A,s,a.w,a.f,a.y,a.e,this.b,A.A,A.a8N,q,a.x,s)}}
+return B.c9B("gen",A.A,A.aE,0,A.A,A.A,A.aE,s,s,p,"",B.cH0(p,r),A.a8K,s,a.r,s,a.d,A.a8L,a.a,A.A,A.aE,A.A,s,a.w,a.f,a.y,a.e,this.b,A.A,A.a8M,q,a.x,s)}}
 B.bZL.prototype={
 $1(a){return a.b!==this.a.a},
 $S:731}
@@ -131894,7 +131894,7 @@ n.b=A.q
 n.r=A.Aa.gh()
 n.c=0.012
 n.e=A.c6
-for(m=0;m<2;++m){s=A.a8P[m]
+for(m=0;m<2;++m){s=A.a8O[m]
 l=B.as(s.a,A.ET)
 k=new B.U(A.t,A.r,A.v,A.w,A.u)
 k.r=s.b.gh()
@@ -133528,7 +133528,7 @@ m.b=A.q
 m.r=A.Aa.gh()
 m.c=0.012
 m.e=A.c6
-for(l=0;l<2;++l){r=A.a8P[l]
+for(l=0;l<2;++l){r=A.a8O[l]
 k=B.as(r.a,A.ET)
 j=new B.U(A.t,A.r,A.v,A.w,A.u)
 j.r=r.b.gh()
@@ -133838,8 +133838,8 @@ r=s.r
 if(r!=null&&r.a!=null){r=o.x
 if(r<5){n=s.x
 n===$&&B.e()
-r=n>=A.a8s[r].gwt().d-0.004
-n=r}}}if(n){q=A.a8s[o.x]
+r=n>=A.a8r[r].gwt().d-0.004
+n=r}}}if(n){q=A.a8r[o.x]
 n=o.gjx()
 n.aP()
 n.sh(q.gwt().d-0.004)
@@ -134030,7 +134030,7 @@ aHb(){this.u(new B.b9X(this))
 $.z().bJ(B.b([u.oC,this.gJb()],t.s))},
 D(a){var s,r,q,p,o,n=this,m=null,l=B.N(a),k=B.bS(m,m,m,A.jls,m,m),j=t.p,i=B.b([],j),h=n.f
 if(h<3){h=B.f("Step "+(h+1)+" of 3",m,m,m,m,B.G(m,m,l.d,m,m,m,m,m,m,m,m,12.5,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)
-s=n.f===1&&n.ghA().a==null?"Say what it means":A.a81[n.f].c
+s=n.f===1&&n.ghA().a==null?"Say what it means":A.a80[n.f].c
 A.f.C(i,B.b([h,A.cn,B.f(s,A.jso,m,m,m,B.G(m,m,l.c,m,m,m,m,m,m,m,m,18,m,m,A.O,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),A.a0],j))}i.push(A.bDK)
 i.push(A.dR)
 if(n.f>=3)A.f.C(i,n.aHh(l))
@@ -134126,7 +134126,7 @@ aHh(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=h.gJa(),e=t.p
 f=B.b([B.f(""+f+"%",A.jtE,g,g,g,B.G(g,g,h.w?A.H:a.r,g,g,g,g,g,g,g,g,44,g,g,A.O,g,g,!0,g,g,g,g,g,g,g,g),A.a5,g,g)],e)
 if(h.w)A.f.C(f,B.b([A.L,A.KY],e))
 f.push(A.L)
-for(s=B.b4(A.a81,0,t.RI),r=J.ai(s.a),s=s.b,q=new B.b7(r,s),p=h.r,o=t.O,n=a.c;q.q();){m=q.c
+for(s=B.b4(A.a80,0,t.RI),r=J.ai(s.a),s=s.b,q=new B.b7(r,s),p=h.r,o=t.O,n=a.c;q.q();){m=q.c
 m=m>=0?new B.v(s+m,r.gI()):B.aa(B.aO())
 l=m.a
 k=p[l]===1
@@ -139669,7 +139669,7 @@ a4.push(B.dk(A.a9,a1,a1,a0.r<30?a1:new B.blj(a0),a1,s,A.jki,r))}if(a0.e===A.da){
 s=s>=150?"5 hours (NCLEX-RN standard)":""+A.o.J(s*2,10,300)+" minutes"}else s="Untimed"
 a4.push(B.dk(A.a9,a1,a1,new B.blk(a0),a1,B.f(s,a1,a1,a1,a1,a1,a1,a1,a1),A.jnB,a0.y))}a4.push(A.h3J)
 s=B.b([],a3)
-for(g=0;g<5;++g){e=A.a7T[g]
+for(g=0;g<5;++g){e=A.a7S[g]
 switch(e.a){case 0:r="All questions"
 break
 case 1:r="Unseen only"
@@ -139704,7 +139704,7 @@ p.a=b
 s.push(B.fd(a1,a1,B.f(o.b,a1,a1,a1,a1,a1,a1,a1,a1),new B.bld(p,a0),q.k(0,b),a1))}a4.push(B.aA(A.Q,s,A.M,0,8))
 a4.push(A.h4_)
 a3=B.b([],a3)
-for(s=a0.ax,g=0;g<10;++g){a=A.a7p[g]
+for(s=a0.ax,g=0;g<10;++g){a=A.a7o[g]
 a3.push(B.fd(a1,a1,B.f(a.gtC(),a1,a1,a1,a1,A.uw,a1,a1,a1),new B.ble(a0,a),s.k(0,a),a1))}a4.push(B.aA(A.Q,a3,A.M,6,8))
 a4.push(A.Vk)
 a3=A.ad.B(0.08)
@@ -140347,7 +140347,7 @@ B.Ik.prototype={
 D(a){return new B.c9(new B.anr(null),null)}}
 B.anr.prototype={
 D(a){var s=null
-return B.bK(B.bS(A.a8f,s,s,A.ayt,s,s),B.iC(new B.bpa(),$.ckm().Hv(),t.xX),s)}}
+return B.bK(B.bS(A.a8e,s,s,A.ayt,s,s),B.iC(new B.bpa(),$.ckm().Hv(),t.xX),s)}}
 B.bpa.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=null,d=b.b
 if(d==null)return A.hQ
@@ -140672,11 +140672,11 @@ B.a0k.prototype={
 b_R(a){this.u(new B.bpJ(this,a))
 $.z().F(A.dYp[a])},
 D(a){var s,r,q,p,o=this,n=null,m=B.cF(a,A.fE,t.w).w.a.a>=900,l=o.d,k=B.cbr(A.ff,A.cwE,l)
-l=m?B.a5(B.b([new B.ah6(l,o.gafn(),A.a8Q,n),B.ah(k,1)],t.p),A.D,A.j,A.k,0,n):k
+l=m?B.a5(B.b([new B.ah6(l,o.gafn(),A.a8P,n),B.ah(k,1)],t.p),A.D,A.j,A.k,0,n):k
 if(m)s=n
 else{s=o.d
 r=B.b([],t.p)
-for(q=0;q<5;++q){p=A.a8Q[q]
+for(q=0;q<5;++q){p=A.a8P[q]
 r.push(new B.adY(B.aQ(p.a,n,n,n,n),B.aQ(p.b,n,n,n,n),p.c,n))}s=new B.adX(s,r,o.gafn(),n)}return new B.c9(B.bK(n,l,s),n)}}
 B.bpJ.prototype={
 $0(){return this.a.d=this.b},
@@ -140710,7 +140710,7 @@ s=p.y
 s.toString
 o.F(s)},
 D(a){var s,r,q,p,o,n,m=this,l=null,k=m.f,j=B.bS(l,l,l,A.jlg,l,l),i=B.f("Order: "+m.gmF()+" units regular insulin (U-100).",l,l,l,l,A.mE,l,l,l),h=t.p,g=B.b([],h)
-for(s=0;s<3;++s){r=A.a74[s]
+for(s=0;s<3;++s){r=A.a73[s]
 g.push(B.bn(l,l,B.f(""+r+"-unit",l,l,l,l,l,l,l,l),new B.brN(m,r),m.f===r,l,l))}i=B.b([i,A.Z,A.jmF,A.Y,A.jk9,B.aA(A.Q,g,A.M,0,6)],h)
 if(m.r===!1)i.push(A.faA)
 if(k!=null&&m.r===!0){g=B.b([A.dR,B.a5(B.b([A.bKW,B.fd(A.bW2,l,A.jmU,new B.brO(m),m.x,l)],h),A.D,A.j,A.k,0,l),A.L,B.cs(new B.brP(m,k))],h)
@@ -140857,7 +140857,7 @@ U(){return new B.aoc()}}
 B.aoc.prototype={
 gLU(){var s=this.e
 return s===$?this.e=4.2:s},
-gabG(){return A.a78[this.d]},
+gabG(){return A.a77[this.d]},
 aQf(a){var s,r,q,p=this.gabG()
 if(this.f){s=p.a
 r=s[7]
@@ -140871,7 +140871,7 @@ else s=A.n.b9(a[3],"Normal")?A.K:A.a7
 r=B.bS(d,d,d,A.joC,d,d)
 q=t.p
 p=B.b([],q)
-for(o=B.b4(A.a78,0,t.Th),n=J.ai(o.a),o=o.b,m=new B.b7(n,o);m.q();){l={}
+for(o=B.b4(A.a77,0,t.Th),n=J.ai(o.a),o=o.b,m=new B.b7(n,o);m.q();){l={}
 k=m.c
 k=k>=0?new B.v(o+k,n.gI()):B.aa(B.aO())
 l.a=l.b=null
@@ -140932,7 +140932,7 @@ B.IF.prototype={
 D(a){return new B.c9(new B.aoh(null),null)}}
 B.aoh.prototype={
 D(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e=B.T(t.N,t.KW)
-for(s=0;s<25;++s){r=A.a8W[s]
+for(s=0;s<25;++s){r=A.a8V[s]
 J.fl(e.bY(r.b,new B.btZ()),r)}q=B.bS(f,f,f,A.jle,f,f)
 p=t.p
 o=B.b([new B.dR(A.cE,f,f,B.eK(A.a52,f,A.jnG,new B.bu_(a),f),f)],p)
@@ -142280,7 +142280,7 @@ B.Eq.prototype={
 U(){return new B.a3O(A.c_)}}
 B.a3O.prototype={
 af(){this.aj()
-this.e=A.a8S[this.d.cK(22)]},
+this.e=A.a8R[this.d.cK(22)]},
 b0Y(){var s,r,q,p,o=this
 o.u(new B.bLt(o))
 s=$.z()
@@ -142385,7 +142385,7 @@ r=B.bU(p,1.5)
 return new B.O(A.aB,B.nA(B.dc(!1,A.ab,!0,q,B.d4(!1,B.aq(12),!0,new B.O(A.nn,B.f(c,q,q,q,q,A.Gy,q,q,q),q),q,!0,q,q,q,q,q,q,q,q,q,q,d,q,q,q,q,q,q,q),A.G,A.ai,0,q,q,q,q,q,A.bg),q,A.bj,new B.aw(o,q,r,s,q,q,A.R),A.ab,q,q,q,q),q)}}
 B.bLt.prototype={
 $0(){var s,r,q=this.a,p=q.d
-do{s=A.a8S[p.cK(22)]
+do{s=A.a8R[p.cK(22)]
 r=q.e
 r===$&&B.e()}while(s===r)
 q.e=s
@@ -142502,7 +142502,7 @@ r.d!==$&&B.b_()
 r.d=s
 q=s}return q},
 af(){this.aj()
-this.f=A.a8e[this.e.cK(14)]},
+this.f=A.a8d[this.e.cK(14)]},
 l(){this.gXo().l()
 this.ayy()},
 b14(){var s,r
@@ -142547,7 +142547,7 @@ q=p.r!=null?o:new B.bLB(p,b)
 return B.nA(B.dc(!1,A.ab,!0,o,B.d4(!1,r,!0,new B.O(A.nn,B.f(c,o,o,o,o,A.of,o,o,o),o),o,!0,o,o,o,o,o,o,o,o,o,o,q,o,o,o,o,o,o,o),A.G,A.ai,0,o,o,o,o,o,A.bg),o,A.bj,new B.aw(m,o,s,l,o,o,A.R),A.ab,o,o,o,o)}}
 B.bLC.prototype={
 $0(){var s,r,q=this.a,p=q.e
-do{s=A.a8e[p.cK(14)]
+do{s=A.a8d[p.cK(14)]
 r=q.f
 r===$&&B.e()}while(s===r)
 q.f=s
@@ -144065,7 +144065,7 @@ B.a42.prototype={
 U(){return new B.atl(B.aL(t.N))}}
 B.atl.prototype={
 D(a){var s,r,q,p,o,n,m,l,k,j,i=null,h=B.N(a),g=B.bS(i,i,i,A.jkB,i,i),f=h.d,e=t.p,d=B.b([new B.O(A.bHc,B.f("Pick a procedure and tap its steps in the correct order \u2014 exactly how NCLEX tests clinical skills.",i,i,i,i,B.G(i,i,f,i,i,i,i,i,i,i,i,13.5,i,i,i,i,1.4,!0,i,i,i,i,i,i,i,i),i,i,i),i)],e)
-for(s=B.b4(A.a7v,0,t.LO),r=J.ai(s.a),s=s.b,q=new B.b7(r,s),p=this.d;q.q();){o={}
+for(s=B.b4(A.a7u,0,t.LO),r=J.ai(s.a),s=s.b,q=new B.b7(r,s),p=this.d;q.q();){o={}
 n=q.c
 n=n>=0?new B.v(s+n,r.gI()):B.aa(B.aO())
 o.a=null
@@ -144246,7 +144246,7 @@ r.d!==$&&B.b_()
 r.d=s
 q=s}return q},
 af(){this.aj()
-this.f=A.a8u[this.e.cK(22)]},
+this.f=A.a8t[this.e.cK(22)]},
 l(){this.gXu().l()
 this.ayD()},
 b1l(){var s,r,q,p,o=this
@@ -144317,7 +144317,7 @@ p.toString
 return B.nA(B.dc(!1,A.ab,!0,j,B.d4(!1,m,!0,new B.O(A.nn,B.a5(B.b([i,A.bu,B.ah(B.f(p,j,j,j,j,A.of,j,j,j),1)],t.p),A.D,A.j,A.k,0,j),j),j,!0,j,j,j,j,j,j,j,j,j,j,l,j,j,j,j,j,j,j),A.G,A.ai,0,j,j,j,j,j,A.bg),j,A.bj,new B.aw(q,j,n,o,j,j,A.R),A.ab,j,j,j,j)}}
 B.bNh.prototype={
 $0(){var s,r,q=this.a,p=q.e
-do{s=A.a8u[p.cK(22)]
+do{s=A.a8t[p.cK(22)]
 r=q.f
 r===$&&B.e()}while(s===r)
 q.f=s
@@ -144889,7 +144889,7 @@ case 2:if(q.c!=null)q.u(new B.bRq(q))
 return B.C(null,r)}})
 return B.D($async$Kv,r)},
 D(a){var s=null
-return B.bK(B.bS(A.a8f,s,s,A.ays,s,s),B.iC(new B.bRI(this),this.gabS(),t.nG),s)},
+return B.bK(B.bS(A.a8e,s,s,A.ays,s,s),B.iC(new B.bRI(this),this.gabS(),t.nG),s)},
 abQ(a,b,c){var s,r,q,p=null,o=B.hw(a.d).e,n=o.B(0.13),m=B.aq(13)
 m=B.aD(p,B.aQ(A.ej,o,p,p,p),A.G,p,p,new B.aw(n,p,p,m,p,p,A.R),p,44,p,p,p,p,p,44)
 n=B.f(a.b,p,p,p,p,A.hG,p,p,p)
@@ -148102,7 +148102,7 @@ B.Ux.prototype={
 H(){return"ProtocolStatus."+this.b}}
 B.te.prototype={}
 B.aKd.prototype={
-ajd(a){return A.f.on(A.a87,new B.aKe(a),new B.aKf(a))}}
+ajd(a){return A.f.on(A.a86,new B.aKe(a),new B.aKf(a))}}
 B.aKe.prototype={
 $1(a){var s=this.a,r=a.a
 if(r==null||s>=r){r=a.b
@@ -150113,7 +150113,7 @@ b.d=A.U
 b.r=A.fI.B(0.85).gh()
 d6.S(r.$1(A.pS),r.$1(A.mm),b)
 d6.S(r.$1(A.mm),r.$1(A.xS),b)
-for(e=[A.a8d,A.a7S],c=t.g,a=0;a<2;++a){a0=e[a]
+for(e=[A.a8c,A.a7R],c=t.g,a=0;a<2;++a){a0=e[a]
 a1=B.b([],c)
 for(a2=A.f.ga3(a0);a2.q();)a1.push(r.$1(a2.gI()))
 a1=B.c27(a1)
@@ -150301,7 +150301,7 @@ q=B.c2(r.$1(A.mm),r.$1(A.xS),A.e.J(a*3,0,1))
 q.toString
 s.$1(q)
 if(a>0.33){p=(a-0.33)/0.67
-for(q=[A.a8d,A.a7S],o=t.g,n=0;n<2;++n){m=q[n]
+for(q=[A.a8c,A.a7R],o=t.g,n=0;n<2;++n){m=q[n]
 l=B.b([],o)
 for(k=A.f.ga3(m);k.q();)l.push(r.$1(k.gI()))
 s.$1(B.c7F(l,p))}}},
@@ -150550,7 +150550,7 @@ a0.delete()}}c9.restore()
 m=c2.e
 if(m.k(0,"zone"))B.ad(d2,n.ga4(),n.geJ()/2,c2.d)
 a1=B.cpv(q)
-for(l=[A.a8c,A.a7h,A.a7q],k=c7*0.009,i=c2.d,h=i*0.22,d=c7*0.028,c=t.g,a2=0;a2<3;++a2){a3=l[a2]
+for(l=[A.a8b,A.a7g,A.a7p],k=c7*0.009,i=c2.d,h=i*0.22,d=c7*0.028,c=t.g,a2=0;a2<3;++a2){a3=l[a2]
 b=B.b([],c)
 for(a=A.f.ga3(a3);a.q();)b.push(c8.$1(a.gI()))
 a4=a3===a1
@@ -151333,7 +151333,7 @@ A.f.C(m,a8)
 if(s.e)b9.a8l(c2,m,A.J7,!0,7)
 if(s.d)b9.a8l(c2,m,A.Ip,!1,7)}if(c1.k(0,A.B3)||c1.k(0,A.B1))b9.aCv(c2,r)
 if(c1.k(0,A.Kg))b9.b3N(c2,r)
-for(c1=b9.d,m=s.a,j=b9.c,b1=0;b1<16;++b1){a6=A.a7V[b1]
+for(c1=b9.d,m=s.a,j=b9.c,b1=0;b1<16;++b1){a6=A.a7U[b1]
 i=a6.c
 if(c1.k(0,i)||m.k(0,i)){k=A.aeW.i(0,a6)
 i=k.a
@@ -151343,7 +151343,7 @@ i=c1.gI()
 b2.a=null
 b2.a=i.a
 b3=i.b
-a6=B.j_(new B.aI(A.a7V,new B.aEx(b2),j))
+a6=B.j_(new B.aI(A.a7U,new B.aEx(b2),j))
 if(a6==null)continue
 k=A.aeW.i(0,a6)
 i=k.a
@@ -153332,7 +153332,7 @@ k.b=A.q
 k.c=1.3
 k.r=A.ks.gh()
 b1.a1(l,k)
-a1.xT(b1,a8.$1(A.a8v),a5*0.04,A.kw)
+a1.xT(b1,a8.$1(A.a8u),a5*0.04,A.kw)
 i=a8.$1(A.d7m)
 a1.b1C(b1,i,a5)
 h=a8.$1(A.cdN)
@@ -153358,7 +153358,7 @@ b1.aH(c,b)}a1.azI(b1,a3,a4,a5)
 f=B.a2(m,t.A)
 b=a8.$1(A.dDM)
 A.f.C(f,B.e8(b,1,a2,B.at(b).c))
-b=a8.$1(A.a8v)
+b=a8.$1(A.a8u)
 A.f.C(f,B.e8(b,1,a2,B.at(b).c))
 A.f.C(f,B.e8(i,1,a2,B.at(i).c))
 A.f.C(f,h)
@@ -153383,7 +153383,7 @@ if(s.c>0.3||a1.Vj(A.m_))B.S(b1,"Varices",a7.$1(A.eQX),!0,!0,A.n2,f)
 if(k>0.05||a1.Vj(A.Mj))B.S(b1,"Appendix",a7.$1(A.eNS),!0,!0,A.p,b)
 if(o>0.15)B.S(b1,"Ascites",a7.$1(A.eNo),!0,!0,A.Jn,f)
 a1.aB1(b1,a3,a4,a6)
-for(q=a1.c,o=a1.d,s=s.a,a9=a9<=0.02,k=q*5,f=b1.a,a=0;a<12;++a){b0=A.a8x[a]
+for(q=a1.c,o=a1.d,s=s.a,a9=a9<=0.02,k=q*5,f=b1.a,a=0;a<12;++a){b0=A.a8w[a]
 b=b0.c
 if(!(o.k(0,b)||s.k(0,b)))continue
 if(b0===A.Mk&&a9&&!o.k(0,"brain"))continue
@@ -153696,7 +153696,7 @@ n=s.gI()
 o.a=null
 o.a=n.a
 m=n.b
-l=B.j_(new B.aI(A.a8x,new B.aJy(o),p))
+l=B.j_(new B.aI(A.a8w,new B.aJy(o),p))
 if(l==null)continue
 n=A.af2.i(0,l)
 n.toString
@@ -154557,7 +154557,7 @@ break}if(a7.d.k(0,b0.b))B.ad(b2,new B.c(s,r),18,a7.c)
 if(b0!==A.nV){b0=a8<420?8.5:10
 B.S(b2,"Under 3 or cannot self-report: FLACC \xb7 3 to 7: FACES \xb7 8+: 0 to 10",new B.c(s,a9*0.96),!1,!0,A.S,b0)}},
 b04(c1,c2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7=this,b8=c2.a,b9=c2.b,c0=b8/3
-for(s=b7.d,r=b8<420,q=c1.a,p=b7.b,o=p.ax,n=b9*0.04,m=c0-8,l=n+b9*0.78,k=b7.c,j=k*8,p=p.ay,i=l-4,h=l-n,g=h*0.6,f=i-g*0.55,e=g*0.5,d=l-10,c=0;c<3;++c){b=A.a8G[c]
+for(s=b7.d,r=b8<420,q=c1.a,p=b7.b,o=p.ax,n=b9*0.04,m=c0-8,l=n+b9*0.78,k=b7.c,j=k*8,p=p.ay,i=l-4,h=l-n,g=h*0.6,f=i-g*0.55,e=g*0.5,d=l-10,c=0;c<3;++c){b=A.a8F[c]
 a=b.a
 a0=b===o
 a1=c0*a+4
@@ -154790,9 +154790,9 @@ i.drawCircle(a5.a,a5.b,c1*a4,a6)
 a6.delete()
 a4=c2.$1(a8)
 B.S(c3,a9,new B.c(a4.a+0,a4.b+m),!0,!0,A.J,g)}b2=A.e.E(l*8)
-for(b9=c1/260,c0=c0.r,m=b7.e,b3=0;b3<8;++b3){b4=A.a7y[b3]
+for(b9=c1/260,c0=c0.r,m=b7.e,b3=0;b3<8;++b3){b4=A.a7x[b3]
 b5=Math.atan2(b4.a-0.52,-(b4.b-0.6))
-B.ay_(c3,c2.$1(b4),b5,b9,c0,A.f.dH(A.a7F,b3)<b2,m+b3*0.13)}i.restore()
+B.ay_(c3,c2.$1(b4),b5,b9,c0,A.f.dH(A.a7E,b3)<b2,m+b3*0.13)}i.restore()
 b6=new B.ayY(b7,c3,c2,c1)
 b6.$2(A.dVL,A.es)
 b6.$2(A.ccE,A.aH)
@@ -154801,7 +154801,7 @@ if(b9.k(0,"saNode"))B.ad(c3,c2.$1(A.xT),c1*0.05,m)
 if(b9.k(0,"avNode"))B.ad(c3,c2.$1(A.nT),c1*0.05,m)
 if(b9.k(0,"atria"))B.ad(c3,c2.$1(A.eOK),c1*0.24,m)
 if(b9.k(0,"ventricles"))B.ad(c3,c2.$1(A.eNy),c1*0.26,m)
-if(b9.k(0,"beta1"))for(b9=c1*0.04,a2=0;a2<8;++a2)B.ad(c3,c2.$1(A.a7y[a2]),b9,m)},
+if(b9.k(0,"beta1"))for(b9=c1*0.04,a2=0;a2<8;++a2)B.ad(c3,c2.$1(A.a7x[a2]),b9,m)},
 aM(a){return!0}}
 B.ayX.prototype={
 $1(a){return this.a.t(0,a.X(0,this.b))},
@@ -156203,7 +156203,7 @@ a2=a0.A()
 b.drawCircle(a4+a*c,r+a1*c,f,a2)
 a2.delete()}a3=A.e.E(o.c*8)
 for(o=a6/220,e=0;e<8;++e){d=e/8*2*3.141592653589793-1.5707963267948966
-B.ay_(a7,new B.c(a4+Math.cos(d)*p,r+Math.sin(d)*p),d+1.5707963267948966,o,!1,A.f.dH(A.a7F,e)<a3,i)}B.S(a7,"Bronchiole \xb7 \u03b22",new B.c(a4,a5-k),!0,!0,A.p,a6*0.06)
+B.ay_(a7,new B.c(a4+Math.cos(d)*p,r+Math.sin(d)*p),d+1.5707963267948966,o,!1,A.f.dH(A.a7E,e)<a3,i)}B.S(a7,"Bronchiole \xb7 \u03b22",new B.c(a4,a5-k),!0,!0,A.p,a6*0.06)
 a5=this.d
 if(a5.k(0,"lungs"))B.ad(a7,q,p+s,i)
 if(a5.k(0,"beta2"))for(a5=p+k,s=a6*0.035,e=0;e<8;++e){d=e/8*2*3.141592653589793-1.5707963267948966
@@ -156289,7 +156289,7 @@ e.delete()}b6.bM()
 c2.v(0,"cellWall",new B.v(q[r].e8(p*0.36).a,12*c0))
 if(!o)return
 a2=b8.ga4()
-for(b5=B.b4(A.a7C,0,t.i),j=J.ai(b5.a),b5=b5.b,f=new B.b7(j,b5),d=n/2+4*c0,b=a2.a,a=a2.b,a0=c1>0.15,a3=(3+8*c1)*c0,a1=a3*0.55;f.q();){a4=f.c
+for(b5=B.b4(A.a7B,0,t.i),j=J.ai(b5.a),b5=b5.b,f=new B.b7(j,b5),d=n/2+4*c0,b=a2.a,a=a2.b,a0=c1>0.15,a3=(3+8*c1)*c0,a1=a3*0.55;f.q();){a4=f.c
 a4=a4>=0?new B.v(b5+a4,j.gI()):B.aa(B.aO())
 b6.bM()
 c=q[r].e8(a4.b*p)
@@ -156459,7 +156459,7 @@ B.aAv.prototype={
 $1(a){return a.c},
 $S:383}
 B.aAt.prototype={
-$1(a){return this.a&&A.f.bE(A.a7C,new B.aAu(a,this.b,this.c))},
+$1(a){return this.a&&A.f.bE(A.a7B,new B.aAu(a,this.b,this.c))},
 $S:107}
 B.aAu.prototype={
 $1(a){return Math.abs(this.a-a*this.b)<this.c/2},
@@ -158315,14 +158315,14 @@ aJF(a0,a1){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=a1.a,e=Math.min((a1.c-f)*0.32,22
 for(s=f+e,r=a0.a,q=s+4,p=0;p<4;p=o){o=p+1
 n=d-a*o
 m=n+a
-l=A.a8a[p].a.B(0.85)
+l=A.a89[p].a.B(0.85)
 $.n()
 k=new B.U(A.t,A.r,A.v,A.w,A.u)
 k.r=l.gh()
 j=k.A()
 r.drawRect(B.bi(new B.w(f,n,s,m)),j)
 j.delete()
-B.S(a0,A.a8a[p].b,new B.c(q,n+(m-n)/2),!0,!1,A.p,10)}a0.al(new B.w(f,c,s,c+b),g.fw(A.S,1))
+B.S(a0,A.a89[p].b,new B.c(q,n+(m-n)/2),!0,!1,A.p,10)}a0.al(new B.w(f,c,s,c+b),g.fw(A.S,1))
 i=d-a*(A.e.J(g.b.y,0,3)+0.5)
 h=new B.a3($.n().r,A.B,null,null,B.b([],t.v))
 h.n(new B.ar(f-2,i))
@@ -160448,7 +160448,7 @@ p=B.i()
 p.r=A.Z_.gh()
 g7.cO(r,3.2986722862692828,2.827433388230814,!0,p)
 p=a.Y(0,new B.c(0,b*0.7))
-if(d1.k(0,"hat"))B.ad(g7,p,b*0.6,d3)}if(b8>0.2){e8=A.a7U[A.o.J(A.e.E(b8),1,5)]
+if(d1.k(0,"hat"))B.ad(g7,p,b*0.6,d3)}if(b8>0.2){e8=A.a7T[A.o.J(A.e.E(b8),1,5)]
 g6=g6?g0*0.07:0
 B.S(g7,"Jaundice to: "+e8.c.toLowerCase(),new B.c(g1,g0*0.04+g6),!0,!0,A.aPr,10.5)
 g6=a0.ga4()
@@ -161412,7 +161412,7 @@ p=b1.e
 if(p.k(0,"artery"))B.ad(b7,n,q,b1.d)
 a=s+8
 a0=(r-16)/5
-for(r=B.b4(A.a8E,0,t.HV),o=J.ai(r.a),r=r.b,g=new B.b7(o,r),c=a0*0.38,b=a+36,b2=b2.dx,a1=a+16,a2=b1.d,a3=a2*4,b4=b4-a-6>120;g.q();){a4=g.c
+for(r=B.b4(A.a8D,0,t.HV),o=J.ai(r.a),r=r.b,g=new B.b7(o,r),c=a0*0.38,b=a+36,b2=b2.dx,a1=a+16,a2=b1.d,a3=a2*4,b4=b4-a-6>120;g.q();){a4=g.c
 a4=a4>=0?new B.v(r+a4,o.gI()):B.aa(B.aO())
 e=a4.a
 a5=a4.b
@@ -161580,7 +161580,7 @@ o.r=A.lG.gh()
 a.T(q,p,o)
 this.aXl(a,""+r,q,d,d*0.6)}},
 aQm(c4,c5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5=this,b6=null,b7=c5.a,b8=c5.b,b9=b8*0.05,c0=b8*0.95,c1=(c0-b9)/8,c2=b7*0.38,c3=new B.aT3(b7*0.13,b7*0.3,b9,c0)
-for(s=t.Mm,r=B.b4(A.a7J,0,s),q=J.ai(r.a),r=r.b,p=new B.b7(q,r),o=b5.d,n=c1*0.42,m=c1*0.7,l=c4.a,k=b5.b,j=k.e,i=j!=null,h=t.v,g=b5.c;p.q();){f=p.c
+for(s=t.Mm,r=B.b4(A.a7I,0,s),q=J.ai(r.a),r=r.b,p=new B.b7(q,r),o=b5.d,n=c1*0.42,m=c1*0.7,l=c4.a,k=b5.b,j=k.e,i=j!=null,h=t.v,g=b5.c;p.q();){f=p.c
 f=f>=0?new B.v(r+f,q.gI()):B.aa(B.aO())
 e=f.b
 d=b9+f.a*c1
@@ -166019,7 +166019,7 @@ r=B.cN(18,k,""+r,150,60,new B.b9s(l),new B.b9t(l),r)
 q=l.lA("New organ damage")
 p=t.p
 o=B.b([],p)
-for(n=0;n<5;++n){m=A.a8E[n]
+for(n=0;n<5;++n){m=A.a8D[n]
 o.push(B.fd(k,k,B.f(m.c,k,k,k,k,k,k,k,k),new B.b9u(l,m),l.cy.k(0,m),k))}return B.b([j,i,s,r,q,B.aA(A.Q,o,A.M,6,8)],p)},
 lA(a){var s=null,r=this.c
 r.toString
@@ -166426,7 +166426,7 @@ s.push(B.f(u.jW,e,e,e,e,B.G(e,e,B.N(r).d,e,e,e,e,e,e,e,e,11.5,A.bc,e,e,e,e,!0,e,
 g=B.P(s,A.y,e,A.j,A.k)
 return B.bK(B.bS(e,e,e,B.f(f.a.c.b+": Explore",e,e,e,e,e,e,e,e),e,e),B.cs(new B.beD(new B.uG(c,d.b,d.a,e),g)),e)},
 b2R(){var s,r,q,p,o=this,n=null,m=new B.bez(o),l=o.xA("Build a task: its scope rule"),k=t.p,j=B.b([],k)
-for(s=t.O,r=0;r<13;++r){q=A.a8H[r]
+for(s=t.O,r=0;r<13;++r){q=A.a8G[r]
 j.push(B.bn(n,new B.W("deleg_base_"+q.b,s),B.f(q.d,n,n,n,n,n,n,n,n),new B.bew(o,q,m),o.e===q,n,n))}j=B.aA(A.Q,j,A.M,4,6)
 s=o.f
 s=B.dk(A.a9,!0,n,new B.bex(o,m),n,n,B.f("The client is unstable",n,n,n,n,n,n,n,n),s)
@@ -167363,7 +167363,7 @@ if(h===$)h=a4.d=A.f.gR(a4.a.c.f)
 n.push(B.bn(a5,a5,i,new B.bLV(a4,j),j===h,a5,a5))}n=B.aA(A.Q,n,A.M,6,8)
 m=a4.Vb("Dose")
 l=B.b([],o)
-for(k=0;k<2;++k){j=A.a8j[k]
+for(k=0;k<2;++k){j=A.a8i[k]
 l.push(B.bn(a5,a5,B.f(j.c,a5,a5,a5,a5,a5,a5,a5,a5),new B.bLW(a4,j),j===a4.e,a5,a5))}l=B.aA(A.Q,l,A.M,0,8)
 i=a4.Vb("Patient")
 g=B.b([],o)
@@ -167656,7 +167656,7 @@ s=B.b([null],t.EU)
 A.f.C(s,A.Oj)
 A.f.C(q,r.k_("Domain",s,r.r,new B.boB(),new B.bot(r)))
 A.f.C(p,q)}return p},
-b3t(){var s=this,r=B.a2(s.k_("Phase",A.a8G,s.y,new B.boS(),new B.boT(s)),t.l)
+b3t(){var s=this,r=B.a2(s.k_("Phase",A.a8F,s.y,new B.boS(),new B.boT(s)),t.l)
 r.push(s.rl("Family"))
 r.push(B.aA(A.Q,B.b([s.kO("Parent present",s.z,new B.boU(s))],t.p),A.M,6,8))
 return r},
@@ -168419,7 +168419,7 @@ if(s===A.PO)return A.WB
 if(s===A.Pp)return A.WC
 return A.WD},
 gXk(){var s=this.d
-if(s==null)s=this.gKD()===A.Hb?A.f.gR(A.a9A):A.f.gR(A.a7a)
+if(s==null)s=this.gKD()===A.Hb?A.f.gR(A.a9A):A.f.gR(A.a79)
 return s},
 gada(){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.gKD()
 A:{if(A.Wy===h||A.Hb===h){s=B.c73(j.gXk(),j.e)
@@ -168504,7 +168504,7 @@ r.F(q+". "+p+" "+o)},
 D(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=h.gada(),e=f.d
 if(e==null)e=A.a4
 s=h.gW9()
-switch(h.gKD().a){case 0:r=h.adU(A.a7a)
+switch(h.gKD().a){case 0:r=h.adU(A.a79)
 break
 case 1:r=h.adU(A.a9A)
 break
@@ -168552,7 +168552,7 @@ q.push(n.rz(o.c,n.r.k(0,o),new B.byn(n,o)))}A.f.C(m,B.b([r,B.aA(A.Q,q,A.M,6,8)],
 aWL(){var s,r,q,p=this,o=t.l,n=B.a2(p.lI("Show",A.kU,p.y,new B.byA(),new B.byB(p)),o)
 if(p.y)A.f.C(n,p.lI("Venous blood lead",A.cfp,p.as,new B.byC(),new B.byD(p)))
 else{s=B.b([],t.m1)
-for(r=0;r<8;++r){q=A.a7u[r]
+for(r=0;r<8;++r){q=A.a7t[r]
 if(q!==A.l4)s.push(q)}o=B.a2(p.lI("Swallowed or exposed to",s,p.z,new B.byE(),new B.byF(p)),o)
 o.push(p.rw("The child is"))
 o.push(B.aA(A.Q,B.b([p.rz("Unresponsive or not breathing",p.Q,new B.byG(p))],t.p),A.M,6,8))
@@ -168744,7 +168744,7 @@ aGn(a){var s,r,q=null,p=a.e,o=B.axG(p),n=this.Dq("Signs on the child \xb7 "+o.c)
 for(s=0;s<9;++s){r=A.xj[s]
 l.push(B.fd(q,q,B.f(r.c,q,q,q,q,q,q,q,q),new B.byX(this,a,r),p.k(0,r),q))}return B.b([n,B.aA(A.Q,l,A.M,4,6),A.T,B.f(o.d,q,q,q,q,A.cf,q,q,q)],m)},
 aOZ(a){var s,r,q=null,p=a.r,o=this.Dq("Heart \xb7 "+(p.r?"cyanotic":"acyanotic")+" \xb7 "+p.e.c),n=t.p,m=B.b([],n)
-for(s=0;s<6;++s){r=A.a7s[s]
+for(s=0;s<6;++s){r=A.a7r[s]
 m.push(B.bn(q,q,B.f(r.c,q,q,q,q,q,q,q,q),new B.bz_(this,a,r),p===r,q,q))}o=B.b([o,B.aA(A.Q,m,A.M,4,6)],n)
 if(p===A.hw)o.push(B.dk(A.a9,q,q,new B.bz0(this,a),q,q,A.ayA,a.w))
 o.push(A.Z)
@@ -169053,7 +169053,7 @@ p.push(r.nQ("Postpartum day: "+A.e.E(r.e)))
 s=r.e
 p.push(B.cN(12,null,""+A.e.E(s),12,0,new B.bBv(r),new B.bBz(r),s))
 if(r.d){q=B.a2(r.iu("Color",A.O7,r.w,new B.bBA(),new B.bBB(r)),q)
-A.f.C(q,r.iu("Stain on the pad",A.a7Z,r.x,new B.bBC(),new B.bBD(r)))
+A.f.C(q,r.iu("Stain on the pad",A.a7Y,r.x,new B.bBC(),new B.bBD(r)))
 A.f.C(q,r.iu("Time on the pad",A.a6W,r.y,new B.bBE(),new B.bBF(r)))
 q.push(r.nQ("Also"))
 q.push(B.aA(A.Q,B.b([r.lJ("Egg-sized clots",r.z,new B.bBG(r))],t.p),A.M,6,8))
@@ -169061,7 +169061,7 @@ A.f.C(p,q)}else{q=B.a2(r.iu("Tone",A.a9B,r.f,new B.bBw(),new B.bBx(r)),q)
 q.push(r.nQ("Also"))
 q.push(B.aA(A.Q,B.b([r.lJ("Full bladder",r.r,new B.bBy(r))],t.p),A.M,6,8))
 A.f.C(p,q)}return p},
-aP0(){var s=this,r=B.a2(s.iu("Uterotonic",A.a7j,s.Q,new B.bC_(),new B.bC0(s)),t.l)
+aP0(){var s=this,r=B.a2(s.iu("Uterotonic",A.a7i,s.Q,new B.bC_(),new B.bC0(s)),t.l)
 r.push(s.nQ("Client has"))
 r.push(B.aA(A.Q,B.b([s.lJ("Hypertension or preeclampsia",s.as,new B.bC1(s)),s.lJ("Asthma",s.at,new B.bC2(s))],t.p),A.M,6,8))
 A.f.C(r,s.iu("Cumulative blood loss",A.cid,s.ax,new B.bC3(),new B.bC4(s)))
@@ -169082,7 +169082,7 @@ A.f.C(q,s.iu("Glucose",A.ceg,s.k2,new B.bBR(),new B.bBS(s)))
 q.push(s.nQ("Also"))
 q.push(B.aA(A.Q,B.b([s.lJ("Jittery or feeding poorly",s.k3,new B.bBT(s))],t.p),A.M,6,8))
 A.f.C(p,q)}else{q=B.a2(s.iu(r,A.ccx,s.fy,new B.bBU(),new B.bBV(s)),q)
-A.f.C(q,s.iu("Jaundice reaches",A.a7U,s.go,new B.bBW(),new B.bBX(s)))
+A.f.C(q,s.iu("Jaundice reaches",A.a7T,s.go,new B.bBW(),new B.bBX(s)))
 q.push(s.nQ("Treatment"))
 q.push(B.aA(A.Q,B.b([s.lJ("Phototherapy",s.id,new B.bBP(s))],t.p),A.M,6,8))
 A.f.C(p,q)}return p},
@@ -169725,7 +169725,7 @@ if(h===$)h=a4.d=A.f.gR(a4.a.c.f)
 n.push(B.bn(a5,a5,i,new B.bF6(a4,j),j===h,a5,a5))}n=B.aA(A.Q,n,A.M,6,8)
 m=a4.Wq("Dose")
 l=B.b([],o)
-for(k=0;k<2;++k){j=A.a8j[k]
+for(k=0;k<2;++k){j=A.a8i[k]
 l.push(B.bn(a5,a5,B.f(j.c,a5,a5,a5,a5,a5,a5,a5,a5),new B.bF7(a4,j),j===a4.e,a5,a5))}l=B.aA(A.Q,l,A.M,0,8)
 i=a4.Wq("Client")
 g=B.b([],o)
@@ -170275,7 +170275,7 @@ if(s.i(0,o)==null)k="\u2014"
 else{k=s.i(0,o)
 j=k.b
 k=""+(j===0?0:A.e.E(100*k.a/j))+"%"}g.push(B.d4(!1,i,!0,new B.O(A.bGh,B.a5(B.b([new B.df(118,i,n,i),new B.bP(1,A.ah,new B.nE(new B.d9(m,m,m,m),A.bM,l,i),i),new B.df(44,i,B.f(k,i,i,i,i,A.zi,A.jt,i,i),i)],h),A.D,A.j,A.k,0,i),i),i,!0,i,i,i,i,i,i,i,i,i,i,new B.bMB(this,a,o),i,i,i,i,i,i,i))}return new B.aK(B.P(g,A.D,i,A.j,A.k),i,A.W,i)},
-b_5(a){var s,r,q,p,o,n,m,l,k=null,j=a.w,i=j===0?"\u2014":""+a.ga38()+"%",h=a.x,g=h===0?A.K:A.H,f=a.y,e=f===0?A.K:A.H,d=[new B.c0([A.MO,A.K,i,"safe decisions ("+j+" made)"]),new B.c0([A.MT,g,""+h,"unsafe decisions"]),new B.c0([A.eF,e,""+f,"unsafe administrations: a patient given a drug unsafely is never mastered on that run"]),new B.c0([A.tb,A.a_,""+a.z+" of "+a.e,"patients whose cues you recognised and analysed safely"])]
+b_5(a){var s,r,q,p,o,n,m,l,k=null,j=a.w,i=j===0?"\u2014":""+a.ga38()+"%",h=a.x,g=h===0?A.K:A.H,f=a.y,e=f===0?A.K:A.H,d=[new B.c0([A.MO,A.K,i,"safe decisions ("+j+" made)"]),new B.c0([A.MT,g,""+h,"unsafe decisions"]),new B.c0([A.eF,e,""+f,"unsafe administrations: a patient given a drug unsafely is never mastered on that run"]),new B.c0([A.tb,A.a_,""+a.z+" of "+a.e,"patients whose cues you recognized and analyzed safely"])]
 f=t.p
 e=B.b([],f)
 for(j=t.T,i=t.W,h=t.VO,s=0;s<4;++s){g={}
@@ -170429,7 +170429,7 @@ B.a3Z.prototype={
 U(){return new B.atj()}}
 B.atj.prototype={
 D(a7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a=this,a0=null,a1=a.a.c,a2=a1.a,a3=$.bJ().Q.i(0,a2),a4=a1.y,a5=new B.aI(a4,new B.bMS(a1),B.at(a4).j("aI<1>")).gN(0),a6=B.b([],t.VA)
-for(s=a1.e,r=0;r<118;++r){q=A.a7z[r]
+for(s=a1.e,r=0;r<118;++r){q=A.a7y[r]
 if(q.b===s)a6.push(q)}s=B.f(a1.b+" Lab",a0,a0,a0,a0,a0,a0,a0,a0)
 p=t.p
 s=B.bS(B.b([B.e7(a0,a0,a0,A.bW9,a0,a0,a0,new B.bMT(a,a7),a0,a0,a0,"Lab progress",a0)],p),a0,a0,s,a0,a0)
@@ -170702,7 +170702,7 @@ return r},
 aDS(){var s,r,q,p=null,o=new B.bUj(this),n=this.as,m=n===A.aY,l=n===A.tr
 n=t.p
 s=B.b([A.jo1,A.T,B.a5(B.b([A.a2D,B.ah(B.f("Venous",p,p,p,p,o.$1(m),p,p,p),4),B.ah(B.f("Arterial",p,p,p,p,o.$1(l),p,p,p),4)],n),A.D,A.j,A.k,0,p)],n)
-for(r=0;r<7;++r){q=A.a8R[r]
+for(r=0;r<7;++r){q=A.a8Q[r]
 s.push(new B.O(A.ci,B.a5(B.b([new B.bP(3,A.ah,B.f(q.a,p,p,p,p,A.zi,p,p,p),p),A.cQ,new B.bP(4,A.ah,B.f(q.b,p,p,p,p,o.$1(m),p,p,p),p),A.cQ,new B.bP(4,A.ah,B.f(q.c,p,p,p,p,o.$1(l),p,p,p),p)],n),A.y,A.j,A.k,0,p),p))}return new B.aK(B.P(s,A.V,p,A.j,A.k),p,A.W,p)},
 El(a){var s=null,r=this.c
 r.toString
@@ -172076,7 +172076,7 @@ B.bdo.prototype={
 $0(){return this.a.aAy(this.b)},
 $S:0}
 B.OA.prototype={
-U(){return new B.YH(new B.iJ(A.kb,$.be()),A.f.gR(A.a8n),A.oS,null,null)}}
+U(){return new B.YH(new B.iJ(A.kb,$.be()),A.f.gR(A.a8m),A.oS,null,null)}}
 B.YH.prototype={
 af(){var s,r=this
 r.aj()
@@ -172146,7 +172146,7 @@ o=B.aD(c,B.f("Order: Digoxin 0.125 mg PO once daily\nHold if apical HR < 60/min;
 p=B.f("Client",c,c,c,c,A.e_,c,c,c)
 n=t.p
 m=B.b([],n)
-for(l=0;l<3;++l){k=A.a8n[l]
+for(l=0;l<3;++l){k=A.a8m[l]
 m.push(B.bn(c,c,B.f(k.a,c,c,c,c,c,c,c,c),new B.b6I(d,k),k===d.f,c,c))}m=B.aA(A.Q,m,A.M,6,8)
 j=B.f("Count",c,c,c,c,A.e_,c,c,c)
 i=B.b([],n)
@@ -172579,7 +172579,7 @@ c=f.d
 e.push(B.f("Any bleeding: stop the infusion and get help, whatever the row says.",i,i,i,i,B.G(i,i,c,i,i,i,i,i,i,i,i,12.5,i,i,i,i,i,!0,i,i,i,i,i,i,i,i),i,i,i))
 e=B.P(e,A.y,i,A.j,A.k)
 s=B.b([B.f("Illustrative facility protocol (this case only)",i,i,i,i,A.cW,i,i,i),A.T],b)
-for(r=f.a,q=0;q<5;++q){p=A.a87[q]
+for(r=f.a,q=0;q<5;++q){p=A.a86[q]
 o=p===g
 n=o?d.B(0.12):r
 m=new B.ay(8,8)
@@ -172669,7 +172669,7 @@ s=B.b([m,A.L,B.f(k,o,o,o,o,B.G(o,o,s,o,o,o,o,o,o,o,o,o,o,o,A.O,o,o,!0,o,o,o,o,o,
 if(!l)s.push(B.f(n.d,o,o,o,o,A.eY,A.a5,o,o))
 m=B.P(s,A.V,o,A.j,A.k)
 l=B.b([A.jkN,A.T],r)
-for(k=B.b4(A.a8g,0,t.N),s=J.ai(k.a),k=k.b,q=new B.b7(s,k);q.q();){p=q.c
+for(k=B.b4(A.a8f,0,t.N),s=J.ai(k.a),k=k.b,q=new B.b7(s,k);q.q();){p=q.c
 p=p>=0?new B.v(k+p,s.gI()):B.aa(B.aO())
 l.push(new B.O(A.eC,B.f(""+(p.a+1)+". "+p.b,o,o,o,o,A.zj,o,o,o),o))}return B.P(B.b([new B.aK(m,o,A.W,o),A.a0,new B.aK(B.P(l,A.y,o,A.j,A.k),new B.bjS(),A.W,o)],r),A.V,o,A.j,A.k)}}
 B.bjP.prototype={
@@ -172685,7 +172685,7 @@ B.bjQ.prototype={
 $1(a){return this.a.aDH(a.b,this.b)},
 $S:43}
 B.bjS.prototype={
-$0(){return $.z().F(A.f.aa(A.a8g," "))},
+$0(){return $.z().F(A.f.aa(A.a8f," "))},
 $S:0}
 B.ajf.prototype={
 a6(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=null,f=b.a,e=b.b,d=$.n(),c=B.i()
@@ -175012,7 +175012,7 @@ r.d!==$&&B.b_()
 r.d=s
 q=s}return q},
 gVX(){var s,r,q=B.b([],t.OD)
-for(s=0;s<5;++s){r=A.a7m[s]
+for(s=0;s<5;++s){r=A.a7l[s]
 if(this.gK1().k(0,r))q.push(r)}return q},
 agh(a){var s,r=A.kZ.i(0,a),q=r.Er(this.e)
 if(r.amL(this.e))return a.c+": in its peak window"
@@ -175027,7 +175027,7 @@ r=$.z()
 q=a.c
 r.F(this.gK1().k(0,a)?q+" insulin, "+a.d+". "+s.gI6()+".":q+" hidden.")},
 D(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=t.p,e=B.b([],f)
-for(s=0;s<5;++s){r=A.a7m[s]
+for(s=0;s<5;++s){r=A.a7l[s]
 e.push(B.fd(g,g,B.f(r.d,g,g,g,g,g,g,g,g),new B.brB(h,r),h.gK1().k(0,r),g))}e=B.aA(A.Q,e,A.M,6,8)
 q=h.gVX()
 p=h.e
@@ -175666,7 +175666,7 @@ $.z().F("Lithium "+A.e.a5(s,1)+" milliequivalents per liter. "+r.c+". "+B.cj6(r)
 D(a){var s,r=this,q=null,p=B.axU(r.d),o=B.a6(a).ax.a===A.ca?new B.aw(A.J,q,q,B.aq(10),q,q,A.R):q,n=r.d,m=t.p
 n=B.P(B.b([B.aD(q,B.bj(B.bo(q,q,q,new B.SU(n,!0,0,A.a4,q),A.a3),92,q),A.G,q,q,o,q,q,q,q,q,q,q,q),B.cN(28,q,A.e.a5(n,1)+" mEq/L",3,0.2,new B.buN(r),new B.buO(r),n),B.f(p.c,q,q,q,q,B.G(q,q,A.DC.i(0,p),q,q,q,q,q,q,q,q,14,q,q,A.O,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),A.T,B.f(B.cj6(p),q,q,q,q,A.e9,q,q,q),new B.dR(A.fZ,q,q,B.eK(A.a58,q,A.ayB,r.gaQE(),q),q)],m),A.V,q,A.j,A.k)
 o=B.b([],m)
-for(s=0;s<5;++s)o.push(new B.O(A.eC,B.f("\u2022 "+A.a7D[s],q,q,q,q,A.id,q,q,q),q))
+for(s=0;s<5;++s)o.push(new B.O(A.eC,B.f("\u2022 "+A.a7C[s],q,q,q,q,A.id,q,q,q),q))
 return B.P(B.b([new B.aK(n,q,A.W,q),A.h3C,new B.aK(B.P(o,A.y,q,A.j,A.k),new B.buP(),A.W,q),A.L,B.f("The usual maintenance range is commonly about 0.6 to 1.2 mEq/L; the prescriber sets each client's target. Draw the trough about 12 hours after the last dose.",q,q,q,q,B.G(q,q,B.N(a).d,q,q,q,q,q,q,q,q,12,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],m),A.V,q,A.j,A.k)}}
 B.buO.prototype={
 $1(a){var s=this.a
@@ -175679,7 +175679,7 @@ B.buN.prototype={
 $1(a){return this.a.abZ()},
 $S:2}
 B.buP.prototype={
-$0(){return $.z().F("What raises a lithium level. "+A.f.aa(A.a7D,". ")+".")},
+$0(){return $.z().F("What raises a lithium level. "+A.f.aa(A.a7C,". ")+".")},
 $S:0}
 B.Tg.prototype={
 U(){return new B.a12(A.an,null,null)}}
@@ -176486,7 +176486,7 @@ break
 default:s=h}r=B.axh("Weight")
 q=t.p
 p=B.b([],q)
-for(o=0;o<6;++o){n=A.a7k[o]
+for(o=0;o<6;++o){n=A.a7j[o]
 p.push(B.bn(h,h,B.f((n===A.e.e3(n)?A.e.a5(n,0):A.e.a5(n,1))+" kg",h,h,h,h,h,h,h,h),new B.be6(i,n),i.e===n,h,h))}p=B.aA(A.Q,p,A.M,6,8)
 m=B.axh("Signs found")
 l=B.b([],q)
@@ -176523,7 +176523,7 @@ D(a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c=e.d,b=c<10?c:10,a=A.e.J(c-
 a2=B.cN(116,d,B.c6b(a2),60,2,new B.bve(e),new B.bvf(e),a2)
 s=t.p
 r=B.b([],s)
-for(q=0;q<6;++q){p=A.a7k[q]
+for(q=0;q<6;++q){p=A.a7j[q]
 r.push(B.bn(d,d,B.f((p===A.e.e3(p)?A.e.a5(p,0):A.e.a5(p,1))+" kg",d,d,d,d,d,d,d,d),new B.bvg(e,p),e.d===p,d,d))}r=B.aA(A.Q,r,A.M,6,8)
 o=e.d
 n=A.e.E(B.c0p(o))
@@ -176570,7 +176570,7 @@ return B.cjx(r,s.f,s.r,q)},
 uT(a){this.u(a)
 $.z().F(this.d.c+". "+A.f.gR(this.gadh()))},
 D(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.e||i.f||i.r,f=B.axh("What happened"),e=t.p,d=B.b([],e)
-for(s=0;s<8;++s){r=A.a7u[s]
+for(s=0;s<8;++s){r=A.a7t[s]
 d.push(B.bn(h,h,B.f(r.c,h,h,h,h,h,h,h,h),new B.bAJ(i,r),i.d===r,h,h))}d=B.aA(A.Q,d,A.M,6,8)
 q=B.axh("The child is")
 p=B.aA(A.Q,B.b([B.fd(h,h,A.jlD,new B.bAK(i),i.e,h),B.fd(h,h,A.jnN,new B.bAL(i),i.f,h),B.fd(h,h,A.jmO,new B.bAM(i),i.r,h)],e),A.M,6,8)
@@ -176837,7 +176837,7 @@ s.F(a.c+". "+r+". "+a.e.c+". "+a.f.c+". "+a.w)},
 D(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.d,g=h===A.hw,f=A.e.E(j.f),e=B.c6B(A.e.E(j.r),f)
 f=t.p
 s=B.b([],f)
-for(r=0;r<6;++r){q=A.a7s[r]
+for(r=0;r<6;++r){q=A.a7r[r]
 s.push(B.bn(i,i,B.f(q.c,i,i,i,i,i,i,i,i),new B.bLi(j,q),h===q,i,i))}s=B.aA(A.Q,s,A.M,6,8)
 p=j.e
 o=g?0.8:0
@@ -177458,7 +177458,7 @@ for(p=0;p<3;++p){o=A.O7[p]
 q.push(B.bn(b,b,B.f(o.c,b,b,b,b,b,b,b,b),new B.bv4(c,o),c.e===o,b,b))}q=B.aA(A.Q,q,A.M,6,8)
 n=B.Gd("Stain and time on the pad")
 m=B.b([],r)
-for(p=0;p<4;++p){o=A.a7Z[p]
+for(p=0;p<4;++p){o=A.a7Y[p]
 m.push(B.bn(b,b,B.f(o>=6?"Saturated":B.Q(o)+" in",b,b,b,b,b,b,b,b),new B.bv5(c,o),c.f===o,b,b))}for(p=0;p<3;++p){l=A.a6W[p]
 m.push(B.bn(b,b,B.f(""+l+" min",b,b,b,b,b,b,b,b),new B.bv6(c,l),c.r===l,b,b))}m.push(B.fd(b,b,A.jmT,new B.bv7(c),c.w,b))
 m=B.aA(A.Q,m,A.M,6,8)
@@ -178684,7 +178684,7 @@ D(a){var s=null,r=this.c
 return B.bK(B.bS(s,s,s,B.f(r.a,s,s,s,s,s,s,s,s),s,s),B.bI(B.b([B.f(r.b,s,s,s,s,B.G(s,s,B.N(a).d,s,s,s,s,s,s,s,s,13.5,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),A.Y,r.d.$0(),A.Y,A.mz],t.p),s,s,A.aN,s,A.a1,!1),s)}}
 B.ahd.prototype={
 D(a){var s,r,q,p,o,n,m,l,k,j,i=null,h=A.aeY.i(0,this.c)
-if(h==null)h=A.a8K
+if(h==null)h=A.a8J
 s=h.length
 if(s===0)return A.c5
 r=t.p
@@ -178702,7 +178702,7 @@ $0(){return B.c7w(this.a,this.b)},
 $S:0}
 B.ahc.prototype={
 D(a){var s,r,q,p,o=null,n=A.aeY.i(0,this.c)
-if(n==null)n=A.a8K
+if(n==null)n=A.a8J
 s=n.length
 if(s===0)return A.c5
 r=B.b([],t.p)
@@ -180123,7 +180123,7 @@ n=o?A.H:A.ad
 h=B.b([r,A.T,B.hB(q,B.jM(k.b.e,n,8,1-h),A.bM)],p)
 if(i.w&&i.f==null&&g.length!==0){r=B.b([A.L],p)
 for(q=g.length,m=0;m<g.length;g.length===q||(0,B.K)(g),++m){l=g[m]
-r.push(new B.O(A.bGb,B.a5(B.b([A.bVG,A.cH,new B.bP(1,A.ah,B.f("Recognised: "+i.a.c.f[l].a,j,j,j,j,A.qq,j,j,j),j)],p),A.D,A.j,A.k,0,j),j))}A.f.C(h,r)}return new B.O(A.fM,B.P(h,A.y,j,A.j,A.k),j)},
+r.push(new B.O(A.bGb,B.a5(B.b([A.bVG,A.cH,new B.bP(1,A.ah,B.f("Recognized: "+i.a.c.f[l].a,j,j,j,j,A.qq,j,j,j),j)],p),A.D,A.j,A.k,0,j),j))}A.f.C(h,r)}return new B.O(A.fM,B.P(h,A.y,j,A.j,A.k),j)},
 $S:1217}
 B.bFX.prototype={
 $0(){return $.z().F(this.a)},
@@ -180783,7 +180783,7 @@ o=t.p
 n=B.a5(B.b([B.f(""+a0.ga14()+"%",a,a,a,a,B.G(a,a,q.$1(a0.ga14()),a,a,a,a,a,a,a,a,34,a,a,A.O,a,a,!0,a,a,a,a,a,a,a,a),a,a,a),A.db,A.bKV],o),A.D,A.j,A.k,0,a)
 m=B.dc(!1,A.ab,!0,B.aq(16),B.d4(!1,B.aq(16),!0,new B.O(A.dj,B.a5(B.b([A.awW,A.cj,B.ah(B.f(B.c4H(a0),a,a,a,a,B.G(a,a,s.c,a,a,a,a,a,a,a,a,14,a,a,a,a,1.4,!0,a,a,a,a,a,a,a,a),a,a,a),1)],o),A.y,A.j,A.k,0,a),a),a,!0,a,a,a,a,a,a,a,a,a,a,new B.bL7(b),a,a,a,a,a,a,a),A.G,s.f,0,a,a,a,a,a,A.bg)
 l=B.b([],o)
-for(k=s.e,j=s.d,i=0;i<6;++i){h=A.a73[i]
+for(k=s.e,j=s.d,i=0;i<6;++i){h=A.a9_[i]
 g=B.f(h.c,a,a,a,a,A.cW,a,a,a)
 f=r.i(0,h)
 e=r.i(0,h)
@@ -180808,10 +180808,10 @@ s.toString
 return B.b9(s,!1).aV(B.bT(new B.bKW(a),null,t.H))},
 aXa(a){var s,r,q=null,p={}
 p.a=p.b=null
-A:{if(A.Ue===a||A.Ud===a){s=A.fOA
-break A}if(A.U9===a){s=A.fR6
-break A}if(A.Ub===a||A.Ua===a){s=A.fPS
-break A}if(A.Uc===a){s=A.fRl
+A:{if(A.U9===a||A.Ue===a){s=A.fOA
+break A}if(A.Ua===a){s=A.fR6
+break A}if(A.Uc===a||A.Ub===a){s=A.fPS
+break A}if(A.Ud===a){s=A.fRl
 break A}s=q}r=s.a
 p.b=s.b
 p.a=s.c
@@ -181618,10 +181618,10 @@ p=g.$1(new B.aI(j,new B.aZJ(),B.at(j).j("aI<1>")).gN(0)/i)
 o=h.f===!0?100:0
 n=h.r
 n=n==null?null:n.b
-return B.aU([A.Ue,s,A.Ud,r,A.U9,q,A.Ub,p,A.Ua,o,A.Uc,n==null?0:n],t.l7,t.q)},
+return B.aU([A.U9,s,A.Ue,r,A.Ua,q,A.Uc,p,A.Ub,o,A.Ud,n==null?0:n],t.l7,t.q)},
 ga14(){var s=this.HC()
 return A.e.E(new B.cD(s,B.M(s).j("cD<2>")).hq(0,new B.aZF())/s.a)},
-ga1s(){var s=this.HC(),r=B.a2(A.a73,t.l7)
+ga1s(){var s=this.HC(),r=B.a2(A.a9_,t.l7)
 A.f.du(r,new B.aZG(s))
 return r},
 gbjK(){var s,r,q,p,o,n,m=B.b([],t.w7)
@@ -182424,7 +182424,7 @@ h.delete()}},
 $S:22}
 B.bYR.prototype={
 $0(){var s,r,q,p,o,n=B.b([],t.JB)
-for(s=t.v,r=0;r<5;++r){q=A.a8o[r]
+for(s=t.v,r=0;r<5;++r){q=A.a8n[r]
 p=$.n()
 o=B.b([],s)
 o.push(new B.dV(B.ae(new B.c(q.a,q.b),0.124,0.2)))
@@ -182432,7 +182432,7 @@ n.push(new B.c6(new B.a3(p.r,A.B,null,null,o),A.cl,1.1,A.aNt))}return n},
 $S:30}
 B.bYQ.prototype={
 $4(a,b,c,d){var s,r,q,p,o,n,m,l,k,j,i
-for(s=b.a,r=b.b,q=b.c-s,p=q*0.084,o=q*0.048,n=a.a,m=0;m<5;++m){l=A.a8o[m]
+for(s=b.a,r=b.b,q=b.c-s,p=q*0.084,o=q*0.048,n=a.a,m=0;m<5;++m){l=A.a8n[m]
 l=B.ae(new B.c(s+l.a*q,r+l.b*q),o,p)
 $.n()
 k=new B.U(A.t,A.r,A.v,A.w,A.u)
@@ -186476,7 +186476,7 @@ o.a=o.b=null
 m=o.b=n.a
 l=n.b
 o.a=l
-h.push(new B.at7(l,A.a8X[A.o.L(m,5)],k.e===m,new B.bd6(o,k),j))}s.push(B.aA(A.Q,h,A.M,6,6))
+h.push(new B.at7(l,A.a8W[A.o.L(m,5)],k.e===m,new B.bd6(o,k),j))}s.push(B.aA(A.Q,h,A.M,6,6))
 s.push(A.L)
 h=g.length===0
 r=h?"Tap a line to hear what it shows.":g
@@ -186546,7 +186546,7 @@ a2=a6.a
 a8=a6.b
 a9=a4.a
 b0=a4.b
-b.push(new B.cx(a9+(a2-a3.a)/6,b0+(a8-a3.b)/6,a2-(a7.a-a9)/6,a8-(a7.b-b0)/6,a2,a8))}b1=A.a8X[A.o.L(d,5)]
+b.push(new B.cx(a9+(a2-a3.a)/6,b0+(a8-a3.b)/6,a2-(a7.a-a9)/6,a8-(a7.b-b0)/6,a2,a8))}b1=A.a8W[A.o.L(d,5)]
 $.n()
 b2=new B.U(A.t,A.r,A.v,A.w,A.u)
 b2.b=A.q
@@ -194634,7 +194634,7 @@ A.ey0=new B.te(60,90,A.apL,"No change. Recheck per protocol (daily once two resu
 A.apM=new B.Ux("Above the protocol range",2,"above")
 A.ey3=new B.te(91,110,A.apM,"Decrease the rate as the protocol table states; repeat aPTT in 6 hours.",!1)
 A.ey4=new B.te(111,null,A.apM,"Stop the infusion for 1 hour, restart at the lower rate the table states, notify the prescriber, repeat aPTT in 6 hours.",!0)
-A.a87=s([A.ey2,A.ey1,A.ey0,A.ey3,A.ey4],B.a0("x<te>"))
+A.a86=s([A.ey2,A.ey1,A.ey0,A.ey3,A.ey4],B.a0("x<te>"))
 A.Ye=new B.aKd()
 A.aFR=new B.acp()
 A.aFS=new B.acq()
@@ -194853,8 +194853,8 @@ A.jD4=new B.bc("c_hold","Hold the lisinopril and record ACE inhibitor angioedema
 A.a=new B.k(null,null,null,null,null,null,null,null,null,null,null,null,"")
 A.aCZ=new B.eD(A.jD4,!1,A.a,null,null,!1)
 A.cY=new B.Gw(1,"helpful")
-A.a8y=s(["c_rapid"],t.s)
-A.bLD=new B.fR(A.hL,"Not yet: there is no team and no order. Call the rapid response team first.",A.A,A.a8y,null)
+A.a8x=s(["c_rapid"],t.s)
+A.bLD=new B.fR(A.hL,"Not yet: there is no team and no order. Call the rapid response team first.",A.A,A.a8x,null)
 A.dxN=s([A.bLD],t.fU)
 A.jCC=new B.bc("c_prepare","Prepare the emergency medications the team orders",A.bC,A.cY,2,A.ar,"Helpful once the team is coming: the RN gives what the team orders. Preparing drugs without calling for help first delays the airway.",A.dxN,A.A,"",A.A,!1,!1)
 A.aD_=new B.eD(A.jCC,!1,A.a,null,null,!1)
@@ -194864,7 +194864,7 @@ A.fq2=new B.k(null,null,null,90,28,null,null,null,null,null,A.clX,null,"The swel
 A.aCY=new B.eD(A.jDZ,!0,A.fq2,null,null,!1)
 A.jDU=new B.bc("c_diphen","Give the PRN diphenhydramine by mouth and recheck in 30 minutes",A.bC,A.bL,30,A.ar,"Unsafe: ACE inhibitor angioedema is driven by bradykinin, not histamine; an oral drug with a swelling tongue risks aspiration, and 30 minutes of waiting lets the airway close.",A.aa,A.A,"",A.A,!1,!1)
 A.aD6=new B.eD(A.jDU,!0,A.a,null,null,!1)
-A.bLA=new B.fR(A.cY,"Right to inform the prescriber, now that the rapid response team is managing the airway.",A.a8y,A.A,null)
+A.bLA=new B.fR(A.cY,"Right to inform the prescriber, now that the rapid response team is managing the airway.",A.a8x,A.A,null)
 A.dEY=s([A.bLA],t.fU)
 A.jBK=new B.bc("c_page","Page the prescriber and wait for a call back",A.fF,A.bL,10,A.ar,"Unsafe delay: a threatened airway needs the rapid response team now, not a callback.",A.dEY,A.A,"",A.A,!1,!1)
 A.aD3=new B.eD(A.jBK,!1,A.a,null,null,!1)
@@ -195152,13 +195152,13 @@ A.fbk=new B.k(null,null,null,null,null,null,null,null,null,null,null,null,"Both 
 A.iaR=new B.a("Hold the losartan per the order and do not give the potassium chloride; keep her on continuous cardiac monitoring and notify the prescriber at once with the potassium and ECG",A.d,"The potassium is above the prescribed hold parameter of 5.0 mEq/L. Giving potassium to a client with hyperkalemia and ECG changes would add to the danger, so it is not given and the prescriber is told immediately.",!1,null,A.fbk)
 A.hqI=new B.a("Hold the losartan and report the potassium at the next routine round",A.h,"Holding is right, but potassium with ECG changes needs the prescriber now, not later.",!1,null,A.a)
 A.bCP=new B.aW(58,1,0.16,1.4,0.8,0.026,!1,!1,0)
-A.a7r=s(["Worsening weakness","Nausea"],t.s)
+A.a7q=s(["Worsening weakness","Nausea"],t.s)
 A.f7Y=new B.h(75,0,0,1,0,0.4,!1,!1,0,0,A.el,0,0.8,0,0,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.fqq=new B.k(58,null,null,null,null,null,null,A.bCP,"Peaked T waves, widening QRS",null,A.a7r,A.f7Y,"The potassium is given. Later the QRS begins to widen and her weakness worsens.")
+A.fqq=new B.k(58,null,null,null,null,null,null,A.bCP,"Peaked T waves, widening QRS",null,A.a7q,A.f7Y,"The potassium is given. Later the QRS begins to widen and her weakness worsens.")
 A.hVL=new B.a("Hold the losartan but give the potassium chloride, since it has no hold parameter",A.c,"No hold parameter never obliges the nurse to give potassium to a hyperkalemic client; that would raise it further.",!0,null,A.fqq)
 A.bC9=new B.aW(56,1,0.16,1.5,0.8,0.026,!1,!1,0)
 A.eSe=new B.h(75,0,0,1,0,0.4,!1,!1,0,0,A.el,0,0.9,0,0,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.fip=new B.k(56,null,null,null,null,null,null,A.bC9,"Peaked T waves, widening QRS",null,A.a7r,A.eSe,"Both are given. Her rhythm slows and the QRS widens.")
+A.fip=new B.k(56,null,null,null,null,null,null,A.bC9,"Peaked T waves, widening QRS",null,A.a7q,A.eSe,"Both are given. Her rhythm slows and the QRS widens.")
 A.hYB=new B.a("Give both medications as ordered, then report the potassium",A.c,"The losartan order itself says to hold for potassium above 5.0 mEq/L, and the supplement adds more potassium.",!0,null,A.fip)
 A.cG4=s([A.iaR,A.hqI,A.hVL,A.hYB],t.R)
 A.bjB=new B.d("hk_act",A.x,"","What does the nurse do about the 0900 medications?","Read the hold line, then think about the supplement.",A.a,A.cG4,null)
@@ -195485,8 +195485,8 @@ A.fxl=new B.a7(92,138,84,96,18,98.4,null,A.ev,"Sinus rhythm",!1,A.cmI,A.QY)
 A.hpE=new B.a("Ask privately and directly whether he has taken sildenafil, vardenafil, tadalafil or any erectile dysfunction drug recently, and when",A.d,"Clients often leave these drugs off medication lists. Asking plainly and without judgement gets an honest answer and the time of the last dose, which decides whether a nitrate is safe.",!1,null,A.a)
 A.hKx=new B.a("Check the admission medication list",A.h,"Useful, but PDE-5 inhibitors are often missing from lists; ask the client directly as well.",!1,null,A.a)
 A.pa=new B.aW(122,1,0.16,1,0.28,0.048,!1,!1,0)
-A.a8Z=s(["Lightheaded","Pale","Chest pressure 7/10"],t.s)
-A.fo0=new B.k(122,78,44,null,null,null,null,A.pa,"Sinus tachycardia",null,A.a8Z,A.tN,"Within minutes his pressure falls steeply and he becomes pale and lightheaded. He took sildenafil last night.")
+A.a8Y=s(["Lightheaded","Pale","Chest pressure 7/10"],t.s)
+A.fo0=new B.k(122,78,44,null,null,null,null,A.pa,"Sinus tachycardia",null,A.a8Y,A.tN,"Within minutes his pressure falls steeply and he becomes pale and lightheaded. He took sildenafil last night.")
 A.iYM=new B.a("Nothing more: the blood pressure is above the parameter, so give the dose",A.c,"Blood pressure alone does not make a nitrate safe. A recent PDE-5 inhibitor can turn one dose into severe hypotension.",!0,null,A.fo0)
 A.cOp=s([A.hpE,A.hKx,A.iYM],t.R)
 A.b08=new B.d("sil_assess",A.C,"BP 138/84 mm Hg, above the hold parameter. The nitroglycerin is in your hand.","What must the nurse ask before giving it?","Which drugs turn a nitrate into a dangerous fall in pressure?",A.a,A.cOp,null)
@@ -195501,7 +195501,7 @@ A.cGP=s([A.hTW,A.iJd,A.hG6,A.ilH],t.R)
 A.bhT=new B.d("sil_analyze",A.E,"He says quietly that he took sildenafil 50 mg at about 2100 last night. It is now 0900.","What does this mean for the nitroglycerin order?","How long must pass after sildenafil before a nitrate?",A.a,A.cGP,"Nitrates")
 A.hNX=new B.a("Do not give the nitroglycerin; stay with him, call the rapid response team or prescriber at once per policy, and obtain a 12-lead ECG per protocol",A.d,"His chest pain still needs urgent evaluation and treatment, planned by a team who know he cannot have a nitrate. Withholding without escalating would leave possible ACS untreated.",!1,null,A.a)
 A.ia7=new B.a("Withhold the nitroglycerin and document the reason",A.h,"Withholding is correct, but chest pain still needs urgent escalation and an ECG; documenting alone leaves him untreated.",!1,null,A.a)
-A.fcW=new B.k(122,78,44,null,null,null,null,A.pa,"Sinus tachycardia",null,A.a8Z,A.tN,"His pressure falls steeply after the dose; he is pale, lightheaded and needs emergency treatment.")
+A.fcW=new B.k(122,78,44,null,null,null,null,A.pa,"Sinus tachycardia",null,A.a8Y,A.tN,"His pressure falls steeply after the dose; he is pale, lightheaded and needs emergency treatment.")
 A.iKL=new B.a("Give the nitroglycerin with the crash cart nearby in case his pressure drops",A.c,"Being ready for a dangerous drop does not make a contraindicated drug safe.",!0,null,A.fcW)
 A.d1O=s([A.hNX,A.ia7,A.iKL],t.R)
 A.bqO=new B.d("sil_act",A.x,"","What does the nurse do now?","Withholding is only half of the answer: he still has chest pain.",A.a,A.d1O,null)
@@ -195516,10 +195516,10 @@ A.iqa=new B.a("Nitroglycerin is safe the morning after sildenafil if you feel we
 A.cR0=s([A.iB6,A.huV,A.iqa],t.R)
 A.b8w=new B.d("sil_teach",A.F,"","Which teaching does he need before discharge?","Timing, and who needs to know.",A.a,A.cR0,null)
 A.d1=new B.aW(84,1,0.16,1,0.28,0.048,!1,!1,0)
-A.a7e=s(["Chest pressure 2/10"],t.s)
+A.a7d=s(["Chest pressure 2/10"],t.s)
 A.jvl=new B.kr(0,1,0.6,0)
 A.QT=new B.h(74,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,A.jvl,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.fk9=new B.k(84,132,80,null,null,null,null,A.d1,"Sinus rhythm",null,A.a7e,A.QT,"")
+A.fk9=new B.k(84,132,80,null,null,null,null,A.d1,"Sinus rhythm",null,A.a7d,A.QT,"")
 A.iTq=new B.a('"If I\'ve taken sildenafil, I tell anyone treating my chest pain, because nitroglycerin could drop my pressure dangerously."',A.d,"He links the drug to the danger and knows to speak up.",!1,null,A.a)
 A.iTt=new B.a('"I can use my nitroglycerin as long as I wait until the next morning."',A.c,"Overnight is not 24 hours; this is the same mistake that nearly happened today.",!1,null,A.a)
 A.hVn=new B.a('"Tadalafil would be safer with nitroglycerin than sildenafil."',A.c,"Tadalafil lasts longer: it needs 48 hours, not 24, before a nitrate.",!1,null,A.a)
@@ -195674,8 +195674,8 @@ A.chz=s([A.boc,A.blr,A.bqN,A.b6i,A.b9b,A.btS],t.S)
 A.dnG=s(["Carry your tablets in the original dark glass container, tightly closed, away from heat and moisture; check the expiration date.","At the first chest pain: stop, sit or lie down, and put one tablet under your tongue.","If chest pain is not better, or is worse, 5 minutes after the first tablet, call 911 right away.","Never take nitroglycerin within 24 hours of sildenafil or vardenafil, or 48 hours of tadalafil.","A headache is common; rise slowly, since dizziness can occur."],t.s)
 A.h1g=new B.a4("Mr. Brooks is ready for discharge with sublingual nitroglycerin.","62-year-old with newly diagnosed stable angina.","Teach-back correct for storage, the 5-minute 911 rule, PDE-5 inhibitor timing and use before exertion.","Please confirm whether he may take a dose before predictable exertion, and arrange cardiology follow-up.")
 A.j6k=new B.a8("nit_home_sl","Going home with sublingual nitroglycerin","Storage, when to call 911, the PDE-5 warning, and using it before exertion.",A.jyL,A.d8c,A.dwX,A.fwT,A.chz,A.dnG,A.h1g)
-A.a7x=s([A.j1B,A.j2V,A.j4t,A.j55,A.j6k],t.h)
-A.PI=new B.b8("nitrates","Nitrates","Organic nitrates (nitroglycerin, isosorbide)","Nitric oxide to cGMP, venous pooling and a lighter-working heart, and five chest-pain and nitrate-safety patients.","Nitrates",A.dnV,A.djK,B.cL_(),A.dMS,A.a7x,"US FDA prescribing information (Nitrostat SL nitroglycerin, nitroglycerin transdermal); AHA/ACC chest pain and ACS guidance","2026-12-11")
+A.a7w=s([A.j1B,A.j2V,A.j4t,A.j55,A.j6k],t.h)
+A.PI=new B.b8("nitrates","Nitrates","Organic nitrates (nitroglycerin, isosorbide)","Nitric oxide to cGMP, venous pooling and a lighter-working heart, and five chest-pain and nitrate-safety patients.","Nitrates",A.dnV,A.djK,B.cL_(),A.dMS,A.a7w,"US FDA prescribing information (Nitrostat SL nitroglycerin, nitroglycerin transdermal); AHA/ACC chest pain and ACS guidance","2026-12-11")
 A.dRS=s([A.PI],t.e)
 A.cSd=s(["Nitrates"],t.s)
 A.fY3=new B.oq("D","Bed 4",A.jAa,"Chest pain 7/10 since 0650; took sildenafil last night",A.cyA,A.dj1,A.fuk,A.dZ,"Chest pain in coronary disease may be acute coronary syndrome, and the usual first drug, nitroglycerin, is contraindicated after sildenafil.",A.e2x,A.d0L,A.dBW,A.cP_,40,"What did he take last night, and why does it matter?","The hold line is met. Is the drug safe anyway?",A.dRS,A.cSd)
@@ -195709,14 +195709,14 @@ A.cMe=s([A.bLx],t.fU)
 A.jCB=new B.bc("e_notify","Notify the prescriber stat: K 6.2 with peaked T waves",A.fF,A.ax,4,A.ar,"Right: anticipate orders to protect the heart (IV calcium) and shift and remove potassium (insulin with dextrose, a binder, possibly dialysis).",A.cMe,A.A,"",A.A,!1,!1)
 A.fpj=new B.k(null,null,null,null,null,null,null,null,null,null,null,null,"The prescriber orders IV calcium gluconate and treatment to lower her potassium.")
 A.aCO=new B.eD(A.jCB,!1,A.fpj,null,null,!0)
-A.a8F=s(["e_notify"],t.s)
-A.jBN=new B.bc("e_calcium","Give IV calcium gluconate as now ordered, on the monitor",A.bC,A.cY,5,A.ar,"IV calcium stabilizes the cardiac membrane; it does not lower potassium, so the other orders still matter. An IV push stays with the RN.",A.aa,A.a8F,"Calcium gluconate needs a prescriber's order first: notify the prescriber.",A.A,!1,!1)
+A.a8E=s(["e_notify"],t.s)
+A.jBN=new B.bc("e_calcium","Give IV calcium gluconate as now ordered, on the monitor",A.bC,A.cY,5,A.ar,"IV calcium stabilizes the cardiac membrane; it does not lower potassium, so the other orders still matter. An IV push stays with the RN.",A.aa,A.a8E,"Calcium gluconate needs a prescriber's order first: notify the prescriber.",A.A,!1,!1)
 A.bCU=new B.aW(64,1,0.16,1,0.5,0.04,!1,!1,0)
 A.flX=new B.k(64,null,null,null,null,null,null,A.bCU,"Sinus rhythm, T waves less peaked",null,null,null,"On the monitor the rhythm steadies; her potassium is unchanged until the other treatments work.")
 A.aCK=new B.eD(A.jBN,!0,A.flX,null,null,!1)
 A.jDd=new B.bc("e_give","Give the spironolactone: it has no hold parameters",A.bC,A.bL,2,A.ar,"Unsafe: no written hold line does not mean safe. A potassium-sparing diuretic with K 6.2 and ECG changes adds to a lethal problem.",A.aa,A.A,"",A.A,!1,!1)
 A.aDc=new B.eD(A.jDd,!0,A.a,null,null,!1)
-A.bLs=new B.fR(A.hL,"Not first: peaked T waves confirm the potassium is real. Redrawing before telling anyone delays treatment.",A.A,A.a8F,null)
+A.bLs=new B.fR(A.hL,"Not first: peaked T waves confirm the potassium is real. Redrawing before telling anyone delays treatment.",A.A,A.a8E,null)
 A.cC3=s([A.bLs],t.fU)
 A.jDN=new B.bc("e_redraw","Redraw the potassium in case the sample was hemolyzed",A.cX,A.cY,5,A.ar,"Reasonable alongside treatment, once the prescriber knows.",A.cC3,A.A,"",A.A,!0,!1)
 A.aDb=new B.eD(A.jDN,!1,A.a,null,null,!1)
@@ -196226,8 +196226,8 @@ A.hu=new B.jG("Older adult with renal impairment",7,"renal")
 A.cKY=s([A.lX,A.a2H,A.hu],t.TQ)
 A.jz0=new B.a9("Rosa Delgado",74,"Female","Heart failure with reduced ejection fraction, permanent atrial fibrillation, mild chronic kidney disease. Admitted for a urinary tract infection.","Sulfa (hives)",'Alert, eating breakfast. No nausea. Says her vision is "the same as always".')
 A.t1=new B.er("apical HR < 55/min")
-A.a7R=s([A.t1],t.o)
-A.e5Z=new B.t("Digoxin","0.125 mg","PO","once daily","0900",A.a7R,!0,"")
+A.a7Q=s([A.t1],t.o)
+A.e5Z=new B.t("Digoxin","0.125 mg","PO","once daily","0900",A.a7Q,!0,"")
 A.edb=new B.t("Furosemide","20 mg","PO","once daily","0900",A.m,!0,"")
 A.doL=s([A.e5Z,A.edb,A.afL],t.J)
 A.c7K=new B.y("Digoxin (drawn before today's dose)","0.7","ng/mL","Prescriber target for HF ~0.5-0.9","")
@@ -196484,7 +196484,7 @@ A.dGo=s([A.ag0,A.DJ],t.e)
 A.cB_=s(["Digoxin","Diuretics"],t.s)
 A.fY2=new B.oq("B","Bed 2",A.jvJ,"K 2.9 mEq/L and nausea; digoxin and furosemide due 0900",A.dcT,A.dM6,A.ftE,A.dA,"Low potassium makes digoxin toxicity more likely, and nausea may be its first sign: a new change, but she is stable for now.",A.e1L,A.cuV,A.dJ3,A.d5p,75,"What makes digoxin more dangerous today?","Both 0900 drugs need a decision, not just the one with a hold line.",A.dGo,A.cB_)
 A.jyz=new B.a9("Mr. Owen Pardee",71,"Male","Hypertension and stable angina; day 2 after a right knee replacement.","Penicillin (rash)","Overnight HR 52-58, asymptomatic. Up with a walker. Apical pulse this morning 48/min, counted for a full minute.")
-A.ebq=new B.t("Metoprolol tartrate","25 mg","PO","twice daily","0900",A.a7R,!0,"")
+A.ebq=new B.t("Metoprolol tartrate","25 mg","PO","twice daily","0900",A.a7Q,!0,"")
 A.eah=new B.t("Atorvastatin","40 mg","PO","at bedtime","2100",A.m,!0,"")
 A.xJ=new B.t("Acetaminophen","650 mg","PO","every 6 hours PRN pain","",A.m,!0,"")
 A.d2p=s([A.ebq,A.eah,A.xJ],t.J)
@@ -196623,9 +196623,9 @@ A.fuD=new B.a7(48,108,64,95,16,98.4,null,A.bCb,"Sinus bradycardia",!1,A.ceP,A.f_
 A.iXG=new B.a("Count the apical pulse for one full minute, then take the BP",A.d,"The hold parameter is an apical rate. A full-minute apical count confirms the true rate and rhythm.",!1,null,A.a)
 A.hBO=new B.a("Check the monitor rate on the hallway display",A.h,"Useful supporting data, but the order calls for the apical rate, and a bedside assessment of the client comes first.",!1,null,A.a)
 A.bCZ=new B.aW(42,1,0.22,1,0.28,0.048,!1,!1,0)
-A.a7w=s(["Dizzy","Fatigue"],t.s)
+A.a7v=s(["Dizzy","Fatigue"],t.s)
 A.f3v=new B.h(42,0.95,0,0.7,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.fot=new B.k(42,94,56,null,null,null,null,A.bCZ,null,null,A.a7w,A.f3v,"The dose is given. Later her rate slows further and she becomes dizzy.")
+A.fot=new B.k(42,94,56,null,null,null,null,A.bCZ,null,null,A.a7v,A.f3v,"The dose is given. Later her rate slows further and she becomes dizzy.")
 A.hTG=new B.a("Give the dose; a slow radial pulse is common in older adults",A.c,"Giving a beta blocker without checking the rate against the order risks worsening bradycardia.",!0,null,A.fot)
 A.dgO=s([A.iXG,A.hBO,A.hTG],t.R)
 A.bjG=new B.d("brady_assess",A.C,"The radial pulse feels slow. Metoprolol succinate 50 mg is due.",u.DO,u.db,A.a,A.dgO,null)
@@ -196850,7 +196850,7 @@ A.iy2=new B.a('"Her blood pressure is high. Can she have her home metoprolol?"',
 A.d5f=s([A.hqz,A.j_k,A.iy2],t.R)
 A.bcf=new B.d("withdraw_sbar",A.F,"","Which SBAR is best?","The prescriber needs the history that explains the picture.",A.a,A.d5f,null)
 A.f6P=new B.h(96,0,0,1.1,0,0,!0,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.foi=new B.k(96,148,86,null,null,null,null,null,null,null,A.a7e,A.f6P,"")
+A.foi=new B.k(96,148,86,null,null,null,null,null,null,null,A.a7d,A.f6P,"")
 A.iFn=new B.a('"I will refill early and never stop it suddenly; if it ever has to stop, my prescriber will taper it."',A.d,"This shows understanding of the rebound risk and how to prevent it.",!1,null,A.a)
 A.ii0=new B.a('"If I run out, I can just skip a few days."',A.c,"Skipping days is exactly what caused this.",!1,null,A.a)
 A.iGC=new B.a('"I\'ll take a double dose when I restart to catch up."',A.c,"Doubling up risks bradycardia and hypotension.",!1,null,A.a)
@@ -196860,8 +196860,8 @@ A.ck1=s([A.bcJ,A.bdc,A.bp9,A.bcf,A.b6A],t.S)
 A.dFJ=s(["Never stop a beta blocker suddenly; your prescriber will taper it if needed.","Refill before you run out.","Chest pain that does not go away is an emergency: call 911."],t.s)
 A.fZa=new B.a4("Mrs. Nguyen has 7/10 chest pressure with HR 118 and BP 172/98.","66-year-old with CAD and stable angina; stopped metoprolol three days ago.","Likely beta-blocker withdrawal rebound; acute coronary syndrome not excluded; 12-lead done, troponin pending.","Please assess now and give orders for chest pain management and her beta blocker.")
 A.j4z=new B.a8("bb_withdrawal","Abrupt withdrawal rebound","Chest pain, tachycardia and hypertension three days after a client stopped metoprolol at home.",A.jxe,A.d4B,A.dko,A.fvT,A.ck1,A.dFJ,A.fZa)
-A.a8m=s([A.j6f,A.j63,A.j17,A.j4c,A.j3b,A.j4z],t.h)
-A.Ps=new B.b8("beta_blockers","Beta Blockers","\u03b2-adrenergic blockers (-olol)","Receptor binding on a beating heart, airway \u03b22 effects, and six virtual patients.","Beta Blockers & Calcium Channel Blockers",A.cjO,A.cVU,B.cG9(),A.ac,A.a8m,"US FDA prescribing information (Lopressor/Toprol-XL metoprolol, Tenormin atenolol, propranolol); AHA/ACC guidance","2026-12-11")
+A.a8l=s([A.j6f,A.j63,A.j17,A.j4c,A.j3b,A.j4z],t.h)
+A.Ps=new B.b8("beta_blockers","Beta Blockers","\u03b2-adrenergic blockers (-olol)","Receptor binding on a beating heart, airway \u03b22 effects, and six virtual patients.","Beta Blockers & Calcium Channel Blockers",A.cjO,A.cVU,B.cG9(),A.ac,A.a8l,"US FDA prescribing information (Lopressor/Toprol-XL metoprolol, Tenormin atenolol, propranolol); AHA/ACC guidance","2026-12-11")
 A.cyO=s([A.Ps],t.e)
 A.dlt=s(["Beta Blockers & Calcium Channel Blockers"],t.s)
 A.fY4=new B.oq("A","Bed 1",A.jyz,"Metoprolol due 0900; apical HR 48/min; no symptoms",A.d2p,A.d7D,A.fs6,A.jo,"Stable and asymptomatic, but his 0900 beta blocker needs a hold decision on time: below his hold parameter.",A.e2M,A.cN9,A.dvR,A.dm4,120,"Compare the reading with the order exactly as written.","The order says what to do when the parameter is met.",A.cyO,A.dlt)
@@ -198289,8 +198289,8 @@ A.p7=new B.fW("aVR",A.CH,null,-150,"RA",A.cNz,"RA \u2212 (LA + LL) \xf7 2",3,"av
 A.bC2=new B.xJ(A.p7,null)
 A.py=new B.II("Limb lead","compares two limb electrodes",0,"limb")
 A.iy=new B.lS("Inferior","the underside of the heart, resting on the diaphragm",0,"inferior")
-A.a83=s(["RA"],t.s)
-A.nj=new B.fW("II",A.py,A.iy,60,"LL",A.a83,"LL \u2212 RA",1,"ii")
+A.a82=s(["RA"],t.s)
+A.nj=new B.fW("II",A.py,A.iy,60,"LL",A.a82,"LL \u2212 RA",1,"ii")
 A.a1s=new B.xJ(A.nj,null)
 A.Bf=new B.HL(null)
 A.KF=new B.xK("The client is moving or shivering",2,"movement")
@@ -198470,7 +198470,7 @@ A.bE8=new B.bR("How many of the ten electrodes go on the chest?",A.cDd,"","Six c
 A.ccX=s(["6","4","3","12"],t.s)
 A.bEn=new B.bR("How many of the twelve leads are made from the limb electrodes?",A.ccX,"","Six: leads I, II and III, and aVR, aVL and aVF. The other six are the chest leads.",null,!1,A.bb)
 A.dRF=s(["The left arm with the right arm","The left leg with the right arm","The left leg with the left arm","The left arm with the right leg"],t.s)
-A.KK=new B.fW("I",A.py,A.ns,0,"LA",A.a83,"LA \u2212 RA",0,"i")
+A.KK=new B.fW("I",A.py,A.ns,0,"LA",A.a82,"LA \u2212 RA",0,"i")
 A.jpk=new B.lo(A.KK,null)
 A.bEJ=new B.bR("What does lead I compare?",A.dRF,"","Lead I compares the left arm with the right arm, so it looks across the chest from the left.",A.jpk,!1,A.bb)
 A.cp3=s(["The left leg with the left arm","The left leg with the right arm","The left arm with the right arm","The right leg with the left arm"],t.s)
@@ -199819,14 +199819,14 @@ A.NW=new B.SR(2,"mandatory")
 A.a6N=new B.SR(3,"endOfText")
 A.HD=new B.id(1,1)
 A.fX=new B.XE(0,"clamp")
-A.a7I=s([A.dN,A.a7],t.t_)
-A.cag=new B.lX(A.lp,A.HD,A.fX,A.a7I,null,null)
+A.a7H=s([A.dN,A.a7],t.t_)
+A.cag=new B.lX(A.lp,A.HD,A.fX,A.a7H,null,null)
 A.cZd=s([A.ad,A.bO],t.t_)
 A.cah=new B.lX(A.lp,A.HD,A.fX,A.cZd,null,null)
 A.chR=s([A.H,A.a7,A.K,A.a7,A.H],t.t_)
 A.dtv=s([0,0.35,0.47,0.62,1],t.n)
 A.cai=new B.lX(A.cE,A.fZ,A.fX,A.chR,A.dtv,null)
-A.caj=new B.lX(A.cE,A.fZ,A.fX,A.a7I,null,null)
+A.caj=new B.lX(A.cE,A.fZ,A.fX,A.a7H,null,null)
 A.cMO=s([A.K,A.vE,A.aj],t.t_)
 A.cak=new B.lX(A.cE,A.fZ,A.fX,A.cMO,null,null)
 A.dGq=s([A.bO,A.ad],t.t_)
@@ -200031,14 +200031,7 @@ A.arU=new B.ax("Antiplatelet: P2Y12 (ADP receptor) inhibitor",21,"p2y12Inhibitor
 A.cHn=s(["Irreversibly blocks the P2Y12 (ADP) receptor on platelets; its effect lasts the life of the platelet.","Often given with aspirin (dual antiplatelet therapy) after a stent. Stopping early, especially soon after a stent, risks stent thrombosis: only with the cardiologist's agreement.","A prodrug activated by CYP2C19: boxed warning for poor metabolizers; labeling advises avoiding omeprazole and esomeprazole.","Usually held before surgery only on the prescriber's order, weighing bleeding against clot risk."],t.s)
 A.avW=new B.Z("clopidogrel","Clopidogrel","Plavix",A.arU,A.cHn)
 A.cfM=s([A.avC,A.avq,A.avD,A.ava,A.avR,A.avA,A.avY,A.avW],t.Z)
-A.Ue=new B.nd("Prioritising","Who to see first",0,"prioritise")
-A.Ud=new B.nd("Delegating","Right task, right person",1,"delegate")
-A.U9=new B.nd("Recognising cues","Red flags on your rounds",2,"recognise")
-A.Ub=new B.nd("Taking action","Best first action at each bedside",3,"act")
-A.Ua=new B.nd("Emergency response","The mid-shift emergency",4,"emergency")
-A.Uc=new B.nd("Handing over","Your end-of-shift SBAR",5,"handover")
-A.a73=s([A.Ue,A.Ud,A.U9,A.Ub,A.Ua,A.Uc],B.a0("x<nd>"))
-A.a74=s([30,50,100],t.t)
+A.a73=s([30,50,100],t.t)
 A.cgl=s([34,48,58],t.t)
 A.dB=new B.ol("Actual problem, stable client","An actual problem in a stable client comes before a potential one, but after anything unstable or time-critical.",6,"actualStable")
 A.RR=new B.ir("Expected pain for the condition, vital signs stable",A.dB,!1,9,"expectedPain")
@@ -200151,7 +200144,7 @@ A.cWr=s(["Peaked T waves, then a long PR, flat P waves and a wide QRS","Muscle w
 A.cLc=s(["Continuous cardiac monitoring; escalate per protocol","Stop potassium sources (supplements, salt substitutes, potassium in IV fluid)"],t.s)
 A.dR9=s(["IV calcium first when the ECG changes","Then shift: regular insulin with dextrose, albuterol","Then remove: binder, diuretic or dialysis"],t.s)
 A.aqp=new B.i8("Hyperkalemia 7.0 mEq/L",A.fVY,A.um,A.cWr,A.cLc,A.dR9,A.A)
-A.a76=s([A.fUW,A.fUT,A.aqp],t._m)
+A.a75=s([A.fUW,A.fUT,A.aqp],t._m)
 A.ci8=s(["Antibodies drive the gland: T4 high, TSH suppressed.","Heat intolerance, weight loss with increased appetite, tachycardia, tremor, exophthalmos.","Treatment: methimazole (or PTU), a beta blocker for symptoms, radioactive iodine or surgery."],t.s)
 A.cid=s([400,600,1000,1600],t.t)
 A.cie=s([40,34,30],t.t)
@@ -200226,7 +200219,7 @@ A.fTm=new B.f0([3,!1,"Reduced kidney function; a rise of 0.3 mg/dL in 48 hours m
 A.fTj=new B.f0([99,!0,"Severe kidney injury; watch potassium, fluid and acid.","Markedly high","Notify; strict I&O, daily weight, potassium and ECG."])
 A.d5X=s([A.fTk,A.fTM,A.fTm,A.fTj],t.Wu)
 A.fUl=new B.u0([A.d5X,1,8,0.2,"Creatinine","\xb5mol/L",0.9,88.4,"mg/dL"])
-A.a78=s([A.fUp,A.fUi,A.fUn,A.fUh,A.fUq,A.fUf,A.fUl],B.a0("x<+bands,decimals,max,min,name,siUnit,start,toSi,unit(X<+below,critical,findings,label,nursing(H,L,l,l,l)>,A,H,H,l,l,H,H,l)>"))
+A.a77=s([A.fUp,A.fUi,A.fUn,A.fUh,A.fUq,A.fUf,A.fUl],B.a0("x<+bands,decimals,max,min,name,siUnit,start,toSi,unit(X<+below,critical,findings,label,nursing(H,L,l,l,l)>,A,H,H,l,l,H,H,l)>"))
 A.cjV=s(["sinus","asystole","sinus-brady"],t.s)
 A.hB=s(["rapid_response"],t.s)
 A.aUZ=new B.da("Escalate to the rapid response team",A.hB,10,null,null,"Septic shock needs a team and orders now.")
@@ -200238,8 +200231,8 @@ A.me=s(["bolus"],t.s)
 A.aUm=new B.da("30 mL/kg crystalloid bolus",A.me,20,null,null,"Restores volume and MAP.")
 A.diH=s(["cultures"],t.s)
 A.aUo=new B.da("Blood cultures before antibiotics",A.diH,30,null,"antibiotics","Antibiotics first can sterilize the cultures.")
-A.a8t=s(["antibiotics"],t.s)
-A.aUT=new B.da("Antibiotics within the hour",A.a8t,60,null,null,"Each hour of delay raises mortality.")
+A.a8s=s(["antibiotics"],t.s)
+A.aUT=new B.da("Antibiotics within the hour",A.a8s,60,null,null,"Each hour of delay raises mortality.")
 A.Oz=s(["recheck"],t.s)
 A.aV6=new B.da("Repeat lactate after fluids",A.Oz,60,"bolus",null,"Shows whether perfusion is recovering.")
 A.cke=s([A.aUZ,A.aUu,A.aUB,A.aUm,A.aUo,A.aUT,A.aV6],t.iv)
@@ -200267,7 +200260,7 @@ A.ckr=s(["high_fowler","o2","rapid_response","furosemide","nitro","io_weight","r
 A.mp=new B.oi("Pyloric stenosis",0,"pyloricStenosis")
 A.mq=new B.oi("Intussusception",1,"intussusception")
 A.tT=new B.oi("Malrotation with volvulus",5,"volvulus")
-A.a7a=s([A.mp,A.mq,A.tT],t.Zl)
+A.a79=s([A.mp,A.mq,A.tT],t.Zl)
 A.ckL=s(["Smoking worsens Crohn's disease; support stopping."],t.s)
 A.O0=s([A.XS,A.XQ,A.XT,A.XR,A.XP,A.XO],B.a0("x<p0>"))
 A.cl3=s(["The pouch is half full of formed stool"],t.s)
@@ -200282,7 +200275,7 @@ A.cyl=s([0.2126,0.7152,0.0722],t.n)
 A.dQp=s([0.01932141,0.11916382,0.95034478],t.n)
 A.clt=s([A.cYc,A.cyl,A.dQp],t.zg)
 A.clW=s(["The stoma has turned dusky purple-blue since the last check"],t.s)
-A.a7c=s([0,4,12,1,5,13,3,7,15],t.t)
+A.a7b=s([0,4,12,1,5,13,3,7,15],t.t)
 A.eMo=new B.c(0.36,0.24000000000000002)
 A.Qn=new B.c(0.36,0.38)
 A.cm7=s([A.eMo,A.Qn],t.g)
@@ -200329,7 +200322,7 @@ A.dsu=s(["Bladder scan, then insert a urinary catheter as ordered","After relief
 A.dUA=s(["Relieve the obstruction: catheter (or nephrostomy for a ureteral block)","Alpha-1 blocker such as tamsulosin for BPH, as prescribed"],t.s)
 A.drm=s(["Relieved quickly, postrenal AKI often reverses; long obstruction damages the kidney."],t.s)
 A.aqq=new B.i8("Postrenal: enlarged prostate",A.aqr,A.at_,A.dAj,A.dsu,A.dUA,A.drm)
-A.a7f=s([A.fUR,A.fUJ,A.fUX,A.aqq],t._m)
+A.a7e=s([A.fUR,A.fUJ,A.fUX,A.aqq],t._m)
 A.le=new B.EB("Droplet",1,"droplet")
 A.mA=new B.EB("Airborne",2,"airborne")
 A.cmU=s([A.iS,A.le,A.mA],B.a0("x<EB>"))
@@ -200434,8 +200427,8 @@ A.eR3=new B.c(0.56,0.34)
 A.eNQ=new B.c(0.58,0.55)
 A.ePG=new B.c(0.59,0.75)
 A.eNP=new B.c(0.58,0.93)
-A.a7h=s([A.eQ5,A.eR3,A.eNQ,A.ePG,A.eNP],t.g)
-A.a7i=s([72,84,84,80],t.t)
+A.a7g=s([A.eQ5,A.eR3,A.eNQ,A.ePG,A.eNP],t.g)
+A.a7h=s([72,84,84,80],t.t)
 A.bPO=new B.lP(1,"No movement",0,"none")
 A.bPQ=new B.lP(2,"Abnormal extension (decerebrate)",1,"extension")
 A.bPS=new B.lP(3,"Abnormal flexion (decorticate)",2,"abnormalFlexion")
@@ -200480,8 +200473,8 @@ A.jBS=new B.bc("binder","Give a potassium binder (sodium zirconium cyclosilicate
 A.jDQ=new B.bc("hold_k","Hold the 09:00 potassium chloride and remove the salt substitute",A.du,A.cY,1,A.ar,"Good catch. Stop every source of potassium, and report the potassium chloride and the lisinopril (which also raises potassium) to the provider.",A.aa,A.A,"",A.A,!1,!1)
 A.bIt=new B.cO("k",0.5,20,40)
 A.d9_=s([A.bIt],t.C)
-A.a9_=s(["hold_k"],t.s)
-A.jCe=new B.bc("oral_k","Give the scheduled 09:00 potassium chloride 20 mEq PO",A.bC,A.bL,2,A.d9_,"Harmful. Giving potassium to a patient with a potassium of 6.8 pushes him toward a lethal rhythm. A scheduled medication is never given without checking whether it is still safe.",A.aa,A.A,"",A.a9_,!1,!1)
+A.a8Z=s(["hold_k"],t.s)
+A.jCe=new B.bc("oral_k","Give the scheduled 09:00 potassium chloride 20 mEq PO",A.bC,A.bL,2,A.d9_,"Harmful. Giving potassium to a patient with a potassium of 6.8 pushes him toward a lethal rhythm. A scheduled medication is never given without checking whether it is still safe.",A.aa,A.A,"",A.a8Z,!1,!1)
 A.cSL=s(["insulin_dextrose","insulin_only","dialysis"],t.s)
 A.bLz=new B.fR(A.hL,"Too soon. Nothing has lowered his potassium yet, so a repeat level only confirms the danger and costs minutes. Treat first, then recheck potassium, and glucose after insulin.",A.A,A.cSL,null)
 A.chQ=s([A.bLz],t.fU)
@@ -200495,7 +200488,7 @@ A.Wf=new B.r8("Oxytocin",0,"oxytocin")
 A.az6=new B.r8("Methylergonovine",1,"methylergonovine")
 A.az5=new B.r8("Carboprost",2,"carboprost")
 A.jqW=new B.r8("Misoprostol",3,"misoprostol")
-A.a7j=s([A.Wf,A.az6,A.az5,A.jqW],t.LL)
+A.a7i=s([A.Wf,A.az6,A.az5,A.jqW],t.LL)
 A.W2=new B.tK(0,"point")
 A.W3=new B.tK(1,"explain")
 A.GK=new B.tK(2,"think")
@@ -200573,7 +200566,7 @@ A.bSV=new B.fe("Risk of bleeding into the brain with thrombolysis","Alteplase di
 A.bTf=new B.fe("Risk for aspiration from impaired swallowing","Facial weakness and aphasia often come with dysphagia; aspiration pneumonia is a common stroke complication.")
 A.bT6=new B.fe("Impaired verbal communication","Real and distressing, but managed after the time-critical steps.")
 A.crm=s([A.bTh,A.bSV,A.bTf,A.bT6],t.Sw)
-A.a7k=s([3.5,7,10,14,25,40],t.n)
+A.a7j=s([3.5,7,10,14,25,40],t.n)
 A.crv=s([8,196],t.n)
 A.crw=s([8,36],t.n)
 A.lY=new B.qp("Moderate",2,"moderate")
@@ -200627,9 +200620,9 @@ A.fLC=new B.v("for a thoracentesis","Sitting upright, leaning over a bedside tab
 A.fML=new B.v("after a supratentorial craniotomy","Head of bed 30 degrees")
 A.fOf=new B.v("with continuous NG tube feeding","Head of bed at least 30 degrees at all times")
 A.fN9=new B.v("after a total hip replacement","Abduction pillow between the legs, no crossing")
-A.a7l=s([A.fKD,A.fMU,A.fKV,A.fO1,A.fNM,A.fLW,A.fNa,A.fLB,A.fM9,A.fNk,A.fLC,A.fML,A.fOf,A.fN9],t.Wy)
+A.a7k=s([A.fKD,A.fMU,A.fKV,A.fO1,A.fNM,A.fLW,A.fNa,A.fLB,A.fM9,A.fNk,A.fLC,A.fML,A.fOf,A.fN9],t.Wy)
 A.pp=new B.lU("Short-acting","Regular",1,"short")
-A.a7m=s([A.kO,A.pp,A.m5,A.m6,A.te],t.OD)
+A.a7l=s([A.kO,A.pp,A.m5,A.m6,A.te],t.OD)
 A.dT=new B.wi(0,"left")
 A.ib=new B.wi(1,"right")
 A.zd=new B.wi(3,"justify")
@@ -200651,7 +200644,7 @@ A.byd=new B.cq("Measure the stoma and cut the barrier 1/16 to 1/8 inch larger",!
 A.bz1=new B.cq("Cut the opening 1/2 inch larger so it never touches the stoma",!1,"Exposed skin under the barrier breaks down from stool.",null)
 A.byV=new B.cq("Clean the skin with an alcohol wipe and lotion before applying",!1,"Alcohol irritates and lotion stops the barrier sticking; warm water and dry skin are enough.",null)
 A.ctl=s([A.byd,A.bz1,A.byV],t.t4)
-A.a7n=s([9,18,30],t.t)
+A.a7m=s([9,18,30],t.t)
 A.bKF=new B.kJ("Mr. Alvarez (ventilator)",402,A.iJ,!1)
 A.bKG=new B.kJ("Ms. Chen (walks with a cane)",404,A.l_,!1)
 A.bKD=new B.kJ("Mrs. Duarte (in the fire room)",406,A.hC,!0)
@@ -200670,7 +200663,7 @@ A.cQY=s([4.08649929,2.23811846],t.n)
 A.d1R=s([4.85481134,2.47563463],t.n)
 A.cy4=s([5.62945551,2.72948597],t.n)
 A.cM7=s([6.43023796,2.98020421],t.n)
-A.a7o=s([A.cLG,A.chs,A.dre,A.duE,A.cwc,A.cCI,A.d6n,A.cQY,A.d1R,A.cy4,A.cM7],t.zg)
+A.a7n=s([A.cLG,A.chs,A.dre,A.duE,A.cwc,A.cCI,A.d6n,A.cQY,A.d1R,A.cy4,A.cM7],t.zg)
 A.ctZ=s(["Contents and gas pile up above the blockage; the loops distend","Colicky pain, vomiting, distention; high-pitched bowel sounds early, absent later"],t.s)
 A.cuz=s(["The tubing has separated from the drainage unit","Air can enter the pleural space through the open tube"],t.s)
 A.dXT=s(["Opioid-induced respiratory depression","Normal deep sleep after surgery","A stroke"],t.s)
@@ -200715,7 +200708,7 @@ A.n6=new B.l6("Approval or disapproval","Judges the client's choice, so the clie
 A.bBd=new B.ii("I told my husband I want a divorce.","Good, that's the right decision.",null,A.n6)
 A.bBr=new B.ii("I'm nervous about my first baby.","Everyone feels that way.",null,A.kz)
 A.xf=s([A.bBk,A.bBg,A.bB9,A.bBj,A.bBl,A.bBc,A.bBf,A.bBe,A.bBn,A.bBm,A.bBp,A.bBi,A.bBb,A.bBa,A.bBs,A.bBq,A.bBo,A.bBh,A.bBd,A.bBr],B.a0("x<ii>"))
-A.a7p=s([A.wT,A.wU,A.Cl,A.wV,A.nx,A.Cm,A.Cn,A.pq,A.Co,A.wW],B.a0("x<hC>"))
+A.a7o=s([A.wT,A.wU,A.Cl,A.wV,A.nx,A.Cm,A.Cn,A.pq,A.Co,A.wW],B.a0("x<hC>"))
 A.cvh=s([A.C,A.E],t.yV)
 A.cvo=s(["Uncompensated","Partially compensated","Fully compensated"],t.s)
 A.aAY=new B.GA("Crutches, cane or walker",15,1,"device")
@@ -200727,7 +200720,7 @@ A.eQd=new B.c(0.7,0.21)
 A.ePW=new B.c(0.82,0.33)
 A.eQN=new B.c(0.87,0.5)
 A.eMW=new B.c(0.82,0.66)
-A.a7q=s([A.eOp,A.eQd,A.ePW,A.eQN,A.eMW],t.g)
+A.a7p=s([A.eOp,A.eQd,A.ePW,A.eQN,A.eMW],t.g)
 A.jC7=new B.bc("rapid_response","Report to the provider using SBAR and start the DKA protocol",A.fF,A.ax,2,A.ar,"Glucose 540 with a pH of 7.12 is severe DKA. The provider orders fluids, an insulin infusion and potassium replacement by protocol.",A.aa,A.A,"",A.A,!1,!1)
 A.jCS=new B.bc("wait","Encourage sips of fluid and recheck glucose in 2 hours",A.fG,A.bL,120,A.ar,"Two hours without treatment: ketones kept accumulating, the bicarbonate fell and osmotic diuresis drained more volume. DKA is treated immediately.",A.aa,A.A,"",A.A,!1,!1)
 A.jDM=new B.bc("monitor","Place on continuous cardiac monitoring",A.cX,A.ax,1,A.ar,"Potassium will shift quickly once insulin starts. The monitor shows tall T waves now and would show flattened T waves and U waves if potassium fell too far.",A.aa,A.A,"",A.A,!1,!1)
@@ -200778,7 +200771,7 @@ A.cvN=s([A.jC7,A.jCS,A.jDM,A.jCV,A.jDC,A.jDA,A.jD1,A.jDv,A.jBU,A.jCQ,A.jCT,A.jCL
 A.cw2=s(["Arial"],t.s)
 A.cw5=s([A.HH,A.HI],B.a0("x<OD>"))
 A.cwb=s(["Dates wrong (earlier than thought)","Fetal growth restriction (as with preeclampsia or smoking)","Oligohydramnios (too little amniotic fluid)","The baby has dropped into the pelvis near term"],t.s)
-A.a7s=s([A.bR,A.rY,A.Mq,A.BV,A.hw,A.BU],B.a0("x<v8>"))
+A.a7r=s([A.bR,A.rY,A.Mq,A.BV,A.hw,A.BU],B.a0("x<v8>"))
 A.bSJ=new B.RV(null)
 A.c9I=new B.adi(null)
 A.fG1=new B.Uo(null)
@@ -200825,7 +200818,7 @@ A.aBY=new B.uj("Activity (muscle tone)",A.d2S,3,"activity")
 A.dkQ=s(["Absent","Slow, irregular, weak cry","Good, strong cry"],t.s)
 A.aC_=new B.uj("Respiration",A.dkQ,4,"respiration")
 A.O5=s([A.aC1,A.aC0,A.aBZ,A.aBY,A.aC_],B.a0("x<uj>"))
-A.a7t=s(["BlinkMacSystemFont"],t.s)
+A.a7s=s(["BlinkMacSystemFont"],t.s)
 A.cxA=s(["Stable","Ketoacidosis clearing","Severe ketoacidosis","Shock or dangerous potassium","Pre-arrest","Cardiac arrest"],t.s)
 A.eNR=new B.c(0.27,0)
 A.ePq=new B.c(0.27,0.1)
@@ -200844,7 +200837,7 @@ A.u0=new B.m2("Button battery",4,"buttonBattery")
 A.l4=new B.m2("Lead (paint chips, dust, soil)",5,"lead")
 A.EE=new B.m2("Chemical on the skin",6,"skin")
 A.ED=new B.m2("Chemical in the eye",7,"eye")
-A.a7u=s([A.yj,A.mr,A.pZ,A.u_,A.u0,A.l4,A.EE,A.ED],t.m1)
+A.a7t=s([A.yj,A.mr,A.pZ,A.u_,A.u0,A.l4,A.EE,A.ED],t.m1)
 A.cxX=s([18,15,10,12,15,18,15,12,12],t.n)
 A.fBt=new B.d_("Continuous cardiac monitoring",!0,"The ECG shows the effect of potassium on the heart and warns of deterioration.")
 A.fB9=new B.d_("IV calcium gluconate to stabilize the heart muscle",!0,"Calcium restores the margin between resting and threshold potential within minutes. It protects the heart but does not lower potassium.")
@@ -200994,7 +200987,7 @@ A.cMZ=s(["Make sure the scene is safe, then tap and shout; if there is no respon
 A.jJs=new B.jw("cpr_aed","Adult CPR with an AED","Push hard, at least 2 inches, and fast, 100 to 120 per minute, letting the chest fully recoil. Use the AED the moment it arrives and restart compressions right after the shock.",A.cMZ)
 A.ck8=s(["Assess the cause of the behavior and try less restrictive alternatives first, such as reorientation or a sitter","Obtain a provider order that states the reason and a time limit","Explain the reason to the client, then apply the padded restraint so two fingers slide underneath","Tie the strap to the movable part of the bed frame, not the side rail, with a quick-release knot","Place the call light within reach and check circulation, sensation and skin on the facility schedule","Release the restraint on schedule, one limb at a time, for range of motion, toileting, fluids and skin care","Document alternatives tried, each check and the client's response, and remove the restraint as soon as possible"],t.s)
 A.jJw=new B.jw("restraints","Applying Soft Wrist Restraints","Restraints are a last resort and need an order with a time limit \u2014 never PRN. Tie a quick-release knot to the bed FRAME, never the side rail, and keep two fingers of room under the cuff.",A.ck8)
-A.a7v=s([A.jJq,A.jJB,A.jJy,A.jJA,A.jJr,A.jJC,A.jJp,A.jJz,A.jJu,A.jJt,A.jJx,A.jJv,A.jJs,A.jJw],B.a0("x<jw>"))
+A.a7u=s([A.jJq,A.jJB,A.jJy,A.jJA,A.jJr,A.jJC,A.jJp,A.jJz,A.jJu,A.jJt,A.jJx,A.jJv,A.jJs,A.jJw],B.a0("x<jw>"))
 A.bT1=new B.fe("Hemorrhage from uterine atony","The bleeding is ongoing and she is already compensating; it can progress to hemorrhagic shock within minutes.")
 A.bST=new B.fe("Hypovolemic shock","The result of the bleeding; treated with volume, but controlling the source comes first.")
 A.bSS=new B.fe("Bronchospasm from a contraindicated uterotonic","A risk to prevent by choosing drugs carefully, not a current problem.")
@@ -201014,7 +201007,7 @@ A.eOF=new B.c(0.79,0.82)
 A.eN_=new B.c(0.87,0.6)
 A.ePl=new B.c(0.85,0.42)
 A.eRd=new B.c(0.2,0.33)
-A.a7y=s([A.eNK,A.eOV,A.ePb,A.eRe,A.eOF,A.eN_,A.ePl,A.eRd],t.g)
+A.a7x=s([A.eNK,A.eOV,A.ePb,A.eRe,A.eOF,A.eN_,A.ePl,A.eRd],t.g)
 A.tu=s(["wait"],t.s)
 A.db2=s(["stroke_alert","glucose","nihss","water_pills","labetalol","ct","tpa","neuro_checks"],t.s)
 A.cQR=s(["stroke_alert","lkw","glucose","nihss","npo","ct","tpa"],t.s)
@@ -201157,7 +201150,7 @@ A.aST=new B.bv("Codes & Disaster Triage",u.fQ,'Misplaces "at least": the rate is
 A.aSt=new B.bv("Codes & Disaster Triage",u.q6,"True for adult START, but incomplete: children are triaged with JumpSTART, which differs for a child who is not breathing.","Adult START: not breathing after the airway is repositioned is black (expectant). JumpSTART (children): if not breathing after repositioning but a pulse is present, give 5 rescue breaths; a child who then breathes is tagged red.")
 A.aT8=new B.bv("Fire Safety: RACE & PASS",u.pB,"Incomplete: it does not say who closes the zone valve or that oxygen-dependent clients need another supply first.","The person the fire plan designates (typically the respiratory therapist or charge nurse) closes the zone valve, only after every oxygen-dependent client in the zone is on a portable cylinder or a manual resuscitation bag.")
 A.aTg=new B.bv("Seizure Safety",u.ed,"Presents padded side rails as routine; their benefit is unproven, they can stigmatize, and raised rails can act as a restraint.","Working suction and oxygen, IV access, and the bed low and locked with the call light in reach. Pad rails only where facility policy calls for them (for example, frequent seizures in bed); never raise all four rails as a seizure precaution.")
-A.a7z=s([A.aSp,A.aSD,A.aSs,A.aT0,A.aS_,A.aSN,A.aT4,A.aSG,A.aSQ,A.aTe,A.aSj,A.aSb,A.aS8,A.aTM,A.aTH,A.aSJ,A.aTP,A.aSo,A.aTJ,A.aSd,A.aTd,A.aTo,A.aSn,A.aTi,A.aTN,A.aT9,A.aTb,A.aTB,A.aTD,A.aTK,A.aSr,A.aS7,A.aTz,A.aS1,A.aSF,A.aTv,A.aSO,A.aSB,A.aSY,A.aSg,A.aTn,A.aTx,A.aSU,A.aTh,A.aTA,A.aSy,A.aSM,A.aSu,A.aSX,A.aTf,A.aTI,A.aT3,A.aSc,A.aTj,A.aT2,A.aSC,A.aTt,A.aS2,A.aS5,A.aSL,A.aSv,A.aTL,A.aTa,A.aSH,A.aTp,A.aSf,A.aS9,A.aTQ,A.aSi,A.aSq,A.aTq,A.aS6,A.aS4,A.aSm,A.aSe,A.aSk,A.aSP,A.aT_,A.aSE,A.aSx,A.aTC,A.aTy,A.aSz,A.aSA,A.aSw,A.aTs,A.aTO,A.aSS,A.aTr,A.aTR,A.aTE,A.aTF,A.aSI,A.aS0,A.aSK,A.aSV,A.aTG,A.aTu,A.aSW,A.aT6,A.aT1,A.aSh,A.aSl,A.aTl,A.aTw,A.aSZ,A.aTk,A.aS3,A.aTc,A.aSa,A.aTm,A.aT5,A.aSR,A.aT7,A.aST,A.aSt,A.aT8,A.aTg],t.VA)
+A.a7y=s([A.aSp,A.aSD,A.aSs,A.aT0,A.aS_,A.aSN,A.aT4,A.aSG,A.aSQ,A.aTe,A.aSj,A.aSb,A.aS8,A.aTM,A.aTH,A.aSJ,A.aTP,A.aSo,A.aTJ,A.aSd,A.aTd,A.aTo,A.aSn,A.aTi,A.aTN,A.aT9,A.aTb,A.aTB,A.aTD,A.aTK,A.aSr,A.aS7,A.aTz,A.aS1,A.aSF,A.aTv,A.aSO,A.aSB,A.aSY,A.aSg,A.aTn,A.aTx,A.aSU,A.aTh,A.aTA,A.aSy,A.aSM,A.aSu,A.aSX,A.aTf,A.aTI,A.aT3,A.aSc,A.aTj,A.aT2,A.aSC,A.aTt,A.aS2,A.aS5,A.aSL,A.aSv,A.aTL,A.aTa,A.aSH,A.aTp,A.aSf,A.aS9,A.aTQ,A.aSi,A.aSq,A.aTq,A.aS6,A.aS4,A.aSm,A.aSe,A.aSk,A.aSP,A.aT_,A.aSE,A.aSx,A.aTC,A.aTy,A.aSz,A.aSA,A.aSw,A.aTs,A.aTO,A.aSS,A.aTr,A.aTR,A.aTE,A.aTF,A.aSI,A.aS0,A.aSK,A.aSV,A.aTG,A.aTu,A.aSW,A.aT6,A.aT1,A.aSh,A.aSl,A.aTl,A.aTw,A.aSZ,A.aTk,A.aS3,A.aTc,A.aSa,A.aTm,A.aT5,A.aSR,A.aT7,A.aST,A.aSt,A.aT8,A.aTg],t.VA)
 A.cCq=s(["Easier","Moderate","Harder"],t.s)
 A.cCs=s(["Stable","Improving perfusion","Hypoperfusion","Septic shock","Refractory shock","Cardiac arrest"],t.s)
 A.cCx=s(["Look for the trigger: infection, GI bleeding, constipation, dehydration, low potassium, sedatives.","Aspiration and fall precautions; avoid sedatives such as benzodiazepines."],t.s)
@@ -201178,7 +201171,7 @@ A.akM=new B.yC(2,"mask")
 A.Rq=new B.yC(3,"nonRebreather")
 A.cCZ=s([A.akK,A.akL,A.akM,A.Rq],B.a0("x<yC>"))
 A.cD8=s(["\u2193 liver glucose output; better insulin sensitivity","Rarely causes hypoglycemia alone"],t.s)
-A.a7A=s([A.fo,A.da],B.a0("x<rO>"))
+A.a7z=s([A.fo,A.da],B.a0("x<rO>"))
 A.eQ4=new B.c(0.84,0.43)
 A.eOy=new B.c(0.47,0.525)
 A.cDg=s([A.eQ4,A.eOy],t.g)
@@ -201262,10 +201255,10 @@ A.i01=new B.a("Give the 1700 regular insulin early so she can eat dinner sooner"
 A.i8d=new B.a("Glucagon IM, because she is diabetic",A.c,"Glucagon is for a client who cannot swallow safely. She is alert, so oral fast carbohydrate is quicker, safer and needs no injection.",!0,null,A.a)
 A.cs1=s([A.hFp,A.iIX,A.i01,A.i8d],t.R)
 A.biT=new B.d("nph_act",A.x,"She is alert, follows commands and can swallow safely.","What does the nurse give?","Rule of 15.",A.a,A.cs1,null)
-A.a7d=s(["Less shaky"],t.s)
+A.a7c=s(["Less shaky"],t.s)
 A.euj=new B.d5(0.85,1,0.2,-0.15,0,0,0,A.bP,"",A.OF,8)
 A.eUe=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,A.euj,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.fr6=new B.k(90,null,null,null,null,null,84,null,null,null,A.a7d,A.eUe,"")
+A.fr6=new B.k(90,null,null,null,null,null,84,null,null,null,A.a7c,A.eUe,"")
 A.ihk=new B.a("Give a snack with protein and complex carbohydrate, and keep checking her glucose",A.d,"Glucose has recovered, but the NPH is still near its peak and dinner is over two hours away: a snack helps prevent a repeat low.",!1,null,A.a)
 A.iOG=new B.a("Give another 4 oz of juice",A.h,"She is above 70 mg/dL, so more fast carbohydrate is not needed; a snack that lasts longer is the better choice.",!1,null,A.a)
 A.iVR=new B.a("Nothing more: the episode is over",A.c,"NPH is still acting for hours. Without food, the glucose can fall again before dinner.",!1,null,A.a)
@@ -201382,7 +201375,7 @@ A.d9Z=s([A.b28,A.bfO,A.bnO,A.btF,A.btn],t.S)
 A.cqS=s(["Never stop your insulin when you are sick, even if you are not eating.","Follow your sick-day plan: check glucose and ketones often, keep drinking fluids.","Get help at once for vomiting that will not stop, moderate or large ketones, or deep, fast breathing."],t.s)
 A.h_9=new B.a4("Ms. Brooks is in DKA: glucose 486 mg/dL, bicarbonate 12, anion gap 24, potassium 3.1 mEq/L.","19-year-old with type 1 diabetes, two days of vomiting, stopped her insulin.","Insulin held per the order because K is below 3.3 mEq/L; fluids and IV potassium running per protocol; on cardiac monitoring.","Please confirm the plan; I will repeat potassium per protocol and start the insulin infusion once K is at least 3.3 mEq/L.")
 A.j1t=new B.a8("ins_dka_potassium","IV insulin for DKA: potassium first","DKA protocol ordered, but the potassium is 3.1 mEq/L before the insulin infusion starts.",A.jyu,A.cn_,A.dP8,A.fwG,A.d9Z,A.cqS,A.h_9)
-A.a7B=s([A.j42,A.j1M,A.j1t],t.h)
+A.a7A=s([A.j42,A.j1M,A.j1t],t.h)
 A.ig=new B.tS(0,"label")
 A.hf=new B.tS(1,"avatar")
 A.lj=new B.tS(2,"deleteIcon")
@@ -201420,7 +201413,7 @@ A.fL1=new B.v(25e3,500)
 A.fKW=new B.v(2e4,500)
 A.fKE=new B.v(1e4,250)
 A.cF6=s([A.fL0,A.fL1,A.fKW,A.fKE],B.a0("x<+(A,A)>"))
-A.a7C=s([0.1,0.36,0.6,0.86],t.n)
+A.a7B=s([0.1,0.36,0.6,0.86],t.n)
 A.czj=s([7.24,7.28,7.31],t.n)
 A.ckE=s([55,60,68],t.t)
 A.ces=s([24,25,26],t.t)
@@ -201430,9 +201423,9 @@ A.cex=s([25,28,31],t.t)
 A.a70=s([23,24,25],t.t)
 A.fSp=new B.c0(["Respiratory alkalosis, uncompensated",A.dqg,A.cex,A.a70])
 A.drn=s([7.22,7.26,7.3],t.n)
-A.a75=s([38,40,42],t.t)
+A.a74=s([38,40,42],t.t)
 A.ccb=s([12,15,18],t.t)
-A.fS5=new B.c0(["Metabolic acidosis, uncompensated",A.drn,A.a75,A.ccb])
+A.fS5=new B.c0(["Metabolic acidosis, uncompensated",A.drn,A.a74,A.ccb])
 A.cED=s([7.48,7.51,7.54],t.n)
 A.cgy=s([39,41,43],t.t)
 A.cgf=s([30,33,36],t.t)
@@ -201460,9 +201453,9 @@ A.fRX=new B.c0([u.f_,A.dmZ,A.a71,A.ccw])
 A.ccm=s([15,17,19],t.t)
 A.fST=new B.c0(["Metabolic acidosis, fully compensated",A.a9D,A.a71,A.ccm])
 A.cb9=s([7.38,7.4,7.42],t.n)
-A.fSo=new B.c0(["Normal ABG",A.cb9,A.a75,A.a70])
+A.fSo=new B.c0(["Normal ABG",A.cb9,A.a74,A.a70])
 A.cFJ=s([A.fS2,A.fSp,A.fS5,A.fSI,A.fSO,A.fSn,A.fSV,A.fSg,A.fRX,A.fST,A.fSo],B.a0("x<+(l,X<H>,X<A>,X<A>)>"))
-A.a7D=s(["Dehydration: vomiting, diarrhea, fever, heavy sweating, low fluid intake","Low sodium intake or a new low-salt diet","NSAIDs such as ibuprofen and naproxen","Thiazide diuretics, and ACE inhibitors or ARBs","Reduced kidney function, including with age"],t.s)
+A.a7C=s(["Dehydration: vomiting, diarrhea, fever, heavy sweating, low fluid intake","Low sodium intake or a new low-salt diet","NSAIDs such as ibuprofen and naproxen","Thiazide diuretics, and ACE inhibitors or ARBs","Reduced kidney function, including with age"],t.s)
 A.cG6=s([A.l5,A.l6,A.hd,A.ms],t.dH)
 A.cGa=s(["Air is entering the system: from the client's lung or a loose connection."],t.s)
 A.za=new B.KP(2,"rail")
@@ -201493,7 +201486,7 @@ A.aBc=new B.f4("Glucose 54 mg/dL in a drowsy toddler",A.cDh,"Below 60 mg/dL with
 A.d5T=s(["20 mL/kg of isotonic fluid: about 200 mL","1,000 mL, the adult bolus","20 mL/kg of 5% dextrose in water"],t.s)
 A.aBg=new B.f4("Bolus volume for Mateo",A.d5T,"Pediatric fluids are dosed by weight. Boluses are isotonic (0.9% sodium chloride); dextrose in water is hypotonic and drops the sodium.")
 A.cIe=s([A.aBh,A.aB2,A.aBc,A.aBg],t.X7)
-A.a7F=s([0,4,2,6,1,5,3,7],t.t)
+A.a7E=s([0,4,2,6,1,5,3,7],t.t)
 A.bX4=new B.pe("Osmotic therapy",0.14,1,"osmotic")
 A.bX3=new B.pe("CSF drainage",0.1,2,"drain")
 A.cIq=s([A.a59,A.bX4,A.bX3],B.a0("x<pe>"))
@@ -201510,7 +201503,7 @@ A.cXU=s(["Started per order and the facility's weight-based protocol when PE is 
 A.hmB=new B.Z("heparin_pe","Heparin (IV)","Generic; weight-based protocol",A.yI,A.cXU)
 A.de_=s(["Prophylactic doses prevent venous thromboembolism in immobile inpatients; treatment doses treat it.","Subcut into the abdomen, at least 2 inches from the umbilicus; do not expel the air bubble or rub the site.","Check platelets and kidney function; watch for bleeding."],t.s)
 A.hmr=new B.Z("enoxaparin_pe","Enoxaparin","Lovenox",A.Fm,A.de_)
-A.a7G=s([A.G_,A.hmB,A.hmr],t.Z)
+A.a7F=s([A.G_,A.hmB,A.hmr],t.Z)
 A.cJ5=s(["rapid_response","o2","iv_access","bolus","cultures","antibiotics","urine","recheck"],t.s)
 A.fUe=new B.u1([!1,!0,1.5,!0,"Victim 1","Walks to you holding a cut forearm",!0,20,!0])
 A.fUr=new B.u1([!1,!0,2,!0,"Victim 2","Lying still, breathing 36 a minute, radial pulse present",!0,36,!1])
@@ -201597,7 +201590,7 @@ A.aBo=new B.f4("Missed dialysis, creatinine 6.4 mg/dL, BUN 74 mg/dL",A.dr5,"With
 A.chc=s(["Metabolic acidosis shifting potassium out of cells","Respiratory alkalosis","A normal finding that changes nothing"],t.s)
 A.aBl=new B.f4("Bicarbonate 18 mEq/L",A.chc,"In acidosis, hydrogen ions move into cells and potassium moves out, raising the serum level further.")
 A.cNx=s([A.aB_,A.aB1,A.aBo,A.aBl],t.X7)
-A.a7J=s([A.f9,A.i4,A.dZ,A.dA,A.iM,A.jo,A.dB,A.ct],B.a0("x<ol>"))
+A.a7I=s([A.f9,A.i4,A.dZ,A.dA,A.iM,A.jo,A.dB,A.ct],B.a0("x<ol>"))
 A.bSO=new B.fe("Septic shock with organ hypoperfusion","MAP below 65 with lactate over 4 threatens every organ and can progress to arrest; it drives all the other problems.")
 A.bSR=new B.fe("Acute kidney injury","Real and serious, but it is a consequence of the shock and improves when perfusion is restored.")
 A.bSQ=new B.fe("Stress hyperglycemia","Glucose 212 mg/dL needs managing, but it is not the immediate threat.")
@@ -201626,7 +201619,7 @@ A.cOk=s(["all the way around"],t.s)
 A.cOn=s([3,4.4,5.6],t.n)
 A.cOt=s(["stroke_alert","lkw","glucose","nihss","npo","labetalol","ct","tpa","neuro_checks","swallow_screen"],t.s)
 A.dZR=new B.D4("en",null,"US")
-A.a7M=s([A.dZR],t.ss)
+A.a7L=s([A.dZR],t.ss)
 A.fBi=new B.d_("Call a stroke alert and note the last known well time",!0,"Activates the team, the CT scanner and the pharmacy at once; the last known well time decides eligibility.")
 A.fBf=new B.d_("Check fingerstick glucose and perform an NIH Stroke Scale",!0,"Glucose excludes a mimic; the NIHSS measures the deficit and gives a baseline for every later check.")
 A.fAZ=new B.d_("Noncontrast head CT before any thrombolytic",!0,"A CT without contrast is the quickest way to rule out a bleed, which looks the same at the bedside.")
@@ -201663,7 +201656,7 @@ A.jae=new B.ll("safety","Infection Control & Safety",A.MO,A.mX)
 A.jah=new B.ll("labs","Labs & Dosage Calc",A.f6,A.dF)
 A.pE=s([A.jak,A.jaf,A.jai,A.jag,A.jal,A.jam,A.jaj,A.jae,A.jah],B.a0("x<ll>"))
 A.cOX=s([0.45,0.65,0.95,1.4],t.n)
-A.a7N=s([0,41,61,101,131,181,251,301,360],t.n)
+A.a7M=s([0,41,61,101,131,181,251,301,360],t.n)
 A.cP7=s([2,2,1,1,2,0],t.t)
 A.agC=new B.n_("Parkinson disease",0,"parkinson")
 A.ey_=new B.n_("Parkinson: levodopa on time",1,"parkinsonTreated")
@@ -201729,7 +201722,7 @@ A.fQO=new B.aY("-azole","Antifungal","Monitor liver function with systemic use."
 A.fQf=new B.aY("-triptan","Serotonin agonist for migraine","Avoid with other serotonergic drugs.")
 A.fQL=new B.aY("-parin","Low-molecular-weight heparin / anticoagulant","Give subcutaneously; do not expel the air bubble or massage.")
 A.fQH=new B.aY("-gliptin","DPP-4 inhibitor (oral antidiabetic)","Watch for pancreatitis symptoms.")
-A.a7P=s([A.fOO,A.fQu,A.fRk,A.fPo,A.fQt,A.fRo,A.fOJ,A.fP8,A.fPJ,A.fPe,A.fQG,A.fOY,A.fQO,A.fQf,A.fQL,A.fQH],t.iT)
+A.a7O=s([A.fOO,A.fQu,A.fRk,A.fPo,A.fQt,A.fRo,A.fOJ,A.fP8,A.fPJ,A.fPe,A.fQG,A.fOY,A.fQO,A.fQf,A.fQL,A.fQH],t.iT)
 A.Sn=new B.ts("28 weeks, antibody screen negative",0,"weeks28")
 A.fXI=new B.ts("Vaginal bleeding in pregnancy",1,"bleeding")
 A.fXH=new B.ts("Abdominal trauma",2,"trauma")
@@ -201747,7 +201740,7 @@ A.jGH=new B.wD(3,0.08)
 A.jGI=new B.wD(6,0.11)
 A.jGG=new B.wD(8,0.12)
 A.jGF=new B.wD(12,0.14)
-A.a7Q=s([A.jGE,A.jGJ,A.jGH,A.jGI,A.jGG,A.jGF],B.a0("x<wD>"))
+A.a7P=s([A.jGE,A.jGJ,A.jGH,A.jGI,A.jGG,A.jGF],B.a0("x<wD>"))
 A.aAi=new B.oU(1,"gameChat")
 A.aAj=new B.oU(2,"measurement")
 A.aAk=new B.oU(3,"moviePlayback")
@@ -201898,15 +201891,15 @@ A.cRe=s(["The water seal no longer moves with breathing"],t.s)
 A.xS=new B.c(0.53,0.56)
 A.eQ2=new B.c(0.45,0.72)
 A.eO3=new B.c(0.5,0.88)
-A.a7S=s([A.xS,A.eQ2,A.eO3],t.g)
+A.a7R=s([A.xS,A.eQ2,A.eO3],t.g)
 A.bKP=new B.xM(1,"unseen")
-A.a7T=s([A.f5,A.bKP,A.a2z,A.a2A,A.LT],B.a0("x<xM>"))
+A.a7S=s([A.f5,A.bKP,A.a2z,A.a2A,A.LT],B.a0("x<xM>"))
 A.cRw=s([A.aq,A.tq],B.a0("x<vm>"))
 A.c_9=new B.o0("Head and neck",1,"head")
 A.c_8=new B.o0("Lower abdomen and thighs",3,"lowerTrunk")
 A.c_6=new B.o0("Arms and lower legs",4,"limbs")
 A.c_7=new B.o0("Palms and soles",5,"palmsSoles")
-A.a7U=s([A.Ni,A.c_9,A.Nh,A.c_8,A.c_6,A.c_7],B.a0("x<o0>"))
+A.a7T=s([A.Ni,A.c_9,A.Nh,A.c_8,A.c_6,A.c_7],B.a0("x<o0>"))
 A.cRN=s(["Keep the child safe: do not discharge them back to possible harm; involve the provider and the hospital's child protection team.","Report the suspicion to child protective services (or law enforcement) as your state requires; reasonable suspicion is enough, proof is not needed.","Document objectively: exact quotes from the child and caregivers, measured and photographed injuries per policy, times, and who was present.","Interview the child and caregivers separately, calmly and without leading questions; do not confront the caregivers."],t.s)
 A.cRT=s(["Never crush enteric-coated or extended-release tablets; ask the pharmacist for a liquid form."],t.s)
 A.a0M=new B.ih("nose",0,"nose")
@@ -201925,7 +201918,7 @@ A.a0O=new B.ih("stoma",12,"stoma")
 A.a0H=new B.ih("drain",13,"drain")
 A.a0N=new B.ih("peg",14,"peg")
 A.a0D=new B.ih("bed",15,"bed")
-A.a7V=s([A.a0M,A.a0J,A.a0P,A.a0L,A.a0Q,A.a0G,A.a0I,A.a0S,A.a0E,A.a0R,A.a0F,A.a0K,A.a0O,A.a0H,A.a0N,A.a0D],B.a0("x<ih>"))
+A.a7U=s([A.a0M,A.a0J,A.a0P,A.a0L,A.a0Q,A.a0G,A.a0I,A.a0S,A.a0E,A.a0R,A.a0F,A.a0K,A.a0O,A.a0H,A.a0N,A.a0D],B.a0("x<ih>"))
 A.aw=new B.qI("Pink",0,"pink")
 A.iK=new B.qI("Acrocyanosis: hands and feet blue",1,"acrocyanosis")
 A.DR=new B.qI("Central cyanosis: lips and trunk blue",2,"central")
@@ -201993,12 +201986,12 @@ A.dhC=s(["Outflow less than inflow or stops","Common causes: kinks, closed clamp
 A.cRp=s(["Check the tubing and clamps for kinks or closed clamps","Make sure the drainage bag hangs below the abdomen","Turn the client side to side or raise the head of the bed","Ask about constipation: a full bowel can block the catheter","Notify the provider if outflow stays poor (catheter position or fibrin)"],t.s)
 A.ckM=s(["Stool softener or laxative as prescribed (no magnesium products)"],t.s)
 A.fUO=new B.i8("Peritoneal dialysis: slow drainage",A.aqB,A.atz,A.dhC,A.cRp,A.ckM,A.A)
-A.a7W=s([A.fUP,A.fUQ,A.fUU,A.fUS,A.fUN,A.fUO],t._m)
+A.a7V=s([A.fUP,A.fUQ,A.fUU,A.fUS,A.fUN,A.fUO],t._m)
 A.agN=new B.tf("Stable plaque",0,"stable")
 A.agM=new B.tf("Partial occlusion",1,"partial")
 A.DU=new B.tf("Complete occlusion",2,"complete")
 A.cT7=s([A.agN,A.agM,A.DU],B.a0("x<tf>"))
-A.a7X=s([0,21,51,121,151,191,271,321,360],t.n)
+A.a7W=s([0,21,51,121,151,191,271,321,360],t.n)
 A.cTc=s(["Fat necrosis binds calcium: perioral tingling, Chvostek and Trousseau signs, prolonged QT"],t.s)
 A.fSs=new B.wT([A.x7,"Contractions every 6 to 8 minutes; she is chatting between them.",3,-2])
 A.fT0=new B.wT([A.x6,"Contractions every 3 minutes; she focuses on her breathing.",7,-1])
@@ -202026,7 +202019,7 @@ A.fLv=new B.v("Yes, both",!0)
 A.fNP=new B.v("No, one is wrong",!1)
 A.cU8=s([A.fLv,A.fNP],t.ZV)
 A.cUy=s(["PABA","DHF","THF"],t.s)
-A.a7Z=s([0.5,3,5,6],t.n)
+A.a7Y=s([0.5,3,5,6],t.n)
 A.cUY=s(["monitor","rapid_response","calcium","insulin_dextrose","albuterol","hold_k","dialysis","recheck"],t.s)
 A.bq=new B.ra("Red: granulation",0,"granulation")
 A.H3=new B.ra("Pink: epithelializing",1,"epithelial")
@@ -202078,7 +202071,7 @@ A.aB8=new B.f4("HR 122/min, BP 98/58 mm Hg, skin tenting",A.dEH,"Glucose spillin
 A.dPn=s(["Respiratory compensation for metabolic acidosis","An asthma attack","Hyperventilation from panic"],t.s)
 A.aB6=new B.f4("Deep, rapid, regular respirations at 28/min",A.dPn,"Kussmaul breathing lowers carbon dioxide to push the pH back up. As the acidosis clears, the breathing slows.")
 A.cWE=s([A.aBn,A.aB9,A.aB8,A.aB6],t.X7)
-A.a81=s([A.Kd,A.a0w,A.B_],t.Qp)
+A.a80=s([A.Kd,A.a0w,A.B_],t.Qp)
 A.P=new B.c(0,0)
 A.aEX=new B.dP(0,A.c8,A.hR,A.P,8)
 A.cWH=s([A.aEX],t.sq)
@@ -202178,7 +202171,7 @@ A.cPt=s([A.fCQ],t.Un)
 A.fCx=new B.j1("Pressure injury prevention","Mr. Lewis is immobile after a stroke, Braden score 12, with redness over the sacrum. Turn him so the sacrum and hip bone are both off-loaded and the heels are protected.",A.cPt,"A 30\xb0 tilt rests the weight on the buttock, off both the sacrum and the trochanter; floating the heels off-loads them completely. Head of bed at or below 30\xb0 when allowed limits shear.","Pressure Relief & Alignment")
 A.CX=s([A.fCs,A.fCD,A.fCA,A.fCz,A.fCp,A.fCG,A.fCr,A.fCq,A.fCt,A.fCw,A.fCB,A.fCv,A.fCC,A.fCE,A.fCy,A.fCu,A.fCF,A.fCx],B.a0("x<j1>"))
 A.cYL=s(["sinus","complete-block","mobitz-2"],t.s)
-A.a84=s([0.36,0.52,0.31,0.47,0.34,0.5,0.38,0.42],t.n)
+A.a83=s([0.36,0.52,0.31,0.47,0.34,0.5,0.38,0.42],t.n)
 A.auT=new B.aG([A.rw,A.nh,A.p3,A.B5],t.GR)
 A.fNm=new B.FT("Infant with bronchiolitis",A.auT)
 A.hgK=new B.aG([A.p2,A.nh,A.rw],t.GR)
@@ -202379,7 +202372,7 @@ A.evI=new B.eb("hops",60,A.ft,"Hops on one foot")
 A.ew9=new B.eb("letters",60,A.fs,"Writes some letters in their name; buttons some buttons")
 A.evR=new B.eb("story",60,A.eS,"Tells a story with at least two events; counts to 10")
 A.ew7=new B.eb("rules",60,A.eG,"Follows rules and takes turns in games")
-A.a88=s([A.evU,A.evL,A.evY,A.ewi,A.evG,A.evH,A.evW,A.ewa,A.evZ,A.ew4,A.ew3,A.ew6,A.evS,A.ewc,A.ewf,A.ew8,A.ew5,A.ewe,A.ewg,A.evJ,A.evX,A.ewj,A.ewd,A.evQ,A.ew0,A.evF,A.ew_,A.ewh,A.evM,A.ewk,A.ew1,A.evP,A.evK,A.evT,A.evV,A.ewb,A.evO,A.ew2,A.evN,A.evI,A.ew9,A.evR,A.ew7],t.gY)
+A.a87=s([A.evU,A.evL,A.evY,A.ewi,A.evG,A.evH,A.evW,A.ewa,A.evZ,A.ew4,A.ew3,A.ew6,A.evS,A.ewc,A.ewf,A.ew8,A.ew5,A.ewe,A.ewg,A.evJ,A.evX,A.ewj,A.ewd,A.evQ,A.ew0,A.evF,A.ew_,A.ewh,A.evM,A.ewk,A.ew1,A.evP,A.evK,A.evT,A.evV,A.ewb,A.evO,A.ew2,A.evN,A.evI,A.ew9,A.evR,A.ew7],t.gY)
 A.cad=new B.jL("opioid_respiratory_depression","Opioids, sedation and the drive to breathe")
 A.d1s=s([A.cad],t.wX)
 A.d1y=s(["glucose_poc","weigh","notify","iv_access","bolus","dextrose","diapers","glucose_poc","reassess","bolus2","maint"],t.s)
@@ -202425,7 +202418,7 @@ A.fLX=new B.v(A.K,"None")
 A.fOd=new B.v(A.vn,"Mild")
 A.fNf=new B.v(A.ZL,"Moderate")
 A.fM3=new B.v(A.aj,"Severe")
-A.a8a=s([A.fLX,A.fOd,A.fNf,A.fM3],t.Wg)
+A.a89=s([A.fLX,A.fOd,A.fNf,A.fM3],t.Wg)
 A.Oj=s([A.ft,A.fs,A.eS,A.eG],B.a0("x<mZ>"))
 A.eOf=new B.c(0.44,0.17)
 A.ePQ=new B.c(0.3,0.22)
@@ -202433,7 +202426,7 @@ A.eOD=new B.c(0.17,0.4)
 A.eOZ=new B.c(0.21,0.62)
 A.ePA=new B.c(0.36,0.79)
 A.ePx=new B.c(0.52,0.89)
-A.a8c=s([A.eOf,A.ePQ,A.eOD,A.eOZ,A.ePA,A.ePx],t.g)
+A.a8b=s([A.eOf,A.ePQ,A.eOD,A.eOZ,A.ePA,A.ePx],t.g)
 A.a3t=new B.h4("Compensated cirrhosis",8,"compensated")
 A.d2V=s([A.a3t],t.sI)
 A.d30=s(["\u2191 contractility: more Ca\xb2\u207a inside the cell","\u2193 heart rate: \u2191 vagal tone at the SA node","\u2193 AV-node conduction: rate control in atrial fibrillation"],t.s)
@@ -202451,7 +202444,7 @@ A.eRu=new B.c(0.7,0.24000000000000002)
 A.d3l=s([A.eRu,A.ahc],t.g)
 A.ePU=new B.c(0.66,0.72)
 A.eQ1=new B.c(0.68,0.86)
-A.a8d=s([A.xS,A.ePU,A.eQ1],t.g)
+A.a8c=s([A.xS,A.ePU,A.eQ1],t.g)
 A.aRT=new B.Hj("Patient",2,"patient")
 A.d3U=s([A.AG,A.a_Y,A.aRT],B.a0("x<Hj>"))
 A.aFf=new B.up(0,"normal")
@@ -202493,7 +202486,7 @@ A.dLx=s(["Keep the unit upright and below chest level, with the tube unclamped",
 A.jGj=new B.l0("The client is going to radiology by stretcher. Per the order, the unit has been disconnected from wall suction, with the suction port left open, and is working on water seal.","Which action is correct during transport?",A.dLx,"The unit must stay upright and below the chest so air and fluid drain away from the pleural space and nothing siphons back. Clamping during transport blocks air from escaping and can cause a tension pneumothorax. A unit resting on a flat stretcher sits level with the chest, and a unit on its side loses its water seal.",!0,!1,!1,0.25,A.j0,A.lk)
 A.d26=s(["Check that wall suction is on, connected, and high enough to produce gentle bubbling","Add sterile water above the 20 cm line to increase the suction","Document it as normal \u2014 no bubbling means there is no air leak","Clamp the chest tube and notify the provider"],t.s)
 A.jGg=new B.l0("Suction of 20 cm H2O is ordered. The suction-control chamber of the wet suction system is filled to the 20 cm line, but there is no bubbling in it at all.","What should the nurse do FIRST?",A.d26,'In a wet suction system the water height sets the suction, and gentle, continuous bubbling shows the wall suction is actually reaching the chamber. No bubbling means the wall source is off, too low or disconnected, so the nurse checks and adjusts it. Adding water changes the ordered pressure, and "no bubbling is good" applies to the water-seal chamber, not the suction chamber.',!0,!1,!1,0.25,A.j0,A.lk)
-A.a8e=s([A.jGd,A.jGa,A.jGi,A.jGh,A.jGk,A.jGe,A.jG7,A.jG9,A.jG8,A.jGb,A.jGc,A.jGf,A.jGj,A.jGg],B.a0("x<l0>"))
+A.a8d=s([A.jGd,A.jGa,A.jGi,A.jGh,A.jGk,A.jGe,A.jG7,A.jG9,A.jG8,A.jGb,A.jGc,A.jGf,A.jGj,A.jGg],B.a0("x<l0>"))
 A.aUl=new B.da("Report and start the DKA protocol",A.hB,10,null,null,"Fluids, insulin and potassium all need orders now.")
 A.aV0=new B.da("Continuous cardiac monitoring",A.Ox,15,null,null,"Potassium shifts quickly during treatment.")
 A.aUG=new B.da("Fluid bolus before insulin",A.me,20,null,"insulin_drip","Insulin moves water into the cells along with glucose; without volume first, the pressure can fall.")
@@ -202503,8 +202496,8 @@ A.dxl=s(["kcl"],t.s)
 A.aUw=new B.da("Replace potassium as it falls",A.dxl,120,"insulin_drip",null,"Keeps the serum level in range as insulin shifts potassium.")
 A.ds_=s(["hourly"],t.s)
 A.aUL=new B.da("Hourly glucose on the infusion",A.ds_,100,"insulin_drip",null,"The infusion is titrated hour by hour.")
-A.a8C=s(["dextrose"],t.s)
-A.aUg=new B.da("Add dextrose at 200 to 250 mg/dL",A.a8C,300,"insulin_drip",null,"Lets insulin continue until the gap closes, without hypoglycemia.")
+A.a8B=s(["dextrose"],t.s)
+A.aUg=new B.da("Add dextrose at 200 to 250 mg/dL",A.a8B,300,"insulin_drip",null,"Lets insulin continue until the gap closes, without hypoglycemia.")
 A.d4I=s([A.aUl,A.aV0,A.aUG,A.aUS,A.aUP,A.aUw,A.aUL,A.aUg],t.iv)
 A.EB=new B.Ub("Modified monitoring","ecg:placement-monitoring",1,"monitoring")
 A.d4L=s([A.l1,A.EB],B.a0("x<Ub>"))
@@ -202560,7 +202553,7 @@ A.oq=new B.rf(2,"subtitle")
 A.uP=new B.rf(3,"trailing")
 A.d5N=s([A.op,A.jy,A.oq,A.uP],B.a0("x<rf>"))
 A.GU=new B.Yi(null)
-A.a8f=s([A.GU],t.p)
+A.a8e=s([A.GU],t.p)
 A.a5J=new B.hD("hco3","Bicarbonate (HCO\u2083\u207b)","mEq/L",22,26,0)
 A.c_n=new B.hD("calcium","Calcium (total)","mg/dL",9,10.5,1)
 A.d60=s([A.x_,A.ti,A.Cw,A.Nr,A.tj,A.a5J,A.c_n],t.eS)
@@ -202569,7 +202562,7 @@ A.eRg=new B.c(0.34,0.33)
 A.eQY=new B.c(0.47,0.52)
 A.eOm=new B.c(0.5,0.78)
 A.d63=s([A.eRg,A.eQY,A.eOm],t.g)
-A.a8g=s(["Check the order, the client, kidney function and platelets; ask about spinal or epidural procedures.","Client lying down or reclining. Clean the site and let it dry.","Do not expel the air bubble in the prefilled syringe.","Pinch a fold of skin between thumb and finger.","Insert the whole needle straight in, at 90\xb0.","Inject the full dose, holding the fold the whole time.","Withdraw, then release the fold. Do not rub the site.","Activate the needle safety device and discard it in a sharps container."],t.s)
+A.a8f=s(["Check the order, the client, kidney function and platelets; ask about spinal or epidural procedures.","Client lying down or reclining. Clean the site and let it dry.","Do not expel the air bubble in the prefilled syringe.","Pinch a fold of skin between thumb and finger.","Insert the whole needle straight in, at 90\xb0.","Inject the full dose, holding the fold the whole time.","Withdraw, then release the fold. Do not rub the site.","Activate the needle safety device and discard it in a sharps container."],t.s)
 A.fPI=new B.aY(0.5,0.12,"Kidney releases\nrenin")
 A.fRr=new B.aY(0.5,0.3,"Angiotensin I")
 A.fPB=new B.aY(0.5,0.5,"ACE (lungs)")
@@ -202596,12 +202589,12 @@ A.hm0=new B.Z("systemic_steroid","Prednisone or methylprednisolone","Prednisone 
 A.SY=new B.ax("Muscarinic antagonist \xb7 bronchodilator",50,"muscarinicAntagonist")
 A.cLP=s(["Added to albuterol for moderate to severe exacerbations in the emergency department.","Dry mouth is common; keep the mist out of the eyes."],t.s)
 A.hju=new B.Z("ipratropium","Ipratropium","Atrovent; with albuterol in DuoNeb",A.SY,A.cLP)
-A.a8i=s([A.hjD,A.hiU,A.hmq,A.hm0,A.hju,A.G_],t.Z)
+A.a8h=s([A.hjD,A.hiU,A.hmq,A.hm0,A.hju,A.G_],t.Z)
 A.d6E=s(["Catheter removed 7 hours ago; no void since","Suprapubic fullness, restless"],t.s)
 A.d6L=s([A.a2Z,A.a3_,A.a30,A.LZ,A.M_],B.a0("x<uW>"))
 A.aAN=new B.xg(2,"adult")
 A.d6N=s([A.HA,A.HB,A.aAN,A.X4],B.a0("x<xg>"))
-A.a8j=s([A.Ks,A.fl],B.a0("x<BN>"))
+A.a8i=s([A.Ks,A.fl],B.a0("x<BN>"))
 A.fOu=new B.v("xii","xi")
 A.fOt=new B.v("xi","ix")
 A.fNA=new B.v("ix","xa")
@@ -202673,7 +202666,7 @@ A.dVB=s(["A short course (commonly about 5 days) for an exacerbation shortens re
 A.hkT=new B.Z("prednisone","Prednisone","Generic; methylprednisolone (Solu-Medrol) IV",A.Fi,A.dVB)
 A.dJN=s(["Long-acting muscarinic antagonist (LAMA): once-daily maintenance to keep airways open. Not a rescue inhaler.","HandiHaler: pierce the capsule, then breathe in slowly and deeply; never swallow the capsule.","Dry mouth is common; report eye pain, blurred vision or difficulty passing urine."],t.s)
 A.hjB=new B.Z("tiotropium","Tiotropium","Spiriva HandiHaler, Spiriva Respimat",A.SY,A.dJN)
-A.a8l=s([A.G_,A.hms,A.hkT,A.hjB],t.Z)
+A.a8k=s([A.G_,A.hms,A.hkT,A.hjB],t.Z)
 A.d82=s(["Dexamethasone","Epinephrine","Albuterol","Digoxin","Morphine","Aspirin"],t.s)
 A.bT9=new B.fe("Deficient fluid volume with compensated hypovolemic shock","Without fluid he will decompensate; a falling BP in a child is a late, pre-arrest sign.")
 A.bSX=new B.fe("Hypoglycemia","Low glucose starves the brain; treat it alongside the fluids.")
@@ -202732,7 +202725,7 @@ A.d9c=s(["assets/figures/physiology.json","assets/figures/medsurg.json","assets/
 A.fKi=new B.JK("Client A: regular rhythm",72,!1,3)
 A.fKh=new B.JK("Client B: slow rhythm",54,!1,5)
 A.fKj=new B.JK("Client C: irregular rhythm",64,!0,10)
-A.a8n=s([A.fKi,A.fKh,A.fKj],B.a0("x<JK>"))
+A.a8m=s([A.fKi,A.fKh,A.fKj],B.a0("x<JK>"))
 A.j9x=new B.w3(0,"normal")
 A.j9y=new B.w3(1,"pale")
 A.awZ=new B.w3(2,"flushed")
@@ -202744,11 +202737,11 @@ A.fLL=new B.v(0.45,0.14)
 A.fN_=new B.v(0.72,0.22)
 A.fMg=new B.v(0.32,0.42)
 A.fLu=new B.v(0.6,0.45)
-A.a8o=s([A.fMR,A.fLL,A.fN_,A.fMg,A.fLu],t.UN)
+A.a8n=s([A.fMR,A.fLL,A.fN_,A.fMg,A.fLu],t.UN)
 A.aeD=new B.IR(0,"off")
 A.aeE=new B.IR(1,"one")
 A.aeF=new B.IR(2,"all")
-A.a8p=s([A.aeD,A.aeE,A.aeF],B.a0("x<IR>"))
+A.a8o=s([A.aeD,A.aeE,A.aeF],B.a0("x<IR>"))
 A.d9R=s([A.bV,A.oA],B.a0("x<OQ>"))
 A.fV=new B.lm(1,"fuchsia")
 A.d9T=s([A.dn,A.fV,A.c7,A.fx,A.ep,A.fy],B.a0("x<lm>"))
@@ -202790,7 +202783,7 @@ A.bLX=new B.uX(2,"steps")
 A.bLY=new B.uX(3,"formula")
 A.bLZ=new B.uX(4,"curves")
 A.day=s([A.bLV,A.bLW,A.bLX,A.bLY,A.bLZ,A.a32],B.a0("x<uX>"))
-A.a8r=s(["","First","Second","Third","Fourth","Fifth","Sixth","Seventh"],t.s)
+A.a8q=s(["","First","Second","Third","Fourth","Fifth","Sixth","Seventh"],t.s)
 A.cni=s(["A small upward bump","A tall, sharp spike","A flat line","A small downward dip"],t.s)
 A.bFd=new B.bR("The SA node is firing. The signal is about to spread across the atria. What will lead II draw?",A.cni,"","The atria have thin walls, so the wave is small. The activation spreads down and to the patient's left, towards lead II's positive end, so it is drawn upward. This is the P wave.",null,!1,A.dz)
 A.aCG=new B.xp("p",A.bFd)
@@ -202806,7 +202799,7 @@ A.aCH=new B.xp("st",A.bEQ)
 A.d8h=s(["A broad, gentle upward wave","A sharp downward spike, like the QRS upside down","A flat line, because resetting does not show","A small bump the size of the P wave"],t.s)
 A.bEj=new B.bR("The ventricles are about to reset electrically, ready for the next beat. What will lead II draw?",A.d8h,"","Resetting is slower than activation, so the wave is broad and gentle. It is the opposite electrical change, but it passes through the wall in the opposite order, so it usually points the same way as the QRS: upward in lead II. This is the T wave.",null,!1,A.dz)
 A.aCE=new B.xp("t",A.bEj)
-A.a8s=s([A.aCG,A.aCI,A.aCF,A.aCH,A.aCE],B.a0("x<xp>"))
+A.a8r=s([A.aCG,A.aCI,A.aCF,A.aCH,A.aCE],B.a0("x<xp>"))
 A.ca6=new B.jL("dka_mechanism","How missing insulin leads to ketoacidosis")
 A.a6K=new B.jL("insulin_potassium_shift","How insulin moves K\u207a into cells")
 A.daC=s([A.ca6,A.a6K],t.wX)
@@ -202850,7 +202843,7 @@ A.bIp=new B.cO("vol",75,1,60)
 A.bHO=new B.cO("fluid",75,1,60)
 A.dkD=s([A.bIp,A.bHO],t.C)
 A.jC_=new B.bc("maintenance","Run IV fluid at a maintenance rate of 75 mL/h",A.du,A.hL,2,A.dkD,"Far too little to correct shock: 75 mL/h does not keep up with the capillary leak.",A.aa,A.Ou,"She has no IV access.",A.A,!1,!1)
-A.bLp=new B.fR(A.cY,"Still worth sending, but the antibiotic is already running, so the cultures may now grow nothing and therapy cannot be narrowed later. Draw cultures before the first dose, as long as that does not delay it.",A.a8t,A.A,null)
+A.bLp=new B.fR(A.cY,"Still worth sending, but the antibiotic is already running, so the cultures may now grow nothing and therapy cannot be narrowed later. Draw cultures before the first dose, as long as that does not delay it.",A.a8s,A.A,null)
 A.cys=s([A.bLp],t.fU)
 A.jCA=new B.bc("cultures","Draw two sets of blood cultures and a lactate",A.cX,A.ax,4,A.ar,"Cultures before antibiotics identify the organism so therapy can be narrowed later. Do not let them delay the antibiotic.",A.cys,A.hB,"There is no order for this yet. Call the rapid response team and the provider so the sepsis orders can start.",A.A,!0,!1)
 A.bHt=new B.cO("abx",1,0,1)
@@ -202916,7 +202909,7 @@ A.dDa=s(["notify"],t.s)
 A.aU8=new B.da("Report to the provider",A.dDa,10,null,null,"He needs IV fluid and dextrose orders now.")
 A.aUX=new B.da("IV access",A.Ou,15,null,null,"Nothing can be given without it.")
 A.aUy=new B.da("Isotonic bolus 20 mL/kg",A.me,20,null,null,"Restores circulating volume before he decompensates.")
-A.aU6=new B.da("IV dextrose for hypoglycemia",A.a8C,25,null,null,"Treats the low glucose that adds to his drowsiness.")
+A.aU6=new B.da("IV dextrose for hypoglycemia",A.a8B,25,null,null,"Treats the low glucose that adds to his drowsiness.")
 A.a9l=s(["reassess"],t.s)
 A.aUE=new B.da("Reassess after the bolus",A.a9l,45,"bolus",null,"Each bolus is followed by a reassessment before the next.")
 A.aU9=new B.da("Recheck glucose after dextrose",A.Oq,60,"dextrose",null,"Confirms the dextrose worked.")
@@ -202970,7 +202963,7 @@ A.jJX=new B.hS("Adult admitted after a fall with a head injury. Was talking an h
 A.jK5=new B.hS("Older adult whose metoprolol dose was increased yesterday. Pale, lightheaded when sitting up, and nearly fainted in the bathroom.",38,"82/48",18,95,36.7,A.kj,"A heart rate of 38 with hypotension and near-fainting is symptomatic bradycardia \u2014 cardiac output is failing. Call the rapid response team, keep the client in bed on a cardiac monitor, hold the metoprolol, and prepare atropine 1 mg IV and transcutaneous pacing. Symptoms, not the number alone, make this an emergency; an athlete at 48 with normal pressure is fine.")
 A.jK7=new B.hS("Adult started on apixaban five days ago for a deep vein thrombosis. Passed two large black, tarry stools this morning; now pale, clammy, and dizzy on standing.",124,"86/52",24,96,36.5,A.kj,"Black, tarry stools mean upper gastrointestinal bleeding, and a new anticoagulant makes it brisk; a heart rate of 124 with a systolic pressure of 86 shows hypovolemic shock is already under way. Call the rapid response team, hold the anticoagulant, place two large-bore IVs, and anticipate a type and crossmatch and a reversal agent. Do not wait for a hemoglobin result to escalate.")
 A.jKc=new B.hS("Adult six hours after a total thyroidectomy. New high-pitched noise on inspiration, the neck dressing feels tight, and the client is using neck and shoulder muscles to breathe.",126,"152/90",32,87,37,A.kj,"Stridor after thyroid surgery means the upper airway is critically narrowed \u2014 at this stage most often by a hematoma compressing the trachea \u2014 and a saturation of 87 percent with accessory muscle use shows the client is failing to move air. Call the rapid response team and the surgeon, raise the head of the bed, and have the tracheostomy tray at the bedside. Waiting for a provider callback risks complete airway obstruction.")
-A.a8u=s([A.jK6,A.jKf,A.jK8,A.jK_,A.jJZ,A.jK2,A.jK0,A.jK1,A.jJY,A.jKd,A.jJW,A.jKe,A.jK9,A.jKb,A.jK4,A.jKa,A.jKg,A.jK3,A.jJX,A.jK5,A.jK7,A.jKc],B.a0("x<hS>"))
+A.a8t=s([A.jK6,A.jKf,A.jK8,A.jK_,A.jJZ,A.jK2,A.jK0,A.jK1,A.jJY,A.jKd,A.jJW,A.jKe,A.jK9,A.jKb,A.jK4,A.jKa,A.jKg,A.jK3,A.jJX,A.jK5,A.jK7,A.jKc],B.a0("x<hS>"))
 A.df_=s(["asystole","vtach","torsades"],t.s)
 A.dff=s([0.75,1,1.25,1.5],t.n)
 A.dfn=s([A.cp,A.nD,A.nE,A.pz,A.mb,A.jP],B.a0("x<pj>"))
@@ -202978,7 +202971,7 @@ A.ahL=new B.c(0.57,0.43)
 A.eQy=new B.c(0.47,0.445)
 A.eQK=new B.c(0.425,0.5)
 A.eO2=new B.c(0.46,0.545)
-A.a8v=s([A.ahL,A.eQy,A.eQK,A.eO2,A.ahF],t.g)
+A.a8u=s([A.ahL,A.eQy,A.eQK,A.eO2,A.ahF],t.g)
 A.xR=new B.c(0.5,0.2)
 A.eNV=new B.c(0.38,0.3)
 A.dfJ=s([A.xR,A.eNV],t.g)
@@ -203003,9 +202996,9 @@ A.a3E=new B.jH("pancreas",4,"pancreas")
 A.a3D=new B.jH("liver",5,"liver")
 A.a3F=new B.jH("portalVein",6,"portalVein")
 A.a3G=new B.jH("smallBowel",7,"smallBowel")
-A.a8x=s([A.BL,A.m_,A.nr,A.bm,A.a3E,A.a3D,A.a3F,A.a3G,A.BM,A.Mj,A.Ml,A.Mk],B.a0("x<jH>"))
+A.a8w=s([A.BL,A.m_,A.nr,A.bm,A.a3E,A.a3D,A.a3F,A.a3G,A.BM,A.Mj,A.Ml,A.Mk],B.a0("x<jH>"))
 A.dhV=s([A.bH,A.m1],B.a0("x<va>"))
-A.a8B=s(["Dyspnea and orthopnea","Crackles in the lungs","Cough, pink frothy sputum when severe","Low SpO\u2082, restlessness"],t.s)
+A.a8A=s(["Dyspnea and orthopnea","Crackles in the lungs","Cough, pink frothy sputum when severe","Low SpO\u2082, restlessness"],t.s)
 A.cc8=s([128,130,132],t.n)
 A.ccf=s([149,152,155],t.n)
 A.ccc=s([137,140,143],t.n)
@@ -203018,10 +203011,10 @@ A.dYU=s([7.6,8,8.4],t.n)
 A.cGW=s([11.2,11.8,12.4],t.n)
 A.clB=s([9.4,9.8,10.2],t.n)
 A.fU2=new B.hg(["calcium",9,10.5,"mg/dL",A.dYU,A.cGW,A.clB])
-A.a8k=s([0.9,1,1.1],t.n)
+A.a8j=s([0.9,1,1.1],t.n)
 A.ckh=s([2.6,3,3.4],t.n)
 A.dMg=s([1.5,1.7,1.9],t.n)
-A.fTY=new B.hg(["magnesium",1.3,2.1,"mEq/L",A.a8k,A.ckh,A.dMg])
+A.fTY=new B.hg(["magnesium",1.3,2.1,"mEq/L",A.a8j,A.ckh,A.dMg])
 A.ciN=s([48,55,62],t.n)
 A.cck=s([156,180,240],t.n)
 A.cqj=s([80,92,104],t.n)
@@ -203040,24 +203033,24 @@ A.cBF=s([6.2,7.5,8.8],t.n)
 A.fU9=new B.hg(["white blood cell count",5,10,"K/\xb5L",A.cnO,A.cch,A.cBF])
 A.d03=s([0.3,0.4,0.5],t.n)
 A.cav=s([2.1,3.4,4.8],t.n)
-A.a8Y=s([0.7,0.9,1.1],t.n)
-A.fU5=new B.hg(["creatinine",0.6,1.2,"mg/dL",A.d03,A.cav,A.a8Y])
-A.a77=s([4,6,8],t.n)
+A.a8X=s([0.7,0.9,1.1],t.n)
+A.fU5=new B.hg(["creatinine",0.6,1.2,"mg/dL",A.d03,A.cav,A.a8X])
+A.a76=s([4,6,8],t.n)
 A.cgj=s([32,45,60],t.n)
 A.a6V=s([12,15,18],t.n)
-A.fUb=new B.hg(["BUN",10,20,"mg/dL",A.a77,A.cgj,A.a6V])
+A.fUb=new B.hg(["BUN",10,20,"mg/dL",A.a76,A.cgj,A.a6V])
 A.d2W=s([0.5,0.6,0.7],t.n)
 A.cD2=s([2.4,3.6,4.8],t.n)
-A.fU1=new B.hg(["INR (not on warfarin)",0.8,1.2,"",A.d2W,A.cD2,A.a8k])
+A.fU1=new B.hg(["INR (not on warfarin)",0.8,1.2,"",A.d2W,A.cD2,A.a8j])
 A.dzl=s([0.1,0.2,0.3],t.n)
 A.dUf=s([2.4,2.8,3.5],t.n)
 A.cP3=s([0.8,1.2,1.6],t.n)
 A.fU4=new B.hg(["digoxin level",0.5,2,"ng/mL",A.dzl,A.dUf,A.cP3])
 A.dIx=s([0.2,0.3,0.4],t.n)
 A.cji=s([1.6,2,2.6],t.n)
-A.fTS=new B.hg(["lithium level",0.6,1.2,"mEq/L",A.dIx,A.cji,A.a8Y])
+A.fTS=new B.hg(["lithium level",0.6,1.2,"mEq/L",A.dIx,A.cji,A.a8X])
 A.ceu=s([24,30,38],t.n)
-A.fTX=new B.hg(["phenytoin level",10,20,"\xb5g/mL",A.a77,A.ceu,A.a6V])
+A.fTX=new B.hg(["phenytoin level",10,20,"\xb5g/mL",A.a76,A.ceu,A.a6V])
 A.cLf=s([2.1,2.6,3],t.n)
 A.ccL=s([5.4,5.8,6.2],t.n)
 A.db7=s([3.8,4.2,4.6],t.n)
@@ -203080,8 +203073,8 @@ A.cZk=s([14.6,15.8,17.2],t.n)
 A.fTZ=new B.hg(["hemoglobin (adult male)",14,18,"g/dL",A.cNv,A.dv3,A.cZk])
 A.ceF=s([28,34,40],t.n)
 A.cqp=s([82,95,120],t.n)
-A.a79=s([50,58,66],t.n)
-A.fTV=new B.hg(["aPTT while on a heparin infusion (goal 46\u201370 sec)",46,70,"sec",A.ceF,A.cqp,A.a79])
+A.a78=s([50,58,66],t.n)
+A.fTV=new B.hg(["aPTT while on a heparin infusion (goal 46\u201370 sec)",46,70,"sec",A.ceF,A.cqp,A.a78])
 A.d0j=s([1.1,1.4,1.7],t.n)
 A.crc=s([3.6,4.5,6.2],t.n)
 A.cjF=s([2.2,2.5,2.8],t.n)
@@ -203092,7 +203085,7 @@ A.cd1=s([7.37,7.4,7.43],t.n)
 A.fUc=new B.hg(["arterial pH",7.35,7.45,"",A.caV,A.dlA,A.cd1])
 A.cet=s([24,28,32],t.n)
 A.cgu=s([37,40,43],t.n)
-A.fTU=new B.hg(["PaCO\u2082",35,45,"mmHg",A.cet,A.a79,A.cgu])
+A.fTU=new B.hg(["PaCO\u2082",35,45,"mmHg",A.cet,A.a78,A.cgu])
 A.cce=s([13,16,19],t.n)
 A.ceJ=s([29,33,37],t.n)
 A.cer=s([23,24,25],t.n)
@@ -203189,7 +203182,7 @@ A.cBo=s(["Flat T waves, U waves, ectopy; weakness, cramps, constipation","Common
 A.d_3=s(["Replace as ordered: oral when possible, IV diluted on a pump","Never IV push; check urine output and magnesium"],t.s)
 A.d9K=s(["Potassium chloride oral or IV per protocol"],t.s)
 A.fUY=new B.i8("Hypokalemia 2.9 mEq/L",A.aqs,A.um,A.cBo,A.d_3,A.d9K,A.A)
-A.a8D=s([A.aqp,A.fUV,A.fUZ,A.fUM,A.fUY],t._m)
+A.a8C=s([A.aqp,A.fUV,A.fUZ,A.fUM,A.fUY],t._m)
 A.dkR=s(["Shock index above 1: cool, clammy, anxious, low urine output"],t.s)
 A.dkT=s([A.Sb,A.aq5,A.Sd,A.Sc],t.UC)
 A.eOH=new B.c(0.44,0.28)
@@ -203210,14 +203203,14 @@ A.jC3=new B.bc("oxytocin","Restart oxytocin 30 units in 500 mL IV at the hemorrh
 A.jC0=new B.bc("iv2","Insert a second large-bore IV (16- or 18-gauge)",A.du,A.ax,3,A.ar,"Two large lines allow fluids, uterotonics and blood at the same time.",A.aa,A.A,"",A.A,!1,!1)
 A.bHM=new B.cO("fluid",1000,1,20)
 A.dO8=s([A.bHM],t.C)
-A.a8z=s(["call_help","iv2"],t.s)
-A.jCb=new B.bc("fluids","Infuse lactated Ringer's 1,000 mL rapidly",A.du,A.ax,2,A.dO8,"Crystalloid supports her pressure while the source is controlled. Large volumes dilute clotting factors, so blood products follow if bleeding continues.",A.aa,A.a8z,u.b4,A.A,!1,!1)
+A.a8y=s(["call_help","iv2"],t.s)
+A.jCb=new B.bc("fluids","Infuse lactated Ringer's 1,000 mL rapidly",A.du,A.ax,2,A.dO8,"Crystalloid supports her pressure while the source is controlled. Large volumes dilute clotting factors, so blood products follow if bleeding continues.",A.aa,A.a8y,u.b4,A.A,!1,!1)
 A.jCq=new B.bc("qbl","Weigh pads and underpads for a quantitative blood loss",A.cX,A.ax,3,A.ar,"Weighing shows the loss is already over 1,000 mL; a visual estimate would have said about 700. The number guides blood replacement.",A.aa,A.A,"",A.A,!1,!1)
 A.jDj=new B.bc("type_cross","Send type and crossmatch, CBC, fibrinogen and coagulation tests",A.cX,A.ax,3,A.ar,"Blood bank is preparing 2 units of packed red blood cells. A fibrinogen under 200 mg/dL would predict severe bleeding.",A.aa,A.kT,u.z,A.A,!0,!1)
 A.jD5=new B.bc("o2","Apply oxygen 10 L/min by nonrebreather mask",A.du,A.cY,1,A.D1,"Supports oxygen delivery while hemoglobin is falling. Helpful, but it does not stop the bleeding.",A.aa,A.A,"",A.A,!1,!1)
 A.bIj=new B.cO("txa",1,2,10)
 A.der=s([A.bIj],t.C)
-A.jBP=new B.bc("txa","Give tranexamic acid 1 g IV over 10 minutes",A.bC,A.cY,2,A.der,"An antifibrinolytic that reduces bleeding when given within 3 hours of birth. It adds to uterotonics; it does not replace them.",A.aa,A.a8z,u.b4,A.A,!1,!1)
+A.jBP=new B.bc("txa","Give tranexamic acid 1 g IV over 10 minutes",A.bC,A.cY,2,A.der,"An antifibrinolytic that reduces bleeding when given within 3 hours of birth. It adds to uterotonics; it does not replace them.",A.aa,A.a8y,u.b4,A.A,!1,!1)
 A.bI5=new B.cO("miso",1,10,15)
 A.cJI=s([A.bI5],t.C)
 A.bLE=new B.fR(A.cY,"It works and is safe with her asthma and hypertension, but it is second line. Oxytocin is the first-line uterotonic and acts faster; start it first and add misoprostol if the uterus stays boggy.",A.A,A.a9c,null)
@@ -203238,7 +203231,7 @@ A.Vy=new B.r0("Eyes","blurred vision, retinal hemorrhage, papilledema",1,"eyes")
 A.jdj=new B.r0("Heart","chest pain, pulmonary edema",2,"heart")
 A.Gm=new B.r0("Kidneys","rising creatinine, blood or protein in the urine",3,"kidneys")
 A.axo=new B.r0("Aorta","tearing chest or back pain (dissection)",4,"aorta")
-A.a8E=s([A.Gn,A.Vy,A.jdj,A.Gm,A.axo],B.a0("x<r0>"))
+A.a8D=s([A.Gn,A.Vy,A.jdj,A.Gm,A.axo],B.a0("x<r0>"))
 A.eL9=new B.c(0.3,0.24000000000000002)
 A.eLc=new B.c(0.3,0.38)
 A.dln=s([A.eL9,A.eLc],t.g)
@@ -203247,27 +203240,27 @@ A.dlr=s(["dehydration","vomiting and diarrhea","pediatric fluid","pediatric hydr
 A.au=new B.ty("Protest","Cries loudly, screams for the parent, clings, rejects strangers and staff","Expected and healthy: let them cry, stay calm and present, comfort without forcing; the parent leaves honestly and says when they will be back",0,"protest")
 A.asI=new B.ty("Despair","Stops crying, withdrawn and sad, plays little, eats poorly, may regress (bottle, wetting)","Grieving, not settled: encourage the parent to stay or visit often, keep home routines, a favorite object, one consistent nurse, and play",1,"despair")
 A.yK=new B.ty("Detachment (denial)","Seems happy and interested in staff and toys but ignores the parent when they come back","Looks like adjustment but is not: a sign of prolonged separation that can harm attachment. Bring the parent back in, rooming-in, consistent caregivers",2,"detachment")
-A.a8G=s([A.au,A.asI,A.yK],B.a0("x<ty>"))
-A.a8H=s([A.lR,A.rr,A.w_,A.p_,A.K5,A.ng,A.K6,A.AY,A.vY,A.oZ,A.oY,A.vZ,A.K4],B.a0("x<kG>"))
+A.a8F=s([A.au,A.asI,A.yK],B.a0("x<ty>"))
+A.a8G=s([A.lR,A.rr,A.w_,A.p_,A.K5,A.ng,A.K6,A.AY,A.vY,A.oZ,A.oY,A.vZ,A.K4],B.a0("x<kG>"))
 A.dm9=s([],B.a0("x<col>"))
 A.dm2=s([],t.QP)
-A.a8I=s([],t.sq)
-A.a8L=s([],B.a0("x<uy>"))
+A.a8H=s([],t.sq)
+A.a8K=s([],B.a0("x<uy>"))
 A.dlY=s([],t.Ug)
-A.a8O=s([],B.a0("x<cOT>"))
+A.a8N=s([],B.a0("x<cOT>"))
 A.dmd=s([],B.a0("x<cpJ>"))
 A.dmf=s([],t.qe)
 A.D7=s([],t.HD)
 A.dlW=s([],t.lX)
-A.a8M=s([],B.a0("x<nU>"))
+A.a8L=s([],B.a0("x<nU>"))
 A.dme=s([],t.fJ)
 A.dlP=s([],t.ER)
-A.a8N=s([],t.rj)
+A.a8M=s([],t.rj)
 A.jKR=s([],t.ss)
 A.dm0=s([],t.H7)
 A.dlS=s([],t.R4)
 A.D4=s([],t.jl)
-A.a8J=s([],t.wi)
+A.a8I=s([],t.wi)
 A.dm1=s([],B.a0("x<ti<@>>"))
 A.dlR=s([],t.Rd)
 A.hA=s([],t.c)
@@ -203275,7 +203268,7 @@ A.Oo=s([],t.AO)
 A.dlQ=s([],t.D1)
 A.D8=s([],t.QF)
 A.br=s([],t.rZ)
-A.a8K=s([],t.D)
+A.a8J=s([],t.D)
 A.jKS=s([],t.nk)
 A.dlN=s([],t.Lx)
 A.dlO=s([],t.AS)
@@ -203301,7 +203294,7 @@ A.fMW=new B.v(A.fUC,A.aOj)
 A.fUF=new B.w(0.27,0.04,0.35,0.22)
 A.aML=new B.m(1,0.4235294117647059,0.5607843137254902,0.7529411764705882,A.l)
 A.fLP=new B.v(A.fUF,A.aML)
-A.a8P=s([A.fMW,A.fLP],B.a0("x<+(w,m)>"))
+A.a8O=s([A.fMW,A.fLP],B.a0("x<+(w,m)>"))
 A.bTA=new B.au(61703,"MaterialIcons",!1)
 A.bUp=new B.au(63477,"MaterialIcons",!1)
 A.fQE=new B.aY(A.bTA,A.bUp,"Home")
@@ -203313,7 +203306,7 @@ A.bTE=new B.au(62269,"MaterialIcons",!1)
 A.fRL=new B.aY(A.bTE,A.f6,"Simulate")
 A.ME=new B.au(62889,"MaterialIcons",!1)
 A.fQk=new B.aY(A.ME,A.ME,"Progress")
-A.a8Q=s([A.fQE,A.fRR,A.fRa,A.fRL,A.fQk],B.a0("x<+(au,au,l)>"))
+A.a8P=s([A.fQE,A.fRR,A.fRa,A.fRL,A.fQk],B.a0("x<+(au,au,l)>"))
 A.dmT=s([12.5,25,40,50,75,100,125,150,200,250,300,400,500],t.n)
 A.dn5=s([0.2,0.32],t.n)
 A.dne=s(["About 180 mL of bright red drainage in the last hour"],t.s)
@@ -203344,7 +203337,7 @@ A.fQ6=new B.aY("Pulses","Usually present","Weak or absent; slow capillary refill
 A.fQo=new B.aY("Pain","Aching, better with legs raised","Severe, worse raised and at night; eased dangling")
 A.fPa=new B.aY("Position","Elevate the legs above heart level","Legs level or slightly dependent; never elevate")
 A.fQ1=new B.aY("Therapy","Compression if ABI allows","No compression; restore flow (vascular referral)")
-A.a8R=s([A.fOI,A.fOX,A.fPM,A.fQ6,A.fQo,A.fPa,A.fQ1],t.iT)
+A.a8Q=s([A.fOI,A.fOX,A.fPM,A.fQ6,A.fQo,A.fPa,A.fQ1],t.iT)
 A.jFI=new B.hR("COPD exacerbation; drowsy and difficult to arouse.",7.28,58,25,"Respiratory acidosis","Uncompensated")
 A.jFt=new B.hR("Panic attack; breathing 34/min with tingling fingers.",7.51,28,23,"Respiratory alkalosis","Uncompensated")
 A.jFx=new B.hR("Type 1 diabetic; glucose 540, fruity breath, deep rapid respirations.",7.24,37,14,"Metabolic acidosis","Uncompensated")
@@ -203367,7 +203360,7 @@ A.jFB=new B.hR("Takes baking soda and chews antacid tablets many times a day for
 A.jFD=new B.hR("Heart failure on high-dose furosemide for months; potassium 3.2 mEq/L, otherwise at baseline.",7.44,48,32,"Metabolic alkalosis","Fully compensated")
 A.jFs=new B.hR("Post-op day two after an appendectomy; walking the halls and breathing comfortably.",7.37,44,25,"Normal ABG","Uncompensated")
 A.jFz=new B.hR("Asthma flare treated in the ED; wheezing resolved, speaking in full sentences.",7.43,36,23,"Normal ABG","Uncompensated")
-A.a8S=s([A.jFI,A.jFt,A.jFx,A.jFq,A.jFH,A.jFL,A.jFE,A.jFC,A.jFK,A.jFA,A.jFw,A.jFv,A.jFF,A.jFy,A.jFr,A.jFu,A.jFG,A.jFJ,A.jFB,A.jFD,A.jFs,A.jFz],B.a0("x<hR>"))
+A.a8R=s([A.jFI,A.jFt,A.jFx,A.jFq,A.jFH,A.jFL,A.jFE,A.jFC,A.jFK,A.jFA,A.jFw,A.jFv,A.jFF,A.jFy,A.jFr,A.jFu,A.jFG,A.jFJ,A.jFB,A.jFD,A.jFs,A.jFz],B.a0("x<hR>"))
 A.fBA=new B.d_("Fundal massage with the lower uterine segment supported",!0,"Massage stimulates the muscle to contract at once; supporting the lower segment prevents inversion.")
 A.fBq=new B.d_("Empty the bladder",!0,"A full bladder keeps the uterus from contracting; catheterize, since the epidural blocks the urge.")
 A.fBj=new B.d_("Restart oxytocin by IV infusion",!0,"The first-line uterotonic; it acts within minutes.")
@@ -203439,7 +203432,7 @@ A.jBp=new B.a9("Gabriela Diaz",31,"Female","G3 P2, 39 weeks, in early labor. Pre
 A.ec5=new B.t("Terbutaline","0.25 mg","subcut","once as ordered to reduce contractions","",A.m,!0,"")
 A.dso=s([A.ec5],t.J)
 A.c49=new B.y("Hemoglobin","12.1","g/dL","11.0-14.0","")
-A.a8A=s([A.c49],t.u)
+A.a8z=s([A.c49],t.u)
 A.cLe=s(["Loop of cord visible at the vaginal opening","Fetal heart rate 80/min","Lying on her back, knees bent"],t.s)
 A.fDU=new B.dy(A.aoT,A.yS,!0)
 A.ahW=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fDU,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -203487,8 +203480,8 @@ A.b1D=new B.d("cord_evaluate",A.z,"","Which finding shows the interventions are 
 A.dpi=s([A.b4j,A.b9D,A.bc0,A.bnf,A.bhl,A.b1D],t.S)
 A.dnl=s(["Tell her what is happening and why: she will stay in this position and the nurse's hand stays in place until the birth.","After birth, debrief with the family about the emergency."],t.s)
 A.fYS=new B.a4("Ms. Diaz, 39 weeks, has an umbilical cord prolapse after rupture of membranes; FHR fell to 80/min.","G3 P2 in early labor; presenting part at -3 station.","Presenting part held off the cord by hand; knee-chest; FHR recovered to 128/min.","Request immediate cesarean birth; terbutaline per order; I am staying with my hand in place.")
-A.j2h=new B.a8("pos_cord_prolapse","Cord at the introitus after rupture of membranes","Membranes rupture with the presenting part high; the cord is visible and the fetal heart rate drops.",A.jBp,A.dso,A.a8A,A.fxw,A.dpi,A.dnl,A.fYS)
-A.a8T=s([A.j6y,A.j2h],t.h)
+A.j2h=new B.a8("pos_cord_prolapse","Cord at the introitus after rupture of membranes","Membranes rupture with the presenting part high; the cord is visible and the fetal heart rate drops.",A.jBp,A.dso,A.a8z,A.fxw,A.dpi,A.dnl,A.fYS)
+A.a8S=s([A.j6y,A.j2h],t.h)
 A.fKz=new B.v(0,"Birth")
 A.fMf=new B.v(14,"2 wk")
 A.fMK=new B.v(42,"6 wk")
@@ -203508,7 +203501,7 @@ A.dqt=s([A.ahJ,A.eNZ],t.g)
 A.ePC=new B.c(0.02,0.48)
 A.ePd=new B.c(0.98,0.48)
 A.dqy=s([A.ePC,A.ePd],t.g)
-A.a8U=s(["Jugular vein distention","Dependent (ankle, sacral) edema","Hepatomegaly, ascites","Weight gain"],t.s)
+A.a8T=s(["Jugular vein distention","Dependent (ankle, sacral) edema","Hepatomegaly, ascites","Weight gain"],t.s)
 A.dqP=s(["Continuous bubbling in the water seal, even between breaths"],t.s)
 A.dli=s(["No particular expression or smile","Occasional grimace or frown, withdrawn","Frequent to constant quivering chin, clenched jaw"],t.s)
 A.bMJ=new B.v_("Face",A.dli,0,"face")
@@ -203547,8 +203540,8 @@ A.c8s=new B.fJ("PaCO2","Arterial Blood Gas",35,45,"mmHg",15,70,"The respiratory 
 A.c8E=new B.fJ("HCO3 (bicarbonate)","Arterial Blood Gas",22,26,"mEq/L",10,40,"The metabolic value. Low HCO3 with low pH = metabolic acidosis (DKA, diarrhea); high HCO3 with high pH = metabolic alkalosis (vomiting, suction).")
 A.c8t=new B.fJ("PaO2","Arterial Blood Gas",80,100,"mmHg",40,120,"Below 80 = hypoxemia. Check the airway and oxygen delivery before anything else.")
 A.c8u=new B.fJ("O2 saturation","Arterial Blood Gas",95,100,"%",70,100,"COPD patients may have a goal of 88-92% \u2014 do not over-oxygenate; high flow can suppress their hypoxic drive.")
-A.a8W=s([A.c8J,A.c8B,A.c8z,A.c8w,A.c8A,A.c8I,A.c8o,A.c8n,A.c8D,A.c8p,A.c8q,A.c8v,A.c8G,A.c8m,A.c8x,A.c8C,A.c8y,A.c8F,A.c8l,A.c8r,A.c8H,A.c8s,A.c8E,A.c8t,A.c8u],t.B6)
-A.a8X=s([A.ad,A.dN,A.a_,A.c0,A.b7],t.t_)
+A.a8V=s([A.c8J,A.c8B,A.c8z,A.c8w,A.c8A,A.c8I,A.c8o,A.c8n,A.c8D,A.c8p,A.c8q,A.c8v,A.c8G,A.c8m,A.c8x,A.c8C,A.c8y,A.c8F,A.c8l,A.c8r,A.c8H,A.c8s,A.c8E,A.c8t,A.c8u],t.B6)
+A.a8W=s([A.ad,A.dN,A.a_,A.c0,A.b7],t.t_)
 A.byM=new B.cq("Hand hygiene, then scrub the hub with antiseptic and let it dry before connecting",!0,"Scrubbing the hub before every access is part of the CLABSI bundle.",null)
 A.by4=new B.cq("Connect straight to the hub; the cap was clean",!1,"Hubs look clean and still carry bacteria.",null)
 A.byX=new B.cq("Change the intact dressing today because it is 4 days old",!1,"Transparent dressings are changed every 7 days unless damp, loose or soiled; extra changes add risk.",null)
@@ -203603,6 +203596,13 @@ A.fSK=new B.c0([0.325,0.011,1,60])
 A.fSj=new B.c0([0.35,0.008,0.2,-120])
 A.fS9=new B.c0([0.56,0.05,0.26,60])
 A.ds7=s([A.fS4,A.fT1,A.fSK,A.fSj,A.fS9],t.hc)
+A.U9=new B.nd("Prioritizing","Who to see first",0,"prioritise")
+A.Ue=new B.nd("Delegating","Right task, right person",1,"delegate")
+A.Ua=new B.nd("Recognizing cues","Red flags on your rounds",2,"recognise")
+A.Uc=new B.nd("Taking action","Best first action at each bedside",3,"act")
+A.Ub=new B.nd("Emergency response","The mid-shift emergency",4,"emergency")
+A.Ud=new B.nd("Handing over","Your end-of-shift SBAR",5,"handover")
+A.a9_=s([A.U9,A.Ue,A.Ua,A.Uc,A.Ub,A.Ud],B.a0("x<nd>"))
 A.dsd=s(["Standard questions","Next Gen formats","Case study items","Calculations"],t.s)
 A.dsk=s(["opioid-induced respiratory","respiratory depression","after pca","pca pump","naloxone"],t.s)
 A.dsB=s([A.py,A.CH,A.ji],B.a0("x<II>"))
@@ -204131,7 +204131,7 @@ A.aUF=new B.da("Escalate to the rapid response team",A.hB,10,null,null,"Emergenc
 A.di0=s(["calcium"],t.s)
 A.aUj=new B.da("IV calcium gluconate",A.di0,15,null,null,"Protects the heart within minutes while potassium is lowered.")
 A.aUn=new B.da("Insulin with dextrose",A.a90,25,null,null,"The fastest reliable way to shift potassium into cells.")
-A.aUx=new B.da("Hold potassium sources",A.a9_,30,null,null,"Stop adding potassium while you treat it.")
+A.aUx=new B.da("Hold potassium sources",A.a8Z,30,null,null,"Stop adding potassium while you treat it.")
 A.dkc=s(["dialysis"],t.s)
 A.aV2=new B.da("Urgent hemodialysis",A.dkc,45,null,null,"The only way to remove the potassium in end-stage kidney disease.")
 A.aUq=new B.da("Recheck potassium and glucose",A.Oz,60,"insulin_dextrose",null,"Confirms the response and catches hypoglycemia.")
@@ -204991,13 +204991,13 @@ A.cxT=s([A.bHu],t.C)
 A.jBQ=new B.bc("aggressive_bp","Lower her BP below 140/90 now with repeated IV labetalol",A.bC,A.bL,6,A.cxT,"Harmful. Brain tissue around the clot depends on pressure for collateral flow. Driving BP to 130s starves it and the deficit grows.",A.aa,A.xo,u.f,A.a95,!1,!1)
 A.jD6=new B.bc("ct","Take her for a noncontrast head CT",A.cX,A.ax,20,A.ar,"No bleeding and no large established infarct. With normal platelets and INR, she is eligible for alteplase if her BP is below 185/110.",A.aa,A.xo,u.f,A.A,!1,!1)
 A.bIi=new B.cO("tpa",1,0,1)
-A.a7K=s([A.bIi],t.C)
+A.a7J=s([A.bIi],t.C)
 A.bLm=new B.fR(A.bL,"Harmful. Her BP is still above 185/110 mm Hg as the alteplase starts, which sharply raises the risk of bleeding into the brain. Lower it first with IV labetalol, then start the infusion.",A.A,A.A,B.cOp())
 A.cty=s([A.bLm],t.fU)
 A.dMB=s(["stroke_alert","ct"],t.s)
 A.dOa=s(["tpa_no_ct"],t.s)
-A.jCH=new B.bc("tpa","Give alteplase 0.9 mg/kg IV (63 mg): 10% as a bolus, the rest over 60 minutes",A.bC,A.ax,5,A.a7K,"Alteplase is running. Two nurses checked the weight-based dose. It works only on tissue still alive, and only if BP is below 185/110 when it starts.",A.cty,A.dMB,"Not yet: alteplase needs the stroke team's order and a CT that rules out bleeding.",A.dOa,!1,!1)
-A.jCE=new B.bc("tpa_no_ct","Give alteplase now, before the CT, to save time",A.bC,A.bL,5,A.a7K,"Harmful. A brain bleed looks the same at the bedside; only the CT can rule it out. Alteplase into a bleed, or with BP above 185/110, makes it bleed more.",A.aa,A.xo,u.f,A.OC,!1,!1)
+A.jCH=new B.bc("tpa","Give alteplase 0.9 mg/kg IV (63 mg): 10% as a bolus, the rest over 60 minutes",A.bC,A.ax,5,A.a7J,"Alteplase is running. Two nurses checked the weight-based dose. It works only on tissue still alive, and only if BP is below 185/110 when it starts.",A.cty,A.dMB,"Not yet: alteplase needs the stroke team's order and a CT that rules out bleeding.",A.dOa,!1,!1)
+A.jCE=new B.bc("tpa_no_ct","Give alteplase now, before the CT, to save time",A.bC,A.bL,5,A.a7J,"Harmful. A brain bleed looks the same at the bedside; only the CT can rule it out. Alteplase into a bleed, or with BP above 185/110, makes it bleed more.",A.aa,A.xo,u.f,A.OC,!1,!1)
 A.bLu=new B.fR(A.cY,"Frequent neuro checks track her deficit, so this is useful. But this every-15-minute schedule is the alteplase monitoring: it matters most once the infusion is running, when a new headache or a worse NIHSS means stop and call.",A.A,A.OC,null)
 A.dor=s([A.bLu],t.fU)
 A.jCx=new B.bc("neuro_checks","Neuro checks and BP every 15 minutes during and after alteplase",A.cX,A.ax,2,A.ar,"Watch for a new headache, vomiting, falling consciousness or a worse NIHSS: stop the infusion and call if they appear. Keep BP below 180/105.",A.dor,A.A,"",A.A,!1,!1)
@@ -205935,7 +205935,7 @@ A.euN=new B.d5(0.6,0.7,0.4,0,0,0,0,A.bP,"",A.dR7,null)
 A.f5D=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,A.euN,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.ejr=new B.o("These times are approximate teaching ranges. Real action varies with the product, dose, injection site, exercise and the person. Match each dose to meals, check glucose as ordered, and expect the most hypoglycemia risk at the peak.",A.oa,A.f5D,"Approximate ranges \xb7 peak = most hypoglycemia risk")
 A.cun=s([A.eh9,A.eld,A.erJ,A.enq,A.emr,A.ekr,A.eru,A.eeh,A.enC,A.eok,A.ejA,A.ejr],t._)
-A.Pq=new B.b8("insulin_types","Insulin Types","Rapid, short, intermediate and long-acting insulins","Insulin binding its receptor, GLUT4 moving to the membrane, the liver's glucose output, 24-hour action curves, and three virtual patients.","Insulin Types: Onset, Peak, Duration",A.deJ,A.cun,B.cK2(),A.ac,A.a7B,"US FDA prescribing information (insulin products: Humalog, NovoLog, Humulin R, Humulin N, Lantus, Tresiba); ADA Standards of Care in Diabetes","2026-12-11")
+A.Pq=new B.b8("insulin_types","Insulin Types","Rapid, short, intermediate and long-acting insulins","Insulin binding its receptor, GLUT4 moving to the membrane, the liver's glucose output, 24-hour action curves, and three virtual patients.","Insulin Types: Onset, Peak, Duration",A.deJ,A.cun,B.cK2(),A.ac,A.a7A,"US FDA prescribing information (insulin products: Humalog, NovoLog, Humulin R, Humulin N, Lantus, Tresiba); ADA Standards of Care in Diabetes","2026-12-11")
 A.cIW=s([A.UB,A.avI,A.avm],t.Z)
 A.D9=s([A.pp,A.m5],t.OD)
 A.euT=new B.d5(0.4,null,0.4,0,0,0,0,A.bP,"",A.D9,null)
@@ -208256,7 +208256,7 @@ A.dPP=s(["Quitting smoking is the most important thing you can do; ask about med
 A.h2Z=new B.a4("Mr. Ruiz is ready for discharge after a COPD exacerbation.","64-year-old with COPD who still smokes 1 pack/day; 8 lb weight loss; albumin 3.2; home O\u2082 2 L/min with exertion (target 88-92%).","Taught pursed-lip breathing and tripod positioning (return demonstration correct), rescue vs maintenance inhalers, oxygen fire safety and nutrition.","Please consider a cessation medicine, a dietitian referral and pulmonary rehabilitation before he leaves.")
 A.j3V=new B.a8("copd_discharge","Going home with COPD","Breathing techniques, inhalers, food and quitting smoking.",A.jw3,A.cgV,A.diG,A.fxn,A.dQB,A.dPP,A.h2Z)
 A.d9w=s([A.j1N,A.j3z,A.j3V],t.h)
-A.aga=new B.b8("resp_copd","COPD","Oxygen, bronchodilators and corticosteroids in COPD","Air trapping and chronic CO\u2082 retention, oxygen titrated to the prescribed target, bronchodilators, steroids and breathing techniques, with three virtual patients.","COPD",A.a8l,A.cFV,B.cHq(),A.ac,A.d9w,"GOLD report (Global Initiative for Chronic Obstructive Lung Disease); US FDA prescribing information (albuterol, ipratropium, tiotropium, prednisone)","2026-12-11")
+A.aga=new B.b8("resp_copd","COPD","Oxygen, bronchodilators and corticosteroids in COPD","Air trapping and chronic CO\u2082 retention, oxygen titrated to the prescribed target, bronchodilators, steroids and breathing techniques, with three virtual patients.","COPD",A.a8k,A.cFV,B.cHq(),A.ac,A.d9w,"GOLD report (Global Initiative for Chronic Obstructive Lung Disease); US FDA prescribing information (albuterol, ipratropium, tiotropium, prednisone)","2026-12-11")
 A.eBW={bronchiole:0,alveolus:1}
 A.U4=new B.q(A.eBW,2,t.M)
 A.esL=new B.o("An open airway. Smooth muscle wraps the bronchiole, and air flows freely into the alveolus for gas exchange.",A.U4,A.E5,"Open airway")
@@ -208435,7 +208435,7 @@ A.dFq=s(["Take your controller every day, even when you feel well; rinse and spi
 A.fZj=new B.a4("Ms. Raman has poorly controlled asthma: albuterol 4 times a week and night cough 2 nights a week; peak flow 300 (71%, yellow).","28-year-old on fluticasone twice daily and albuterol PRN; cat allergy.","Faint wheeze, SpO\u2082 97%. Taught inhaler order, mouth rinse, peak flow technique and action-plan zones; teach-back correct.","Please review her controller regimen and consider a GINA-preferred ICS-formoterol plan; follow up in 2-4 weeks.")
 A.j6o=new B.a8("asthma_action_plan","Inhalers and the action plan at home","A clinic visit: night cough and albuterol several times a week.",A.jvA,A.cgA,A.cZj,A.fsd,A.dKh,A.dFq,A.fZj)
 A.cBy=s([A.j3u,A.j2_,A.j6o],t.h)
-A.afW=new B.b8("resp_asthma","Asthma","Relievers, controllers and corticosteroids in asthma","Bronchospasm, swelling and mucus; peak flow zones; reliever first, steroids early; the silent chest; and three virtual patients from the ED to home.","Asthma",A.a8i,A.cGO,B.cFK(),A.ac,A.cBy,"GINA report (Global Initiative for Asthma); NAEPP asthma guidance; US FDA prescribing information (albuterol, budesonide-formoterol, fluticasone, ipratropium, prednisone)","2026-12-11")
+A.afW=new B.b8("resp_asthma","Asthma","Relievers, controllers and corticosteroids in asthma","Bronchospasm, swelling and mucus; peak flow zones; reliever first, steroids early; the silent chest; and three virtual patients from the ED to home.","Asthma",A.a8h,A.cGO,B.cFK(),A.ac,A.cBy,"GINA report (Global Initiative for Asthma); NAEPP asthma guidance; US FDA prescribing information (albuterol, budesonide-formoterol, fluticasone, ipratropium, prednisone)","2026-12-11")
 A.emH=new B.o("A healthy alveolus is full of air, and oxygen crosses easily into the blood flowing past.",A.asX,A.E5,"Air-filled alveolus")
 A.eAU={alveolus:0,bronchiole:1}
 A.haB=new B.q(A.eAU,2,t.M)
@@ -209920,8 +209920,8 @@ A.ijW=new B.a("Flat on his back with no pillow",A.c,"He is short of breath lying
 A.hEg=new B.a("Prone",A.c,"Prone compresses the tense abdomen and blocks access.",!1,null,A.a)
 A.daI=s([A.hp7,A.ijW,A.hEg],t.R)
 A.b3x=new B.d("para_act",A.x,"","How should he be positioned?","Fluid pools low; breathing needs room.",A.a,A.daI,"Cirrhosis & Complications")
-A.a7L=s(["Lightheaded"],t.s)
-A.ffS=new B.k(108,96,58,null,null,null,null,null,null,null,A.a7L,null,"")
+A.a7K=s(["Lightheaded"],t.s)
+A.ffS=new B.k(108,96,58,null,null,null,null,null,null,null,A.a7K,null,"")
 A.hNW=new B.a("Hypotension from fluid shifting out of the circulation after rapid removal; tell the provider now",A.d,"Large-volume removal can drop effective blood volume. The provider may slow or stop drainage and give albumin.",!1,null,A.a)
 A.iB_=new B.a("Anxiety; reassure him and continue",A.c,"Falling BP with tachycardia is circulatory, not anxiety.",!1,null,A.a)
 A.iYF=new B.a("A vasovagal reaction that needs no change",A.h,"Vasovagal reactions happen, but HR rose rather than fell, pointing to volume loss. Report it either way.",!1,null,A.a)
@@ -210536,8 +210536,8 @@ A.ehp=new B.o("Rest and sublingual nitroglycerin relieve it within minutes. Nitr
 A.eiY=new B.o("Troponin stays within the lab's limit in angina. The cells are ischemic but not dying, which is what separates angina from infarction.",A.TJ,A.yb,"Ischemic, not necrotic: troponin normal")
 A.eJD={thrombus:0,leads:1}
 A.hh5=new B.q(A.eJD,2,t.M)
-A.a7g=s([6,7],t.n)
-A.aHR=new B.dD(A.e4,0.6,0.45,0,0.7,0,!1,0.35,A.lM,-0.6,A.a7g,3,0,0,0,!1,A.by,!1,!1,!1,0,A.bt,A.aE,98,1,"")
+A.a7f=s([6,7],t.n)
+A.aHR=new B.dD(A.e4,0.6,0.45,0,0.7,0,!1,0.35,A.lM,-0.6,A.a7f,3,0,0,0,!1,A.by,!1,!1,!1,0,A.bt,A.aE,98,1,"")
 A.aiT=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,A.aHR,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.ehY=new B.o("Unstable angina is new, worsening or at rest. The plaque has ruptured and a partial thrombus sits on it. It is an acute coronary syndrome and an emergency: infarction may be minutes away.",A.hh5,A.aiT,"Unstable angina = acute coronary syndrome")
 A.eJ0={spasm:0,leads:1}
@@ -210629,7 +210629,7 @@ A.hDL=new B.a("A stress test on the treadmill this morning",A.c,"Exercise testin
 A.cSe=s([A.iev,A.iSv,A.hDL],t.R)
 A.bay=new B.d("unst_prioritize",A.I,"","Which order does the nurse expect to carry out first?","The plaque has a clot on it.",A.a,A.cSe,null)
 A.doh=s(["Pain free"],t.s)
-A.aHu=new B.dD(A.e4,0.6,0.2,0,0.1,0,!1,0.3,A.lM,0,A.a7g,3,0,0,0,!1,A.by,!1,!1,!1,0,A.bt,A.aE,82,1,"Aspirin and heparin")
+A.aHu=new B.dD(A.e4,0.6,0.2,0,0.1,0,!1,0.3,A.lM,0,A.a7f,3,0,0,0,!1,A.by,!1,!1,!1,0,A.bt,A.aE,82,1,"Aspirin and heparin")
 A.f5Z=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,A.aHu,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.fof=new B.k(82,128,76,null,null,null,null,null,null,null,A.doh,A.f5Z,"")
 A.inT=new B.a("Improved on treatment; the plaque is still unstable, so monitoring and the plan for angiography continue",A.d,"Relief shows the treatment is working; the definitive step is still ahead.",!1,null,A.a)
@@ -215156,15 +215156,15 @@ A.iuy=new B.a("Continuous fetal monitoring",A.h,"Needed, but the mother's airway
 A.ina=new B.a("Recheck her reflexes in 15 minutes before acting",A.c,"Waiting with a respiratory rate of 10 risks respiratory arrest.",!1,null,A.a)
 A.cCo=s([A.itM,A.iuy,A.ina],t.R)
 A.bh4=new B.d("tox_priority",A.I,"","While help comes, what is the priority?","ABCs.",A.a,A.cCo,null)
-A.a7b=s(["More alert","Patellar reflexes 1+","Infusion stopped"],t.s)
-A.fjU=new B.k(null,null,null,97,14,null,null,null,null,null,A.a7b,null,"Within minutes her respirations are 14 and she answers questions.")
+A.a7a=s(["More alert","Patellar reflexes 1+","Infusion stopped"],t.s)
+A.fjU=new B.k(null,null,null,97,14,null,null,null,null,null,A.a7a,null,"Within minutes her respirations are 14 and she answers questions.")
 A.iHZ=new B.a("Slowly IV per protocol with cardiac monitoring, then repeat respiratory, reflex and alertness checks",A.d,"Calcium antagonizes magnesium at the neuromuscular junction; a slow push avoids bradycardia and arrhythmia.",!0,null,A.fjU)
 A.id4=new B.a("Slowly IV, then document and leave the checks to the next hourly round",A.h,"Right route and speed, but she needs repeated checks right away; the effect is short-lived.",!0,null,A.a)
 A.fjH=new B.k(52,null,null,null,null,null,null,A.KQ,"Sinus bradycardia",null,null,null,"Her heart rate slows abruptly.")
 A.hHa=new B.a("As a rapid IV push to act fastest",A.c,"Rapid calcium can cause bradycardia, arrhythmia and vein injury; it is given slowly.",!0,null,A.fjH)
 A.ctk=s([A.iHZ,A.id4,A.hHa],t.R)
 A.bnw=new B.d("tox_antidote",A.F,"The provider confirms: calcium gluconate 1 g IV now.","How is the antidote given?","Slowly, with monitoring.",A.a,A.ctk,"Preeclampsia & Eclampsia")
-A.fhv=new B.k(null,null,null,97,14,null,null,null,null,null,A.a7b,null,"")
+A.fhv=new B.k(null,null,null,97,14,null,null,null,null,null,A.a7a,null,"")
 A.hQZ=new B.a("RR 14, SpO\u2082 97%, more alert, reflexes returning; a new magnesium level is drawn and the provider decides whether and at what rate magnesium resumes",A.d,"Recovery is shown by the same checks that found the problem; restarting is the prescriber's decision.",!1,null,A.a)
 A.ivx=new B.a("Breathing at 14, so the problem is solved",A.h,"Improved, but reflexes, urine output and the level still need follow-up.",!1,null,A.a)
 A.i6T=new B.a("Restart the infusion at 2 g/hr now that she is breathing well",A.c,"Her kidneys still cannot clear it; restarting without a new order repeats the toxicity.",!0,null,A.a)
@@ -215530,7 +215530,7 @@ A.jAW=new B.a9("Hannah Kowalski",31,"Female","G2 P1 at 39 weeks; spontaneous lab
 A.e6v=new B.t("Epidural infusion (bupivacaine and fentanyl)","per anesthesia order","epidural","continuous","",A.m,!0,"Managed by anesthesia")
 A.cwh=s([A.e6v],t.J)
 A.c1m=new B.y("Hemoglobin","12.0","g/dL","11.0-14.0","")
-A.a8q=s([A.c1m],t.u)
+A.a8p=s([A.c1m],t.u)
 A.cn5=s(["FHR baseline 140, moderate variability","Gradual dips with each contraction, lowest at the peak","Contractions every 2 to 3 minutes"],t.s)
 A.px=new B.im("Epidural in place",2,"epidural")
 A.hfV=new B.aG([A.px,A.kS],t.U)
@@ -215570,7 +215570,7 @@ A.bun=new B.d("ed_eval",A.z,"","Which later change would need action?","What wou
 A.cEB=s([A.bdg,A.bj6,A.b37,A.bpi,A.bpD,A.bun],t.S)
 A.dKR=s(["The dips you see with each contraction are from the baby's head being pressed; they are expected.","The nurse watches the whole strip, not just the dips, and will tell you if anything changes."],t.s)
 A.h_A=new B.a4("Ms. Kowalski, 8 cm, has early decelerations.","G2 at 39 weeks, spontaneous labor, epidural.","Baseline 140, moderate variability, early decelerations: Category I.","Continue routine monitoring per protocol; report any late or variable decelerations or a change in variability.")
-A.j5d=new B.a8("labor_fhr_early","Dips with every contraction at 8 cm","A student nurse is worried about decelerations; the nurse reads the strip and decides what it needs.",A.jAW,A.cwh,A.a8q,A.fsu,A.cEB,A.dKR,A.h_A)
+A.j5d=new B.a8("labor_fhr_early","Dips with every contraction at 8 cm","A student nurse is worried about decelerations; the nurse reads the strip and decides what it needs.",A.jAW,A.cwh,A.a8p,A.fsu,A.cEB,A.dKR,A.h_A)
 A.jAx=new B.a9("Keisha Grant",26,"Female","G1 P0 at 40 weeks; membranes ruptured 20 hours ago; slow labor.","No known drug allergies","Fluid now cloudy with an odor; uterus tender between contractions.")
 A.e6W=new B.t("Acetaminophen","650 mg","PO","every 6 hours as needed for temperature above 100.4\xb0F","",A.m,!0,"")
 A.e4p=new B.t("Ampicillin","2 g","IV","every 6 hours","Now",A.m,!0,"With gentamicin per order for intraamniotic infection")
@@ -215623,7 +215623,7 @@ A.dRv=s(["The fever and the baby's fast heart rate are linked; the antibiotics t
 A.h0O=new B.a4("Ms. Grant, 5 cm, has a fetal baseline of 175 and a temperature of 101.8\xb0F.","G1 at 40 weeks; membranes ruptured 20 hours ago; cloudy foul fluid; tender uterus; WBC 19.2.","Suspected intraamniotic infection with fetal tachycardia (Category II).","Antibiotics and acetaminophen given per order; continue monitoring; please inform pediatrics before the birth.")
 A.j4D=new B.a8("labor_fhr_fever","Fetal heart rate 175 after a long rupture","Membranes ruptured 20 hours ago; the fetal baseline has climbed and the client feels hot.",A.jAx,A.cwf,A.cQP,A.fwt,A.cTU,A.dRv,A.h0O)
 A.jye=new B.a9("Mei Lin Chen",35,"Female","G1 P0 at 41 weeks 3 days; gestational hypertension; spontaneous labor.","Penicillin (rash)","No oxytocin running. 6 cm, station -1. No opioids or magnesium given.")
-A.a8h=s([A.Pg],t.J)
+A.a8g=s([A.Pg],t.J)
 A.c6H=new B.y("Hemoglobin","12.4","g/dL","11.0-14.0","")
 A.c81=new B.y("Platelets","182","\xd710\xb3/\xb5L","150-400","")
 A.cRg=s([A.c6H,A.c81],t.u)
@@ -215669,7 +215669,7 @@ A.bm5=new B.d("c3_eval",A.z,"Fifteen minutes on, the tracing has not changed.","
 A.cWT=s([A.btv,A.bgD,A.blY,A.bfQ,A.bkN,A.bm5],t.S)
 A.cEV=s(["Explain simply and calmly: the baby's heart pattern shows stress, and the team is preparing to deliver quickly.","After the birth, offer a debrief so she can ask what happened."],t.s)
 A.h_a=new B.a4("Ms. Chen, 6 cm, has a Category III tracing.","G1 at 41 weeks with gestational hypertension; no oxytocin, opioids or magnesium.","Absent variability with recurrent late decelerations for 30 minutes, not resolved with position and an IV bolus.","Please come now to evaluate for expedited birth; anesthesia and the neonatal team have been called.")
-A.j1R=new B.a8("labor_fhr_cat3","A flat line with late decelerations","At 41 weeks, the tracing shows recurrent late decelerations and absent variability.",A.jye,A.a8h,A.cRg,A.fu2,A.cWT,A.cEV,A.h_a)
+A.j1R=new B.a8("labor_fhr_cat3","A flat line with late decelerations","At 41 weeks, the tracing shows recurrent late decelerations and absent variability.",A.jye,A.a8g,A.cRg,A.fu2,A.cWT,A.cEV,A.h_a)
 A.dp8=s([A.j5d,A.j4D,A.j1R],t.h)
 A.et4=new B.b8("labor_fhr","Fetal Heart Rate Patterns","Electronic fetal monitoring: baseline, variability, decelerations and the three categories","Read the strip and name its category: benign early decelerations, fetal tachycardia from maternal fever, and a Category III tracing.","Fetal Heart Rate Patterns",A.dRN,A.dgi,B.axT(),A.hY,A.dp8,u.s,"2026-12-13")
 A.h5z=new B.ax("Tocolytic \xb7 relaxes the uterus",139,"laborTocolytic")
@@ -215759,11 +215759,11 @@ A.bek=new B.d("ol_eval",A.z,"","Which finding shows the resuscitation worked?","
 A.dax=s([A.bbs,A.btg,A.bes,A.b5M,A.bqM,A.bek],t.S)
 A.dH1=s(["The medicine making your contractions has been stopped to give the baby more rest between them.","Lying on your side helps blood flow to the baby."],t.s)
 A.fYY=new B.a4("Ms. Abernathy, on an oxytocin induction, had recurrent late decelerations.","G1 at 41 weeks; oxytocin 8 milliunits/min; supine.","Category II with moderate variability; oxytocin stopped, lateral position, 500 mL bolus; tracing now Category I.","Please evaluate and give a restart order at a lower rate when you are ready.")
-A.j5n=new B.a8("labor_oxy_late","Late decelerations during an induction","Two hours into an oxytocin induction, the strip shows recurrent late decelerations.",A.jzd,A.d_R,A.a8A,A.ftB,A.dax,A.dH1,A.fYY)
+A.j5n=new B.a8("labor_oxy_late","Late decelerations during an induction","Two hours into an oxytocin induction, the strip shows recurrent late decelerations.",A.jzd,A.d_R,A.a8z,A.ftB,A.dax,A.dH1,A.fYY)
 A.jyd=new B.a9("Sofia Petrakis",28,"Female","G2 P1 at 39 weeks; oxytocin augmentation for slow progress.","No known drug allergies","Oxytocin at 14 milliunits/min. 5 cm, 80%, station -1.")
 A.a4_=new B.er("maternal HR > 120/min")
-A.a8b=s([A.a4_],t.o)
-A.e89=new B.t("Terbutaline","0.25 mg","subcut","once as needed for tachysystole with a Category II or III tracing","",A.a8b,!0,"")
+A.a8a=s([A.a4_],t.o)
+A.e89=new B.t("Terbutaline","0.25 mg","subcut","once as needed for tachysystole with a Category II or III tracing","",A.a8a,!0,"")
 A.cfa=s([A.afD,A.e89],t.J)
 A.a5Y=new B.y("Hemoglobin","11.9","g/dL","11.0-14.0","")
 A.cb3=s([A.a5Y],t.u)
@@ -215904,7 +215904,7 @@ A.eRS=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null
 A.egq=new B.o("Uterine rupture tears the uterine wall, usually at an old cesarean scar. Signs: sudden severe pain, the presenting part moving back up (loss of station), an abnormal fetal heart rate, and maternal shock. It needs an emergency cesarean.",A.h87,A.eRS,"Uterine rupture: loss of station, fetal bradycardia")
 A.d9H=s([A.erA,A.erd,A.ekd,A.eqU,A.egq],t._)
 A.jy4=new B.a9("Imani Brooks",22,"Female","G2 P1 at 36 weeks; known footling breech; in early labor awaiting a cesarean.","No known drug allergies","Gush of fluid a moment ago. Presenting part high.")
-A.ebV=new B.t("Terbutaline","0.25 mg","subcut","once as needed to reduce contractions in an obstetric emergency","",A.a8b,!0,"")
+A.ebV=new B.t("Terbutaline","0.25 mg","subcut","once as needed to reduce contractions in an obstetric emergency","",A.a8a,!0,"")
 A.cW1=s([A.ebV],t.J)
 A.c_N=new B.y("Hemoglobin","11.6","g/dL","11.0-14.0","")
 A.cHx=s([A.c_N],t.u)
@@ -215953,7 +215953,7 @@ A.h2e=new B.a4("Ms. Brooks, 36 weeks, footling breech, has a cord prolapse; FHR 
 A.j4P=new B.a8("labor_cord_prolapse","Breech, membranes rupture, the heart rate falls","A client with a breech baby in early preterm labor feels a gush; the fetal heart rate drops to the 70s.",A.jy4,A.cW1,A.cHx,A.ftQ,A.cc6,A.cOx,A.h2e)
 A.jxn=new B.a9("Tamara Wright",34,"Female",u.n8,"No known drug allergies","Second stage 2 hours. Epidural in place. Provider at the perineum.")
 A.ecy=new B.t("Oxytocin","10 units","IM (or IV infusion per protocol)","once after the birth of the baby","",A.m,!0,"")
-A.a82=s([A.ecy],t.J)
+A.a81=s([A.ecy],t.J)
 A.c7m=new B.y("Glucose (capillary)","104","mg/dL","70-110 in labor","")
 A.dlu=s([A.c7m],t.u)
 A.dYq=s(["Head delivered, then retracted against the perineum","Gentle downward guidance does not deliver the anterior shoulder"],t.s)
@@ -216004,7 +216004,7 @@ A.b8e=new B.d("sd_eval",A.z,"","Which newborn finding needs reporting?","One arm
 A.dYI=s([A.b8K,A.aZt,A.b4a,A.bge,A.bhO,A.b8e],t.S)
 A.dH0=s(["Explain what happened and why the team held her legs and pressed above her pubic bone.","Teach gentle handling of the baby's affected arm if a brachial plexus injury is suspected, and follow-up."],t.s)
 A.h1G=new B.a4("Ms. Wright had a shoulder dystocia; head-to-body interval noted.",u.n8,"Resolved with McRoberts and suprapubic pressure; no fundal pressure; baby cried after stimulation.","Newborn assessment for brachial plexus injury and clavicle fracture; watch the mother for hemorrhage.")
-A.j5M=new B.a8("labor_shoulder_dystocia","The head is born, then pulls back","A client with gestational diabetes and a large baby: the head delivers, but the shoulders do not.",A.jxn,A.a82,A.dlu,A.fvl,A.dYI,A.dH0,A.h1G)
+A.j5M=new B.a8("labor_shoulder_dystocia","The head is born, then pulls back","A client with gestational diabetes and a large baby: the head delivers, but the shoulders do not.",A.jxn,A.a81,A.dlu,A.fvl,A.dYI,A.dH0,A.h1G)
 A.jzh=new B.a9("Grace Okonkwo",32,"Female","G2 P1 at 39 weeks; one previous low transverse cesarean; trial of labor after cesarean (TOLAC).","No known drug allergies","Oxytocin augmentation at 6 milliunits/min. Was 7 cm, station +1, 30 minutes ago.")
 A.cL8=s([A.a43],t.o)
 A.e71=new B.t("Oxytocin","30 units in 500 mL LR, titrated per protocol","IV piggyback on a pump","continuous","",A.cL8,!0,"High-alert medication")
@@ -216335,8 +216335,8 @@ A.dA5=s([A.eko,A.eq3,A.el7,A.em6,A.egT,A.eki,A.efM,A.epw],t._)
 A.jAz=new B.a9("Aisha Rahman",29,"Female","G1 P1. Induced labor of 19 hours with oxytocin; vaginal birth of a 9 lb 6 oz (4,250 g) baby 45 minutes ago. Placenta delivered intact. Moderate persistent asthma (daily inhaled steroid, last flare 3 months ago). Blood pressure normal throughout pregnancy and labor.","No known drug allergies","Voided 20 minutes ago. Pad saturated in 15 minutes with clots. Fundus boggy, 2 fingerbreadths above the umbilicus, midline. Says she feels lightheaded. Cumulative weighed blood loss so far 1,050 mL. One 18-gauge IV.")
 A.e30=new B.t("Oxytocin","30 units in 500 mL LR","IV","titrate per hemorrhage order set; never as an undiluted bolus","Now",A.m,!0,"")
 A.bSt=new B.er("BP \u2265 140/90")
-A.a7H=s([A.bSt],t.o)
-A.e7d=new B.t("Methylergonovine","0.2 mg","IM","once; may repeat every 2 to 4 hours","If atony persists",A.a7H,!0,"")
+A.a7G=s([A.bSt],t.o)
+A.e7d=new B.t("Methylergonovine","0.2 mg","IM","once; may repeat every 2 to 4 hours","If atony persists",A.a7G,!0,"")
 A.e64=new B.t("Carboprost","250 mcg","IM","every 15 to 90 minutes, maximum 8 doses","If atony persists",A.m,!0,"Order set item; review contraindications")
 A.e8s=new B.t("Tranexamic acid","1 g","IV","over 10 minutes, within 3 hours of birth; may repeat once","Per hemorrhage protocol",A.m,!0,"")
 A.dh8=s([A.e30,A.e7d,A.e64,A.e8s],t.J)
@@ -216399,7 +216399,7 @@ A.h0k=new B.a4("Ms. Rahman had a postpartum hemorrhage from atony: 1,150 mL cumu
 A.j6_=new B.a8("pp_atony","Soft uterus, soaked pads","Forty-five minutes after the birth of a large baby, her pad is soaked and the fundus is boggy. She has asthma.",A.jAz,A.dh8,A.doV,A.fvL,A.dwv,A.cEo,A.h0k)
 A.jAH=new B.a9("Laura Simmons",31,"Female","G2 P2. Forceps-assisted vaginal birth 1 hour ago after a 2-hour labor; 3,900 g baby. Gestational hypertension (BP 146/94 in labor, no severe features).","Penicillin (rash)","Fundus firm, midline, at the umbilicus. Steady trickle of bright red blood that does not slow with massage. Bladder empty (voided 30 minutes ago). Weighed loss 650 mL.")
 A.e7Y=new B.t("Oxytocin","30 units in 500 mL LR","IV","postpartum infusion per order set","Running",A.m,!0,"")
-A.ecf=new B.t("Methylergonovine","0.2 mg","IM","once if atony persists","Order set",A.a7H,!0,"")
+A.ecf=new B.t("Methylergonovine","0.2 mg","IM","once if atony persists","Order set",A.a7G,!0,"")
 A.ciI=s([A.e7Y,A.ecf,A.afO],t.J)
 A.c3H=new B.y("Hemoglobin","11.4","g/dL","11.0-15.0","")
 A.cvZ=s([A.c3H,A.a69],t.u)
@@ -219188,12 +219188,12 @@ A.iiB=new B.a("Mr. Kim's pain of 7 out of 10",A.h,"Real and to be treated soon, 
 A.iJA=new B.a("Mr. Silva's questions about returning to work",A.c,"A psychosocial and teaching need in a stable client; it can wait.",!1,null,A.a)
 A.cMg=s([A.isf,A.iiB,A.iJA],t.R)
 A.bgZ=new B.d("postop_cues",A.C,"","Which report findings are the most urgent cues?","Look for airway and circulation, and for change.",A.a,A.cMg,"ABC & Safety First")
-A.a7O=s([A.RT,A.RS,A.RX,A.S_],t.c)
-A.fIV=new B.dj(A.bK,A.a7O,A.br,0,A.f9,"Airway, then circulation, then pain, then teaching")
+A.a7N=s([A.RT,A.RS,A.RX,A.S_],t.c)
+A.fIV=new B.dj(A.bK,A.a7N,A.br,0,A.f9,"Airway, then circulation, then pain, then teaching")
 A.f10=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIV,null,null,null,null,null)
 A.fnp=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.f10,"")
 A.i4M=new B.a("Ms. Moreau: stridor after thyroidectomy is an actual airway problem",A.d,"Airway outranks circulation: a hematoma or swelling can close her airway within minutes.",!1,null,A.fnp)
-A.fJ0=new B.dj(A.bK,A.a7O,A.br,0,A.dZ,"")
+A.fJ0=new B.dj(A.bK,A.a7N,A.br,0,A.dZ,"")
 A.f3H=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fJ0,null,null,null,null,null)
 A.ffD=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.f3H,"")
 A.hQx=new B.a("Mrs. Novak: she is bleeding and her BP is falling",A.h,"A very close second and she needs someone now, but the narrowing airway comes first.",!1,null,A.ffD)
@@ -219293,12 +219293,12 @@ A.ix_=new B.a("All four are equal: answer them in the order the lights came on",
 A.hIB=new B.a("Pain is a physiological need, so Ms. Diaz is as urgent as Mrs. Holloway",A.h,"Pain is physiological, but it does not outrank failing oxygenation.",!1,null,A.a)
 A.ckH=s([A.hHF,A.ix_,A.hIB],t.R)
 A.bo3=new B.d("call_analyze",A.E,"","Where does each need sit on Maslow's hierarchy?","Oxygen, a fall, a dose, comfort.",A.a,A.ckH,"Maslow & Nursing Process")
-A.a85=s([A.apu,A.apC,A.apv,A.RU],t.c)
-A.fIJ=new B.dj(A.bK,A.a85,A.br,0,A.i4,"Breathing, then safety, then the timed dose, then comfort")
+A.a84=s([A.apu,A.apC,A.apv,A.RU],t.c)
+A.fIJ=new B.dj(A.bK,A.a84,A.br,0,A.i4,"Breathing, then safety, then the timed dose, then comfort")
 A.f7l=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIJ,null,null,null,null,null)
 A.fp9=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.f7l,"")
 A.igI=new B.a("Go to Mrs. Holloway, and send the UAP to Mr. Ward right now to help him to the bathroom safely",A.d,"The unstable client gets the nurse; the safety need gets help at once from someone who can do it.",!1,null,A.fp9)
-A.fIm=new B.dj(A.bK,A.a85,A.br,0,null,"")
+A.fIm=new B.dj(A.bK,A.a84,A.br,0,null,"")
 A.f39=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIm,null,null,null,null,null)
 A.fba=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.f39,"")
 A.iYU=new B.a("Help Mr. Ward first, then go to Mrs. Holloway",A.h,"Preventing the fall matters, but the UAP can do it while you go to the client who is deteriorating.",!1,null,A.fba)
@@ -219357,12 +219357,12 @@ A.if1=new B.a("Mr. Burke's shower before visitors",A.c,"A routine hygiene and es
 A.d2X=s([A.iqB,A.ifJ,A.if1],t.R)
 A.b88=new B.d("maslow_cues",A.C,"","Which findings need action soonest?","A falling sugar and a stated plan with the means at hand.",A.a,A.d2X,"Maslow & Nursing Process")
 A.apD=new B.c3("TB",A.ct,!1,null,4)
-A.a7E=s([A.apz,A.RZ,A.apt,A.apD],t.c)
-A.fIq=new B.dj(A.bK,A.a7E,A.br,0,A.dA,u.ns)
+A.a7D=s([A.apz,A.RZ,A.apt,A.apD],t.c)
+A.fIq=new B.dj(A.bK,A.a7D,A.br,0,A.dA,u.ns)
 A.eYu=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIq,null,null,null,null,null)
 A.flG=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.eYu,"")
 A.hsS=new B.a("Treat Mr. Ortiz's low sugar now, and ask the charge nurse to have someone stay with Mr. Lewis and secure his bag until you get there",A.d,"Hypoglycemia is the acute physiological threat and takes minutes to treat; a client with a plan and the means is never left alone.",!1,null,A.flG)
-A.fIE=new B.dj(A.bK,A.a7E,A.br,0,null,"")
+A.fIE=new B.dj(A.bK,A.a7D,A.br,0,null,"")
 A.eUb=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIE,null,null,null,null,null)
 A.fr2=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.eUb,"")
 A.iAm=new B.a("Go to Mr. Lewis first and stay with him",A.h,"His safety is urgent, but a glucose of 54 mg/dL can fall into a seizure; someone else can stay with him while you treat it.",!1,null,A.fr2)
@@ -219638,8 +219638,8 @@ A.j_s=new B.a("Mr. Okafor: pain of 6 of 10 after his hip replacement",A.h,"Real 
 A.hT9=new B.a("Mr. Haddad: a glucose of 168 mg/dL",A.c,"Above target but stable and without symptoms; it is not the urgent cue.",!1,null,A.a)
 A.cJG=s([A.hUG,A.j_s,A.hT9],t.R)
 A.b7H=new B.d("four_cues",A.C,"","Which report finding is the most urgent cue?","New, and threatening circulation.",A.a,A.cJG,"Who Do You See First?")
-A.a89=s([A.apw,A.apA,A.apy,A.aps],t.c)
-A.fIn=new B.dj(A.bK,A.a89,A.br,0,A.dZ,"Chest pain, then post-op pain, then the stable clients")
+A.a88=s([A.apw,A.apA,A.apy,A.aps],t.c)
+A.fIn=new B.dj(A.bK,A.a88,A.br,0,A.dZ,"Chest pain, then post-op pain, then the stable clients")
 A.eTB=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIn,null,null,null,null,null)
 A.fk8=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.eTB,"")
 A.irL=new B.a("Ms. Lindqvist",A.d,"The only unstable client: possible ACS needs an ECG within 10 minutes of the pain being reported.",!1,null,A.fk8)
@@ -219666,7 +219666,7 @@ A.hMb=new B.a("Leave everything until Ms. Lindqvist goes to the cardiac unit",A.
 A.dBA=s([A.iaj,A.iiL,A.hMb],t.R)
 A.b5i=new B.d("four_plan",A.F,"","While you are with Ms. Lindqvist, what is the plan for the other three?","A timed analgesic, a breakfast, a noon ride.",A.a,A.dBA,"Who Do You See First?")
 A.d5Y=s(["Chest pain 2 of 10","Color better"],t.s)
-A.fIp=new B.dj(A.bK,A.a89,A.br,0,null,"Better, but still the priority until ACS is ruled out")
+A.fIp=new B.dj(A.bK,A.a88,A.br,0,null,"Better, but still the priority until ACS is ruled out")
 A.eZM=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIp,null,null,null,null,null)
 A.foI=new B.k(92,130,80,95,18,null,null,null,null,null,A.d5Y,A.eZM,"Pain easing; color improving.")
 A.i9r=new B.a("Pain easing with better vital signs, but she stays a priority: repeat ECGs and serial troponins per protocol, continuous monitoring, and report any return of pain",A.d,"Relief with nitroglycerin does not rule out ACS; serial testing does.",!1,null,A.a)
@@ -222381,8 +222381,8 @@ A.f3O=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null
 A.enZ=new B.o("Airborne particles are tiny, dried droplet nuclei. They stay suspended for a long time and ride air currents, so they can reach people across the room, in the hallway, or after the client has left.",A.h9W,A.f3O,"Tiny particles drift on the air")
 A.eIr={aiir:0,vent:1,door:2}
 A.hc6=new B.q(A.eIr,3,t.M)
-A.a7Y=s([A.eH],t.vt)
-A.bZH=new B.cT(A.bW,A.uj,A.a7Y,A.mA,!0,!0,!1,!1,0,A.bn,A.bo,A.X,1,"AIIR: negative pressure, door closed, N95")
+A.a7X=s([A.eH],t.vt)
+A.bZH=new B.cT(A.bW,A.uj,A.a7X,A.mA,!0,!0,!1,!1,0,A.bn,A.bo,A.X,1,"AIIR: negative pressure, door closed, N95")
 A.E1=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.bZH,null)
 A.eox=new B.o("An airborne infection isolation room keeps them in: negative pressure pulls air in under the door and out through a filtered exhaust, many times an hour. It only works with the door closed; check the pressure monitor every shift.",A.hc6,A.E1,"Negative pressure, door closed")
 A.eGd={mask:0,nurse:1}
@@ -223443,7 +223443,7 @@ A.DW=new B.c(0,24)
 A.aF0=new B.dP(3,A.c8,A.kt,A.DW,38)
 A.aET=new B.dP(8,A.c8,A.jA,A.Qi,46)
 A.cXs=s([A.aEF,A.aF0,A.aET],t.sq)
-A.e0B=new B.bw([0,A.a8I,1,A.dEZ,2,A.cu1,3,A.dw2,4,A.cgq,6,A.cCi,8,A.cjz,9,A.cmo,12,A.cL_,16,A.cKA,24,A.cXs],B.a0("bw<A,X<dP>>"))
+A.e0B=new B.bw([0,A.a8H,1,A.dEZ,2,A.cu1,3,A.dw2,4,A.cgq,6,A.cCi,8,A.cjz,9,A.cmo,12,A.cL_,16,A.cKA,24,A.cXs],B.a0("bw<A,X<dP>>"))
 A.kW=new B.R(4294968065)
 A.V4=new B.bO(A.kW,!1,!1,!0,!1,A.aJ)
 A.jQ=new B.R(4294968066)
@@ -223650,7 +223650,7 @@ A.dxS=s([A.hoJ,A.isl,A.htX],t.R)
 A.aZP=new B.d("avb_prioritize",A.I,"","What is the most important risk to plan for?","What could this rhythm turn into?",A.a,A.dxS,null)
 A.i2o=new B.a("Hold both verapamil and metoprolol, keep her in bed with the call light, start cardiac monitoring per policy, notify the prescriber now, and document readings and held doses",A.d,"This follows both orders and treats a symptomatic conduction problem as urgent. The prescriber decides on the regimen; policy decides the monitoring.",!1,null,A.a)
 A.bCy=new B.aW(40,1,0.34,1,0.28,0.048,!1,!1,0)
-A.fmC=new B.k(40,94,56,null,null,null,null,A.bCy,null,null,A.a7w,null,"Metoprolol is given. Her rate slows further and she becomes dizzy sitting up.")
+A.fmC=new B.k(40,94,56,null,null,null,null,A.bCy,null,null,A.a7v,null,"Metoprolol is given. Her rate slows further and she becomes dizzy sitting up.")
 A.iAY=new B.a("Hold verapamil but give metoprolol, since only verapamil causes heart block",A.c,"Metoprolol also slows AV conduction, and its own order holds for HR < 55/min.",!0,null,A.fmC)
 A.ifU=new B.a("Hold both and recheck at the next scheduled vital signs without calling anyone",A.h,"The holds are correct, but a new AV block with symptoms must be reported now, not discovered later.",!1,null,A.a)
 A.bDg=new B.aW(38,1,0.36,1,0.28,0.048,!1,!1,0)
@@ -223697,7 +223697,7 @@ A.bbG=new B.d("dilt_before",A.C,"The IV diltiazem bolus is ready to give.","What
 A.a9t=s(["Palpitations easing"],t.s)
 A.fo6=new B.k(112,116,70,null,null,null,null,A.a1z,null,null,A.a9t,A.Ep,"The ventricular rate slows over the next minutes and the palpitations ease.")
 A.hMZ=new B.a("Diltiazem 20 mg IV over 2 minutes as ordered, watching the monitor and rechecking BP frequently afterwards",A.d,"Given as ordered, with the rate and pressure watched closely while the effect builds over the next minutes.",!0,null,A.fo6)
-A.fjT=new B.k(96,88,52,null,null,null,null,A.KO,null,null,A.a7L,A.Ep,"The rapid push brings a sudden fall in pressure and he feels lightheaded.")
+A.fjT=new B.k(96,88,52,null,null,null,null,A.KO,null,null,A.a7K,A.Ep,"The rapid push brings a sudden fall in pressure and he feels lightheaded.")
 A.i2A=new B.a("Push it rapidly over 10 seconds to slow the rate faster",A.c,"Faster than ordered raises the risk of sudden hypotension and bradycardia. Give it over the prescribed 2 minutes.",!0,null,A.fjT)
 A.i99=new B.a("Mix it into a 100 mL bag and run it over an hour instead",A.c,"Changing the route and rate of a prescribed bolus is outside the order and delays rate control.",!0,null,A.a)
 A.cR9=s([A.hMZ,A.i2A,A.i99],t.R)
@@ -223971,7 +223971,7 @@ A.cWK=s(["Report sudden chest pain or breathlessness at once: a pneumothorax can
 A.fYG=new B.a4("Mr. Delgado had a right pneumothorax after a coughing fit that progressed to tension: BP 82/50, HR 138, SpO\u2082 79%.","58-year-old with severe bullous COPD admitted with an exacerbation; SpO\u2082 target 88-92%.","Needle decompression, then a right chest tube to water seal. Now BP 118/72, HR 102, SpO\u2082 90% on 2 L/min, tidaling present.","Please review the post-insertion chest x-ray and the suction order; I will monitor the drainage system and vital signs closely.")
 A.j2F=new B.a8("tension_pneumothorax","Sudden chest pain after a coughing fit","A client with bullous COPD; a pneumothorax that turns to tension.",A.jxP,A.caF,A.a9z,A.fw_,A.dnT,A.cWK,A.fYG)
 A.dPk=s([A.j1x,A.j2F],t.h)
-A.ag8=new B.b8("resp_emergencies","PE and Pneumothorax","Oxygen, anticoagulation and chest decompression","Dead space from a pulmonary embolism and a collapsed lung that turns to tension, with two emergencies on a respiratory unit.","Pneumonia",A.a7G,A.cdq,B.cMy(),A.ac,A.dPk,"CHEST VTE guidance; ATLS-based teaching on tension pneumothorax; US FDA prescribing information (heparin, enoxaparin)","2026-12-11")
+A.ag8=new B.b8("resp_emergencies","PE and Pneumothorax","Oxygen, anticoagulation and chest decompression","Dead space from a pulmonary embolism and a collapsed lung that turns to tension, with two emergencies on a respiratory unit.","Pneumonia",A.a7F,A.cdq,B.cMy(),A.ac,A.dPk,"CHEST VTE guidance; ATLS-based teaching on tension pneumothorax; US FDA prescribing information (heparin, enoxaparin)","2026-12-11")
 A.dnJ=s([A.ag8],t.e)
 A.e0T=new B.aS(A.ezI,[A.dnJ],t.CB)
 A.eyd={"Peptic Ulcer Disease":0}
@@ -225257,7 +225257,7 @@ A.ej7=new B.o("Turning to the left side, or a wedge under the right hip for a le
 A.egE=new B.o("If the umbilical cord slips below the presenting part, each contraction squeezes it and the fetal heart rate falls. The goal is to take the weight of the baby off the cord.",A.k5,A.ahW,"Cord prolapse: the cord is compressed")
 A.esH=new B.o("Knee-chest, or a steep Trendelenburg, uses gravity to move the presenting part up and off the cord. A gloved hand in the vagina holds it off until an emergency birth, usually by cesarean.",A.k5,A.akx,"Knee-chest: gravity lifts the baby off the cord")
 A.dhr=s([A.ep7,A.ej7,A.egE,A.esH],t._)
-A.afY=new B.b8("positioning_pregnancy","Pregnancy Positions","Positioning: left lateral, knee-chest and Trendelenburg","Supine hypotension in late pregnancy and umbilical cord prolapse: moving the uterus and the baby off the vessels and the cord.","Surgical & Emergency Positions",A.cFr,A.dhr,B.Go(),A.ac,A.a8T,u.J,"2026-12-12")
+A.afY=new B.b8("positioning_pregnancy","Pregnancy Positions","Positioning: left lateral, knee-chest and Trendelenburg","Supine hypotension in late pregnancy and umbilical cord prolapse: moving the uterus and the baby off the vessels and the cord.","Surgical & Emergency Positions",A.cFr,A.dhr,B.Go(),A.ac,A.a8S,u.J,"2026-12-12")
 A.diI=s([A.etZ,A.afY],t.e)
 A.e2h=new B.aS(A.eF1,[A.dHS,A.diI],t.CB)
 A.eA9={"Danger Signs to Report":0}
@@ -225513,7 +225513,7 @@ A.bpo=new B.d("pb_eval",A.z,"","The placenta delivers. Which finding shows the m
 A.cDa=s([A.btY,A.b_T,A.bsE,A.btZ,A.b1B,A.bpo],t.S)
 A.d1a=s(["With fast labors before, come in early: at the first regular contractions.","Skin-to-skin keeps the baby warm and helps the uterus contract."],t.s)
 A.fZr=new B.a4("Ms. Delgado had a precipitous vaginal birth attended by the nurse.","G4 P3 at 39 weeks with a history of rapid labors.","Controlled birth of the head; loose nuchal cord reduced; baby crying, skin-to-skin; placenta delivered; fundus firm after oxytocin.","Please examine for lacerations and complete the delivery record.")
-A.j4R=new B.a8("labor_precipitous","The baby is coming, and the provider is not here","A fourth-time mother says she has to push; the head is crowning and the nurse is alone.",A.jzl,A.a82,A.a8q,A.fuJ,A.cDa,A.d1a,A.fZr)
+A.j4R=new B.a8("labor_precipitous","The baby is coming, and the provider is not here","A fourth-time mother says she has to push; the head is crowning and the nurse is alone.",A.jzl,A.a81,A.a8p,A.fuJ,A.cDa,A.d1a,A.fZr)
 A.jAD=new B.a9("Aisha Rahman",29,"Female","G1 P0 at 41 weeks 4 days; spontaneous labor.","No known drug allergies","8 cm, station +1. Spontaneous rupture of membranes just now.")
 A.c2x=new B.y("Hemoglobin","12.3","g/dL","11.0-14.0","")
 A.cT9=s([A.c2x],t.u)
@@ -225561,7 +225561,7 @@ A.b8S=new B.d("mc_eval",A.z,"","In a different birth, the baby is vigorous throu
 A.d0d=s([A.brj,A.b_7,A.bgd,A.b12,A.bpk,A.b8S],t.S)
 A.cVl=s(["Green fluid means the baby passed its first stool; a newborn team will be at the birth just in case.","If the baby is breathing well, the baby stays on your chest."],t.s)
 A.fYg=new B.a4("Ms. Rahman, 41 weeks, has thick meconium-stained fluid.","G1, spontaneous labor; 8 cm, +1; Category I tracing.","Newborn team present; baby born apneic, responded to ventilation.","Monitor the newborn for meconium aspiration syndrome; pediatric follow-up.")
-A.j1O=new B.a8("labor_meconium","Thick green fluid at 41 weeks","Membranes rupture with thick meconium-stained fluid; the nurse plans for the birth.",A.jAD,A.a8h,A.cT9,A.fvJ,A.d0d,A.cVl,A.fYg)
+A.j1O=new B.a8("labor_meconium","Thick green fluid at 41 weeks","Membranes rupture with thick meconium-stained fluid; the nurse plans for the birth.",A.jAD,A.a8g,A.cT9,A.fvJ,A.d0d,A.cVl,A.fYg)
 A.dpV=s([A.j3R,A.j4R,A.j1O],t.h)
 A.ets=new B.b8("labor_birth","Epidural & Birth Care","Epidural safety, precipitous birth and meconium at birth","Hypotension after an epidural, a precipitous birth with the nurse alone, and a baby born through meconium-stained fluid.","Stages of Labor",A.dUW,A.dsb,B.axT(),A.hY,A.dpV,u.s,"2026-12-13")
 A.dip=s([A.ets],t.e)
@@ -226749,8 +226749,8 @@ A.apq=new B.c3("V4",A.f9,!1,A.GJ,0)
 A.fIe=new B.c3("V5",A.dZ,!1,A.lg,0)
 A.fI7=new B.c3("V6",A.dA,!1,A.lg,0)
 A.fHP=new B.c3("V7",A.f9,!1,A.lg,0)
-A.a8V=s([A.RW,A.apo,A.fHV,A.apq,A.fIe,A.fI7,A.fHP],t.c)
-A.fID=new B.dj(A.o0,A.a8V,A.br,0,null,"")
+A.a8U=s([A.RW,A.apo,A.fHV,A.apq,A.fIe,A.fI7,A.fHP],t.c)
+A.fID=new B.dj(A.o0,A.a8U,A.br,0,null,"")
 A.ak3=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fID,null,null,null,null,null)
 A.ef8=new B.o("In a mass casualty incident, triage aims for the greatest good for the greatest number. START begins by asking everyone who can walk to move to one area: they are green, the walking wounded.",A.h8T,A.ak3,"START: the walking wounded are green")
 A.ez4={red:0,yellow:1,black:2}
@@ -226765,8 +226765,8 @@ A.dkb=s([A.eaH,A.e3W],t.J)
 A.dru=s([A.a63,A.jh],t.u)
 A.cRj=s(["Sudden breathlessness","New confusion","Anxious"],t.s)
 A.fHx=new B.c3("DK",A.i4,!0,null,0)
-A.a8_=s([A.fHx],t.c)
-A.fIB=new B.dj(A.bK,A.a8_,A.br,0,A.i4,"Sudden breathlessness with a pulse")
+A.a7Z=s([A.fHx],t.c)
+A.fIB=new B.dj(A.bK,A.a7Z,A.br,0,A.i4,"Sudden breathlessness with a pulse")
 A.f96=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIB,null,null,null,null,null)
 A.fsP=new B.a7(132,104,66,87,32,99,null,A.nk,"Sinus tachycardia",!1,A.cRj,A.f96)
 A.ix5=new B.a("HR 132, RR 32, SpO\u2082 87% and new confusion",A.d,"Each one meets common teaching criteria (HR over 130, RR over 28, SpO\u2082 under 90%, acute mental status change); together they are a client deteriorating fast.",!1,null,A.a)
@@ -226804,7 +226804,7 @@ A.iBz=new B.a("Give two rescue breaths and reassess for a full minute",A.c,"Adul
 A.cvm=s([A.hHY,A.i1D,A.iBz],t.R)
 A.bbv=new B.d("rrt_code",A.x,"As the team arrives she slumps, unresponsive. No breathing, only an occasional gasp. No carotid pulse. The monitor shows ventricular fibrillation.","What does the nurse do?","Act first: compressions, then the shock.",A.fpC,A.cvm,"ABC & Safety First")
 A.dFF=s(["Pulse present","Being ventilated","Not yet awake"],t.s)
-A.fIy=new B.dj(A.bK,A.a8_,A.br,0,null,"Return of spontaneous circulation")
+A.fIy=new B.dj(A.bK,A.a7Z,A.br,0,null,"Return of spontaneous circulation")
 A.eZi=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIy,null,null,null,null,null)
 A.fkX=new B.k(118,92,58,92,14,null,null,A.eh,"Sinus tachycardia",null,A.dFF,A.eZi,"A pulse is back with an organized rhythm.")
 A.hIo=new B.a("A palpable pulse with BP 92/58 and an organized rhythm: return of spontaneous circulation; the team secures the airway, supports BP and oxygenation, treats the cause and transfers her to intensive care",A.d,"ROSC is confirmed by pulse, pressure and rhythm; post-arrest care and the cause (likely a massive PE) come next.",!1,null,A.a)
@@ -226851,7 +226851,7 @@ A.hIq=new B.a("Tag him yellow: his breathing rate is under 30",A.c,"Perfusion is
 A.hFm=new B.a("Stay with him and start IV fluids",A.c,"Treatment beyond bleeding control waits until everyone has been triaged.",!1,null,A.a)
 A.dQn=s([A.iEd,A.hIq,A.hFm],t.R)
 A.b0S=new B.d("start_v5",A.x,"Victim 5 breathes 24 a minute, has no radial pulse, and blood is soaking through his trouser leg from the thigh.","What does the nurse do for Victim 5?","START allows only a few quick actions.",A.a,A.dQn,"ABC & Safety First")
-A.fIh=new B.dj(A.o0,A.a8V,A.br,0,null,"All seven tagged")
+A.fIh=new B.dj(A.o0,A.a8U,A.br,0,null,"All seven tagged")
 A.eUz=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.fIh,null,null,null,null,null)
 A.frH=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.eUz,"")
 A.hHG=new B.a("Victim 3 yellow (breathing under 30, perfusing, follows commands, cannot walk); Victim 6 red (cannot follow commands); Victim 7 red (breathes only after the airway is repositioned)",A.d,"Each follows START in order: walk, breathing, perfusion, mental status.",!1,null,A.frH)
@@ -227353,7 +227353,7 @@ A.ivV=new B.a("Yes, if the curtain is drawn and the beds are 3 feet apart",A.c,"
 A.iPN=new B.a("Yes, if the hip client has had a flu vaccine",A.h,"Vaccination lowers the risk but does not remove it; placement with an infected client is still avoided.",!1,null,A.a)
 A.da8=s([A.iom,A.ivV,A.iPN],t.R)
 A.bu8=new B.d("bed_flu",A.E,"An hour later a seventh client arrives with confirmed influenza A. The only open bed is beside a client recovering from a hip repair with no infection.","Can they share?","Infected beside uninfected.",A.a,A.da8,"Droplet Precautions")
-A.bYO=new B.cT(A.bW,A.uj,A.a7Y,null,!1,!0,!0,!1,0,A.bn,A.bo,A.X,1,"Moving to the AIIR")
+A.bYO=new B.cT(A.bW,A.uj,A.a7X,null,!1,!0,!0,!1,0,A.bn,A.bo,A.X,1,"Moving to the AIIR")
 A.f3Z=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.bYO,null)
 A.flo=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.f3Z,"")
 A.hHC=new B.a("He wears a surgical mask, the transporter wears an N95, the route avoids crowded areas, and the AIIR's negative pressure is checked before he arrives with the door closed behind him",A.d,"Source control for the client, respiratory protection for staff, and a working AIIR.",!1,null,A.a)
@@ -227556,8 +227556,8 @@ A.j6e=new B.a8("emerg_active_threat","An angry visitor, then an active threat: w
 A.jwI=new B.a9("Lucille Grant",70,"Female","Post-op day 2 after a colon resection. Walks with help. Room 404.","Latex (rash)",'At 1130 the unit phone rings; a muffled voice says "There is a bomb on your floor and it goes off at noon."')
 A.dDT=s(["Resting","Unaware of the call"],t.s)
 A.bIJ=new B.fH("LG",1,A.hC,!1,!1,0)
-A.a8w=s([A.bIJ],t._S)
-A.bJR=new B.cr(A.cV,null,0,0,!1,!1,!1,A.a8w,!1,!0,!0,!0,!0,!1,2,A.aL,!1,!1,!1,!1,10,6,!1,0,"A threatening call")
+A.a8v=s([A.bIJ],t._S)
+A.bJR=new B.cr(A.cV,null,0,0,!1,!1,!1,A.a8v,!1,!0,!0,!0,!0,!1,2,A.aL,!1,!1,!1,!1,10,6,!1,0,"A threatening call")
 A.f6_=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.bJR)
 A.ftM=new B.a7(84,126,74,97,16,98.8,null,A.d1,"Sinus rhythm",!1,A.dDT,A.f6_)
 A.hyS=new B.a("Stay calm and keep him talking; ask where and when, note his exact words, voice, accent and background noise on the bomb threat checklist, and signal a coworker to call the code from another phone",A.d,"Details from the call guide the search and the police; another line raises the alarm without losing the caller.",!1,null,A.a)
@@ -227570,7 +227570,7 @@ A.hQi=new B.a("An external disaster",A.h,"External plans are for casualties from
 A.im5=new B.a("No plan: wait for the police to decide",A.c,"The facility plan starts at once; police join it.",!1,null,A.a)
 A.d5s=s([A.hqc,A.hQi,A.im5],t.R)
 A.bhQ=new B.d("bt_kind",A.E,"","What kind of disaster plan does this start?","Where is the threat?",A.a,A.d5s,"Codes & Disaster Triage")
-A.bJW=new B.cr(A.cV,null,0,0,!0,!1,!1,A.a8w,!1,!0,!0,!0,!0,!1,2,A.aL,!1,!1,!1,!1,10,6,!1,0,"An unknown bag under the bed")
+A.bJW=new B.cr(A.cV,null,0,0,!0,!1,!1,A.a8v,!1,!0,!0,!0,!0,!1,2,A.aL,!1,!1,!1,!1,10,6,!1,0,"An unknown bag under the bed")
 A.f6Z=new B.h(75,0,0,1,0,0,!1,!1,0,0,A.i,0,0,0,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,A.bJW)
 A.fl3=new B.k(null,null,null,null,null,null,null,null,null,null,null,A.f6Z,"")
 A.iHw=new B.a("It belongs to no one, it is hidden under a bed, and it showed up after the call; wires, odors or stains would add to the concern",A.d,"An unattended, unexplained item in a threatened area is treated as suspicious.",!1,null,A.a)
@@ -227627,7 +227627,7 @@ A.ciP=s([A.iFd,A.iTF,A.hNA],t.R)
 A.bpv=new B.d("me_first",A.I,"","What comes first?","The client before the paperwork.",A.a,A.ciP,"Codes & Disaster Triage")
 A.cKC=s(["Sweaty","Shaky","Alert, can swallow"],t.s)
 A.fe9=new B.k(108,null,null,null,null,null,62,A.hq,null,null,A.cKC,null,"")
-A.fcO=new B.k(94,null,null,null,null,null,96,null,null,null,A.a7d,null,"Fifteen minutes later his glucose is back above 70.")
+A.fcO=new B.k(94,null,null,null,null,null,96,null,null,null,A.a7c,null,"Fifteen minutes later his glucose is back above 70.")
 A.ihd=new B.a("Give 15 g of fast-acting carbohydrate (4 oz of juice) per the hypoglycemia protocol, recheck in 15 minutes, repeat if still under 70, notify the provider and monitor through the insulin's action",A.d,"The rule of 15 treats mild hypoglycemia in an alert client; monitoring continues because the insulin is still acting.",!1,null,A.fcO)
 A.i2m=new B.a("Give a full breakfast tray and recheck at lunch",A.h,"Food helps, but fast-acting carbohydrate first and a recheck in 15 minutes.",!1,null,A.a)
 A.hMN=new B.a("Give nothing; it will correct on its own",A.c,"Untreated, his glucose will keep falling as the insulin peaks.",!1,null,A.a)
@@ -228481,7 +228481,7 @@ A.dis=s(["contract"],t.s)
 A.dMv=s(["statin"],t.s)
 A.e1g=new B.aS(A.eFh,[A.dLy,A.djQ,A.di1,A.deq,A.dzy,A.duD,A.dtL,A.dKe,A.dMx,A.dDm,A.dBy,A.dgc,A.dGM,A.dis,A.dMv],t.VJ)
 A.eJr={renal_aki:0,renal_urinary:1,renal_ckd:2,renal_dialysis:3,renal_electrolytes:4}
-A.P8=new B.aS(A.eJr,[A.a92,A.a7f,A.a76,A.a7W,A.a8D],B.a0("aS<l,X<i8>>"))
+A.P8=new B.aS(A.eJr,[A.a92,A.a7e,A.a75,A.a7V,A.a8C],B.a0("aS<l,X<i8>>"))
 A.ezi={Accelerations:0,"Early decelerations":1,"Late decelerations":2,"Variable decelerations":3,"Prolonged deceleration":4,"Minimal or absent variability":5,"Fetal tachycardia":6,"Fetal bradycardia":7,"Sinusoidal pattern":8,"Baseline with moderate variability":9,[u.G]:10,[u.AR]:11,"Bradycardia, absent variability":12}
 A.mJ=new B.Lo("Moderate (6 to 25 bpm)",2,"moderate")
 A.bLP=new B.lb(140,A.mJ,A.nb,!1,!1)
@@ -228628,7 +228628,7 @@ A.cfF=s([A.j7t],t.D)
 A.j6W=new B.bm("Braden Scale calculator","Score the six subscales and see the total, the risk band and the prevention each low score calls for.",A.C1,B.cOD(),!1)
 A.dwg=s([A.j6W],t.D)
 A.j7x=new B.bm("Wound measurement and the clock","Set length, width and depth, tap the clock for tunneling and undermining, and read the documentation line.",A.t9,B.cOE(),!1)
-A.a86=s([A.j7x],t.D)
+A.a85=s([A.j7x],t.D)
 A.bTK=new B.au(62787,"MaterialIcons",!1)
 A.Ga=new B.bm("Pose the patient: condition cards","Read the client's card, set the bed, body and legs, then check the position.",A.bTK,B.cLF(),!1)
 A.Gc=new B.bm("Which position? Quick-fire drill","A condition or procedure, four positions: pick the right one.",A.t3,B.cLD(),!1)
@@ -228783,7 +228783,7 @@ A.j6V=new B.bm("Skills Lab: applying soft wrist restraints","Put the steps of ap
 A.dA0=s([A.aw7,A.j6V],t.D)
 A.j6Z=new B.bm("Near miss or error?","Sort five events by type and decide the just culture response.",A.MT,B.cIo(),!1)
 A.dmE=s([A.j6Z,A.aw6],t.D)
-A.aeY=new B.aS(A.ezb,[A.cgK,A.dwZ,A.d8Z,A.dlG,A.dB6,A.dRK,A.dZo,A.dQ4,A.ccZ,A.dYd,A.dnq,A.ctS,A.dvl,A.dYg,A.dCj,A.dUs,A.cj7,A.cIB,A.dQa,A.cGi,A.dNG,A.dQU,A.a9i,A.a9i,A.dUx,A.dhN,A.d5d,A.dxm,A.dRs,A.coH,A.dAZ,A.cV4,A.cBj,A.dxH,A.dUC,A.cm8,A.cfF,A.dwg,A.a86,A.a86,A.cgJ,A.xg,A.xg,A.xg,A.xg,A.chD,A.xg,A.djo,A.ceC,A.a9H,A.a9H,A.dgn,A.cMp,A.cy0,A.cI8,A.dk5,A.ckB,A.cKq,A.cdo,A.drc,A.cga,A.dR1,A.cuU,A.dBF,A.d5A,A.do1,A.dNT,A.df4,A.dhS,A.cUb,A.cqC,A.dn1,A.cY9,A.dhB,A.dSB,A.dcx,A.d1b,A.drB,A.dg2,A.dJk,A.dEy,A.cAt,A.dux,A.dxy,A.cOi,A.cFE,A.cMJ,A.cJR,A.dvP,A.dw_,A.ckf,A.ddC,A.cbe,A.dZq,A.dg4,A.dwb,A.d0G,A.cop,A.cpY,A.czF,A.d9B,A.cj2,A.cTw,A.dA0,A.dmE],B.a0("aS<l,X<bm>>"))
+A.aeY=new B.aS(A.ezb,[A.cgK,A.dwZ,A.d8Z,A.dlG,A.dB6,A.dRK,A.dZo,A.dQ4,A.ccZ,A.dYd,A.dnq,A.ctS,A.dvl,A.dYg,A.dCj,A.dUs,A.cj7,A.cIB,A.dQa,A.cGi,A.dNG,A.dQU,A.a9i,A.a9i,A.dUx,A.dhN,A.d5d,A.dxm,A.dRs,A.coH,A.dAZ,A.cV4,A.cBj,A.dxH,A.dUC,A.cm8,A.cfF,A.dwg,A.a85,A.a85,A.cgJ,A.xg,A.xg,A.xg,A.xg,A.chD,A.xg,A.djo,A.ceC,A.a9H,A.a9H,A.dgn,A.cMp,A.cy0,A.cI8,A.dk5,A.ckB,A.cKq,A.cdo,A.drc,A.cga,A.dR1,A.cuU,A.dBF,A.d5A,A.do1,A.dNT,A.df4,A.dhS,A.cUb,A.cqC,A.dn1,A.cY9,A.dhB,A.dSB,A.dcx,A.d1b,A.drB,A.dg2,A.dJk,A.dEy,A.cAt,A.dux,A.dxy,A.cOi,A.cFE,A.cMJ,A.cJR,A.dvP,A.dw_,A.ckf,A.ddC,A.cbe,A.dZq,A.dg4,A.dwb,A.d0G,A.cop,A.cpY,A.czF,A.d9B,A.cj2,A.cTw,A.dA0,A.dmE],B.a0("aS<l,X<bm>>"))
 A.eKR={min:0,pen:1,saved:2,tpa:3,tpaAt:4,reperf:5,ich:6,lab:7,agg:8,asp:9,glucose:10,plt:11,inr:12,na:13,creatinine:14}
 A.e1C=new B.aS(A.eKR,[0,1,0,0,0,0,0,0,0,0,148,228e3,1,139,0.9],t.dW)
 A.eFF={Cardiovascular:0,Anticoagulants:1,Endocrine:2,"Neuro & Psych":3,Pain:4,"Anti-infective":5,Respiratory:6,GI:7,"Maternity & Electrolytes":8}
@@ -229053,9 +229053,9 @@ A.Od=s(["Noto Sans TC"],t.s)
 A.d7j=s(["Noto Sans HK","Noto Sans TC"],t.s)
 A.clg=s(["Noto Sans JP"],t.s)
 A.cfN=s(["Noto Sans KR"],t.s)
-A.a80=s(["Noto Sans SC"],t.s)
+A.a8_=s(["Noto Sans SC"],t.s)
 A.dTH=s(["Noto Sans SC","Noto Sans TC"],t.s)
-A.DB=new B.aS(A.ezP,[A.Od,A.Od,A.Od,A.d7j,A.clg,A.cfN,A.a80,A.a80,A.dTH],t.VJ)
+A.DB=new B.aS(A.ezP,[A.Od,A.Od,A.Od,A.d7j,A.clg,A.cfN,A.a8_,A.a8_,A.dTH],t.VJ)
 A.e2J=new B.bw([A.zl,-7,A.uA,1,A.GH,7,A.qw,-1],B.a0("bw<wp,A>"))
 A.ezj={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 A.anO=new B.av(458907)
