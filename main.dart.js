@@ -32223,13 +32223,13 @@ b1P:function b1P(a){this.a=a},
 ct6(a,b,c){var s
 if(!c)return new B.Ii("welcome",b?"Hi, I'm Grace. Pick up where you left off, or follow Today's plan. Tap any speaker to hear a screen read aloud.":"Hi, I'm Grace. Start with a Quick 10 to see where you are, then follow Today's plan. Tap any speaker to hear a screen read aloud.")
 if(a>0){s=a===1?"item is":"items are"
-return new B.Ii("revision",""+a+" "+s+" due for revision today. A few minutes now stops them fading: open Today's revision below.")}return null},
+return new B.Ii("revision",""+a+" "+s+" due for review today. A few minutes now stops them fading: open Today's review below.")}return null},
 ct7(a){if(a<3)return null
 return A.bQQ},
 ct5(a,b,c){var s
 if(a>=60&&c===0)return null
 s=b==null?"the study guide":'"'+b+'"'
-return new B.Ii("sim",c>0?"That patient was hard. Look at each unsafe decision below, revise "+s+", then run the patient again in practice mode.":"A tough patient. Revise "+s+", then try again in practice mode; the feedback after each step shows the reasoning.")},
+return new B.Ii("sim",c>0?"That patient was hard. Look at each unsafe decision below, review "+s+", then run the patient again in practice mode.":"A tough patient. Review "+s+", then try again in practice mode; the feedback after each step shows the reasoning.")},
 Ii:function Ii(a,b){this.a=a
 this.b=b},
 ac4:function ac4(a,b,c){this.c=a
@@ -37357,14 +37357,14 @@ r=A.JB===r}else r=!1
 if(r){r=new B.Ai(["It comes back tomorrow to firm it up.",!1,A.Si,"Correct but unsure"])
 break A}if(a){r=q
 r=A.JA===r}else r=!1
-if(r){r=new B.Ai(["Scheduled for revision: read the rationale now.",!1,A.iN,"Lucky guess"])
+if(r){r=new B.Ai(["Scheduled for review: read the rationale now.",!1,A.iN,"Lucky guess"])
 break A}p=!a
 r=p
 if(r)if(a)r=s
 else{s=A.vQ===b
 r=s}else r=!1
 if(r){r=new B.Ai(["You were sure, so correct this first: read why the right answer is right and why yours is not.",!0,A.iN,"Misconception"])
-break A}if(p){r=new B.Ai(["Scheduled for revision: study the rationale and the lesson.",!1,A.iN,"Learning gap"])
+break A}if(p){r=new B.Ai(["Scheduled for review: study the rationale and the lesson.",!1,A.iN,"Learning gap"])
 break A}r=o}return r},
 tr:function tr(a,b,c){this.c=a
 this.a=b
@@ -51956,7 +51956,7 @@ break A}return s},
 cOs(a,b){if(a<5)return"Not enough data yet: try 10 questions"
 if(b>=0.75)return"Maintain: keep practicing"
 if(b>=0.6)return"Practice more questions"
-return"Targeted revision"},
+return"Targeted review"},
 cA5(){return A.Kw},
 cF_(){return A.ayX},
 cEl(){return A.UP},
@@ -133817,12 +133817,12 @@ A.f.C(a,B.b([A.L,new B.dW(A.f.aa(B.b(["You predicted",""+a1,"of","5.",s],t.s)," 
 if(a0){a0=a2.r
 a1=a0!=null
 a2=B.aQ(a1&&a0.a!=null?A.t7:A.iB,e,e,e,e)
-a.push(B.a5(B.b([B.ah(B.dS(a2,e,A.jsC,B.f(a1&&a0.a!=null?"Pause":"Play",e,e,e,e,e,e,e,e),f.gaWJ(),e),1),A.b4,B.ah(B.hN(A.N6,A.js4,A.jkf,f.gaH6(),e),1)],r),A.D,A.j,A.k,0,e))}a.push(B.dk(A.a9,e,A.jrq,f.gb0o(),e,e,A.jnh,f.f))
-a.push(B.dk(A.a9,e,A.jtb,f.gb0k(),e,A.jly,A.jlw,f.w))
+a.push(B.a5(B.b([B.ah(B.dS(a2,e,A.jsC,B.f(a1&&a0.a!=null?"Pause":"Play",e,e,e,e,e,e,e,e),f.gaWJ(),e),1),A.b4,B.ah(B.hN(A.N6,A.js4,A.jkd,f.gaH6(),e),1)],r),A.D,A.j,A.k,0,e))}a.push(B.dk(A.a9,e,A.jrq,f.gb0o(),e,e,A.jnf,f.f))
+a.push(B.dk(A.a9,e,A.jtb,f.gb0k(),e,A.jlw,A.jlu,f.w))
 if(!f.w){a0=B.b([],r)
 for(a1=t.O,j=0;j<7;++j){h=A.pG[j]
 a0.push(new B.kI(h.b,h===c,new B.b7w(f,h),new B.W("beat-"+h.a,a1)))}a.push(B.aA(A.Q,a0,A.M,8,8))}g=B.P(a,A.V,e,A.j,A.k)
-a=B.bS(e,e,e,A.jmX,e,e)
+a=B.bS(e,e,e,A.jmV,e,e)
 a0=B.b([A.bFD,A.a0],r)
 if(b)a0.push(B.a5(B.b([B.ah(B.P(B.b([a3,A.a0,q,A.Z,g],r),A.D,e,A.j,A.k),1),A.cP,B.ah(m,1)],r),A.y,A.j,A.k,0,e))
 else A.f.C(a0,B.b([a3,A.a0,q,A.Z,g,A.Y,m],r))
@@ -134028,7 +134028,7 @@ case 4:case 1:return B.C(q,r)}})
 return B.D($async$Cg,r)},
 aHb(){this.u(new B.b9X(this))
 $.z().bJ(B.b([u.oC,this.gJb()],t.s))},
-D(a){var s,r,q,p,o,n=this,m=null,l=B.N(a),k=B.bS(m,m,m,A.jls,m,m),j=t.p,i=B.b([],j),h=n.f
+D(a){var s,r,q,p,o,n=this,m=null,l=B.N(a),k=B.bS(m,m,m,A.jlq,m,m),j=t.p,i=B.b([],j),h=n.f
 if(h<3){h=B.f("Step "+(h+1)+" of 3",m,m,m,m,B.G(m,m,l.d,m,m,m,m,m,m,m,m,12.5,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)
 s=n.f===1&&n.ghA().a==null?"Say what it means":A.a80[n.f].c
 A.f.C(i,B.b([h,A.cn,B.f(s,A.jsn,m,m,m,B.G(m,m,l.c,m,m,m,m,m,m,m,m,18,m,m,A.O,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),A.a0],j))}i.push(A.bDK)
@@ -134144,7 +134144,7 @@ f.push(new B.dW(h.ghA().ga_u(),A.f7,g))
 f.push(A.L)
 f.push(new B.dW(h.ghA().a==null?u.F:u.A,A.t5,g))
 f.push(A.uq)
-f.push(B.cz(A.jkU,A.jtY,h.gaHa(),g))
+f.push(B.cz(A.jkS,A.jtY,h.gaHa(),g))
 f.push(A.L)
 f.push(B.f7(A.mF,g,new B.ba4(h),g))
 return f}}
@@ -134239,7 +134239,7 @@ this.ah2(Math.atan2(s.b,s.a)*180/3.141592653589793)},
 D(a4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=B.N(a4),a3=B.a7H(a0.d,a0.ghk())
 if(a3>0.001)s=A.oX
 else s=a3<-0.001?A.oW:A.lQ
-r=B.bS(a1,a1,a1,A.jn0,a1,a1)
+r=B.bS(a1,a1,a1,A.jmZ,a1,a1)
 q=t.p
 p=B.b([],q)
 if(a0.x==null){o=B.b([],q)
@@ -134270,7 +134270,7 @@ for(n=0;n<3;++n){g=A.d3X[n]
 m.push(new B.kI(g.c,g===a0.r,new B.bbX(a0,g),new B.W("compass-show-"+g.b,j)))}p.push(B.aA(A.Q,m,A.ie,8,8))
 m=a0.r
 if(m!==A.AG){l=B.caF(m)
-A.f.C(p,B.b([A.L,new B.dW(l,m===A.a_Z?A.kL:A.MC,A.js5),A.Z,A.bFO],q))}p.push(B.dk(A.a9,a1,A.juK,new B.bbY(a0),a1,A.jkL,A.jmi,a0.w))
+A.f.C(p,B.b([A.L,new B.dW(l,m===A.a_Z?A.kL:A.MC,A.js5),A.Z,A.bFO],q))}p.push(B.dk(A.a9,a1,A.juK,new B.bbY(a0),a1,A.jkJ,A.jmg,a0.w))
 if(a0.w){m=B.b([],q)
 for(l=B.b4(A.dcm,0,t.DQ),k=J.ai(l.a),l=l.b,f=new B.b7(k,l);f.q();){e=f.c
 e=e>=0?new B.v(l+e,k.gI()):B.aa(B.aO())
@@ -134292,7 +134292,7 @@ A.f.C(m,d)}A.f.C(p,B.b([B.a5(m,A.y,A.j,A.k,0,a1),A.T,A.bFB],q))}p.push(A.a0)
 p.push(B.f("Turn the gold arrow \xb7 "+B.akT(a0.d),a1,a1,a1,a1,B.G(a1,a1,o,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,A.N,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1))
 m=a0.d
 p.push(B.cN(24,A.juc,B.akT(m),180,-180,new B.bbZ(a0),a0.gb3X(),m))
-p.push(B.a5(B.b([B.ah(B.f7(A.jln,A.jtB,new B.bc_(a0),a1),1),A.bu,B.ah(B.f7(A.jlW,A.jt1,new B.bc0(a0),a1),1)],q),A.D,A.j,A.k,0,a1))
+p.push(B.a5(B.b([B.ah(B.f7(A.jll,A.jtB,new B.bc_(a0),a1),1),A.bu,B.ah(B.f7(A.jlU,A.jt1,new B.bc0(a0),a1),1)],q),A.D,A.j,A.k,0,a1))
 p.push(A.Y)
 m=B.aq(16)
 l=B.aq(10)
@@ -134674,7 +134674,7 @@ if(r==null)s.push(B.dS(A.Cb,null,A.ju7,A.ayz,new B.bf2(this,b),null))
 else s.push(new B.dW(B.Q(r)+"% of the electrodes were in the right place on the first check.",A.c1,A.jtc))
 return s},
 aBX(a,b){var s=B.b([this.Ch(a,b.c)],t.p),r=this.CW
-if(r==null)s.push(B.dS(A.N4,null,A.jul,A.jmv,new B.beM(this,b),null))
+if(r==null)s.push(B.dS(A.N4,null,A.jul,A.jmt,new B.beM(this,b),null))
 else s.push(new B.dW(B.Q(r)+u.F8,A.c1,A.jsF))
 return s},
 aHl(a,b){var s,r,q,p,o,n,m,l=this,k=null,j=l.ge0().gjp().d[b.c],i=l.ax,h=t.p,g=B.b([],h),f=j.e
@@ -134740,7 +134740,7 @@ if(s!=null){d=B.b([A.Y,B.f(u.g7,h,h,h,h,B.G(h,h,q,h,h,h,h,h,h,h,h,14,h,h,h,h,1.4
 if(i.z)d.push(new B.dW('"'+s+'"',A.a4l,h))
 else d.push(B.f7(A.ayE,A.jrE,new B.bf6(i,f),h))
 A.f.C(e,d)}e.push(A.uq)
-e.push(B.cz(A.jnv,A.jsy,i.gaHj(),h))
+e.push(B.cz(A.jnu,A.jsy,i.gaHj(),h))
 e.push(A.Y)
 e.push(new B.dW(B.c7X(i.ge0()).b,A.a4n,A.jv0))
 e.push(A.L)
@@ -134925,8 +134925,8 @@ n=B.b([],e)
 for(m=0;m<12;++m){p=A.nJ[m]
 if(p.d===o){l=p===h||p===k.w
 n.push(new B.kI(p.c,l,new B.biK(k,p),new B.W("made-"+p.b,s)))}}A.f.C(b,B.b([r,new B.l_(A.Q,8,8,A.M,n,j)],e))}a=B.cF(a0,A.fE,t.w).w
-s=B.bS(j,j,j,A.jko,j,j)
-r=B.b([A.bDL,B.dk(A.a9,j,A.juh,k.gb08(),j,A.jmP,A.jnD,k.r),A.Z],e)
+s=B.bS(j,j,j,A.jkm,j,j)
+r=B.b([A.bDL,B.dk(A.a9,j,A.juh,k.gb08(),j,A.jmN,A.jnC,k.r),A.Z],e)
 if(a.a.a>=560)r.push(B.a5(B.b([B.ah(d,1),A.cP,B.ah(B.P(b,A.y,j,A.j,A.k),1)],e),A.y,A.j,A.k,0,j))
 else{e=B.b([d,A.a0],e)
 A.f.C(e,b)
@@ -135290,7 +135290,7 @@ Ci(a,b){var s=a.a,r="ecg:"+s,q=$.bJ().w
 if(q.i(0,r)!=null)return this.Ix(r,b)
 if(q.i(0,"ecgmiss:"+s)!=null)return"Needs review \xb7 "+b
 return b},
-D(a){var s,r,q,p=this,o=null,n="ecg:challenge",m=B.N(a),l=B.bS(o,o,o,A.jlp,o,o),k=m.d,j=B.b([B.f("One heart, twelve views",o,o,o,o,B.G(o,o,m.c,o,o,o,o,o,o,o,o,22,o,o,A.O,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),A.Z,B.f("Understand what a lead is before you read a strip, then meet the patient behind it.",o,o,o,o,B.G(o,o,k,o,o,o,o,o,o,o,o,14,o,o,o,o,1.4,!0,o,o,o,o,o,o,o,o),o,o,o),A.dR,p.aVt(m),A.h44,new B.hO(A.t8,A.H,"Follow the electricity",p.Ci(A.a1J,"One heartbeat, heart and trace together"),!1,new B.btn(p),A.jv1),new B.hO(A.MM,A.a7,"The Electrical Compass",p.Ci(B.axC(),"Why two leads can disagree"),!1,new B.bto(p),A.jsO),new B.hO(A.MW,A.b7,"Ten electrodes, twelve leads",p.Ci(A.a1K,"How each lead is made"),!1,new B.btp(p),A.jsj),new B.hO(A.m2,A.c0,"Place the electrodes",p.Ix("ecg:placement","Position four limb and six chest electrodes"),!1,new B.btt(p),A.jsx),new B.hO(A.kL,A.mX,"Which part of the heart?",p.Ci(B.c1C(),"Lead groups and the walls they see"),!1,new B.btu(p),A.juW),new B.hO(A.a4p,A.dF,"Around the chest: V1 to V6","The chest leads seen from below",!1,new B.btv(p),A.jru),new B.hO(A.bTW,A.ad,"Fix the ECG",p.Ix("ecg:fix","Find what spoiled the recording"),!1,new B.btw(p),A.jrC),A.h3Z,new B.O(A.aB,B.f("One patient, start to finish: assess, record the ECG, read it, find it on the heart, act and hand over.",o,o,o,o,B.G(o,o,k,o,o,o,o,o,o,o,o,13,o,o,o,o,1.4,!0,o,o,o,o,o,o,o,o),o,o,o),o)],t.p)
+D(a){var s,r,q,p=this,o=null,n="ecg:challenge",m=B.N(a),l=B.bS(o,o,o,A.jln,o,o),k=m.d,j=B.b([B.f("One heart, twelve views",o,o,o,o,B.G(o,o,m.c,o,o,o,o,o,o,o,o,22,o,o,A.O,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),A.Z,B.f("Understand what a lead is before you read a strip, then meet the patient behind it.",o,o,o,o,B.G(o,o,k,o,o,o,o,o,o,o,o,14,o,o,o,o,1.4,!0,o,o,o,o,o,o,o,o),o,o,o),A.dR,p.aVt(m),A.h44,new B.hO(A.t8,A.H,"Follow the electricity",p.Ci(A.a1J,"One heartbeat, heart and trace together"),!1,new B.btn(p),A.jv1),new B.hO(A.MM,A.a7,"The Electrical Compass",p.Ci(B.axC(),"Why two leads can disagree"),!1,new B.bto(p),A.jsO),new B.hO(A.MW,A.b7,"Ten electrodes, twelve leads",p.Ci(A.a1K,"How each lead is made"),!1,new B.btp(p),A.jsj),new B.hO(A.m2,A.c0,"Place the electrodes",p.Ix("ecg:placement","Position four limb and six chest electrodes"),!1,new B.btt(p),A.jsx),new B.hO(A.kL,A.mX,"Which part of the heart?",p.Ci(B.c1C(),"Lead groups and the walls they see"),!1,new B.btu(p),A.juW),new B.hO(A.a4p,A.dF,"Around the chest: V1 to V6","The chest leads seen from below",!1,new B.btv(p),A.jru),new B.hO(A.bTW,A.ad,"Fix the ECG",p.Ix("ecg:fix","Find what spoiled the recording"),!1,new B.btw(p),A.jrC),A.h3Z,new B.O(A.aB,B.f("One patient, start to finish: assess, record the ECG, read it, find it on the heart, act and hand over.",o,o,o,o,B.G(o,o,k,o,o,o,o,o,o,o,o,13,o,o,o,o,1.4,!0,o,o,o,o,o,o,o,o),o,o,o),o)],t.p)
 for(s=t.O,r=0;r<6;++r){q=A.O2[r]
 j.push(new B.hO(A.bUM,A.ad,q.gjp().b,p.Ci(q.gjp(),""+q.c.length+" steps"),!1,new B.btx(p,q),new B.W("ecg-"+q.a,s)))}s=$.bJ().w
 s=s.i(0,n)==null&&s.i(0,"ecgmiss:challenge")!=null?"Needs review \xb7 No hints until you check":p.Ix(n,"No hints until you check")
@@ -135557,7 +135557,7 @@ i=B.mq(k)
 h=B.fy(e,new B.a_3(k,k===a.f,!1,e),A.b8,!1,new B.W("tray-"+k,l),e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,new B.bzB(a,k),e,e,e,e,e,e,!1,A.d3)
 o.push(new B.ql(k,e,new B.qU(new B.Km(e,e,e,e,e,k===j,!0,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,i.b+" electrode",e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,A.ae,e,e,e,e),!1,!1,e,!1,!1,h,e),A.j9e,new B.a_3(k,!1,!0,e),A.P,B.c6R(),!0,!0,e,e,e,e,e,e,!1,A.hx,e,e,m))}}b.push(new B.O(A.jJ,B.aA(A.dc,o,A.M,8,8),e))
 o=B.b([],c)
-if(a.at!=null)A.f.C(o,B.b([B.dS(A.jO,e,A.jt3,A.jnq,new B.bzC(a,a0),e),A.a0],c))
+if(a.at!=null)A.f.C(o,B.b([B.dS(A.jO,e,A.jt3,A.jnp,new B.bzC(a,a0),e),A.a0],c))
 m=!1
 if(a.Q===A.pX)if(r==null){m=a.w
 m=m!=null&&m!==a.f}if(m){m=a.w
@@ -135579,7 +135579,7 @@ i=g.b
 h=i?A.c1:A.iz
 h=B.aQ(h,i?A.K:A.H,e,e,20)
 l.push(new B.O(A.aB,B.a5(B.b([h,A.b4,new B.bP(1,A.ah,B.f(g.a.a+". "+g.c,e,e,e,e,new B.J(!0,s,e,e,e,e,13.5,e,e,e,e,e,1.4,e,e,e,e,e,e,e,e,e,e,e,e,e),e,e,e),e)],c),A.y,A.j,A.k,0,e),e))}A.f.C(o,l)}o.push(A.a0)
-o.push(B.a5(B.b([B.ah(B.cz(A.jm5,A.jrP,a.gaHx(),e),1),A.bu,B.ah(B.f7(A.oh,A.juL,a.gaHy(),e),1)],c),A.D,A.j,A.k,0,e))
+o.push(B.a5(B.b([B.ah(B.cz(A.jm3,A.jrP,a.gaHx(),e),1),A.bu,B.ah(B.f7(A.oh,A.juL,a.gaHy(),e),1)],c),A.D,A.j,A.k,0,e))
 o.push(A.Y)
 if(a.Q===A.EA&&m)o.push(A.bFw)
 else o.push(new B.fX((a.gmG()===A.l1?u.tA:u.ET)+"\n\nBefore you start: explain the test and gain consent, give privacy, and uncover only the chest, wrists and ankles. The skin should be clean and dry. Find the sternal angle, the ridge where the second rib joins the sternum, and count the spaces down from there.\n\nOn a patient with breast tissue, the electrodes go on the chest wall under the breast, not on top of it.\n\nV4 is placed before V3, because V3 goes midway between V2 and V4. Electrodes are named for the patient's side, not by cable color.",A.jsw))
@@ -135780,7 +135780,7 @@ o.push(B.f(""+a6.gyp()+" of "+a6.gjz().length+" correct",A.jrF,a7,a7,a7,B.G(a7,a
 if(a8)A.f.C(o,B.b([A.L,A.KY],b2))
 if(m.length!==0){k=B.b([q.$3("What you understand well",A.c1,A.K)],b2)
 for(j=m.length,s=0;s<m.length;m.length===j||(0,B.K)(m),++s)k.push(p.$1(m[s]))
-A.f.C(o,k)}if(l.length!==0){k=B.b([q.$3("What to revise",A.wJ,A.a7)],b2)
+A.f.C(o,k)}if(l.length!==0){k=B.b([q.$3("What to review",A.wJ,A.a7)],b2)
 for(j=l.length,s=0;s<l.length;l.length===j||(0,B.K)(l),++s)k.push(p.$1(l[s]))
 A.f.C(o,k)}for(k=B.b4(a9,0,t.J8),j=J.ai(k.a),k=k.b,i=new B.b7(j,k),h=t.O,g=b3.b,f=b3.e,e=b3.c;i.q();){d=i.c
 d=d>=0?new B.v(k+d,j.gI()):B.aa(B.aO())
@@ -135954,7 +135954,7 @@ $.z().F(q)},
 aS6(){this.u(new B.bGo(this))
 $.z().F("Find the "+A.eQ[this.r].c.toLowerCase()+" leads.")},
 D(a){var s,r,q,p,o,n,m=this,l=null,k=B.N(a),j=B.bS(l,l,l,A.joB,l,l),i=t.p,h=B.b([],i),g=m.a.e
-if(g!=null)A.f.C(h,B.b([new B.dW(g,A.hy,A.jtX),A.L,B.dS(A.a4W,l,A.jt7,A.jkG,new B.bGs(a),l),A.Y],i))
+if(g!=null)A.f.C(h,B.b([new B.dW(g,A.hy,A.jtX),A.L,B.dS(A.a4W,l,A.jt7,A.jkE,new B.bGs(a),l),A.Y],i))
 g=B.b([],i)
 for(s=t.O,r=0;r<2;++r){q={}
 p=A.ccR[r]
@@ -135971,7 +135971,7 @@ q=m.Q
 if(m.d)p=m.y?A.eQ[m.r]:l
 else p=m.gDM()
 n=!m.d&&m.gabN()==null
-h.push(new B.jm(A.e6,1.25,new B.hr(A.ff,l,A.fb,A.b2,B.b([B.aSN(0,B.c_(l,l,l,new B.E4(s,q,p,n,m.d?l:m.gaDp(),A.js6),!1,l,l,l,!1,l,!1,l,l,l,l,l,l,l,l,l,"The heart as a solid shape that can be turned, with the inferior, lateral, septal and anterior walls. "+g+".",l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,A.ae,l)),B.kP(2,B.eK(A.bWa,A.jss,A.jmM,new B.bGu(m),B.md(l,l,l,l,l,l,l,l,l,A.dM,l,l,l,l,l,l,l,l,l,l)),l,l,l,4,l,l)],i),l),l))
+h.push(new B.jm(A.e6,1.25,new B.hr(A.ff,l,A.fb,A.b2,B.b([B.aSN(0,B.c_(l,l,l,new B.E4(s,q,p,n,m.d?l:m.gaDp(),A.js6),!1,l,l,l,!1,l,!1,l,l,l,l,l,l,l,l,l,"The heart as a solid shape that can be turned, with the inferior, lateral, septal and anterior walls. "+g+".",l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,A.ae,l)),B.kP(2,B.eK(A.bWa,A.jss,A.jmK,new B.bGu(m),B.md(l,l,l,l,l,l,l,l,l,A.dM,l,l,l,l,l,l,l,l,l,l)),l,l,l,4,l,l)],i),l),l))
 h.push(A.Y)
 if(m.d)A.f.C(h,m.aHJ(k))
 else A.f.C(h,m.aIP(k))
@@ -136006,7 +136006,7 @@ q=B.b([],t.qp)
 for(p=0;p<12;p=o){o=p+4
 q.push(A.f.dK(j,p,o))}j=m.w
 n=t.p
-j=B.b([s,A.Z,A.bFL,A.L,m.aad(q,j.gfk(j),new B.bGm(m)),B.a5(B.b([B.ah(B.cz(A.ayl,A.jrY,m.gaHF(),l),1),A.bu,B.ah(B.f7(A.jmd,A.juD,m.gaS5(),l),1)],n),A.D,A.j,A.k,0,l)],n)
+j=B.b([s,A.Z,A.bFL,A.L,m.aad(q,j.gfk(j),new B.bGm(m)),B.a5(B.b([B.ah(B.cz(A.ayl,A.jrY,m.gaHF(),l),1),A.bu,B.ah(B.f7(A.jmb,A.juD,m.gaS5(),l),1)],n),A.D,A.j,A.k,0,l)],n)
 s=m.x
 if(s!=null)A.f.C(j,B.b([A.a0,new B.dW(s,m.y?A.c1:A.hy,l)],n))
 return j}}
@@ -136103,7 +136103,7 @@ return B.p(B.b9(p,!1).aV(B.bT(new B.btj(b),null,t.H)),$async$Cl)
 case 2:if(q.c!=null)q.u(new B.btk())
 return B.C(null,r)}})
 return B.D($async$Cl,r)},
-D(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=null,c=B.N(a1),b=B.bS(d,d,d,A.jkO,d,d),a=t.p,a0=B.b([B.f("Work up from normal electrical activity to cardiac arrest. For each rhythm: watch the heart and the strip together, learn how to recognize it, meet the client and choose the priority.",d,d,d,d,B.G(d,d,c.c,d,d,d,d,d,d,d,d,14,d,d,d,d,1.4,!0,d,d,d,d,d,d,d,d),d,d,d)],a)
+D(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=null,c=B.N(a1),b=B.bS(d,d,d,A.jkM,d,d),a=t.p,a0=B.b([B.f("Work up from normal electrical activity to cardiac arrest. For each rhythm: watch the heart and the strip together, learn how to recognize it, meet the client and choose the priority.",d,d,d,d,B.G(d,d,c.c,d,d,d,d,d,d,d,d,14,d,d,d,d,1.4,!0,d,d,d,d,d,d,d,d),d,d,d)],a)
 for(s=t.O,r=c.r,q=c.d,p=0;p<4;++p){o=A.dFM[p]
 n=o.c
 m=B.c1G(o)
@@ -136230,7 +136230,7 @@ a5.push(new B.O(A.aB,new B.l9(k,j,p?new B.bIl(i,k):h,!1,h),h))}a1=!p
 if(a1){a2=a0===(m?l:A.f.gR(n))?"Correct.":"Not quite."
 p=a0===(m?l:A.f.gR(n))?A.c1:A.hy
 a5.push(new B.dW(a2+" "+a.d,p,A.js2))}r.push(i.uI(c,"Check yourself",q,B.P(a5,A.V,h,A.j,A.k),"check"))
-if(a1)A.f.C(r,B.b([A.dR,B.cz(A.jn_,A.jtZ,new B.bIm(a7),h)],a6))
+if(a1)A.f.C(r,B.b([A.dR,B.cz(A.jmY,A.jtZ,new B.bIm(a7),h)],a6))
 return B.bK(a4,B.bI(r,h,h,A.aN,h,A.a1,!1),h)}}
 B.bIh.prototype={
 $0(){var s=this.a.gvc(),r=s.r
@@ -136369,7 +136369,7 @@ h=j.b*q-o
 g=Math.sqrt(i*i+h*h)
 if(g<m){m=g
 n=k}}if(n!=null)this.a8G(n)},
-D(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.bS(k,k,k,A.jnr,k,k),i=B.cs(new B.bNV(l)),h=t.p,g=B.b([],h),f=A.tw.gcs()
+D(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.bS(k,k,k,A.jnq,k,k),i=B.cs(new B.bNV(l)),h=t.p,g=B.b([],h),f=A.tw.gcs()
 f=B.a2(f,B.M(f).j("aj.E"))
 f=B.b4(f,0,t.DQ)
 s=J.ai(f.a)
@@ -137002,7 +137002,7 @@ A.f.C(l,B.b([o.b2Q(p.a,p.b),A.a0],m))}if(!o.x){m=o.w.a
 s=o.a.c.r.length
 r=m===s
 q=r?o.gaCN():n
-l.push(B.dS(A.kN,n,A.azh,B.f(r?"Check delegation":""+(s-m)+" tasks left",n,n,n,n,n,n,n,n),q,n))}else A.f.C(l,B.b([o.X7("Delegation",B.ay7(o.a.c,o.w)),A.a0,B.dS(A.bVN,n,A.azj,A.jmq,o.gb3n(),n)],m))
+l.push(B.dS(A.kN,n,A.azh,B.f(r?"Check delegation":""+(s-m)+" tasks left",n,n,n,n,n,n,n,n),q,n))}else A.f.C(l,B.b([o.X7("Delegation",B.ay7(o.a.c,o.w)),A.a0,B.dS(A.bVN,n,A.azj,A.jmo,o.gb3n(),n)],m))
 return l},
 b_v(){var s,r,q,p,o,n=null,m=t.p,l=B.b([],m)
 for(s=t.T,r=t.W,q=0;q<3;++q){p=A.cW4[q]
@@ -137076,7 +137076,7 @@ b=d.c
 b.toString
 q.push(B.f(u.gi,c,c,c,c,B.G(c,c,B.N(b).d,c,c,c,c,c,c,c,c,12,c,c,c,c,c,!0,c,c,c,c,c,c,c,c),c,c,c))
 q.push(A.dR)
-q.push(B.dS(A.m4,c,A.jsV,A.jn8,d.gaZ3(),c))
+q.push(B.dS(A.m4,c,A.jsV,A.jn6,d.gaZ3(),c))
 q.push(A.L)
 q.push(B.hN(A.bWy,A.jub,A.jo1,new B.bDG(d),c))
 return q},
@@ -137264,7 +137264,7 @@ return B.a5(B.b([B.bj(B.f(a+"\n"+f,s,s,s,s,A.e_,s,s,s),s,92),B.ah(B.cN(e,s,s,d,c
 D(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=B.AJ(A.e.a5(f.d,2)),c=A.e.E(f.e),b=B.cK3(A.e.E(f.f),c,A.e.E(f.r),d)
 d=b.c
 s=B.e8(d,0,B.fD(f.w,"count",t.q),B.at(d).c).eR(0)
-c=B.bS(e,e,e,A.jn5,e,e)
+c=B.bS(e,e,e,A.jn3,e,e)
 r=t.p
 q=B.b([],r)
 for(p=0;p<7;++p){o=A.dKo[p]
@@ -137280,9 +137280,9 @@ k=f.Im("PaO\u2082",k,40,120,80,""+A.e.E(k)+" mm Hg",new B.b58(f))
 j=B.bj(B.bo(e,e,e,new B.a8e(f.d,f.e,f.f,e),A.Vj),110,e)
 i=A.ad.B(0.07)
 h=B.aq(12)
-h=B.b([A.jo5,A.L,q,n,m,l,k,j,A.L,B.aD(e,B.f(b.b+" \xb7 "+b.a,e,e,e,e,A.fW,e,e,e),A.G,e,e,new B.aw(i,e,e,h,e,e,A.R),e,e,e,e,A.c3,e,e,e),A.L,B.dk(A.a9,e,e,new B.b59(f),e,e,A.jnL,f.x)],r)
+h=B.b([A.jo5,A.L,q,n,m,l,k,j,A.L,B.aD(e,B.f(b.b+" \xb7 "+b.a,e,e,e,e,A.fW,e,e,e),A.G,e,e,new B.aw(i,e,e,h,e,e,A.R),e,e,e,e,A.c3,e,e,e),A.L,B.dk(A.a9,e,e,new B.b59(f),e,e,A.jnK,f.x)],r)
 for(q=s.length,p=0;p<s.length;s.length===q||(0,B.K)(s),++p){g=s[p]
-h.push(new B.O(A.aB,B.P(B.b([B.f(g.b,e,e,e,e,A.e1,e,e,e),B.f(g.a,e,e,e,e,A.eX,e,e,e)],r),A.y,e,A.j,A.k),e))}if(f.w<d.length)h.push(B.cz(A.jkm,e,new B.b5a(f,b),e))
+h.push(new B.O(A.aB,B.P(B.b([B.f(g.b,e,e,e,e,A.e1,e,e,e),B.f(g.a,e,e,e,e,A.eX,e,e,e)],r),A.y,e,A.j,A.k),e))}if(f.w<d.length)h.push(B.cz(A.jkk,e,new B.b5a(f,b),e))
 return B.bK(c,B.bI(h,e,e,A.aN,e,A.a1,!1),e)}}
 B.b5_.prototype={
 $0(){var s=this.a,r=this.b.a
@@ -137404,7 +137404,7 @@ case 2:o=b
 if(q.c!=null)q.u(new B.b5m(q,o))
 return B.C(null,r)}})
 return B.D($async$Is,r)},
-D(a4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=a0.d,a3=B.bS(a1,a1,a1,A.jlz,a1,a1)
+D(a4){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=a0.d,a3=B.bS(a1,a1,a1,A.jlx,a1,a1)
 if(a2==null)s=A.hQ
 else if(a2.e===0)s=B.dr(new B.O(new B.az(32,32,32,32),B.f("Answer some questions and your analytics will appear here.",a1,a1,a1,a1,B.G(a1,a1,B.N(a4).d,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,1.4,!0,a1,a1,a1,a1,a1,a1,a1,a1),A.a5,a1,a1),a1),a1,a1)
 else{s=t.p
@@ -137412,7 +137412,7 @@ r=B.b([a0.aUo(a2),A.h3U,a0.aUu(a2.r)],s)
 if(a2.gapQ().length!==0){q=B.b([],s)
 for(p=a2.gapQ(),o=p.length,n=0;n<p.length;p.length===o||(0,B.K)(p),++n)q.push(new B.O(A.aB,a0.b2a(p[n],A.H),a1))
 q.push(A.Z)
-q.push(B.dS(A.bWU,a1,a1,A.jmf,new B.b5t(a4),a1))
+q.push(B.dS(A.bWU,a1,a1,A.jmd,new B.b5t(a4),a1))
 A.f.C(r,B.b([A.h4r,new B.aK(B.P(q,A.y,a1,A.j,A.k),a1,A.W,a1)],s))}r.push(A.h3M)
 r.push(a0.RS(a2.a))
 r.push(A.h4E)
@@ -137456,7 +137456,7 @@ m=B.f(""+a.e+" attempts \xb7 "+n+" completed sessions",k,k,k,k,B.G(k,k,B.N(m).d,
 n=this.c
 n.toString
 l=t.p
-return new B.aK(B.a5(B.b([new B.n6(o,100,s,p,k),A.awT,B.ah(B.P(B.b([A.jmj,A.T,m,A.Z,B.f("Scores use NGN partial credit. 70% is a practice benchmark, not a prediction of NCLEX success.",k,k,k,k,B.G(k,k,B.N(n).d,k,k,k,k,k,k,k,k,12,k,k,k,k,1.35,!0,k,k,k,k,k,k,k,k),k,k,k)],l),A.y,k,A.j,A.k),1)],l),A.D,A.j,A.k,0,k),k,A.eD,k)},
+return new B.aK(B.a5(B.b([new B.n6(o,100,s,p,k),A.awT,B.ah(B.P(B.b([A.jmh,A.T,m,A.Z,B.f("Scores use NGN partial credit. 70% is a practice benchmark, not a prediction of NCLEX success.",k,k,k,k,B.G(k,k,B.N(n).d,k,k,k,k,k,k,k,k,12,k,k,k,k,1.35,!0,k,k,k,k,k,k,k,k),k,k,k)],l),A.y,k,A.j,A.k),1)],l),A.D,A.j,A.k,0,k),k,A.eD,k)},
 aUu(a){var s,r,q,p,o,n,m,l,k,j,i=null,h=a.a
 if(h<5){h=this.c
 h.toString
@@ -137887,7 +137887,7 @@ $S:3}
 B.ab3.prototype={
 D(a){return new B.c9(new B.amm(null),null)}}
 B.amm.prototype={
-D(a){var s,r,q=null,p=B.bS(q,q,q,A.jmw,q,q),o=B.c2j(),n=$.c2J(),m=t.p
+D(a){var s,r,q=null,p=B.bS(q,q,q,A.jmu,q,q),o=B.c2j(),n=$.c2J(),m=t.p
 m=B.b([new B.O(A.Lf,B.f(""+o+" unique variations across 16 drills. Numbers and scenarios change every time \u2014 keep going until it is automatic.",q,q,q,q,B.G(q,q,B.N(a).d,q,q,q,q,q,q,q,q,13.5,q,q,q,q,1.4,!0,q,q,q,q,q,q,q,q),q,q,q),q),new B.dB(0,new B.O(A.cr,new B.aK(B.a5(B.b([B.aD(q,A.bX0,A.G,q,q,new B.aw(q,q,q,B.aq(14),q,A.caj,A.R),q,48,q,q,q,q,q,48),A.db,B.ah(B.P(B.b([B.f("Mixed Drill",q,q,q,q,B.G(q,q,q,q,q,q,q,q,q,q,q,15.5,q,q,A.O,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),B.f("Random questions from every drill",q,q,q,q,B.G(q,q,B.N(a).d,q,q,q,q,q,q,q,q,12.5,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],m),A.y,q,A.j,A.k),1),B.aQ(A.kM,B.N(a).r,q,q,30)],m),A.D,A.j,A.k,0,q),new B.bgE(this,a),A.W,q),q),q)],m)
 for(o=B.b4(n,0,t.SH),n=J.ai(o.a),o=o.b,s=new B.b7(n,o);s.q();){r=s.c
 r=r>=0?new B.v(o+r,n.gI()):B.aa(B.aO())
@@ -138050,7 +138050,7 @@ b.push(new B.lV(new B.o_("",q,"",A.f.aa(r,"\n")),"Related lesson",d))
 b.push(new B.Vl("Drug card: "+e.a.c.b,d))
 b.push(e.Lc("NURSING CONSIDERATIONS",A.MO,e.a6a(e.a.c.ax),"Nursing considerations. "+B.aFn(p.ax,"; ")))
 b.push(A.L)
-b.push(B.dS(A.bWc,d,d,A.jmk,new B.bhv(e,a),d))
+b.push(B.dS(A.bWc,d,d,A.jmi,new B.bhv(e,a),d))
 return B.bK(c,B.bI(b,d,d,A.lW,d,A.a1,!1),d)},
 aRC(){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=B.b([],t.s)
 for(s=A.aeP.gcC(),s=s.ga3(s);s.q();){r=s.gI()
@@ -138187,7 +138187,7 @@ o=k.c
 o.toString
 i.push(B.fy(j,B.aD(j,B.aQ(A.bU1,B.N(o).d,j,j,14),A.G,j,j,new B.aw(s.b,j,r,j,j,j,A.cw),j,28,j,j,j,j,j,28),A.b8,!1,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,j,new B.bhe(k),j,j,j,j,j,j,!1,A.d3))
 i.push(A.us)
-if(k.f.a!==0)i.push(B.mc(A.jkd,j,j,j,new B.bhf(k),j,j))
+if(k.f.a!==0)i.push(B.mc(A.jkc,j,j,j,new B.bhf(k),j,j))
 return B.a5(i,A.D,A.j,A.k,0,j)},
 b1p(){var s,r,q=this,p=null,o=A.jU.i(0,q.a.c.e)
 o=(o==null?A.ad:o).B(0.1)
@@ -138195,7 +138195,7 @@ s=B.aq(14)
 r=A.jU.i(0,q.a.c.e)
 r=B.b([B.f("SIMPLIFIED",p,p,p,p,B.G(p,p,r==null?A.ad:r,p,p,p,p,p,p,p,p,12,p,p,A.jb,p,p,!0,p,1.1,p,p,p,p,p,p),p,p,p),A.Z],t.p)
 if(q.gTg()==null||q.as||q.at)r.push(B.f(q.a.c.at,p,p,p,p,A.jf8,p,p,p))
-else r.push(B.eK(A.bWZ,A.juV,A.jl3,new B.bhq(q),B.md(p,p,p,p,p,p,p,p,p,p,p,p,A.a9,p,p,p,p,p,p,p)))
+else r.push(B.eK(A.bWZ,A.juV,A.jl1,new B.bhq(q),B.md(p,p,p,p,p,p,p,p,p,p,p,p,A.a9,p,p,p,p,p,p,p)))
 return B.aD(p,B.P(r,A.y,p,A.j,A.k),A.G,p,p,new B.aw(o,p,p,s,p,p,A.R),p,p,p,A.fM,A.W,p,p,p)}}
 B.bh9.prototype={
 $0(){var s,r=this.a,q=r.r
@@ -138394,7 +138394,7 @@ for(;;)switch(s){case 0:s=2
 return B.p($.bJ().nl(q.a.f,a),$async$DH)
 case 2:p=c
 o=$.jj()
-o.fe(B.b([a===A.iN?"Added to your revision. It will come back today.":"Well done. Next review in "+(p.b-B.axD(new B.cy(Date.now(),0,!1)))+" days."],t.s))
+o.fe(B.b([a===A.iN?"Added to your review. It will come back today.":"Well done. Next review in "+(p.b-B.axD(new B.cy(Date.now(),0,!1)))+" days."],t.s))
 o=q.c
 if(o!=null)B.b9(o,!1).dh()
 return B.C(null,r)}})
@@ -138409,7 +138409,7 @@ if(p.e)A.f.C(s,B.b([new B.a0i(m.gzV(),o),A.a0],l))
 r=B.b([B.cz(A.ayn,o,new B.bFO(p,m),o)],l)
 if(!p.e)r.push(B.hN(A.C9,A.jto,A.ayi,new B.bFP(p),o))
 s.push(B.aA(A.Q,r,A.M,8,8))
-A.f.C(n,s)}if(p.d)A.f.C(n,B.b([A.Y,B.dS(A.bWE,o,o,A.jnG,new B.bFQ(p),o),A.L,B.hN(A.N6,o,A.jm7,new B.bFR(p),o)],l))
+A.f.C(n,s)}if(p.d)A.f.C(n,B.b([A.Y,B.dS(A.bWE,o,o,A.jnF,new B.bFQ(p),o),A.L,B.hN(A.N6,o,A.jm5,new B.bFR(p),o)],l))
 return B.li(!0,new B.O(A.bGL,B.P(n,A.y,o,A.j,A.b9),o),!1,A.a9,!0,!0)}}
 B.bFO.prototype={
 $0(){var s=this.a
@@ -138477,7 +138477,7 @@ D(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=$.bJ(),g=A.n.ck(j.r)
 g=J.jC(j.d,new B.bhG(j,g.toLowerCase()))
 s=B.a2(g,g.$ti.j("aj.E"))
 g=t.p
-r=B.bS(B.b([B.eK(A.a4X,i,A.jmD,J.lx(j.d)?i:new B.bhH(j,a),i)],g),i,i,A.jnS,i,i)
+r=B.bS(B.b([B.eK(A.a4X,i,A.jmB,J.lx(j.d)?i:new B.bhH(j,a),i)],g),i,i,A.jnS,i,i)
 q=B.N(a)
 q=B.oz(i,A.A,!1,i,!0,A.b2,i,B.q4(),i,i,i,i,i,i,2,B.CH(i,new B.kN(4,B.aq(14),A.a6),i,i,i,i,i,i,!0,i,i,i,i,i,i,q.b,!0,i,i,i,i,i,i,i,i,i,i,i,i,i,i,"Search generic, brand or class",i,i,i,i,i,!0,i,i,i,!0,!0,!1,i,A.Cc,i,i,i,i,i,i,i,i,i,i,i,i),A.b8,!0,i,!0,i,!1,i,A.fB,i,i,i,i,i,i,i,i,i,1,i,i,!1,"\u2022",i,new B.bhI(j),i,i,i,!1,i,i,!1,i,!0,i,A.eD,i,i,i,i,i,i,i,i,i,i,i,i,!0,A.aU,i,A.ju,i,i,i,i)
 p=B.b([new B.O(A.Bl,B.bn(i,i,A.ayw,new B.bhJ(j),j.f==null,i,i),i)],g)
@@ -138647,7 +138647,7 @@ s=B.a7z(g.f,g.r)
 r=A.jU.i(0,g.e)
 if(r==null)r=A.ad
 q=t.p
-p=B.bS(B.b([B.dr(new B.O(A.j9,B.f(""+i.x+"/"+i.y,h,h,h,h,B.G(h,h,B.N(a).d,h,h,h,h,h,h,h,h,14,h,h,A.N,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),h),h,h)],q),h,h,A.jnH,h,h)
+p=B.bS(B.b([B.dr(new B.O(A.j9,B.f(""+i.x+"/"+i.y,h,h,h,h,B.G(h,h,B.N(a).d,h,h,h,h,h,h,h,h,14,h,h,A.N,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),h),h,h)],q),h,h,A.jnG,h,h)
 o=g.a
 n=B.b([],q)
 if(s!=null){m=B.aq(14)
@@ -138659,11 +138659,11 @@ m.push(B.aCb(B.aQ(B.cjN(j.b),A.H,h,h,16),B.f(j.a,h,h,h,h,A.GD,h,h,h)))}n.push(B.
 n.push(A.L)
 n.push(B.f('"'+g.at+'"',h,h,h,h,A.jic,h,h,h))
 n.push(A.dR)
-n.push(A.jk7)
+n.push(A.jk6)
 n.push(A.a0)
 for(m=B.b4(i.r,0,t.sQ),l=J.ai(m.a),m=m.b,k=new B.b7(l,m);k.q();){j=k.c
 j=j>=0?new B.v(m+j,l.gI()):B.aa(B.aO())
-n.push(new B.O(A.aB,i.aUh(j.a,j.b),h))}if(i.w!=null)A.f.C(n,B.b([A.T,B.cz(A.jmo,h,new B.bhS(i),h)],q))
+n.push(new B.O(A.aB,i.aUh(j.a,j.b),h))}if(i.w!=null)A.f.C(n,B.b([A.T,B.cz(A.jmm,h,new B.bhS(i),h)],q))
 return B.bK(p,B.bI(n,h,new B.W(o,t.O),A.aN,h,A.a1,!1),h)},
 aUh(a,b){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.c
 i.toString
@@ -138725,8 +138725,8 @@ l.push(new B.iU(o.a,B.f(o.b.a,n,n,A.c9,n,n,n,n,n),A.fH,n,p))}return B.c3x(m,!1,!
 aWw(a,b,c){return this.adr(a,b,c,!1)},
 agl(a,b){return B.cs(new B.bi6(this,this.gDR()[a],b))},
 b2k(a){return this.agl(a,!1)},
-D(a){var s=this,r=null,q=B.chz(s.r,s.w),p=B.bS(r,r,r,A.jlT,r,r),o=s.aWw("Rhythm",s.e,new B.bia(s)),n=s.agl(s.e,!0),m=B.f("Callipers: "+A.e.a5(q.c,2)+" s \xb7 "+A.e.a5(q.a,1)+" small boxes \xb7 as an R-R interval, "+q.b+"/min",r,r,r,r,A.e1,r,r,r),l=s.gDR(),k=A.afg.i(0,l[s.e].a),j=t.p
-k=B.b([o,n,A.T,m,A.Z,A.jne,A.L,B.f(k==null?"":k,r,r,r,r,A.axR,r,r,r),A.a1c,A.jmp,s.adr("Choose a second rhythm",s.f,new B.bib(s),!0)],j)
+D(a){var s=this,r=null,q=B.chz(s.r,s.w),p=B.bS(r,r,r,A.jlR,r,r),o=s.aWw("Rhythm",s.e,new B.bia(s)),n=s.agl(s.e,!0),m=B.f("Callipers: "+A.e.a5(q.c,2)+" s \xb7 "+A.e.a5(q.a,1)+" small boxes \xb7 as an R-R interval, "+q.b+"/min",r,r,r,r,A.e1,r,r,r),l=s.gDR(),k=A.afg.i(0,l[s.e].a),j=t.p
+k=B.b([o,n,A.T,m,A.Z,A.jnc,A.L,B.f(k==null?"":k,r,r,r,r,A.axR,r,r,r),A.a1c,A.jmn,s.adr("Choose a second rhythm",s.f,new B.bib(s),!0)],j)
 o=s.f
 if(o!=null){o=s.b2k(o)
 n=s.f
@@ -138892,7 +138892,7 @@ k=c.a
 g=c.b
 r.push(new B.O(A.aB,a5.RZ(k,g.a,g.b),a6))}A.f.C(a9,r)}if(h!=null){r=B.f("Strongest: "+h.a,a6,a6,a6,a6,a6,a6,a6,a6)
 l=h.b
-A.f.C(a9,B.b([A.h4o,new B.aK(B.P(B.b([r,B.f("Weakest: "+l,a6,a6,a6,a6,A.e1,a6,a6,a6),A.T,B.aA(A.Q,B.b([B.hN(A.bW3,a6,A.jlG,new B.bk8(b0),a6),B.dS(A.bWR,a6,a6,B.f("10 questions: "+l,a6,a6,a6,a6,a6,a6,a6,a6),new B.bk9(a5,h),a6)],n),A.M,0,8)],n),A.y,a6,A.j,A.k),a6,A.W,a6)],n))}a9.push(new B.ch("Review questions",B.c3x(a6,!1,!1,A.dAL,new B.bka(a5),a6,a6,A.c5,a5.e,t.kC),a6))
+A.f.C(a9,B.b([A.h4o,new B.aK(B.P(B.b([r,B.f("Weakest: "+l,a6,a6,a6,a6,A.e1,a6,a6,a6),A.T,B.aA(A.Q,B.b([B.hN(A.bW3,a6,A.jlE,new B.bk8(b0),a6),B.dS(A.bWR,a6,a6,B.f("10 questions: "+l,a6,a6,a6,a6,a6,a6,a6,a6),new B.bk9(a5,h),a6)],n),A.M,0,8)],n),A.y,a6,A.j,A.k),a6,A.W,a6)],n))}a9.push(new B.ch("Review questions",B.c3x(a6,!1,!1,A.dAL,new B.bka(a5),a6,a6,A.c5,a5.e,t.kC),a6))
 if(q.length===0)a9.push(new B.O(new B.az(24,24,24,24),B.dr(B.f("Nothing here.",a6,a6,a6,a6,B.G(a6,a6,B.N(b0).d,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,a6,!0,a6,a6,a6,a6,a6,a6,a6,a6),a6,a6,a6),a6,a6),a6))
 for(r=q.length,l=t.T,k=t.W,b=0;b<q.length;q.length===r||(0,B.K)(q),++b){c=q[b]
 g=c.d
@@ -139187,7 +139187,7 @@ else{l=m.a
 l=l[3]+". "+l[0]+" "}k.F(j+" "+l+J.cg(p.f,p.x).k4)
 case 5:case 1:return B.C(q,r)}})
 return B.D($async$rf,r)},
-aEf(){var s,r,q=null,p=B.b([A.jlm],t.p)
+aEf(){var s,r,q=null,p=B.b([A.jlk],t.p)
 for(s=0;s<3;++s){r=A.dyz[s]
 p.push(B.bn(q,q,B.f(r.c,q,q,q,q,q,q,q,q),new B.bkm(this,r),this.as===r,q,q))}return new B.O(A.wk,B.aA(A.Q,p,A.ie,4,6),q)},
 Ct(){var s=0,r=B.E(t.H),q,p=this,o
@@ -139427,7 +139427,7 @@ if(q>0){s=q===1?"":"s"
 s=""+q+" question"+s+" unanswered \u2014 they will be scored as incorrect."
 q=s}else q="Submit and see your results."
 q=B.f(q,r,r,r,r,r,r,r,r)
-return B.c2U(B.b([B.mc(A.jnP,r,r,r,new B.bkn(a),r,r),B.cz(A.jlx,r,new B.bko(a),r)],t.p),q,A.jnT)},
+return B.c2U(B.b([B.mc(A.jnP,r,r,r,new B.bkn(a),r,r),B.cz(A.jlv,r,new B.bko(a),r)],t.p),q,A.jnT)},
 $S:188}
 B.bkn.prototype={
 $0(){B.b9(this.a,!1).fW(!1)
@@ -139625,7 +139625,7 @@ case 4:n.F("Session deleted.")
 p.k9()
 case 1:return B.C(q,r)}})
 return B.D($async$C3,r)},
-D(a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=B.bS(a1,a1,a1,A.jlY,a1,a1),a3=t.p,a4=B.b([],a3)
+D(a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=B.bS(a1,a1,a1,A.jlW,a1,a1),a3=t.p,a4=B.b([],a3)
 if(J.oT(a0.cx)){s=B.b([A.h48],a3)
 for(r=J.ai(a0.cx),q=t.T,p=t.W;r.q();){o=r.gI()
 n=p.a(B.a6(a5).c.i(0,B.bd(q)))
@@ -139651,23 +139651,23 @@ s=B.b([],a3)
 for(r=[85,150],g=0;g<2;++g){f=r[g]
 q=B.f(""+f+" questions",a1,a1,a1,a1,a1,a1,a1,a1)
 p=!a0.w&&a0.r===f
-s.push(B.bn(a1,a1,q,new B.blf(a0,f),p,a1,a1))}s.push(B.bn(a1,a1,A.jkx,new B.blg(a0),a0.w,a1,a1))
+s.push(B.bn(a1,a1,q,new B.blf(a0,f),p,a1,a1))}s.push(B.bn(a1,a1,A.jkv,new B.blg(a0),a0.w,a1,a1))
 a4.push(B.aA(A.Q,s,A.M,0,8))
 if(a0.w){s=a0.r
 r=""+s
 a4.push(B.a5(B.b([B.ah(B.cN(29,a1,r,150,5,a1,new B.blh(a0),s),1),B.bj(B.f(r,a1,a1,a1,a1,A.e1,a1,a1,a1),a1,44)],a3),A.D,A.j,A.k,0,a1))}if(a0.e===A.da){s=a0.f
 if(s){r=a0.r
 r="Questions are chosen from how you are doing, following the NCLEX Client Needs blueprint. Ends early once your result is clear, after at least "+(r<85?r:85)+" questions."}else r="Every question drawn up front, like a fixed practice test"
-a4.push(B.dk(A.a9,a1,a1,new B.bli(a0),a1,B.f(r,a1,a1,a1,a1,a1,a1,a1,a1),A.jnx,s))}if(!a0.f){if(a0.r<30)s="Needs at least 30 questions: one six-question case per 30"
+a4.push(B.dk(A.a9,a1,a1,new B.bli(a0),a1,B.f(r,a1,a1,a1,a1,a1,a1,a1,a1),A.jnw,s))}if(!a0.f){if(a0.r<30)s="Needs at least 30 questions: one six-question case per 30"
 else if(a0.x){s=a0.gSg()
 r=a0.gSg()===1?"":"s"
 r=""+s+" six-question case"+r+" inserted as blocks"
 s=r}else s="Standalone questions only"
 s=B.f(s,a1,a1,a1,a1,a1,a1,a1,a1)
 r=a0.x&&a0.r>=30
-a4.push(B.dk(A.a9,a1,a1,a0.r<30?a1:new B.blj(a0),a1,s,A.jkh,r))}if(a0.e===A.da){if(a0.y){s=a0.r
+a4.push(B.dk(A.a9,a1,a1,a0.r<30?a1:new B.blj(a0),a1,s,A.jkf,r))}if(a0.e===A.da){if(a0.y){s=a0.r
 s=s>=150?"5 hours (NCLEX-RN standard)":""+A.o.J(s*2,10,300)+" minutes"}else s="Untimed"
-a4.push(B.dk(A.a9,a1,a1,new B.blk(a0),a1,B.f(s,a1,a1,a1,a1,a1,a1,a1,a1),A.jnA,a0.y))}a4.push(A.h3J)
+a4.push(B.dk(A.a9,a1,a1,new B.blk(a0),a1,B.f(s,a1,a1,a1,a1,a1,a1,a1,a1),A.jnz,a0.y))}a4.push(A.h3J)
 s=B.b([],a3)
 for(g=0;g<5;++g){e=A.a7S[g]
 switch(e.a){case 0:r="All questions"
@@ -139756,7 +139756,7 @@ $S:67}
 B.bkI.prototype={
 $1(a){var s=null,r=this.a
 r=B.f(r.b.a+": "+r.d.a+" of "+r.c.length+" answered. Your answers stay in your progress; only the unfinished session is removed.",s,s,s,s,s,s,s,s)
-return B.c2U(B.b([B.mc(A.jjW,s,s,s,new B.bkG(a),s,s),B.cz(A.jlt,s,new B.bkH(a),s)],t.p),r,A.jkk)},
+return B.c2U(B.b([B.mc(A.jjW,s,s,s,new B.bkG(a),s,s),B.cz(A.jlr,s,new B.bkH(a),s)],t.p),r,A.jki)},
 $S:188}
 B.bkG.prototype={
 $0(){return B.b9(this.a,!1).fW(!1)},
@@ -139937,7 +139937,7 @@ D(a9){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a=this,a0=null,a1=a.d[a.gW1()],a2=
 if(a3<0.15)s="resting"
 else s=a3>0.85?"at its peak":"building or easing"
 r=t.p
-s=B.b([A.jky,A.T,a7,A.Z,B.f("At "+a8+" min: FHR "+a2+" bpm \xb7 contraction "+s,a0,a0,a0,a0,A.e1,a0,a0,a0),A.a0],r)
+s=B.b([A.jkw,A.T,a7,A.Z,B.f("At "+a8+" min: FHR "+a2+" bpm \xb7 contraction "+s,a0,a0,a0,a0,A.e1,a0,a0,a0),A.a0],r)
 for(a7=B.b4(A.cOX,0,t.Pn),a8=J.ai(a7.a),a7=a7.b,q=new B.b7(a8,a7);q.q();){p={}
 o=q.c
 o=o>=0?new B.v(a7+o,a8.gI()):B.aa(B.aO())
@@ -139957,8 +139957,8 @@ o.push(A.L)
 A.f.C(s,o)}if(a5===4){a4=A.ad.B(0.07)
 a5=B.aq(12)
 a7=a1.a
-A.f.C(s,B.b([B.aD(a0,B.f(a7[3]+". "+a7[2],a0,a0,a0,a0,A.jhm,a0,a0,a0),A.G,a0,a0,new B.aw(a4,a0,a0,a5,a0,a0,A.R),a0,a0,a0,a0,A.c3,a0,a0,a0),A.L,B.cz(A.jn4,a0,a.gaS_(),a0)],r))}s.push(A.a1c)
-s.push(A.jkN)
+A.f.C(s,B.b([B.aD(a0,B.f(a7[3]+". "+a7[2],a0,a0,a0,a0,A.jhm,a0,a0,a0),A.G,a0,a0,new B.aw(a4,a0,a0,a5,a0,a0,A.R),a0,a0,a0,a0,A.c3,a0,a0,a0),A.L,B.cz(A.jn2,a0,a.gaS_(),a0)],r))}s.push(A.a1c)
+s.push(A.jkL)
 for(a4=B.b4(A.cQU,0,t.Ih),a5=J.ai(a4.a),a4=a4.b,a7=new B.b7(a5,a4),a8=a.x;a7.q();){r={}
 q=a7.c
 q=q>=0?new B.v(a4+q,a5.gI()):B.aa(B.aO())
@@ -139975,8 +139975,8 @@ b=q[3]
 r.a=b
 q=B.hJ(a0,B.f(e,a0,a0,a0,a0,a0,a0,a0,a0),a0)
 o=B.f(d,a0,a0,a0,a0,a0,a0,a0,a0)
-m=a8.k(0,g)?B.f(c+": "+b,a0,a0,a0,a0,a0,a0,a0,a0):A.jm1
-s.push(B.o5(!1,A.a9,!0,a0,!0,a0,a0,a0,!0,a0,q,a0,a0,a0,a0,new B.blT(r,a),!1,a0,a0,a0,a0,a0,m,a0,o,a0,a0,a0))}s.push(A.jlo)
+m=a8.k(0,g)?B.f(c+": "+b,a0,a0,a0,a0,a0,a0,a0,a0):A.jm_
+s.push(B.o5(!1,A.a9,!0,a0,!0,a0,a0,a0,!0,a0,q,a0,a0,a0,a0,new B.blT(r,a),!1,a0,a0,a0,a0,a0,m,a0,o,a0,a0,a0))}s.push(A.jlm)
 return B.bK(a6,B.bI(s,a0,a0,A.aN,a0,A.a1,!1),a0)}}
 B.blM.prototype={
 $0(){var s,r=this.a,q=r.gW1(),p=r.e,o=r.d
@@ -140115,11 +140115,11 @@ p.toString
 p=B.aQ(A.N_,B.N(p).r,q,q,30)
 s=a.length
 r=s===1?"":"s"
-r=B.ah(B.f("Today's revision: "+s+" card"+r+" due",q,q,q,q,A.fW,q,q,q),1)
+r=B.ah(B.f("Today's review: "+s+" card"+r+" due",q,q,q,q,A.fW,q,q,q),1)
 s=this.c
 s.toString
 return new B.O(A.fM,new B.aK(B.a5(B.b([p,A.db,r,B.aQ(A.dW,B.N(s).d,q,q,q)],t.p),A.D,A.j,A.k,0,q),new B.bmL(this,a),A.W,q),q)},
-D(a){var s=null,r=B.nc($.bJ().b,t.N),q=B.c_P(),p=B.bS(s,s,s,A.jkP,s,s),o=q.length===0?0:1
+D(a){var s=null,r=B.nc($.bJ().b,t.N),q=B.c_P(),p=B.bS(s,s,s,A.jkN,s,s),o=q.length===0?0:1
 return B.bK(p,B.aMI(new B.bmR(this,q,r),8+o,A.aN,s),s)}}
 B.bmL.prototype={
 $0(){var s=0,r=B.E(t.H),q=this,p,o,n,m
@@ -140128,7 +140128,7 @@ for(;;)switch(s){case 0:p=$.z()
 o=q.b
 n=o.length
 m=n===1?"":"s"
-p.F("Today's revision. "+n+" card"+m+" due. Rate each one: again, difficult, good or easy.")
+p.F("Today's review. "+n+" card"+m+" due. Rate each one: again, difficult, good or easy.")
 m=q.a
 n=m.c
 n.toString
@@ -140139,7 +140139,7 @@ return B.C(null,r)}})
 return B.D($async$$0,r)},
 $S:5}
 B.bmJ.prototype={
-$1(a){return new B.Fl(A.bMP,this.a,!1,null)},
+$1(a){return new B.Fl(A.bMN,this.a,!1,null)},
 $S:336}
 B.bmK.prototype={
 $0(){},
@@ -140352,7 +140352,7 @@ B.bpa.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=null,d=b.b
 if(d==null)return A.hQ
 s=t.p
-r=B.b([new B.dB(0,new B.aK(B.P(B.b([A.jkJ,A.T,B.f("Each walkthrough below shows what to tap, one screen at a time. Turn the voice guide on to hear each step read aloud.",e,e,e,e,B.G(e,e,B.N(a).d,e,e,e,e,e,e,e,e,13,e,e,e,e,1.35,!0,e,e,e,e,e,e,e,e),e,e,e),A.dR,B.dS(A.bWY,e,e,A.jod,new B.bp8(a,d),e),A.L,B.f("The videos are narrated and need an internet connection.",e,e,e,e,B.G(e,e,B.N(a).d,e,e,e,e,e,e,e,e,12,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e)],s),A.y,e,A.j,A.k),e,A.La,e),e),A.h4e],s)
+r=B.b([new B.dB(0,new B.aK(B.P(B.b([A.jkH,A.T,B.f("Each walkthrough below shows what to tap, one screen at a time. Turn the voice guide on to hear each step read aloud.",e,e,e,e,B.G(e,e,B.N(a).d,e,e,e,e,e,e,e,e,13,e,e,e,e,1.35,!0,e,e,e,e,e,e,e,e),e,e,e),A.dR,B.dS(A.bWY,e,e,A.jod,new B.bp8(a,d),e),A.L,B.f("The videos are narrated and need an internet connection.",e,e,e,e,B.G(e,e,B.N(a).d,e,e,e,e,e,e,e,e,12,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e)],s),A.y,e,A.j,A.k),e,A.La,e),e),A.h4f],s)
 for(q=B.b4(d.b,0,t.Hl),p=J.ai(q.a),q=q.b,o=new B.b7(p,q),n=t.T,m=t.W;o.q();){l={}
 k=o.c
 k=k>=0?new B.v(q+k,p.gI()):B.aa(B.aO())
@@ -140709,15 +140709,15 @@ o=$.z()
 s=p.y
 s.toString
 o.F(s)},
-D(a){var s,r,q,p,o,n,m=this,l=null,k=m.f,j=B.bS(l,l,l,A.jlg,l,l),i=B.f("Order: "+m.gmF()+" units regular insulin (U-100).",l,l,l,l,A.mE,l,l,l),h=t.p,g=B.b([],h)
+D(a){var s,r,q,p,o,n,m=this,l=null,k=m.f,j=B.bS(l,l,l,A.jle,l,l),i=B.f("Order: "+m.gmF()+" units regular insulin (U-100).",l,l,l,l,A.mE,l,l,l),h=t.p,g=B.b([],h)
 for(s=0;s<3;++s){r=A.a74[s]
-g.push(B.bn(l,l,B.f(""+r+"-unit",l,l,l,l,l,l,l,l),new B.brN(m,r),m.f===r,l,l))}i=B.b([i,A.Z,A.jmF,A.Y,A.jk9,B.aA(A.Q,g,A.M,0,6)],h)
+g.push(B.bn(l,l,B.f(""+r+"-unit",l,l,l,l,l,l,l,l),new B.brN(m,r),m.f===r,l,l))}i=B.b([i,A.Z,A.jmD,A.Y,A.jk8,B.aA(A.Q,g,A.M,0,6)],h)
 if(m.r===!1)i.push(A.faA)
-if(k!=null&&m.r===!0){g=B.b([A.dR,B.a5(B.b([A.bKW,B.fd(A.bW2,l,A.jmU,new B.brO(m),m.x,l)],h),A.D,A.j,A.k,0,l),A.L,B.cs(new B.brP(m,k))],h)
+if(k!=null&&m.r===!0){g=B.b([A.dR,B.a5(B.b([A.bKW,B.fd(A.bW2,l,A.jmS,new B.brO(m),m.x,l)],h),A.D,A.j,A.k,0,l),A.L,B.cs(new B.brP(m,k))],h)
 if(m.x)g.push(B.cs(new B.brQ(m,k)))
 if(m.x)g.push(A.faI)
 g.push(A.L)
-g.push(B.cz(A.jkY,l,m.gaPD(),l))
+g.push(B.cz(A.jkW,l,m.gaPD(),l))
 A.f.C(i,g)}if(m.y!=null){g=m.z
 g.toString
 q=(g?A.K:A.H).B(0.08)
@@ -140730,7 +140730,7 @@ n.toString
 p=B.b([A.Y,B.aD(l,B.f(n,l,l,l,l,A.zh,l,l,l),A.G,l,l,new B.aw(q,l,o,p,l,l,A.R),l,l,l,l,A.c3,l,l,l)],h)
 g=m.z
 g.toString
-if(g)A.f.C(p,B.b([A.L,B.f7(A.jlK,l,m.gaPF(),l)],h))
+if(g)A.f.C(p,B.b([A.L,B.f7(A.jlI,l,m.gaPF(),l)],h))
 A.f.C(i,p)}return B.bK(j,B.bI(i,l,l,A.a25,l,A.a1,!1),l)}}
 B.brG.prototype={
 $0(){var s,r=this.a,q=r.d
@@ -140880,7 +140880,7 @@ l.b=j
 i=k.b
 l.a=i
 p.push(B.bn(d,d,B.f(i.a[4],d,d,d,d,d,d,d,d),new B.bta(l,e),j===e.d,d,d))}p=B.aA(A.Q,p,A.M,4,6)
-o=B.dk(A.a9,d,d,new B.btb(e),d,A.jm_,A.jll,e.f)
+o=B.dk(A.a9,d,d,new B.btb(e),d,A.jlY,A.jlj,e.f)
 n=B.f(e.aQf(e.gLU()),d,d,d,d,B.G(d,d,s,d,d,d,d,d,d,d,d,26,d,d,A.jb,d,d,!0,d,d,d,d,d,d,d,d),d,d,d)
 m=c.a
 l=A.e.J(e.gLU(),m[3],m[2])
@@ -140891,7 +140891,7 @@ h=B.aq(12)
 g=B.bU(s.B(0.4),1)
 if(a[1])f=A.bVg
 else f=A.n.b9(a[3],"Normal")?A.c1:A.hy
-h=B.b([A.jm4,A.L,p,o,n,l,B.aD(d,B.P(B.b([B.a5(B.b([B.aQ(f,s,d,d,20),A.cH,B.ah(B.f(a[3],d,d,d,d,B.G(d,d,s,d,d,d,d,d,d,d,d,d,d,d,A.jb,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),1)],q),A.D,A.j,A.k,0,d),A.T,B.f("May show: "+a[2],d,d,d,d,A.eX,d,d,d),A.T,B.f("Nursing priorities: "+a[4],d,d,d,d,A.eX,d,d,d)],q),A.y,d,A.j,A.k),A.G,d,d,new B.aw(k,d,g,h,d,d,A.R),d,d,d,d,A.c3,d,d,d)],q)
+h=B.b([A.jm2,A.L,p,o,n,l,B.aD(d,B.P(B.b([B.a5(B.b([B.aQ(f,s,d,d,20),A.cH,B.ah(B.f(a[3],d,d,d,d,B.G(d,d,s,d,d,d,d,d,d,d,d,d,d,d,A.jb,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),1)],q),A.D,A.j,A.k,0,d),A.T,B.f("May show: "+a[2],d,d,d,d,A.eX,d,d,d),A.T,B.f("Nursing priorities: "+a[4],d,d,d,d,A.eX,d,d,d)],q),A.y,d,A.j,A.k),A.G,d,d,new B.aw(k,d,g,h,d,d,A.R),d,d,d,d,A.c3,d,d,d)],q)
 if(m[4]==="Potassium")A.f.C(h,B.b([A.a0,A.jo4,A.Z,B.bo(d,d,d,new B.RB(new B.bte(e),d),A.j94)],q))
 return B.bK(r,B.bI(h,d,d,A.aN,d,A.a1,!1),d)}}
 B.bta.prototype={
@@ -140933,9 +140933,9 @@ D(a){return new B.c9(new B.aoh(null),null)}}
 B.aoh.prototype={
 D(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=null,e=B.T(t.N,t.KW)
 for(s=0;s<25;++s){r=A.a8V[s]
-J.fl(e.bY(r.b,new B.btZ()),r)}q=B.bS(f,f,f,A.jld,f,f)
+J.fl(e.bY(r.b,new B.btZ()),r)}q=B.bS(f,f,f,A.jlb,f,f)
 p=t.p
-o=B.b([new B.dR(A.cE,f,f,B.eK(A.a53,f,A.jnF,new B.bu_(a),f),f)],p)
+o=B.b([new B.dR(A.cE,f,f,B.eK(A.a53,f,A.jnE,new B.bu_(a),f),f)],p)
 for(n=new B.bZ(e,e.$ti.j("bZ<1,2>")).ga3(0),m=t.U4;n.q();){l=n.d
 k=B.b([new B.ch(l.a,f,f)],p)
 for(j=B.b4(l.b,0,m),i=J.ai(j.a),j=j.b,h=new B.b7(i,j);h.q();){g=h.c
@@ -141150,7 +141150,7 @@ return B.p(B.b9(n,!1).aV(B.bT(new B.bw3(o),null,t.H)),$async$Da)
 case 4:if(p.c!=null)p.u(new B.bw4(p))
 case 1:return B.C(q,r)}})
 return B.D($async$Da,r)},
-D(a){var s=this,r=null,q=B.bS(r,r,r,A.jmK,r,r),p=s.d
+D(a){var s=this,r=null,q=B.bS(r,r,r,A.jmI,r,r),p=s.d
 if(p===$)p=s.d=s.y6()
 return B.bK(q,B.iC(new B.bw6(s),p,t.lE),r)}}
 B.bw3.prototype={
@@ -141243,7 +141243,7 @@ o.toString
 l.F("Exam on "+o.FP(n)+".")
 case 1:return B.C(q,r)}})
 return B.D($async$Ks,r)},
-D(a){var s,r,q,p,o=this,n=null,m=o.f===2,l=o.gaTN(),k=t.p,j=B.a5(B.b([A.j9k,A.bu,A.bKX,B.mc(A.jm0,n,n,n,l,n,n)],k),A.D,A.j,A.k,0,n),i=B.b([o.b5U(),o.aTM(),o.W2("How you will learn","Five tabs along the bottom, in the order most learners use them.",A.dZ0)],k),h=new B.a5e(0)
+D(a){var s,r,q,p,o=this,n=null,m=o.f===2,l=o.gaTN(),k=t.p,j=B.a5(B.b([A.j9k,A.bu,A.bKX,B.mc(A.jlZ,n,n,n,l,n,n)],k),A.D,A.j,A.k,0,n),i=B.b([o.b5U(),o.aTM(),o.W2("How you will learn","Five tabs along the bottom, in the order most learners use them.",A.dZ0)],k),h=new B.a5e(0)
 i=B.ah(new B.Jg(h,o.d,new B.bxl(o),B.c4I(i,!0,!0,!0),n),1)
 h=B.b([],k)
 for(s=0;s<3;++s){r=s===o.f
@@ -141271,7 +141271,7 @@ s=s.FP(m)}l=B.hN(A.a4U,n,B.f(s,n,n,n,n,n,n,n,n),o.gaTO(),l)
 s=t.p
 r=B.b([],s)
 for(q=o.w,p=1;p<=7;++p)r.push(B.fd(n,n,B.f(A.D0[p-1],n,n,n,n,n,n,n,n),new B.bxh(o,p),q.k(0,p),n))
-return o.W2("Your exam","Choose your exam date and study days for a day-by-day plan built around your weak areas. You can change it later.",B.b([l,A.z7,A.jng,A.L,B.aA(A.Q,r,A.M,6,6)],s))}}
+return o.W2("Your exam","Choose your exam date and study days for a day-by-day plan built around your weak areas. You can change it later.",B.b([l,A.z7,A.jne,A.L,B.aA(A.Q,r,A.M,6,6)],s))}}
 B.bxi.prototype={
 $0(){return this.a.r=this.b},
 $S:0}
@@ -141412,7 +141412,7 @@ k=B.b([B.d4(!1,g,!0,B.P(B.b([p,A.T,B.aD(g,B.f(q.c,g,g,g,g,B.G(g,g,l,g,g,g,g,g,g,
 for(q=r.c,p=q.length,j=0;j<q.length;q.length===p||(0,B.K)(q),++j){i=q[j]
 o=h.f.i(0,i.a)
 o.toString
-k.push(new B.a4C(i,o,l,new B.bQR(h,a,r,i),new B.bQS(h,r,i),g))}k.push(new B.dR(A.fZ,g,g,B.mc(A.jms,g,g,g,h.gacG(),g,g),g))
+k.push(new B.a4C(i,o,l,new B.bQR(h,a,r,i),new B.bQS(h,r,i),g))}k.push(new B.dR(A.fZ,g,g,B.mc(A.jmq,g,g,g,h.gacG(),g,g),g))
 return new B.aK(B.P(k,A.V,g,A.j,A.k),g,A.W,g)}}
 B.bQN.prototype={
 $0(){var s=this,r=s.a
@@ -141494,7 +141494,7 @@ case 5:case 3:return B.C(null,r)}})
 return B.D($async$Dv,r)},
 D(a){var s,r,q,p=this,o=null,n=p.d,m=t.p,l=B.b([],m),k=n!=null
 if(k)l.push(B.e7(o,o,o,A.bWS,o,o,o,p.gadu(),o,o,o,"Change test date",o))
-l=B.bS(l,o,o,A.jlc,o,o)
+l=B.bS(l,o,o,A.jla,o,o)
 if(!p.f)m=A.hQ
 else if(!k||n.b.length===0){s=p.c
 s.toString
@@ -141527,7 +141527,7 @@ b=B.b([],q)
 for(p=c.c,o=p.length,n=c.b,s=0;s<p.length;p.length===o||(0,B.K)(p),++s){j=p[s]
 m=i.e.i(0,j.a)
 m.toString
-b.push(new B.a4C(j,m,B.axj(n),new B.bzQ(i,c,j),new B.bzR(i,c,j),h))}f=B.b([new B.aK(f,new B.bzS(a0,e),A.W,h),A.h4c,new B.aK(B.P(b,A.D,h,A.j,A.k),h,A.bGv,h),A.h3X],q)
+b.push(new B.a4C(j,m,B.axj(n),new B.bzQ(i,c,j),new B.bzR(i,c,j),h))}f=B.b([new B.aK(f,new B.bzS(a0,e),A.W,h),A.h4d,new B.aK(B.P(b,A.D,h,A.j,A.k),h,A.bGv,h),A.h3X],q)
 for(d=B.e8(d,1,h,l.c),b=d.$ti,d=new B.bA(d,d.gN(0),b.j("bA<aP.E>")),b=b.j("aP.E");d.q();){q=d.d
 f.push(i.aFa(q==null?b.a(q):q))}return B.bI(f,h,h,A.aN,h,A.a1,!1)},
 aFa(a){var s,r,q,p,o,n=null,m=B.axj(a.b)
@@ -141621,7 +141621,7 @@ return B.D($async$KG,r)},
 D(a){var s,r=this,q=null,p=B.cF(a,A.os,t.w).w,o=B.f("Test date",q,q,q,q,B.G(q,q,B.N(a).d,q,q,q,q,q,q,q,q,13,q,q,A.N,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),n=B.hN(A.a57,q,B.f(B.a7r(r.gC8()),q,q,q,q,q,q,q,q),r.gaWj(),q),m=B.f("Days you study",q,q,q,q,B.G(q,q,B.N(a).d,q,q,q,q,q,q,q,q,13,q,q,A.N,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),l=t.p,k=B.b([],l)
 for(s=1;s<=7;++s)k.push(B.fd(q,q,B.f(A.n.az(A.ts[s-1],0,3),q,q,q,q,q,q,q,q),new B.bzW(r,s),r.gC9().k(0,s),q))
 k=B.aA(A.Q,k,A.M,6,6)
-o=B.b([A.jow,A.dS,o,A.T,n,A.dS,m,A.T,k,A.z7,B.cz(A.jlV,q,r.gC9().a===0?q:new B.bzX(r,a),q)],l)
+o=B.b([A.jow,A.dS,o,A.T,n,A.dS,m,A.T,k,A.z7,B.cz(A.jlT,q,r.gC9().a===0?q:new B.bzX(r,a),q)],l)
 if(r.d.cx!=null)o.push(B.mc(A.jnN,q,q,q,new B.bzY(r,a),q,q))
 return new B.O(new B.az(20,0,20,20+p.f.d),B.P(o,A.V,q,A.j,A.b9),q)}}
 B.bzU.prototype={
@@ -141856,8 +141856,8 @@ q=i.c
 q.toString
 q=B.f("Save your answers, exams, streak and flashcards to a file, so a new phone or a reinstall does not start from zero. Restoring adds a backup to what is already here; nothing is lost.",h,h,h,h,B.G(h,h,B.N(q).d,h,h,h,h,h,h,h,h,13,h,h,h,h,1.45,!0,h,h,h,h,h,h,h,h),h,h,h)
 p=i.z
-o=B.ah(B.dS(A.bVW,h,h,A.jmQ,p?h:i.gb_8(),h),1)
-f.push(new B.aK(B.P(B.b([q,A.Y,B.a5(B.b([o,A.bu,B.ah(B.hN(A.bWV,h,A.jnn,p?h:i.gaZy(),h),1)],g),A.D,A.j,A.k,0,h)],g),A.V,h,A.j,A.k),h,A.W,h))
+o=B.ah(B.dS(A.bVW,h,h,A.jmO,p?h:i.gb_8(),h),1)
+f.push(new B.aK(B.P(B.b([q,A.Y,B.a5(B.b([o,A.bu,B.ah(B.hN(A.bWV,h,A.jnm,p?h:i.gaZy(),h),1)],g),A.D,A.j,A.k,0,h)],g),A.V,h,A.j,A.k),h,A.W,h))
 if(J.oT(i.e)){q=B.b([A.h4u],g)
 for(p=J.B_(i.e,10),o=p.$ti,p=new B.bA(p,p.gN(0),o.j("bA<aP.E>")),o=o.j("aP.E");p.q();){n=p.d
 if(n==null)n=o.a(n)
@@ -142241,7 +142241,7 @@ q=c.arx(r.a.a)
 if(A.n.ck(r.a.a).length<2){r=t.p
 p=B.b([],r)
 for(o=0;o<6;++o){n=A.cHC[o]
-p.push(B.hh(d,d,B.f(n,d,d,d,d,d,d,d,d),d,new B.bK6(s,n)))}return B.bI(B.b([A.jn2,A.L,B.aA(A.Q,p,A.M,6,8)],r),d,d,A.W,d,A.a1,!1)}if(q.gah(q))return B.dr(B.f("No matches. Try a shorter word.",d,d,d,d,B.G(d,d,B.N(a).d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),d,d)
+p.push(B.hh(d,d,B.f(n,d,d,d,d,d,d,d,d),d,new B.bK6(s,n)))}return B.bI(B.b([A.jn0,A.L,B.aA(A.Q,p,A.M,6,8)],r),d,d,A.W,d,A.a1,!1)}if(q.gah(q))return B.dr(B.f("No matches. Try a shorter word.",d,d,d,d,B.G(d,d,B.N(a).d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),d,d)
 s=t.p
 r=B.b([],s)
 for(p=q.gcC(),p=p.ga3(p),m=t.T,l=t.W;p.q();){k=p.gI()
@@ -142334,7 +142334,7 @@ return B.p($.bJ().ku("abg"),$async$KF)
 case 7:case 6:case 4:case 1:return B.C(q,r)}})
 return B.D($async$KF,r)},
 D(a){return new B.c9(new B.ev(this.gb0V(),null),null)},
-b0W(a){var s,r,q,p,o,n=this,m=null,l="normal",k=B.N(a),j=t.p,i=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+n.x,m,m,m,m,B.G(m,m,k.d,m,m,m,m,m,m,m,m,14,m,m,A.N,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),m),m,m)],j),m,m,A.joK,m,m),h=B.eK(A.a53,m,A.jmZ,new B.bLp(a),m),g=A.dF.B(0.08),f=B.aq(14),e=n.e
+b0W(a){var s,r,q,p,o,n=this,m=null,l="normal",k=B.N(a),j=t.p,i=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+n.x,m,m,m,m,B.G(m,m,k.d,m,m,m,m,m,m,m,m,14,m,m,A.N,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),m),m,m)],j),m,m,A.joK,m,m),h=B.eK(A.a53,m,A.jmX,new B.bLp(a),m),g=A.dF.B(0.08),f=B.aq(14),e=n.e
 e===$&&B.e()
 e=e.a
 e=B.b([new B.dR(A.cE,m,m,h,m),B.aD(m,B.f(e,m,m,m,m,A.kd,m,m,m),A.G,m,m,new B.aw(g,m,m,f,m,m,A.R),m,m,m,m,A.dj,m,m,m),A.Y,B.r4(new B.bLq(n,k),m,A.eM,A.Be,new B.W(e,t.O),new B.bD(0,1,t.Y),t.i),A.Y],j)
@@ -142530,7 +142530,7 @@ return B.p($.bJ().ku("chest_tube"),$async$Lk)
 case 5:case 4:case 1:return B.C(q,r)}})
 return B.D($async$Lk,r)},
 D(a){return new B.c9(new B.ev(this.gb10(),null),null)},
-b11(a){var s,r,q=this,p=null,o=B.N(a),n=t.p,m=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+q.w,p,p,p,p,B.G(p,p,o.d,p,p,p,p,p,p,p,p,14,p,p,A.N,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p),p,p)],n),p,p,A.jos,p,p),l=B.aA(A.Q,B.b([B.eK(A.bVA,p,A.jov,new B.bLy(a),p),B.eK(A.tc,p,A.jl0,new B.bLz(a),p)],n),A.M,0,4),k=B.eT(q.gXo(),new B.bLA(q,o),p),j=A.ad.B(0.08),i=B.aq(14),h=q.f
+b11(a){var s,r,q=this,p=null,o=B.N(a),n=t.p,m=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+q.w,p,p,p,p,B.G(p,p,o.d,p,p,p,p,p,p,p,p,14,p,p,A.N,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p),p,p)],n),p,p,A.jos,p,p),l=B.aA(A.Q,B.b([B.eK(A.bVA,p,A.jov,new B.bLy(a),p),B.eK(A.tc,p,A.jkZ,new B.bLz(a),p)],n),A.M,0,4),k=B.eT(q.gXo(),new B.bLA(q,o),p),j=A.ad.B(0.08),i=B.aq(14),h=q.f
 h===$&&B.e()
 h=B.b([l,k,A.Y,B.aD(p,B.f(h.a,p,p,p,p,A.kd,p,p,p),A.G,p,p,new B.aw(j,p,p,i,p,p,A.R),p,p,p,p,A.dj,p,p,p),A.Y,B.f(h.b,p,p,p,p,A.uy,p,p,p),A.a0],n)
 for(l=B.czZ(q.f.c),k=l.length,s=0;s<l.length;l.length===k||(0,B.K)(l),++s){r=l[s]
@@ -142769,9 +142769,9 @@ if(a===s){q===$&&B.e()
 s="Correct! "+q[s]+"."}else{q===$&&B.e()
 s="Not quite. The priority is: "+q[s]+"."}r.F(s)},
 D(a){return new B.c9(new B.ev(this.gb15(),null),null)},
-b16(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=B.N(a),g=t.p,f=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+j.as,i,i,i,i,B.G(i,i,h.d,i,i,i,i,i,i,i,i,14,i,i,A.N,i,i,!0,i,i,i,i,i,i,i,i),i,i,i),i),i,i)],g),i,i,A.jmu,i,i),e=B.eK(A.bWs,i,A.joM,new B.bLG(a),i),d=B.aq(16)
+b16(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=B.N(a),g=t.p,f=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+j.as,i,i,i,i,B.G(i,i,h.d,i,i,i,i,i,i,i,i,14,i,i,A.N,i,i,!0,i,i,i,i,i,i,i,i),i,i,i),i),i,i)],g),i,i,A.jms,i,i),e=B.eK(A.bWs,i,A.joM,new B.bLG(a),i),d=B.aq(16)
 d=B.b([new B.dR(A.cE,i,i,e,i),B.aD(i,B.eT(j.gXp(),new B.bLH(j),i),A.bM,i,i,new B.aw(A.Ja,i,i,d,i,i,A.R),i,150,i,i,i,i,i,i),A.dS],g)
-if(j.w===0){e=B.b([A.jlu,A.a0],g)
+if(j.w===0){e=B.b([A.jls,A.a0],g)
 s=j.r
 s===$&&B.e()
 s=B.b4(s,0,t.N)
@@ -142806,7 +142806,7 @@ n=p.a=o.a
 l=j.y
 k=j.Q
 k===$&&B.e()
-e.push(j.afZ(h,n===k,o.b,new B.bLK(p,j),l===n,l!=null))}if(j.y!=null)A.f.C(e,B.b([new B.lV(new B.o_("ECG rhythms",j.f.a,"",""),"Watch the lesson",i),A.L,B.cz(A.jlv,i,j.gaS7(),i)],g))
+e.push(j.afZ(h,n===k,o.b,new B.bLK(p,j),l===n,l!=null))}if(j.y!=null)A.f.C(e,B.b([new B.lV(new B.o_("ECG rhythms",j.f.a,"",""),"Watch the lesson",i),A.L,B.cz(A.jlt,i,j.gaS7(),i)],g))
 A.f.C(d,e)}return B.bK(f,B.bI(d,i,i,A.pc,i,A.a1,!1),i)},
 afZ(a,b,c,d,e,f){var s,r,q,p,o=null,n=a.d.B(0.2),m=a.b
 if(f)if(b){m=A.K.B(0.08)
@@ -142999,7 +142999,7 @@ if(a===s){q===$&&B.e()
 s="Correct! "+q[s]+"."}else{q===$&&B.e()
 s="Not quite. The right response is: "+q[s]+"."}r.F(s)},
 D(a){return new B.c9(new B.ev(this.gb18(),null),null)},
-b19(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=B.N(a),h=t.p,g=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+k.as,j,j,j,j,B.G(j,j,i.d,j,j,j,j,j,j,j,j,14,j,j,A.N,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),j),j,j)],h),j,j,A.jku,j,j),f=B.eK(A.bW1,j,A.jk2,new B.bM0(a),j),e=B.aq(16),d=B.bU(A.eg.B(0.35),1)
+b19(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=B.N(a),h=t.p,g=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+k.as,j,j,j,j,B.G(j,j,i.d,j,j,j,j,j,j,j,j,14,j,j,A.N,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),j),j,j)],h),j,j,A.jks,j,j),f=B.eK(A.bW1,j,A.jk2,new B.bM0(a),j),e=B.aq(16),d=B.bU(A.eg.B(0.35),1)
 e=B.b([new B.dR(A.cE,j,j,f,j),B.aD(j,B.eT(k.gXq(),new B.bM1(k),j),A.bM,j,j,new B.aw(A.J,j,d,e,j,j,A.R),j,190,j,j,j,j,j,j),A.dS],h)
 if(k.y===0){f=B.b([A.jjN,A.a0],h)
 d=k.r
@@ -143022,7 +143022,7 @@ f.push(k.a6I(i,n===m.a,n,new B.bM2(q,k),p===o,p!=null))}if(k.z!=null){d=A.eg.B(0
 s=B.aq(12)
 r=k.f
 r===$&&B.e()
-A.f.C(f,B.b([A.Z,B.aD(j,B.f(r.b,j,j,j,j,A.ayc,j,j,j),A.G,j,j,new B.aw(d,j,j,s,j,j,A.R),j,j,j,j,A.c3,j,j,j),A.a0,B.cz(A.jmc,j,new B.bM3(k),j)],h))}A.f.C(e,f)}else{f=k.f
+A.f.C(f,B.b([A.Z,B.aD(j,B.f(r.b,j,j,j,j,A.ayc,j,j,j),A.G,j,j,new B.aw(d,j,j,s,j,j,A.R),j,j,j,j,A.c3,j,j,j),A.a0,B.cz(A.jma,j,new B.bM3(k),j)],h))}A.f.C(e,f)}else{f=k.f
 f===$&&B.e()
 f=B.b([B.f(f.c,j,j,j,j,A.VL,j,j,j),A.a0],h)
 d=k.w
@@ -143040,7 +143040,7 @@ m=k.Q
 l=k.x
 l===$&&B.e()
 f.push(k.a6I(i,o===l,p.b,new B.bM4(q,k),m===o,m!=null))}if(k.Q!=null){d=k.f
-A.f.C(f,B.b([new B.lV(new B.o_("Fetal heart rate monitoring",d.a+"\n"+d.b,"",""),"Watch the lesson",j),A.Z,B.cz(A.jmB,j,k.gaRX(),j)],h))}A.f.C(e,f)}return B.bK(g,B.bI(e,j,j,A.pc,j,A.a1,!1),j)},
+A.f.C(f,B.b([new B.lV(new B.o_("Fetal heart rate monitoring",d.a+"\n"+d.b,"",""),"Watch the lesson",j),A.Z,B.cz(A.jmz,j,k.gaRX(),j)],h))}A.f.C(e,f)}return B.bK(g,B.bI(e,j,j,A.pc,j,A.a1,!1),j)},
 a6I(a,b,c,d,e,f){var s,r,q,p,o=null,n=a.d.B(0.2),m=a.b
 if(f)if(b){m=A.K.B(0.08)
 n=A.K}else if(e){m=A.H.B(0.07)
@@ -143260,11 +143260,11 @@ case 8:case 6:case 3:return B.C(null,r)}})
 return B.D($async$Lm,r)},
 b1f(){this.u(new B.bMi(this))},
 D(a){return new B.c9(new B.ev(this.gb1a(),null),null)},
-b1b(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.N(a),i=B.bS(k,k,k,A.jm8,k,k),h=t.p,g=B.b([B.r4(new B.bMc(j),k,A.eM,A.Be,k,new B.bD(l.gaa9(),l.gaa9(),t.Y),t.i),A.a0],h)
+b1b(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.N(a),i=B.bS(k,k,k,A.jm6,k,k),h=t.p,g=B.b([B.r4(new B.bMc(j),k,A.eM,A.Be,k,new B.bD(l.gaa9(),l.gaa9(),t.Y),t.i),A.a0],h)
 if(l.r){s=A.K.B(0.08)
 r=B.aq(14)
 q=B.bU(A.K.B(0.4),1)
-g.push(B.aD(k,B.P(B.b([B.f("All 6 patients rescued!",k,k,k,k,A.jev,k,k,k),A.L,A.jlP,new B.lV(new B.o_("Hypoglycemia","Hypoglycemia rescue: rule of 15, glucose below 70 mg/dL, glucagon, IV dextrose","",""),"Watch the lesson",k),A.Y,B.cz(A.VY,k,l.gb1e(),k)],h),A.y,k,A.j,A.k),A.G,k,k,new B.aw(s,k,q,r,k,k,A.R),k,k,k,k,A.W,k,k,k))}else{s=B.f(A.i_[l.d].a,k,k,k,k,A.jfw,k,k,k)
+g.push(B.aD(k,B.P(B.b([B.f("All 6 patients rescued!",k,k,k,k,A.jev,k,k,k),A.L,A.jlN,new B.lV(new B.o_("Hypoglycemia","Hypoglycemia rescue: rule of 15, glucose below 70 mg/dL, glucagon, IV dextrose","",""),"Watch the lesson",k),A.Y,B.cz(A.VY,k,l.gb1e(),k)],h),A.y,k,A.j,A.k),A.G,k,k,new B.aw(s,k,q,r,k,k,A.R),k,k,k,k,A.W,k,k,k))}else{s=B.f(A.i_[l.d].a,k,k,k,k,A.jfw,k,k,k)
 r=A.a7.B(0.08)
 q=B.aq(14)
 p=l.e
@@ -143432,7 +143432,7 @@ r===$&&B.e()
 q=r.a
 r=r.b
 s.F("New order: "+q+" units regular plus "+r+" units N P H. Tap the steps in order to draw up "+(q+r)+" units.")},
-D(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.N(a),i=B.bS(k,k,k,A.jlr,k,k),h=B.eK(A.bWl,k,A.jkD,new B.bMp(a),k),g=A.a_.B(0.08),f=B.aq(14),e=l.f
+D(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.N(a),i=B.bS(k,k,k,A.jlp,k,k),h=B.eK(A.bWl,k,A.jkB,new B.bMp(a),k),g=A.a_.B(0.08),f=B.aq(14),e=l.f
 e===$&&B.e()
 s=t.p
 f=B.b([new B.dR(A.cE,k,k,h,k),B.aD(k,B.f("Order: "+e.a+" units regular insulin + "+e.b+" units NPH insulin, subcutaneously, before breakfast.\n\nTap the steps in the correct order to draw up the dose. Remember: clear before cloudy!",k,k,k,k,A.zh,k,k,k),A.G,k,k,new B.aw(g,k,k,f,k,k,A.R),k,k,k,k,A.dj,k,k,k),A.L,B.r4(new B.bMq(l,j),k,A.eM,A.rz,k,new B.bD(0,l.w,t.Y),t.i),A.L],s)
@@ -143452,10 +143452,10 @@ p=q===1?"":"s"
 o=l.as
 o=B.b([r,A.T,B.f("6 steps \xb7 "+q+" wrong tap"+p+" \xb7 "+A.e.dl(A.o.b1(B.dI(0,o.gNu(),0,0,0).a,1e6)/60)+" min "+A.o.L(A.o.b1(B.dI(0,o.gNu(),0,0,0).a,1e6),60)+" s",k,k,k,k,B.G(k,k,j.d,k,k,k,k,k,k,k,k,12.5,k,k,k,k,k,!0,k,k,k,k,k,k,k,k),k,k,k)],s)
 r=l.Q
-if(r.length!==0){s=B.b([A.T,A.jk5],s)
+if(r.length!==0){s=B.b([A.T,A.jnM],s)
 for(q=r.length,n=0;n<r.length;r.length===q||(0,B.K)(r),++n)s.push(B.f("\u2022 "+r[n],k,k,k,k,A.qq,k,k,k))
 A.f.C(o,s)}o.push(A.T)
-o.push(A.jmR)
+o.push(A.jmP)
 o.push(new B.lV(new B.o_("Insulin administration","Mixing regular and NPH insulin: clear before cloudy","",""),"Watch the lesson",k))
 o.push(A.Y)
 o.push(B.cz(A.VY,k,l.gb1g(),k))
@@ -143739,7 +143739,7 @@ D(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=t.p,h=B.bS(B.b([B.dr(new B.O(A.j9,B.f("
 if(!k.w&&k.z!=null){s=A.a7.B(0.1)
 r=B.aq(14)
 q=B.bU(A.a7.B(0.5),1)
-g.push(B.aD(j,B.P(B.b([A.jkv,A.T,B.f("Hint: "+B.Q(k.z),j,j,j,j,A.Gw,j,j,j)],i),A.y,j,A.j,A.k),A.G,j,j,new B.aw(s,j,q,r,j,j,A.R),j,j,j,A.fn,A.dj,j,j,j))}if(k.w){p=k.x?A.K:A.H
+g.push(B.aD(j,B.P(B.b([A.jkt,A.T,B.f("Hint: "+B.Q(k.z),j,j,j,j,A.Gw,j,j,j)],i),A.y,j,A.j,A.k),A.G,j,j,new B.aw(s,j,q,r,j,j,A.R),j,j,j,A.fn,A.dj,j,j,j))}if(k.w){p=k.x?A.K:A.H
 s=p.B(0.08)
 r=B.aq(14)
 q=B.bU(p.B(0.4),1)
@@ -143779,7 +143779,7 @@ if(j.w)f=j.gaRV()
 else f=B.kR(A.n.ck(m.a.a),i)!=null?j.gb2r():i
 p=t.p
 return B.aD(i,B.P(B.b([d,A.L,s,A.Z,q,A.Y,o,A.dR,r,A.Z,n,A.L,k,A.Y,B.cz(B.a5(B.b([B.f(j.w?"New order":"Check my rate",i,i,i,i,i,i,i,i),A.b4,A.a55],p),A.D,A.kY,A.k,0,i),i,f,l)],p),A.V,i,A.j,A.k),A.G,i,i,new B.aw(h.b,i,e,g,i,i,A.R),i,i,i,i,A.W,i,i,i)},
-aRl(){var s,r,q,p=null,o=B.b([A.jkC],t.p)
+aRl(){var s,r,q,p=null,o=B.b([A.jkA],t.p)
 for(s=[!0,!1],r=0;r<2;++r){q=s[r]
 o.push(B.bn(p,p,B.f(q?"Tutor (hints)":"Exam (no hints)",p,p,p,p,p,p,p,p),new B.bMs(this,q),this.y===q,p,p))}return B.aA(A.Q,o,A.ie,4,6)}}
 B.bMx.prototype={
@@ -143949,8 +143949,8 @@ s=$.z()
 r=q.z
 r.toString
 s.F(r)},
-D(a){var s,r,q,p,o,n=this,m=null,l=n.r,k=l?n.y:A.e.E(n.x),j=B.bS(m,m,m,A.jn9,m,m),i=t.p
-l=B.aA(A.Q,B.b([B.bn(m,m,A.jmS,new B.bsS(n),!l,m,m),B.bn(m,m,A.jny,new B.bsT(n),l,m,m)],i),A.M,0,6)
+D(a){var s,r,q,p,o,n=this,m=null,l=n.r,k=l?n.y:A.e.E(n.x),j=B.bS(m,m,m,A.jn7,m,m),i=t.p
+l=B.aA(A.Q,B.b([B.bn(m,m,A.jmQ,new B.bsS(n),!l,m,m),B.bn(m,m,A.jnx,new B.bsT(n),l,m,m)],i),A.M,0,6)
 if(n.r)s="The drip runs at a hidden rate. Start the stopwatch, count the drops for 15 seconds, then enter your count."
 else{s=n.grL()
 s=A.f.gR(("Infuse "+s.a+" mL of "+s.d+" over "+s.glY()+".\nThe tubing drop factor is "+s.c+" gtt/mL.\n\nAt how many drops per minute should you set the drip? (Round to the nearest whole number.)").split("\n\n"))+"\nWork out the rate, then turn the roller clamp until the chamber drips at it. The rate is not shown: count with the stopwatch."}s=B.f(s,m,m,m,m,A.VP,m,m,m)
@@ -143960,7 +143960,7 @@ p=q>0
 o=p?m:n.gb28()
 q=B.c3J(A.N3,B.f(p?""+q+" s":"Start 15 s",m,m,m,m,m,m,m,m),o)
 l=B.b([l,A.a0,s,A.L,r,B.a5(B.b([q,A.cj,B.ah(B.f(p?"Count every drop\u2026":"",m,m,m,m,A.cW,m,m,m),1)],i),A.D,A.j,A.k,0,m),A.L],i)
-if(!n.r)A.f.C(l,B.b([A.jkF,B.a5(B.b([A.jki,B.ah(B.cN(m,m,m,80,0,new B.bsV(),new B.bsW(n),n.x),1),A.jmb],i),A.D,A.j,A.k,0,m),B.cz(A.jmz,m,n.gaCI(),m)],i))
+if(!n.r)A.f.C(l,B.b([A.jkD,B.a5(B.b([A.jkg,B.ah(B.cN(m,m,m,80,0,new B.bsV(),new B.bsW(n),n.x),1),A.jm9],i),A.D,A.j,A.k,0,m),B.cz(A.jmx,m,n.gaCI(),m)],i))
 else l.push(B.a5(B.b([B.ah(B.oz(m,A.A,!1,m,!0,A.b2,m,B.q4(),n.f,m,m,m,m,m,2,A.bXD,A.b8,!0,m,!0,m,!1,m,A.fB,m,m,B.b([$.c2t()],t.VS),m,m,A.Gq,m,m,m,1,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,A.eD,m,m,m,m,m,m,m,m,m,m,m,m,!0,A.aU,m,A.ju,m,m,m,m),1),A.cj,B.cz(A.og,m,n.gaCK(),m)],i),A.D,A.j,A.k,0,m))
 if(n.z!=null){s=n.Q
 s.toString
@@ -143972,7 +143972,7 @@ p=B.bU((s?A.K:A.H).B(0.4),1)
 s=n.Q
 s.toString
 s=s?"Correct. ":"Not quite. "
-A.f.C(l,B.b([A.Y,B.aD(m,B.f(s+B.Q(n.z),m,m,m,m,A.zh,m,m,m),A.G,m,m,new B.aw(r,m,p,q,m,m,A.R),m,m,m,m,A.c3,m,m,m),A.L,B.f7(A.jkB,m,new B.bsX(n),m)],i))}return B.bK(j,B.bI(l,m,m,A.a25,m,A.a1,!1),m)}}
+A.f.C(l,B.b([A.Y,B.aD(m,B.f(s+B.Q(n.z),m,m,m,m,A.zh,m,m,m),A.G,m,m,new B.aw(r,m,p,q,m,m,A.R),m,m,m,m,A.c3,m,m,m),A.L,B.f7(A.jkz,m,new B.bsX(n),m)],i))}return B.bK(j,B.bI(l,m,m,A.a25,m,A.a1,!1),m)}}
 B.bsN.prototype={
 $0(){var s,r=this.a,q=this.b
 r.r=q
@@ -144064,7 +144064,7 @@ D(a){return new B.c9(new B.a42(null),null)}}
 B.a42.prototype={
 U(){return new B.atl(B.aL(t.N))}}
 B.atl.prototype={
-D(a){var s,r,q,p,o,n,m,l,k,j,i=null,h=B.N(a),g=B.bS(i,i,i,A.jkA,i,i),f=h.d,e=t.p,d=B.b([new B.O(A.bHc,B.f("Pick a procedure and tap its steps in the correct order \u2014 exactly how NCLEX tests clinical skills.",i,i,i,i,B.G(i,i,f,i,i,i,i,i,i,i,i,13.5,i,i,i,i,1.4,!0,i,i,i,i,i,i,i,i),i,i,i),i)],e)
+D(a){var s,r,q,p,o,n,m,l,k,j,i=null,h=B.N(a),g=B.bS(i,i,i,A.jky,i,i),f=h.d,e=t.p,d=B.b([new B.O(A.bHc,B.f("Pick a procedure and tap its steps in the correct order \u2014 exactly how NCLEX tests clinical skills.",i,i,i,i,B.G(i,i,f,i,i,i,i,i,i,i,i,13.5,i,i,i,i,1.4,!0,i,i,i,i,i,i,i,i),i,i,i),i)],e)
 for(s=B.b4(A.a7v,0,t.LO),r=J.ai(s.a),s=s.b,q=new B.b7(r,s),p=this.d;q.q();){o={}
 n=q.c
 n=n>=0?new B.v(s+n,r.gI()):B.aa(B.aO())
@@ -144157,7 +144157,7 @@ l="Procedure complete \u2014 "+m+" wrong tap"+l+"."
 m=l}m=B.f(m,i,i,i,i,A.ayd,i,i,i)
 l=j.a.c
 k=l.c
-s.push(B.aD(i,B.P(B.b([m,A.T,B.f(k,i,i,i,i,A.Gw,i,i,i),new B.lV(new B.o_(l.b,k,"",""),"Watch the lesson",i),A.Y,B.cz(A.jlq,i,new B.bNS(a),i)],g),A.y,i,A.j,A.k),A.G,i,i,new B.aw(q,i,n,p,i,i,A.R),i,i,i,A.fM,A.W,i,i,i))}else s.push(new B.O(A.aB,B.f("Step "+(q+1)+" of "+p+" \u2014 what comes next?",i,i,i,i,A.jgF,i,i,i),i))
+s.push(B.aD(i,B.P(B.b([m,A.T,B.f(k,i,i,i,i,A.Gw,i,i,i),new B.lV(new B.o_(l.b,k,"",""),"Watch the lesson",i),A.Y,B.cz(A.jlo,i,new B.bNS(a),i)],g),A.y,i,A.j,A.k),A.G,i,i,new B.aw(q,i,n,p,i,i,A.R),i,i,i,A.fM,A.W,i,i,i))}else s.push(new B.O(A.aB,B.f("Step "+(q+1)+" of "+p+" \u2014 what comes next?",i,i,i,i,A.jgF,i,i,i),i))
 q=j.e
 q===$&&B.e()
 p=q.length
@@ -144277,13 +144277,13 @@ case 3:s=5
 return B.p($.bJ().ku("vitals"),$async$Ln)
 case 5:case 4:case 1:return B.C(q,r)}})
 return B.D($async$Ln,r)},
-D(a){var s,r=this,q=null,p=B.N(a),o=t.p,n=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+r.w,q,q,q,q,B.G(q,q,p.d,q,q,q,q,q,q,q,q,14,q,q,A.N,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),q),q,q)],o),q,q,A.jmh,q,q),m=r.aRn(),l=A.dN.B(0.08),k=B.aq(14),j=r.f
+D(a){var s,r=this,q=null,p=B.N(a),o=t.p,n=B.bS(B.b([B.dr(new B.O(A.j9,B.f("Score "+r.w,q,q,q,q,B.G(q,q,p.d,q,q,q,q,q,q,q,q,14,q,q,A.N,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),q),q,q)],o),q,q,A.jmf,q,q),m=r.aRn(),l=A.dN.B(0.08),k=B.aq(14),j=r.f
 j===$&&B.e()
-k=B.b([m,A.Y,B.aD(q,B.f(j.a,q,q,q,q,A.kd,q,q,q),A.G,q,q,new B.aw(l,q,q,k,q,q,A.R),q,q,q,q,A.dj,q,q,q),A.Y,A.jkZ,A.a0],o)
+k=B.b([m,A.Y,B.aD(q,B.f(j.a,q,q,q,q,A.kd,q,q,q),A.G,q,q,new B.aw(l,q,q,k,q,q,A.R),q,q,q,q,A.dj,q,q,q),A.Y,A.jkX,A.a0],o)
 for(s=0;s<3;++s)k.push(new B.O(A.aB,r.b1j(A.cDt[s]),q))
 if(r.r!=null){m=B.aq(12)
 l=r.f
-A.f.C(k,B.b([B.aD(q,B.f(l.w,q,q,q,q,A.Gw,q,q,q),A.G,q,q,new B.aw(p.b,q,q,m,q,q,A.R),q,q,q,q,A.c3,q,q,q),new B.lV(new B.o_("Vital signs",l.a,"",""),"Watch the lesson",q),A.a0,B.cz(A.jkc,q,r.gb1k(),q)],o))}return B.bK(n,B.bI(k,q,q,A.pc,q,A.a1,!1),q)},
+A.f.C(k,B.b([B.aD(q,B.f(l.w,q,q,q,q,A.Gw,q,q,q),A.G,q,q,new B.aw(p.b,q,q,m,q,q,A.R),q,q,q,q,A.c3,q,q,q),new B.lV(new B.o_("Vital signs",l.a,"",""),"Watch the lesson",q),A.a0,B.cz(A.jkb,q,r.gb1k(),q)],o))}return B.bK(n,B.bI(k,q,q,A.pc,q,A.a1,!1),q)},
 aRn(){var s,r=this,q=null,p=B.aq(16),o=B.bj(B.eT(r.gXu(),new B.bNg(r),q),56,q),n=r.f
 n===$&&B.e()
 s=t.p
@@ -144976,7 +144976,7 @@ l=B.f("Short narrated whiteboard lessons that draw the physiology behind the ans
 k=p.c
 k.toString
 j=t.p
-k=B.b([new B.dB(0,new B.aK(B.a5(B.b([m,A.cj,B.ah(B.P(B.b([A.jmV,A.Z,l,A.T,B.f(""+n+" of "+s+" lessons complete",e,e,e,e,B.G(e,e,B.N(k).r,e,e,e,e,e,e,e,e,12.5,e,e,A.N,e,e,!0,e,e,e,e,e,e,e,e),e,e,e)],j),A.y,e,A.j,A.k),1)],j),A.D,A.j,A.k,0,e),e,A.W,e),e),A.h42],j)
+k=B.b([new B.dB(0,new B.aK(B.a5(B.b([m,A.cj,B.ah(B.P(B.b([A.jmT,A.Z,l,A.T,B.f(""+n+" of "+s+" lessons complete",e,e,e,e,B.G(e,e,B.N(k).r,e,e,e,e,e,e,e,e,12.5,e,e,A.N,e,e,!0,e,e,e,e,e,e,e,e),e,e,e)],j),A.y,e,A.j,A.k),1)],j),A.D,A.j,A.k,0,e),e,A.W,e),e),A.h42],j)
 for(s=new B.bZ(q,q.$ti.j("bZ<1,2>")).ga3(0),i=1;s.q();){n=s.d
 h=n.a
 g=n.b
@@ -145181,11 +145181,11 @@ return B.P(B.b([k,h,A.T,B.F_(B.cz(B.a5(B.b([B.f(o.gOm()?"Finish":p,q,q,q,q,A.VG,
 aGv(a){var s,r,q=this,p=null,o=q.gjy(),n=o.a.ga1m().length,m=t.p,l=B.a5(B.b([A.bVB,A.b4,A.bKR],m),A.D,A.j,A.k,0,p),k=o.at.a,j=n===1?"":"s",i=q.c
 i.toString
 i=B.b([l,A.T,B.f(""+k+" of "+n+" question"+j+" right first time.",p,p,p,p,B.G(p,p,B.N(i).d,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],m)
-if(o.ganQ().length!==0){l=B.b([A.a0,A.jke],m)
+if(o.ganQ().length!==0){l=B.b([A.a0,A.jnk],m)
 for(o=o.ganQ(),k=o.length,s=0;s<o.length;o.length===k||(0,B.K)(o),++s){r=o[s]
 j=B.md(A.cE,p,p,p,p,p,p,p,p,p,p,p,A.hs,p,p,p,p,p,p,A.dJ)
 l.push(B.eK(A.bWX,p,B.f(q.a.c.y[r].ch.a,p,2,A.c9,p,p,p,p,p),new B.bRL(q,r),j))}A.f.C(i,l)}i.push(A.Y)
-i.push(B.aA(A.Q,B.b([B.dS(A.m4,p,p,A.jkp,new B.bRM(q),B.C9(a,p,p,p,p,p)),B.f7(A.jnj,p,new B.bRN(q),p)],m),A.M,8,8))
+i.push(B.aA(A.Q,B.b([B.dS(A.m4,p,p,A.jkn,new B.bRM(q),B.C9(a,p,p,p,p,p)),B.f7(A.jnh,p,new B.bRN(q),p)],m),A.M,8,8))
 return new B.aK(B.P(i,A.y,p,A.j,A.k),p,A.W,p)}}
 B.bRQ.prototype={
 $0(){return $.bJ().Gj(this.a.a.c.a)},
@@ -165765,7 +165765,7 @@ r=B.b([],s)
 for(q=t.O,p=0;p<3;++p){o=A.dLV[p]
 n=B.f(o.c,i,i,i,i,i,i,i,i)
 m=!j.r&&j.f===o
-r.push(B.bn(i,new B.W("ante_site_"+o.b,q),n,new B.b64(j,o),m,i,i))}r.push(B.bn(i,A.jtl,A.jmG,new B.b65(j),j.r,i,i))
+r.push(B.bn(i,new B.W("ante_site_"+o.b,q),n,new B.b64(j,o),m,i,i))}r.push(B.bn(i,A.jtl,A.jmE,new B.b65(j),j.r,i,i))
 s=B.b([B.aA(A.Q,r,A.M,4,6)],s)
 break
 case 2:s=j.w
@@ -166006,7 +166006,7 @@ return B.fd(s,s,B.f(a,s,s,s,s,s,s,s,s),new B.b9A(this,c),b,s)},
 azJ(){var s=this,r=s.lA("Territory"),q=s.BT(A.a9p,s.d,new B.b8Y(),new B.b8Z(s)),p=s.lA("Artery"),o=s.BT(A.cTf,s.e,new B.b9_(),new B.b90(s)),n=s.lA("Minutes since symptoms began: "+A.e.E(s.f)),m=s.f
 return B.b([r,q,p,o,n,B.cN(24,null,""+A.e.E(m)+" min",360,0,new B.b91(s),new B.b92(s),m),s.xs("Reperfused (PCI)",s.r,new B.b93(s))],t.p)},
 aAp(){var s=this,r=null,q=s.lA("Type"),p=s.BT(A.cyB,s.w,new B.b96(),new B.b97(s)),o=s.lA("Activity"),n=s.x,m=t.p
-return B.b([q,p,o,B.aA(A.Q,B.b([B.bn(r,r,A.jo8,new B.b98(s),!n,r,r),B.bn(r,r,A.jkg,new B.b99(s),n,r,r)],m),A.M,0,8),A.T,s.xs("Sublingual nitroglycerin",s.y,new B.b9a(s))],m)},
+return B.b([q,p,o,B.aA(A.Q,B.b([B.bn(r,r,A.jo8,new B.b98(s),!n,r,r),B.bn(r,r,A.jke,new B.b99(s),n,r,r)],m),A.M,0,8),A.T,s.xs("Sublingual nitroglycerin",s.y,new B.b9a(s))],m)},
 aIR(){var s=this,r=t.p
 return B.b([s.lA("Failing side"),s.BT(A.cHe,s.z,new B.b9f(),new B.b9g(s)),s.lA("Severity: "+A.e.E(s.Q*100)+"%"),B.cN(9,null,null,1,0.1,new B.b9h(s),new B.b9i(s),s.Q),B.aA(A.Q,B.b([s.xs("High Fowler, legs dependent",s.as,new B.b9j(s)),s.xs("IV loop diuretic",s.at,new B.b9k(s))],r),A.M,6,8)],r)},
 aZL(){var s=this,r=t.p
@@ -166298,7 +166298,7 @@ if(l===$)l=g.d=A.f.gR(g.a.c.f)
 a0.push(B.bn(f,new B.W("technique_"+n,q),m,new B.bbt(g,o),n===l.a,f,f))}a0=B.aA(A.Q,a0,A.M,6,8)
 s=g.SF("Reply")
 r=g.e
-r=B.aA(A.Q,B.b([B.bn(f,A.jux,A.jl4,new B.bbu(g),!r,f,f),B.bn(f,A.juw,A.jl7,new B.bbv(g),r,f,f)],a),A.M,6,8)
+r=B.aA(A.Q,B.b([B.bn(f,A.jux,A.jl2,new B.bbu(g),!r,f,f),B.bn(f,A.juw,A.jl5,new B.bbv(g),r,f,f)],a),A.M,6,8)
 q=g.f
 if(q<0.35)q=A.u5
 else q=q<0.65?A.u4:A.u6
@@ -166751,7 +166751,7 @@ aZf(){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.uE("Point-of-care glucose: "+k.f+" m
 h=B.cN(110,j,""+h+" mg/dL",140,30,new B.bfu(k),new B.bfv(k),h)
 s=k.uE("Client")
 r=t.p
-q=B.aA(A.Q,B.b([B.fd(j,j,A.jn1,new B.bfw(k),k.r,j),B.fd(j,j,A.jnc,new B.bfx(k),k.w,j)],r),A.M,6,8)
+q=B.aA(A.Q,B.b([B.fd(j,j,A.jn_,new B.bfw(k),k.r,j),B.fd(j,j,A.jna,new B.bfx(k),k.w,j)],r),A.M,6,8)
 p=k.uE("Fast-carbohydrate treatments already given")
 o=B.b([],r)
 for(n=[0,1,2],m=0;m<3;++m){l=n[m]
@@ -166874,7 +166874,7 @@ for(k=0;k<5;++k){g=A.dEd[k]
 l.push(B.bn(a,a,B.f(g.c,a,a,a,a,a,a,a,a),new B.bg5(b,g),g===b.e,a,a))}p=B.b([p,n,m,B.aA(A.Q,l,A.M,6,8)],o)
 if(b.gnH().d===A.mx){n=b.Tm("IV push rate")
 m=b.f
-A.f.C(p,B.b([n,B.aA(A.Q,B.b([B.bn(a,a,A.jmt,new B.bg6(b),!m,a,a),B.bn(a,a,A.jkw,new B.bg7(b),m,a,a)],o),A.M,6,8)],o))}p.push(A.Y)
+A.f.C(p,B.b([n,B.aA(A.Q,B.b([B.bn(a,a,A.jmr,new B.bg6(b),!m,a,a),B.bn(a,a,A.jku,new B.bg7(b),m,a,a)],o),A.M,6,8)],o))}p.push(A.Y)
 o=B.b([B.f(b.gnH().d.c,a,a,a,a,A.ke,a,a,a),A.T],o)
 for(n=a0.b,m=n.length,l=t.T,i=t.W,k=0;k<n.length;n.length===m||(0,B.K)(n),++k){f=n[k]
 e=b.c
@@ -167022,7 +167022,7 @@ k=j.gco()
 return B.b([q,p,o,n,m,l,B.dk(A.a9,!0,h,new B.bj7(j,s),h,h,B.f("Shield in place",h,h,h,h,h,h,h,h),k.dy),A.jot],t.p)}s=j.gco().fr
 if(s<0.3333333333333333)s="Hot zone: the incident"
 else s=s<0.6666666666666666?"Warm zone: decontamination":"Cold zone: triage and treatment"
-return B.b([j.nJ(s),B.cN(12,A.jtH,h,1,0,new B.bj8(),new B.bj9(j),j.gco().fr),B.dk(A.a9,!0,h,new B.bja(j),h,h,B.f(i,h,h,h,h,h,h,h,h),!1),A.jmm],t.p)},
+return B.b([j.nJ(s),B.cN(12,A.jtH,h,1,0,new B.bj8(),new B.bj9(j),j.gco().fr),B.dk(A.a9,!0,h,new B.bja(j),h,h,B.f(i,h,h,h,h,h,h,h,h),!1),A.jmk],t.p)},
 nJ(a){var s=null,r=this.c
 r.toString
 return new B.O(A.cy,B.f(a,s,s,s,s,B.G(s,s,B.N(r).c,s,s,s,s,s,s,s,s,13,s,s,A.N,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),s)}}
@@ -167245,7 +167245,7 @@ q.push(r.a8P("Sodium change in the first 24 hours: "+r.y+" mEq/L"))
 s=r.y
 q.push(B.cN(16,null,""+s,16,0,new B.bjx(r),new B.bjy(r),s))
 return q},
-aIl(){var s,r,q=null,p=new B.bjB(this),o=this.d===A.jB,n=!o,m=t.p,l=B.b([A.jmH,A.T,B.a5(B.b([A.a2E,B.ah(B.f("DKA",q,q,q,q,p.$1(o),q,q,q),4),B.ah(B.f("HHS",q,q,q,q,p.$1(n),q,q,q),4)],m),A.D,A.j,A.k,0,q)],m)
+aIl(){var s,r,q=null,p=new B.bjB(this),o=this.d===A.jB,n=!o,m=t.p,l=B.b([A.jmF,A.T,B.a5(B.b([A.a2E,B.ah(B.f("DKA",q,q,q,q,p.$1(o),q,q,q),4),B.ah(B.f("HHS",q,q,q,q,p.$1(n),q,q,q),4)],m),A.D,A.j,A.k,0,q)],m)
 for(s=0;s<9;++s){r=A.d8J[s]
 l.push(new B.O(A.ci,B.a5(B.b([new B.bP(3,A.ah,B.f(r.a,q,q,q,q,A.zi,q,q,q),q),A.cQ,new B.bP(4,A.ah,B.f(r.b,q,q,q,q,p.$1(o),q,q,q),q),A.cQ,new B.bP(4,A.ah,B.f(r.c,q,q,q,q,p.$1(n),q,q,q),q)],m),A.y,A.j,A.k,0,q),q))}return new B.aK(B.P(l,A.V,q,A.j,A.k),q,A.W,q)},
 a8P(a){var s=null,r=this.c
@@ -167457,7 +167457,7 @@ h=a2.e
 if(h===$)h=a2.e=A.f.gR(m)
 n.push(B.bn(a3,a3,i,new B.bo1(a2,j),j===h,a3,a3))}n=B.aA(A.Q,n,A.M,6,8)
 m=a2.aa5("Treatment")
-l=B.b([B.bn(a3,a3,A.jl6,new B.bo2(a2),r,a3,a3)],o)
+l=B.b([B.bn(a3,a3,A.jl4,new B.bo2(a2),r,a3,a3)],o)
 for(i=a2.a.c.f,g=i.length,k=0;k<g;++k){f=i[k]
 l.push(B.bn(a3,a3,B.f(f.b,a3,a3,a3,a3,a3,a3,a3,a3),new B.bo3(a2,f),f===a5,a3,a3))}l=B.aA(A.Q,l,A.M,6,8)
 i=r?a3:a5.d.c
@@ -167892,7 +167892,7 @@ for(s=i.gps().e,r=s.length,p=0;p<r;++p)q.push(new B.O(A.eO,B.f("\u2022 "+s[p],h,
 d=B.b([d,b,A.a0,new B.aK(B.P(q,A.y,h,A.j,A.k),new B.bsi(i),A.W,h)],c)
 k=B.a7F(i.gps().a).c.a
 A:{if(A.hX===k){c=i.aX7()
-break A}if(A.hz===k){c=B.b([A.L,A.jlA],c)
+break A}if(A.hz===k){c=B.b([A.L,A.jly],c)
 break A}c=i.aZQ(g)
 break A}A.f.C(d,c)
 d.push(A.T)
@@ -168842,7 +168842,7 @@ a=c.f=s.length===0?A.f.gR(A.CZ):A.f.gR(s)}s=a.c
 r=c.c
 r.toString
 q=t.p
-r=B.a5(B.b([B.ah(new B.O(A.cy,B.f("Position",b,b,b,b,B.G(b,b,B.N(r).c,b,b,b,b,b,b,b,b,13,b,b,A.N,b,b,!0,b,b,b,b,b,b,b,b),b,b,b),b),1),B.fd(b,b,A.jmx,new B.bBj(c),c.e,b)],q),A.D,A.j,A.k,0,b)
+r=B.a5(B.b([B.ah(new B.O(A.cy,B.f("Position",b,b,b,b,B.G(b,b,B.N(r).c,b,b,b,b,b,b,b,b,13,b,b,A.N,b,b,!0,b,b,b,b,b,b,b,b),b,b,b),b),1),B.fd(b,b,A.jmv,new B.bBj(c),c.e,b)],q),A.D,A.j,A.k,0,b)
 p=B.b([],q)
 o=c.e?A.CZ:c.gacR()
 n=o.length
@@ -170031,7 +170031,7 @@ m=m.c.b
 m=B.f(r===A.hF?m+": Exam":m+": Practice",n,n,n,n,n,n,n,n)
 q=t.p
 p=B.b([],q)
-if(o.a.e!==A.hF&&o.x==null)p.push(B.a5(B.b([A.jm6,B.cdF(n,n,n,n,!1,A.b8,n,n,n,n,n,n,new B.bNb(o),n,n,n,n,n,n,n,n,o.r)],q),A.D,A.j,A.k,0,n))
+if(o.a.e!==A.hF&&o.x==null)p.push(B.a5(B.b([A.jm4,B.cdF(n,n,n,n,!1,A.b8,n,n,n,n,n,n,new B.bNb(o),n,n,n,n,n,n,n,n,o.r)],q),A.D,A.j,A.k,0,n))
 m=B.bS(p,n,n,m,n,n)
 return B.bK(m,o.x!=null?o.aZB(s):o.aCm(s),n)},
 aCm(a){var s,r,q,p,o,n,m,l=this,k=null,j=l.e
@@ -170208,7 +170208,7 @@ q=o.Q
 q=q.length===0?"":" \xb7 revise "+A.f.gR(q).a
 q=l+" of "+n+" classes mastered \xb7 "+o.f+" of "+o.d+" patients \xb7 "+r+"% safe decisions"+q
 n=q}l=t.p
-return new B.aK(B.a5(B.b([new B.n6(m,58,A.a_,s,p),A.db,B.ah(B.P(B.b([A.jnI,A.cn,B.f(n,p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),p,p,p)],l),A.y,p,A.j,A.k),1),B.aQ(A.dW,B.N(a).d,p,p,p)],l),A.D,A.j,A.k,0,p),new B.aZS(this,a),A.W,A.jtj)}}
+return new B.aK(B.a5(B.b([new B.n6(m,58,A.a_,s,p),A.db,B.ah(B.P(B.b([A.jnH,A.cn,B.f(n,p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,p,p,1.3,!0,p,p,p,p,p,p,p,p),p,p,p)],l),A.y,p,A.j,A.k),1),B.aQ(A.dW,B.N(a).d,p,p,p)],l),A.D,A.j,A.k,0,p),new B.aZS(this,a),A.W,A.jtj)}}
 B.aZS.prototype={
 $0(){var s=0,r=B.E(t.H),q=this
 var $async$$0=B.F(function(a,b){if(a===1)return B.B(b,r)
@@ -170235,8 +170235,8 @@ case 2:if(q.c!=null)q.u(new B.bMD())
 return B.C(null,r)}})
 return B.D($async$Dm,r)},
 D(a){var s,r,q,p,o,n,m=this,l=null,k=B.x9(),j=$.bJ(),i=B.c4D(k,j.gR6())
-k=B.bS(l,l,l,A.jlM,l,l)
-s=B.b([new B.dB(0,m.aUs(i),l),A.arg,new B.dB(1,m.aQ8(i),l),A.h4d,new B.dB(2,m.b_5(i),l),A.h4f,new B.dB(3,m.aZK(i),l),A.h4a],t.p)
+k=B.bS(l,l,l,A.jlK,l,l)
+s=B.b([new B.dB(0,m.aUs(i),l),A.arg,new B.dB(1,m.aQ8(i),l),A.h4e,new B.dB(2,m.b_5(i),l),A.h4c,new B.dB(3,m.aZK(i),l),A.h4a],t.p)
 for(r=B.x9(),q=r.length,p=4,o=0;o<r.length;r.length===q||(0,B.K)(r),++o,p=n){n=p+1
 s.push(new B.dB(p,new B.O(A.aB,m.b0U(r[o].a,j),l),l))}s.push(A.L)
 s.push(A.mz)
@@ -170296,7 +170296,7 @@ l=i.a(B.a6(l).c.i(0,B.bd(j)))
 if(l==null)l=A.af
 e.push(B.d4(!1,k,!0,new B.O(A.L3,B.a5(B.b([r,A.bu,new B.bP(1,A.ah,B.r2(new B.dY(k,m,k,A.bJ,k,k,k,k,k,k,k),k,new B.J(!0,l.c,k,k,k,k,13,k,k,k,k,k,1.35,k,k,k,k,k,k,k,k,k,k,k,k,k),k),k)],f),A.y,A.j,A.k,0,k),k),k,!0,k,k,k,k,k,k,k,k,k,k,new B.bML(g,this),k,k,k,k,k,k,k))}return new B.aK(B.P(e,A.D,k,A.j,A.k),k,A.W,k)},
 aZK(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=this,a=null,a0=a1.Q
-if(a0.length===0){a0=a1.e===0?"Play a virtual patient. The notes behind any decision you get wrong will appear here.":"Nothing to revise: no open errors on patients you have not yet mastered."
+if(a0.length===0){a0=a1.e===0?"Play a virtual patient. The notes behind any decision you get wrong will appear here.":"Nothing to review: no open errors on patients you have not yet mastered."
 s=b.c
 s.toString
 return new B.aK(B.f(a0,a,a,a,a,B.G(a,a,B.N(s).d,a,a,a,a,a,a,a,a,13,a,a,a,a,1.35,!0,a,a,a,a,a,a,a,a),a,a,a),new B.bMH(b),A.W,a)}s=t.p
@@ -170315,7 +170315,7 @@ e=o.a(B.a6(e).c.i(0,B.bd(p)))
 if(e==null)e=A.af
 i=B.f(""+i+" error"+h+g,a,a,a,a,new B.J(!0,e.d,a,a,a,a,12.5,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,a,a)
 h=B.b([],s)
-if(!f)h.push(B.hh(A.N7,a,A.jni,a,new B.bMI(b,l)))
+if(!f)h.push(B.hh(A.N7,a,A.jng,a,new B.bMI(b,l)))
 for(g=l.c,f=g.length,d=0;d<g.length;g.length===f||(0,B.K)(g),++d){c=g[d]
 h.push(B.hh(A.tc,a,B.f("Practice: "+c.b,a,a,a,a,a,a,a,a),a,new B.bMJ(b,c)))}r.push(new B.O(A.aB,new B.aK(B.P(B.b([j,i,A.L,new B.l_(A.Q,8,6,A.M,h,a)],s),A.y,a,A.j,A.k),new B.bMK(b,l),A.W,new B.W("revise-"+k,n)),a))}return B.P(r,A.D,a,A.j,A.k)},
 b0U(a,b){var s,r,q,p,o=this,n=null,m=a.y,l=new B.aI(m,new B.bMN(b,a),B.at(m).j("aI<1>")).gN(0),k=b.Q.i(0,a.a),j=m.length,i=l===j,h=i?A.ta:A.f6
@@ -170379,12 +170379,12 @@ s=s.a
 return $.z().F(r+" "+s+".")},
 $S:0}
 B.bMH.prototype={
-$0(){return $.z().F("Nothing to revise yet.")},
+$0(){return $.z().F("Nothing to review yet.")},
 $S:0}
 B.bMK.prototype={
 $0(){var s=this.b,r=s.d,q=r===1?"":"s",p=s.c
 p=new B.aF(p,new B.bMF(),B.at(p).j("aF<1,l>")).aa(0," and ")
-return $.z().F("Revise "+s.a+": "+r+" error"+q+" in "+p+".")},
+return $.z().F("Review "+s.a+": "+r+" error"+q+" in "+p+".")},
 $S:0}
 B.bMF.prototype={
 $1(a){return a.b},
@@ -171068,7 +171068,7 @@ if(s!=null)j.push(new B.O(A.ci,B.f(s,k,k,k,k,A.GA,k,k,k),k))
 p=B.P(j,A.V,k,A.j,A.k)
 j=l.a
 o=j.c.c.i(0,j.d.a).c!=null?l.azL():l.aAV()
-n=B.c3J(A.a4W,A.jka,new B.bJ7(l,a))
+n=B.c3J(A.a4W,A.jk9,new B.bJ7(l,a))
 j=l.a
 m=j.d
 m=B.f(m.b+" \xb7 "+m.c.a,k,k,k,k,k,k,k,k)
@@ -171094,13 +171094,13 @@ m=n.a
 o.a=m
 l=p.k(0,m)
 i.push(B.c38(A.a9,A.a6P,!0,j,new B.bJ3(o,k),j,j,B.f(n.b.a,j,j,j,j,A.eY,j,j,j),l))}i.push(A.T)
-i.push(B.cz(A.jlU,j,k.gaEg(),j))
+i.push(B.cz(A.jlS,j,k.gaEg(),j))
 return new B.aK(B.P(i,A.y,j,A.j,A.k),j,A.W,j)},
 azL(){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.a,h=i.c.c.i(0,i.d.a).c
 if(h==null)h=A.ey
 i=t.p
 s=B.b([],i)
-if(!k.a.c.b){i=B.b([A.jk8],i)
+if(!k.a.c.b){i=B.b([A.jk7],i)
 for(r=B.b4(k.a.d.z,0,t.Ch),q=J.ai(r.a),r=r.b,p=new B.b7(q,r);p.q();){o=p.c
 o=o>=0?new B.v(r+o,q.gI()):B.aa(B.aO())
 n=o.a
@@ -171534,7 +171534,7 @@ while(p.q()){o=p.c
 o=o>=0?new B.v(l+o,q.gI()):B.aa(B.aO())
 r.push(n.aBa(o.a,o.b))}r.push(A.L)
 if(!n.w)r.push(B.cz(B.f(n.f?"Confirm order":"Check order",m,m,m,m,m,m,m,m),m,n.gaCZ(),m))
-else r.push(B.cz(A.jnk,m,new B.bJd(n),m))
+else r.push(B.cz(A.jni,m,new B.bJd(n),m))
 return r},
 aBa(a,b){var s,r,q,p,o=this,n=null,m=o.a,l=A.hZ[b],k=l.r,j=B.c7D(m.c,b,a)
 m=t.p
@@ -171588,7 +171588,7 @@ n=n>=0?new B.v(r+n,q.gI()):B.aa(B.aO())
 k=n.a
 j.a.toString
 h.push(new B.dB(k,j.b44(k,A.hZ[n.b]),i))}h.push(A.L)
-h.push(B.dS(A.bVY,i,i,A.jmr,j.gaJa(),i))
+h.push(B.dS(A.bVY,i,i,A.jmp,j.gaJa(),i))
 return h},
 b44(a,b){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.e
 i===$&&B.e()
@@ -171675,7 +171675,7 @@ i=0
 for(;i<o.length;o.length===n||(0,B.K)(o),++i){e=o[i]
 p.push(B.hh(A.tc,c,B.f(e.b,c,c,c,c,c,c,c,c),c,new B.bJq(d,e)))}r.push(B.aA(A.Q,p,A.M,8,8))
 r.push(A.dS)
-r.push(B.cz(A.jns,c,new B.bJr(d),c))
+r.push(B.cz(A.jnr,c,new B.bJr(d),c))
 return r}}
 B.bJu.prototype={
 $1(a){var s=this.a.y
@@ -171829,7 +171829,7 @@ o=B.b([B.f(B.vV(k.c),g,g,g,g,A.axX,g,g,g),new B.yW(B.c1k(k),B.cjB(k.d,d),g)],n)
 j=B.f(k.b.a.b,g,g,g,g,A.zf,g,g,g)
 p.push(new B.O(A.dQ,B.P(B.b([new B.l_(A.Q,6,0,A.ie,o,g),j,B.f(k.e,g,g,g,g,new B.J(!0,m,g,g,g,g,12.5,g,g,g,g,g,1.35,g,g,g,g,g,g,g,g,g,g,g,g,g),g,g,g)],n),A.y,g,A.j,A.k),g))}if(q===0)p.push(B.f("No actions taken.",g,g,g,g,B.G(g,g,m,g,g,g,g,g,g,g,g,12.5,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g))
 p.push(A.Z)
-p.push(B.f(f.ght().length!==0||f.gdY()<80?"Revise":"Related",g,g,g,g,A.lf,g,g,g))
+p.push(B.f(f.ght().length!==0||f.gdY()<80?"Review":"Related",g,g,g,g,A.lf,g,g,g))
 p.push(A.Z)
 r=B.b([],n)
 for(q=e.ch,o=q.length,l=0;l<o;++l){i=q[l]
@@ -172053,7 +172053,7 @@ p.push(new B.O(A.dQ,B.f7(B.f(k.c,h,h,h,h,A.eY,h,h,h),new B.W("triage_"+k.b,m),ne
 m=s.c
 o=n?"Correct. "+m:o.c+". "+m
 o=B.f(o,h,h,h,h,B.G(h,h,n?A.K:A.H,h,h,h,h,h,h,h,h,13,h,h,h,h,1.4,!0,h,h,h,h,h,h,h,h),h,h,h)
-g=B.f("Revise: "+s.d,h,h,h,h,B.G(h,h,g,h,h,h,h,h,h,h,h,11.5,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
+g=B.f("Review: "+s.d,h,h,h,h,B.G(h,h,g,h,h,h,h,h,h,h,h,11.5,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h)
 A.f.C(p,B.b([A.Z,o,g,A.L,B.cz(B.f(i.d===11?"See score":"Next call",h,h,h,h,h,h,h,h),A.juR,i.gaAw(),h)],q))}return B.P(p,A.V,h,A.j,A.k)}}
 B.bdl.prototype={
 $0(){var s=this.a
@@ -172491,7 +172491,7 @@ else{i=B.b([],i)
 for(r=l*0.75,q=0;q<=16;++q){if(q<=4){p=A.e.e6(r)
 p=A.e.E(l-(l-p)*q/4)}else{p=A.e.e6(r)
 o=A.e.e6(r)
-p=A.e.E(p-(o-160)*A.e.J((q-4)/12,0,1))}i.push(p)}s=i}l=B.b([B.f("Starting SBP: "+l+" mm Hg",m,m,m,m,A.cW,m,m,m),B.cN(39,m,m,260,182,new B.b84(n),new B.b85(n),n.d),B.fd(m,m,A.jlk,new B.b86(n),n.e,m),A.a0],t.p)
+p=A.e.E(p-(o-160)*A.e.J((q-4)/12,0,1))}i.push(p)}s=i}l=B.b([B.f("Starting SBP: "+l+" mm Hg",m,m,m,m,A.cW,m,m,m),B.cN(39,m,m,260,182,new B.b84(n),new B.b85(n),n.d),B.fd(m,m,A.jli,new B.b86(n),n.e,m),A.a0],t.p)
 if(s.length!==0)l.push(B.bj(B.bo(m,m,m,new B.VE(B.ur(!1,1,0.3,0,76,0,0,0,A.bt,!1,A.h0,0,!1,A.by,0,s,!1,0,0,0.3,A.bk,0,"",A.aZ,3,!1),0,A.a4,m),A.a3),170,m))
 l.push(A.a0)
 i=n.e?"Aortic dissection":"First-hour floor "+j.gl1()+" mm Hg"
@@ -172624,7 +172624,7 @@ for(o=[A.a5o,A.bXJ],n=0;n<2;++n){m=o[n]
 p.push(B.bn(j,j,B.f(A.e.a5(m.a,1)+"\u2013"+A.e.a5(m.b,1)+": "+m.c,j,j,j,j,j,j,j,j),new B.brx(k,m),m===k.e,j,j))}p=B.aA(A.Q,p,A.M,6,8)
 o=B.b([],q)
 for(n=0;n<3;++n){l=A.cfD[n]
-o.push(B.bn(j,j,B.f(l.c,j,j,j,j,j,j,j,j),new B.bry(k,l),l===k.f,j,j))}return new B.aK(B.P(B.b([i,r,A.jlH,A.Z,p,A.L,A.jjS,A.Z,B.aA(A.Q,o,A.M,6,8),A.a0,B.f(B.c7g(k.d,k.e).c+" \u2192 "+h.c,j,j,j,j,B.G(j,j,s,j,j,j,j,j,j,j,j,j,j,j,A.O,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),A.Z,B.f(h.d,j,j,j,j,A.e9,j,j,j),A.T,B.f("Teaching tool: the prescriber decides every dose change and any vitamin K.",j,j,j,j,B.G(j,j,B.N(a).d,j,j,j,j,j,j,j,j,12,A.bc,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)],q),A.y,j,A.j,A.k),j,A.W,j)}}
+o.push(B.bn(j,j,B.f(l.c,j,j,j,j,j,j,j,j),new B.bry(k,l),l===k.f,j,j))}return new B.aK(B.P(B.b([i,r,A.jlF,A.Z,p,A.L,A.jjS,A.Z,B.aA(A.Q,o,A.M,6,8),A.a0,B.f(B.c7g(k.d,k.e).c+" \u2192 "+h.c,j,j,j,j,B.G(j,j,s,j,j,j,j,j,j,j,j,j,j,j,A.O,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),A.Z,B.f(h.d,j,j,j,j,A.e9,j,j,j),A.T,B.f("Teaching tool: the prescriber decides every dose change and any vitamin K.",j,j,j,j,B.G(j,j,B.N(a).d,j,j,j,j,j,j,j,j,12,A.bc,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j)],q),A.y,j,A.j,A.k),j,A.W,j)}}
 B.brw.prototype={
 $1(a){var s=this.a
 return s.u(new B.bru(s,a))},
@@ -172668,7 +172668,7 @@ r=t.p
 s=B.b([m,A.L,B.f(k,o,o,o,o,B.G(o,o,s,o,o,o,o,o,o,o,o,o,o,o,A.O,o,o,!0,o,o,o,o,o,o,o,o),A.a5,o,o)],r)
 if(!l)s.push(B.f(n.d,o,o,o,o,A.eY,A.a5,o,o))
 m=B.P(s,A.V,o,A.j,A.k)
-l=B.b([A.jkM,A.T],r)
+l=B.b([A.jkK,A.T],r)
 for(k=B.b4(A.a8f,0,t.N),s=J.ai(k.a),k=k.b,q=new B.b7(s,k);q.q();){p=q.c
 p=p>=0?new B.v(k+p,s.gI()):B.aa(B.aO())
 l.push(new B.O(A.eC,B.f(""+(p.a+1)+". "+p.b,o,o,o,o,A.zj,o,o,o),o))}return B.P(B.b([new B.aK(m,o,A.W,o),A.a0,new B.aK(B.P(l,A.y,o,A.j,A.k),new B.bjS(),A.W,o)],r),A.V,o,A.j,A.k)}}
@@ -172867,7 +172867,7 @@ o.push(k.So(q,p?A.K:A.H))}r.push(B.aA(A.dc,o,A.M,4,8))
 k=k.a.e
 if(k.length!==0)A.f.C(r,B.b([A.L,B.f(k,l,l,l,l,A.dI,A.a5,l,l)],s))
 r.push(A.Z)
-r.push(A.jkH)
+r.push(A.jkF)
 return B.P(r,A.V,l,A.j,A.k)},
 $S:26}
 B.a5U.prototype={
@@ -172908,7 +172908,7 @@ f.push(new B.O(A.dQ,B.f7(B.f(n,j,j,j,j,j,j,j,j),j,new B.bPY(k,n),m),j))}s=k.e
 if(s!=null){r=i.grV()
 p=i.grV()
 q=q!=null?"therapeutic":"non-therapeutic"
-A.f.C(f,B.b([B.c61(s===r,p+" ("+q+"): "+i.galx()),A.L,B.cz(A.jl_,j,k.gSG(),j)],g))}return B.P(f,A.V,j,A.j,A.k)}}
+A.f.C(f,B.b([B.c61(s===r,p+" ("+q+"): "+i.galx()),A.L,B.cz(A.jkY,j,k.gSG(),j)],g))}return B.P(f,A.V,j,A.j,A.k)}}
 B.bPX.prototype={
 $0(){var s=this.a
 s.e=this.b;++s.r
@@ -172957,7 +172957,7 @@ else if(p===0)o=A.K.B(0.12)
 else o=p===o?A.H.B(0.12):m
 o=B.yz(A.cE,m,o,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m)
 j.push(new B.O(A.dQ,B.f7(B.f(r[p],m,m,m,m,m,m,m,m),m,new B.bmu(n,p),o),m))}s=n.e
-if(s!=null)A.f.C(j,B.b([B.c61(s===0,l.r),A.L,B.cz(A.jkz,m,n.gSG(),m)],i))
+if(s!=null)A.f.C(j,B.b([B.c61(s===0,l.r),A.L,B.cz(A.jkx,m,n.gSG(),m)],i))
 return B.P(j,A.V,m,A.j,A.k)}}
 B.bmt.prototype={
 $0(){var s=this.a,r=this.b
@@ -173019,7 +173019,7 @@ n=t.p
 m=B.b([B.f(b.a,k,k,k,k,A.zj,k,k,k),A.T],n)
 if(i){i=""+a
 p=t.O
-m.push(B.aA(A.Q,B.b([B.f7(A.jlR,new B.W("do_"+i,p),new B.bbl(l,a),k),B.f7(A.jlL,new B.W("dont_"+i,p),new B.bbm(l,a),k)],n),A.M,0,8))}else{i=b.b
+m.push(B.aA(A.Q,B.b([B.f7(A.jlP,new B.W("do_"+i,p),new B.bbl(l,a),k),B.f7(A.jlJ,new B.W("dont_"+i,p),new B.bbm(l,a),k)],n),A.M,0,8))}else{i=b.b
 p=i?"Do":"Don't"
 m.push(B.f(p+": "+b.c,k,k,k,k,B.G(k,k,i?A.K:A.H,k,k,k,k,k,k,k,k,12.5,k,k,k,k,1.35,!0,k,k,k,k,k,k,k,k),k,k,k))}return B.aD(k,B.P(m,A.V,k,A.j,A.k),A.G,k,k,new B.aw(r,k,o,q,k,k,A.R),k,k,k,A.aB,A.cs,k,k,k)},
 b_c(a){var s,r,q,p,o,n,m=null,l=A.a6U[a],k=this.e.i(0,a),j=B.b([B.f(l.a,m,m,m,m,A.VO,m,m,m),A.Z],t.p)
@@ -173434,8 +173434,8 @@ i.push(B.bn(l,l,B.f(A.f.gR(A.f.gR(r.c.split("-")).split(" ")),l,l,l,l,l,l,l,l),n
 i=B.b([],j)
 for(s=0;s<3;++s){q=A.dsT[s]
 i.push(B.bn(l,l,B.f(q.c,l,l,l,l,l,l,l,l),new B.bay(m,q),q===m.e,l,l))}i=B.aA(A.Q,i,A.M,4,6)
-h=B.dk(A.a9,l,l,new B.baz(m),l,l,A.jkE,m.f)
-p=B.dk(A.a9,l,l,new B.baA(m),l,l,A.jmY,m.r)
+h=B.dk(A.a9,l,l,new B.baz(m),l,l,A.jkC,m.f)
+p=B.dk(A.a9,l,l,new B.baA(m),l,l,A.jmW,m.r)
 o=m.w
 n=""+A.e.E(o)
 return B.P(B.b([new B.aK(k,l,A.W,l),A.a0,new B.aK(B.P(B.b([A.jk1,i,h,p,B.f("Drainage in the last hour: "+n+" mL",l,l,l,l,A.cW,l,l,l),B.cN(50,l,n+" mL",250,0,new B.baB(m),new B.baC(m),o)],j),A.y,l,A.j,A.k),l,A.W,l)],j),A.V,l,A.j,A.k)}}
@@ -173690,8 +173690,8 @@ o=h.f
 m=""+A.e.E(o)
 l=B.f("Pass length "+m+" seconds (10 or less)",g,g,g,g,A.cW,g,g,g)
 o=B.cN(20,g,m+" s",25,5,g,new B.bPm(h),o)
-m=B.dk(A.a9,g,g,new B.bPn(h),g,g,A.jlO,h.r)
-k=B.dk(A.a9,g,g,new B.bPo(h),g,g,A.jkn,h.w)
+m=B.dk(A.a9,g,g,new B.bPn(h),g,g,A.jlM,h.r)
+k=B.dk(A.a9,g,g,new B.bPo(h),g,g,A.jkl,h.w)
 r=r.r
 j=t.p
 k=B.b([q,n,p,l,o,m,k,A.Z,B.dS(A.td,g,g,A.joJ,r!=null&&r.a!=null?g:h.gaFW(),g)],j)
@@ -174381,7 +174381,7 @@ else p=r>=7.5?A.Go:A.Gp
 if(q)r=A.zc
 else r=r>=7.5?A.Go:A.Gp
 q=B.f(p.c,n,n,n,n,B.G(n,n,r===A.zc?A.K:A.H,n,n,n,n,n,n,n,n,13,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)
-p=B.dS(A.bVJ,n,n,A.jn6,o.gaIo(),n)
+p=B.dS(A.bVJ,n,n,A.jn4,o.gaIo(),n)
 r=t.p
 return B.P(B.b([m,A.a0,l,s,q,A.a0,B.aA(A.Q,B.b([p,B.hN(A.bWo,n,B.f(o.y?"Deflate the cuff":"Inflate the cuff",n,n,n,n,n,n,n,n),o.gb3w(),n)],r),A.M,8,8),A.L,B.f("Accelerated practice: the cuff test takes up to 3 minutes at the bedside. The signs are cues to check the serum calcium, not a measurement of it.",n,n,n,n,B.G(n,n,B.N(a).d,n,n,n,n,n,n,n,n,11.5,A.bc,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],r),A.V,n,A.j,A.k)}}
 B.bQ_.prototype={
@@ -174918,7 +174918,7 @@ D(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.gaf0(),f=i.r,e=B.ciE(f),d=B.a7o(a
 for(s=[1,2,3,5,7,8,12,16],r=0;r<8;++r){q=s[r]
 b.push(B.bn(h,h,B.f(""+q+" yr",h,h,h,h,h,h,h,h),new B.bxU(i,q),q===i.d,h,h))}b=B.aA(A.Q,b,A.M,6,8)
 s=B.a7o(a,"The child")
-p=B.aA(A.Q,B.b([B.fd(h,h,A.jn3,new B.bxV(i),i.e,h),B.fd(h,h,A.jmW,new B.bxW(i),i.f,h)],c),A.M,6,8)
+p=B.aA(A.Q,B.b([B.fd(h,h,A.jn1,new B.bxV(i),i.e,h),B.fd(h,h,A.jmU,new B.bxW(i),i.f,h)],c),A.M,6,8)
 o=t.s
 n=B.b([g.d],o)
 if(i.f)n.push("Use the revised FLACC, adding the child's own pain behaviors as the parent describes them.")
@@ -174997,7 +174997,7 @@ j.toString
 j=B.Si(k,j)
 k="peak "+j}m=o.c+" ("+o.d+"): "+("Onset "+l+" \xb7 "+k+" \xb7 lasts "+m.gbbt()+" (approximate)")
 l=g?A.p:h
-f.push(new B.O(A.eO,B.a5(B.b([new B.O(A.fn,n,h),A.cH,new B.bP(1,A.ah,B.f(m,h,h,h,h,new B.J(!0,l,h,h,h,h,12,h,h,h,h,h,1.35,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h,h),h)],q),A.y,A.j,A.k,0,h),h))}f.push(A.jkr)
+f.push(new B.O(A.eO,B.a5(B.b([new B.O(A.fn,n,h),A.cH,new B.bP(1,A.ah,B.f(m,h,h,h,h,new B.J(!0,l,h,h,h,h,12,h,h,h,h,h,1.35,h,h,h,h,h,h,h,h,h,h,h,h,h),h,h,h),h)],q),A.y,A.j,A.k,0,h),h))}f.push(A.jkp)
 i=B.P(f,A.V,h,A.j,A.k)
 if(!g)return i
 f=B.aq(12)
@@ -175129,7 +175129,7 @@ s.toString
 m.push(n.$2(s,"Standard only"))}}m.push(n.$2(A.aj,"Unsafe room"))
 break A}m=null}m=B.a2(m,t.l)
 m.push(n.$2(A.dh,"Highlight"))
-m.push(A.jkW)
+m.push(A.jkU)
 return B.aA(A.dc,m,A.M,4,10)}}
 B.bue.prototype={
 $2(a,b){var s=null
@@ -175180,7 +175180,7 @@ q=B.b([],r)
 for(o=e.d.dR(B.aC([A.eI],t.X)),o=o.ga3(o);o.q();)q.push(o.gI().f)
 q=A.f.aa(q," and ")
 s=B.b([s,"Sign color in this lab: "+(q.length===0?"none (standard)":q)+".","How long: "+e.e+".",e.f],r)
-A.f.C(d,B.b([B.bYU(b,s,c?A.K:A.H),new B.dR(A.fZ,f,f,B.eK(A.jO,A.jtr,A.jml,g.gaS2(),f),f)],p))}return B.P(d,A.V,f,A.j,A.k)}}
+A.f.C(d,B.b([B.bYU(b,s,c?A.K:A.H),new B.dR(A.fZ,f,f,B.eK(A.jO,A.jtr,A.jmj,g.gaS2(),f),f)],p))}return B.P(d,A.V,f,A.j,A.k)}}
 B.bCO.prototype={
 $1(a){return a.c.toLowerCase()},
 $S:144}
@@ -175234,7 +175234,7 @@ if(o===r)o="Done. "+A.f.aa(B.c1e(B.b([A.fS,p.e?A.eH:A.hE,A.i3,A.fR],t.vt),p.d),"
 else{o=p.d&&a===A.eH?" Outside the room, door closed.":""
 o=a.c+"."+o}q.F(o)},
 D(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,c=e.f,b=c.length===e.gxX().length,a=e.d,a0=t.p
-a=B.aA(A.Q,B.b([B.bn(d,A.juF,A.jkt,new B.bCp(e),!a,d,d),B.bn(d,A.juE,A.jm3,new B.bCq(e),a,d,d),B.fd(d,A.juG,A.jmJ,new B.bCr(e),e.e,d)],a0),A.M,6,8)
+a=B.aA(A.Q,B.b([B.bn(d,A.juF,A.jkr,new B.bCp(e),!a,d,d),B.bn(d,A.juE,A.jm1,new B.bCq(e),a,d,d),B.fd(d,A.juG,A.jmH,new B.bCr(e),e.e,d)],a0),A.M,6,8)
 s=e.e?A.eH:A.hE
 r=t.vt
 s=B.b([A.fS,s,A.i3,A.fR],r)
@@ -175332,7 +175332,7 @@ q=B.b([],a0)
 for(l=m.a,k="place_"+l+"_",j=0;j<4;++j){i=d[j]
 h=i.a
 q.push(B.bn(f,new B.W(k+h,a1),B.f(i.b,f,f,f,f,f,f,f,f),new B.bIr(g,m,i),b.i(0,l)===h,f,f))}o.push(new B.O(A.jH,new B.aK(B.P(B.b([r,A.T,new B.l_(A.Q,6,4,A.M,q,f)],a0),A.y,f,A.j,A.k),f,A.c3,f),f))}o.push(A.L)
-o.push(B.dS(A.kN,f,A.juB,A.jlZ,g.gV7(),f))
+o.push(B.dS(A.kN,f,A.juB,A.jlX,g.gV7(),f))
 if(g.f){d=a.length
 if(d===0)d=B.bYU("Every client placed safely",B.b(["Airborne alone in the AIIR, neutropenic alone, and only the same organism shares a room."],t.s),A.K)
 else{c=d===1?"":"s"
@@ -175882,7 +175882,7 @@ D(a){var s,r,q=new B.buy(),p=B.b([],t.p)
 for(s=0;s<6;++s){r=A.dD2[s]
 p.push(q.$2(r.d,r.c))}p.push(q.$2(A.a_,"Drug on transporter"))
 p.push(q.$3$ring(A.J,"Kept by the drug",!0))
-p.push(A.jno)
+p.push(A.jnn)
 return B.aA(A.dc,p,A.M,4,10)}}
 B.buy.prototype={
 $3$ring(a,b,c){var s=null
@@ -175953,7 +175953,7 @@ D(a){return B.iC(new B.aMt(),$.jz().fQ(this.c),t.JZ)}}
 B.aMt.prototype={
 $2(a,b){var s,r=null,q=b.b
 if(q!=null)return B.mh(q,r)
-s=B.bS(r,r,r,A.jkI,r,r)
+s=B.bS(r,r,r,A.jkG,r,r)
 return B.bK(s,B.dr(b.a===A.n8?A.joA:A.HW,r,r),r)},
 $S:189}
 B.RF.prototype={
@@ -175975,7 +175975,7 @@ q=""+j
 j=r?"Down "+(j-i)+" from the last score of "+q+": notify the provider now.":"Last recorded score: "+q+"."
 q=r?A.H:m.d
 p=t.p
-return B.P(B.b([new B.aK(B.P(B.b([l,A.Z,k,A.Z,B.f(j,n,n,n,n,B.G(n,n,q,n,n,n,n,n,n,n,n,13,n,n,r?A.N:A.aT,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),A.Z,B.f("Score the best response. Record a component as untestable (for example verbal with a breathing tube) rather than guessing; the pupils are checked alongside, not scored.",n,n,n,n,B.G(n,n,m.d,n,n,n,n,n,n,n,n,11.5,A.bc,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],p),A.y,n,A.j,A.k),n,A.W,n),o.Uk("Eye opening",A.cJU,o.d,new B.bnO(),new B.bnP(),new B.bnQ(o)),o.Uk("Verbal response",A.cx2,o.e,new B.bnR(),new B.bnS(),new B.bnT(o)),o.Uk("Motor response",A.con,o.f,new B.bnU(),new B.bnV(),new B.bnW(o)),A.a0,new B.dR(A.cE,n,n,B.hN(A.bWT,n,A.jkK,new B.bnX(o,i),n),n)],p),A.V,n,A.j,A.k)}}
+return B.P(B.b([new B.aK(B.P(B.b([l,A.Z,k,A.Z,B.f(j,n,n,n,n,B.G(n,n,q,n,n,n,n,n,n,n,n,13,n,n,r?A.N:A.aT,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),A.Z,B.f("Score the best response. Record a component as untestable (for example verbal with a breathing tube) rather than guessing; the pupils are checked alongside, not scored.",n,n,n,n,B.G(n,n,m.d,n,n,n,n,n,n,n,n,11.5,A.bc,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n)],p),A.y,n,A.j,A.k),n,A.W,n),o.Uk("Eye opening",A.cJU,o.d,new B.bnO(),new B.bnP(),new B.bnQ(o)),o.Uk("Verbal response",A.cx2,o.e,new B.bnR(),new B.bnS(),new B.bnT(o)),o.Uk("Motor response",A.con,o.f,new B.bnU(),new B.bnV(),new B.bnW(o)),A.a0,new B.dR(A.cE,n,n,B.hN(A.bWT,n,A.jkI,new B.bnX(o,i),n),n)],p),A.V,n,A.j,A.k)}}
 B.bnM.prototype={
 $1(a){var s,r,q,p,o,n,m,l=this.a
 l.u(new B.bnL(this.b,this.c))
@@ -176065,7 +176065,7 @@ m=B.aD(n,B.bj(B.bo(n,n,n,new B.auJ(s,n),A.a3),64,n),A.G,n,n,m,n,n,n,n,n,n,n,n)
 s=A.e.a5(s,1)
 r=t.p
 s=B.b([B.f(s+" minutes \xb7 "+l.c,n,n,n,n,B.G(n,n,k?A.H:j.c,n,n,n,n,n,n,n,n,15,n,n,A.O,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),A.Z,B.f(l.d,n,n,n,n,A.eY,n,n,n)],r)
-if(k)A.f.C(s,B.b([A.Z,A.jkQ],r))
+if(k)A.f.C(s,B.b([A.Z,A.jkO],r))
 s=B.P(s,A.y,n,A.j,A.k)
 q=o.r
 p=B.aQ(q?A.t7:A.iB,n,n,n,n)
@@ -176536,7 +176536,7 @@ i=A.e.E(a*2)
 h=A.e.E(a0)
 g=A.e.E(B.c0p(o))
 f=A.e.E(o*20)
-return B.P(B.b([a1,a2,r,A.Y,B.c6l("Maintenance: "+n+" mL/h",B.b(["Per day (100-50-20): "+m+" + "+l+" + "+k+" = "+j+" mL.","Per hour (4-2-1): "+b+" + "+i+" + "+h+" = "+g+" mL/h.","A 20 mL/kg isotonic bolus would be "+f+" mL.","Adequate urine output: at least about "+A.e.E(o)+" mL/h (1 mL/kg/h in children)."],t.s),d),A.L,A.jkX],s),A.V,d,A.j,A.k)}}
+return B.P(B.b([a1,a2,r,A.Y,B.c6l("Maintenance: "+n+" mL/h",B.b(["Per day (100-50-20): "+m+" + "+l+" + "+k+" = "+j+" mL.","Per hour (4-2-1): "+b+" + "+i+" + "+h+" = "+g+" mL/h.","A 20 mL/kg isotonic bolus would be "+f+" mL.","Adequate urine output: at least about "+A.e.E(o)+" mL/h (1 mL/kg/h in children)."],t.s),d),A.L,A.jkV],s),A.V,d,A.j,A.k)}}
 B.bvf.prototype={
 $1(a){var s=this.a
 return s.u(new B.bvc(s,a))},
@@ -176573,7 +176573,7 @@ D(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.e||i.f||i.r,f=B.axh("What happene
 for(s=0;s<8;++s){r=A.a7u[s]
 d.push(B.bn(h,h,B.f(r.c,h,h,h,h,h,h,h,h),new B.bAJ(i,r),i.d===r,h,h))}d=B.aA(A.Q,d,A.M,6,8)
 q=B.axh("The child is")
-p=B.aA(A.Q,B.b([B.fd(h,h,A.jlD,new B.bAK(i),i.e,h),B.fd(h,h,A.jnM,new B.bAL(i),i.f,h),B.fd(h,h,A.jmO,new B.bAM(i),i.r,h)],e),A.M,6,8)
+p=B.aA(A.Q,B.b([B.fd(h,h,A.jlB,new B.bAK(i),i.e,h),B.fd(h,h,A.jnL,new B.bAL(i),i.f,h),B.fd(h,h,A.jmM,new B.bAM(i),i.r,h)],e),A.M,6,8)
 o=g?"Call 911 first":"Call Poison Control: 1-800-222-1222"
 n=B.b([],t.s)
 for(m=B.b4(i.gadh(),0,t.N),l=J.ai(m.a),m=m.b,k=new B.b7(l,m);k.q();){j=k.c
@@ -176723,7 +176723,7 @@ o=B.c6c("Or choose a sign from the list")
 n=B.b([],a)
 for(m=0;m<9;++m){l=A.xj[m]
 n.push(B.fd(c,c,B.f(l.c,c,c,c,c,c,c,c,c),new B.bg_(d,l),p.k(0,l),c))}n=B.aA(A.Q,n,A.M,4,6)
-k=B.eK(A.bWk,c,A.jmA,d.gaZI(),c)
+k=B.eK(A.bWk,c,A.jmy,d.gaZI(),c)
 j=p.a
 i=d.glL()
 i=i.gN(i)
@@ -177029,7 +177029,7 @@ if(q.a)s="Correct. "+q.b.a+". "+A.CX[r.d].e
 else{s=q.c
 s="Not yet. "+new B.aF(s,new B.bAV(),B.at(s).j("aF<1,l>")).aa(0," ")}$.z().F(s)},
 D(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=h.d,e=A.CX[f],d=h.f,c=t.p
-f=B.P(B.b([B.f("Client "+(f+1)+" of 18",g,g,g,g,B.G(g,g,B.N(a).d,g,g,g,g,g,g,g,g,12,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.f(e.b,g,g,g,g,A.jeC,g,g,g),A.Z,B.f(e.c,g,g,g,g,A.e9,g,g,g),A.T,B.aA(A.Q,B.b([B.eK(A.N2,A.juq,A.jl2,new B.bAZ(h),g),B.eK(A.Cd,A.jup,A.ayx,new B.bB_(h),g)],c),A.M,0,8)],c),A.y,g,A.j,A.k)
+f=B.P(B.b([B.f("Client "+(f+1)+" of 18",g,g,g,g,B.G(g,g,B.N(a).d,g,g,g,g,g,g,g,g,12,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.f(e.b,g,g,g,g,A.jeC,g,g,g),A.Z,B.f(e.c,g,g,g,g,A.e9,g,g,g),A.T,B.aA(A.Q,B.b([B.eK(A.N2,A.juq,A.jl0,new B.bAZ(h),g),B.eK(A.Cd,A.jup,A.ayx,new B.bB_(h),g)],c),A.M,0,8)],c),A.y,g,A.j,A.k)
 s=h.e
 r=d==null
 q=r?g:d.gbdP()
@@ -177061,7 +177061,7 @@ o.push(B.dk(A.a9,g,A.ju0,new B.bB2(h),g,g,A.jok,h.e.r))
 o.push(B.dk(A.a9,g,A.jug,new B.bB3(h),g,g,A.joO,h.e.w))
 o.push(B.f("Hip flexion "+A.e.E(h.e.ga04())+"\xb0",g,g,g,g,B.G(g,g,B.N(a).d,g,g,g,g,g,g,g,g,12.5,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g))
 o.push(A.L)
-o.push(B.aA(A.Q,B.b([B.dS(A.kN,g,A.juo,A.jmN,h.gaWX(),g),B.f7(A.ayy,A.jur,new B.bB4(h),g)],c),A.M,6,10))
+o.push(B.aA(A.Q,B.b([B.dS(A.kN,g,A.juo,A.jmL,h.gaWX(),g),B.f7(A.ayy,A.jur,new B.bB4(h),g)],c),A.M,6,10))
 if(!r)A.f.C(o,B.b([A.a0,h.aZC(d,e)],c))
 return B.cs(new B.bB5(new B.aK(f,new B.bB6(h,e),A.W,g),new B.yO(new B.dy(s,A.cC,!0),q,"",p,g),B.P(o,A.y,g,A.j,A.k)))},
 aZC(a,b){var s,r,q=null,p=a.a,o=p?A.K:A.a7,n=o.B(0.1),m=B.aq(12),l=B.bU(o.B(0.5),1),k=p?"Correct: "+a.b.a:"Not yet"
@@ -177071,7 +177071,7 @@ else for(p=a.c,s=p.length,r=0;r<p.length;p.length===s||(0,B.K)(p),++r)k.push(new
 k.push(A.Z)
 p=this.c
 p.toString
-k.push(B.f("Revise: "+b.f,q,q,q,q,B.G(q,q,B.N(p).d,q,q,q,q,q,q,q,q,11.5,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q))
+k.push(B.f("Review: "+b.f,q,q,q,q,B.G(q,q,B.N(p).d,q,q,q,q,q,q,q,q,11.5,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q))
 return B.aD(q,B.P(k,A.y,q,A.j,A.k),A.G,q,q,new B.aw(n,q,l,m,q,q,A.R),q,q,q,q,A.c3,q,q,q)},
 Wg(a,b,c,d,e,f,g,h){var s=null
 return B.P(B.b([new B.O(A.nm,B.f(c,s,s,s,s,A.e_,s,s,s),s),B.cN(a,new B.W("slider_"+b,t.O),s,d,e,new B.bAY(this,g),f,A.e.J(h,e,d))],t.p),A.y,s,A.j,A.k)}}
@@ -177377,7 +177377,7 @@ s=B.Gd("Firmness and position")
 r=t.p
 q=B.b([],r)
 for(p=0;p<2;++p){o=A.a9C[p]
-q.push(B.bn(k,k,B.f(o.c,k,k,k,k,k,k,k,k),new B.bnh(l,o),l.f===o,k,k))}q.push(B.fd(k,k,A.jlF,new B.bni(l),!l.r,k))
+q.push(B.bn(k,k,B.f(o.c,k,k,k,k,k,k,k,k),new B.bnh(l,o),l.f===o,k,k))}q.push(B.fd(k,k,A.jlD,new B.bni(l),!l.r,k))
 e=B.aA(A.Q,q,A.M,6,8)
 q=i.a
 n=""+l.d
@@ -177460,7 +177460,7 @@ n=B.Gd("Stain and time on the pad")
 m=B.b([],r)
 for(p=0;p<4;++p){o=A.a7Y[p]
 m.push(B.bn(b,b,B.f(o>=6?"Saturated":B.Q(o)+" in",b,b,b,b,b,b,b,b),new B.bv5(c,o),c.f===o,b,b))}for(p=0;p<3;++p){l=A.a6X[p]
-m.push(B.bn(b,b,B.f(""+l+" min",b,b,b,b,b,b,b,b),new B.bv6(c,l),c.r===l,b,b))}m.push(B.fd(b,b,A.jmT,new B.bv7(c),c.w,b))
+m.push(B.bn(b,b,B.f(""+l+" min",b,b,b,b,b,b,b,b),new B.bv6(c,l),c.r===l,b,b))}m.push(B.fd(b,b,A.jmR,new B.bv7(c),c.w,b))
 m=B.aA(A.Q,m,A.M,6,8)
 k=a.a
 j=a.b
@@ -177480,7 +177480,7 @@ e=f.b
 g.b=e
 d=f.c
 g.a=d
-k.push(B.hh(b,b,B.f("+ "+f.a+" ("+e+" g \u2212 "+d+" g)",b,b,b,b,b,b,b,b),b,new B.bv8(g,c)))}k.push(B.fd(b,b,A.jma,new B.bv9(c),c.y,b))
+k.push(B.hh(b,b,B.f("+ "+f.a+" ("+e+" g \u2212 "+d+" g)",b,b,b,b,b,b,b,b),b,new B.bv8(g,c)))}k.push(B.fd(b,b,A.jm8,new B.bv9(c),c.y,b))
 k.push(B.hh(b,b,A.jk3,b,new B.bva(c)))
 k=B.aA(A.Q,k,A.M,6,8)
 g=c.x
@@ -177755,8 +177755,8 @@ D(a){var s,r,q=this,p=null,o=q.d,n=A.CL[o],m=q.e,l=m!=null,k=n.c,j=m===k
 o=B.f("Finding "+(o+1)+" of 12 \xb7 "+q.f+" of "+q.r+" right",p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)
 m=t.p
 s=B.P(B.b([B.f(n.a,p,p,p,p,A.Gx,p,p,p),A.Z,B.f(n.b,p,p,p,p,A.jhI,p,p,p)],m),A.y,p,A.j,A.k)
-r=B.ah(B.f7(A.jkS,A.jtS,l?p:new B.blx(q),p),1)
-o=B.b([o,A.L,new B.aK(s,p,A.W,p),A.L,B.a5(B.b([r,A.b4,B.ah(B.cz(A.jlQ,A.jtT,l?p:new B.bly(q),p),1)],m),A.D,A.j,A.k,0,p)],m)
+r=B.ah(B.f7(A.jkQ,A.jtS,l?p:new B.blx(q),p),1)
+o=B.b([o,A.L,new B.aK(s,p,A.W,p),A.L,B.a5(B.b([r,A.b4,B.ah(B.cz(A.jlO,A.jtT,l?p:new B.bly(q),p),1)],m),A.D,A.j,A.k,0,p)],m)
 if(l){s=j?"Right":"Not quite"
 k=!k?"Unexpected: needs action now.":"Expected for this diagnosis: monitor the trend."
 k=B.b([k,n.d],t.s)
@@ -177920,7 +177920,7 @@ e.push("The CIWA-Ar needs a client who can answer; a client who cannot (delirium
 h=i.a>=2?A.H:A.oL
 g.push(B.bYV("CIWA-Ar "+j+" of "+k+" \xb7 "+i.c,e,h))
 g.push(A.T)
-g.push(B.eK(A.Ce,l,A.jl8,new B.baX(m),l))
+g.push(B.eK(A.Ce,l,A.jl6,new B.baX(m),l))
 return B.P(g,A.V,l,A.j,A.k)}}
 B.baO.prototype={
 $0(){var s=this.c
@@ -178040,7 +178040,7 @@ q=r.c
 s=s===r?"Right: "+q:"Not quite: "+q
 q=B.b([h.c],t.s)
 s=B.bYV(s,q,k.f===r?A.K:A.H)
-A.f.C(i,B.b([A.a0,s,A.T,B.caV(B.f(k.d===9?"See score":"Next card",j,j,j,j,j,j,j,j),k.gaXP())],n))}A.f.C(o,i)}else A.f.C(o,B.b([B.bYV("Delirium is acute, fluctuating and usually reversible",B.b(["Report it and look for the cause: "+B.e8(A.a9h,0,B.fD(5,"count",t.q),r).aa(0,"; ")+".","Dementia is gradual and progressive; a client with dementia is more likely to develop delirium."],t.s),j),A.T,B.caV(A.jlb,k.gaZs())],n))
+A.f.C(i,B.b([A.a0,s,A.T,B.caV(B.f(k.d===9?"See score":"Next card",j,j,j,j,j,j,j,j),k.gaXP())],n))}A.f.C(o,i)}else A.f.C(o,B.b([B.bYV("Delirium is acute, fluctuating and usually reversible",B.b(["Report it and look for the cause: "+B.e8(A.a9h,0,B.fD(5,"count",t.q),r).aa(0,"; ")+".","Dementia is gradual and progressive; a client with dementia is more likely to develop delirium."],t.s),j),A.T,B.caV(A.jl9,k.gaZs())],n))
 return B.P(o,A.V,j,A.j,A.k)}}
 B.beI.prototype={
 $0(){var s=this.a
@@ -178237,11 +178237,11 @@ if(!n||!r)p="Check both before deciding."
 else{n=o.f
 p=n?"Patent. Keep protecting the arm: no BP, blood draws or IVs there.":"Possible clotting: notify the provider and dialysis unit at once. Do not massage or flush it."}return A.n.ck(s+" "+q+" "+p)},
 D(a){var s,r,q,p=this,o=null,n=p.f,m=t.p
-n=B.aA(A.Q,B.b([B.bn(o,o,A.jm2,new B.bmg(p),n,o,o),B.bn(o,o,A.jmI,new B.bmh(p),!n,o,o)],m),A.M,0,8)
+n=B.aA(A.Q,B.b([B.bn(o,o,A.jm0,new B.bmg(p),n,o,o),B.bn(o,o,A.jmG,new B.bmh(p),!n,o,o)],m),A.M,0,8)
 s=B.aq(12)
 r=p.f
 q=p.e
-return new B.aK(B.P(B.b([n,A.L,B.p5(new B.rp(2.6,B.bo(o,o,o,new B.ajW(r,p.r,p.w,q,o),A.a3),o),new B.aw(A.J,o,o,s,o,o,A.R),A.is),A.L,B.aA(A.Q,B.b([B.dS(A.Cb,o,o,A.jlJ,new B.bmi(p),o),B.dS(A.bWb,o,o,A.jnY,new B.bmj(p),o)],m),A.M,6,8),A.a0,B.f(p.gCD(),o,o,o,o,A.jgk,o,o,o),A.T,B.f("Illustrative animation",o,o,o,o,B.G(o,o,B.N(a).d,o,o,o,o,o,o,o,o,11,A.bc,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],m),A.y,o,A.j,A.k),o,A.W,o)}}
+return new B.aK(B.P(B.b([n,A.L,B.p5(new B.rp(2.6,B.bo(o,o,o,new B.ajW(r,p.r,p.w,q,o),A.a3),o),new B.aw(A.J,o,o,s,o,o,A.R),A.is),A.L,B.aA(A.Q,B.b([B.dS(A.Cb,o,o,A.jlH,new B.bmi(p),o),B.dS(A.bWb,o,o,A.jnY,new B.bmj(p),o)],m),A.M,6,8),A.a0,B.f(p.gCD(),o,o,o,o,A.jgk,o,o,o),A.T,B.f("Illustrative animation",o,o,o,o,B.G(o,o,B.N(a).d,o,o,o,o,o,o,o,o,11,A.bc,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],m),A.y,o,A.j,A.k),o,A.W,o)}}
 B.bml.prototype={
 $1(a){var s=this.a
 return s.u(new B.bmk(s,a))},
@@ -178881,7 +178881,7 @@ break}s=11
 return B.p(B.b9(a,!1).aV(B.bT(new B.b2M(j),null,t.z)),$async$uA)
 case 11:case 1:return B.C(q,r)}})
 return B.D($async$uA,r)},
-D(a){var s,r,q,p,o,n,m=this,l=null,k=B.b([new B.aY(A.je,"Revision Notes",new B.b2Q(m)),new B.aY(A.bUk,"Audio Lesson",m.gaAZ()),new B.aY(A.t8,"Visual Simulation",new B.b2R(m,a)),new B.aY(A.t6,"Clinical Practice",new B.b2S(m,a)),new B.aY(A.wI,"NCLEX Questions",new B.b2T(m,a))],t.XV),j=m.c.a
+D(a){var s,r,q,p,o,n,m=this,l=null,k=B.b([new B.aY(A.je,"Review Notes",new B.b2Q(m)),new B.aY(A.bUk,"Audio Lesson",m.gaAZ()),new B.aY(A.t8,"Visual Simulation",new B.b2R(m,a)),new B.aY(A.t6,"Clinical Practice",new B.b2S(m,a)),new B.aY(A.wI,"NCLEX Questions",new B.b2T(m,a))],t.XV),j=m.c.a
 if(j==="cardiac-medications")k.push(new B.aY(A.iA,"Safety Ward: 5 patients",new B.b2U(a)))
 j=A.aeV.i(0,j)
 j=j==null?l:j.length!==0
@@ -178917,7 +178917,7 @@ B.b2M.prototype={
 $1(a){return new B.kh(this.a,null)},
 $S:67}
 B.b2Q.prototype={
-$0(){$.z().F("Revision notes.")
+$0(){$.z().F("Review notes.")
 this.a.d.$0()},
 $S:0}
 B.b2R.prototype={
@@ -178943,7 +178943,7 @@ D(a){var s,r,q,p=null,o=this.c,n=this.d,m=A.xH.i(0,o)
 m=m==null?p:m.aL(n)
 if(m!==!0)return A.c5
 s=B.cjO(o,n)
-if(s.length===0)o=B.eK(A.bWN,p,A.jnK,new B.aXq(this),B.md(p,p,p,p,p,p,p,p,p,B.N(a).d,p,p,p,p,p,p,p,p,p,p))
+if(s.length===0)o=B.eK(A.bWN,p,A.jnJ,new B.aXq(this),B.md(p,p,p,p,p,p,p,p,p,B.N(a).d,p,p,p,p,p,p,p,p,p,p))
 else{o=B.b([],t.p)
 for(n=s.length,r=0;r<s.length;s.length===n||(0,B.K)(s),++r){q=s[r]
 o.push(B.c3J(A.tc,B.f("Launch simulation: "+q.b,p,p,p,p,p,p,p,p),new B.aXr(q,a)))}o=B.aA(A.Q,o,A.M,6,8)}return new B.O(A.fn,new B.dR(A.cE,p,p,o,p),p)}}
@@ -178978,8 +178978,8 @@ s.F(a===0?u.hK:u.a4)},
 D(a){var s,r,q=this,p=null,o=B.aq(14),n=q.f
 o=B.hB(o,new B.rp(1.6,B.bo(p,p,p,new B.aiS(n,q.e,p),A.a3),p),A.bM)
 s=t.p
-n=B.aA(A.Q,B.b([B.bn(p,p,A.jmE,new B.bfI(q),n===0,p,p),B.bn(p,p,A.jle,new B.bfJ(q),n===1,p,p)],s),A.M,6,8)
-r=B.a5(B.b([A.jnJ,B.ah(B.cN(p,p,p,1,0,new B.bfK(),new B.bfL(q),q.f),1)],s),A.D,A.j,A.k,0,p)
+n=B.aA(A.Q,B.b([B.bn(p,p,A.jmC,new B.bfI(q),n===0,p,p),B.bn(p,p,A.jlc,new B.bfJ(q),n===1,p,p)],s),A.M,6,8)
+r=B.a5(B.b([A.jnI,B.ah(B.cN(p,p,p,1,0,new B.bfK(),new B.bfL(q),q.f),1)],s),A.D,A.j,A.k,0,p)
 return B.P(B.b([o,A.L,n,r,B.f(q.f===0?u.hK:u.a4,p,p,p,p,A.e9,p,p,p),A.T,B.f("Illustrative filter \u2014 not how every client sees it. Visual changes are usually a later sign; anorexia, nausea and vomiting often come first, and blurred vision or trouble telling colors apart can occur.",p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,11.5,A.bc,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],s),A.V,p,A.j,A.k)}}
 B.bfN.prototype={
 $1(a){var s=this.a
@@ -179222,7 +179222,7 @@ D(a){var s,r,q,p=this,o=null,n=B.cs(new B.bUK(p)),m=p.En("Length (head to toe)",
 for(s=0;s<2;++s){r=A.dda[s]
 i.push(B.bn(o,o,B.f(r===A.uK?"Tap: tunneling":"Tap: undermining",o,o,o,o,o,o,o,o),new B.bUO(p,r),p.z===r,o,o))}i=B.aA(A.Q,i,A.M,0,8)
 q=B.P(B.b([m,l,k,i,p.z===A.uK?p.En("Tunnel depth",p.r,6,new B.bUP(p)):p.En("Undermining depth",p.w,6,new B.bUQ(p))],j),A.V,o,A.j,A.k)
-return B.P(B.b([n,A.Z,B.f("12 o'clock points toward the client's head.",o,o,o,o,B.G(o,o,B.N(a).d,o,o,o,o,o,o,o,o,12,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),A.a5,o,o),q,new B.aK(B.P(B.b([A.jlS,A.Z,B.f(p.gVP(),o,o,o,o,A.e9,o,o,o),A.Z,B.f("Area "+A.e.a5(p.d*p.e,1)+" cm\xb2 \xb7 volume about "+A.e.a5(p.d*p.e*p.f,1)+" cm\xb3",o,o,o,o,B.G(o,o,B.N(a).d,o,o,o,o,o,o,o,o,12.5,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],j),A.y,o,A.j,A.k),o,A.W,o)],j),A.V,o,A.j,A.k)}}
+return B.P(B.b([n,A.Z,B.f("12 o'clock points toward the client's head.",o,o,o,o,B.G(o,o,B.N(a).d,o,o,o,o,o,o,o,o,12,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),A.a5,o,o),q,new B.aK(B.P(B.b([A.jlQ,A.Z,B.f(p.gVP(),o,o,o,o,A.e9,o,o,o),A.Z,B.f("Area "+A.e.a5(p.d*p.e,1)+" cm\xb2 \xb7 volume about "+A.e.a5(p.d*p.e*p.f,1)+" cm\xb3",o,o,o,o,B.G(o,o,B.N(a).d,o,o,o,o,o,o,o,o,12.5,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],j),A.y,o,A.j,A.k),o,A.W,o)],j),A.V,o,A.j,A.k)}}
 B.bUH.prototype={
 $0(){var s=this.a,r=this.b
 return s.k(0,r)?s.V(0,r):s.G(0,r)},
@@ -179717,7 +179717,7 @@ return a.f!==s.f||a.c!==s.c||a.d!==s.d||a.e!==s.e}}
 B.Pt.prototype={
 U(){return new B.akL()}}
 B.akL.prototype={
-D(a){var s,r=null,q=B.N(a),p=B.bS(r,r,r,A.jnC,r,r),o=this.d
+D(a){var s,r=null,q=B.N(a),p=B.bS(r,r,r,A.jnB,r,r),o=this.d
 if(o===$){s=$.AU().OF()
 this.d!==$&&B.b_()
 this.d=s
@@ -179818,7 +179818,7 @@ for(s=B.x9(),r=s.length,q=0;q<s.length;s.length===r||(0,B.K)(s),++q){p=s[q].a
 o=p.a
 if(A.f.k(k.a.c.y,o))i.v(0,o,p)}s=B.b([],t.mL)
 for(r=$.O5(),p=r.length,q=0;q<r.length;r.length===p||(0,B.K)(r),++q){n=r[q]
-if(A.f.k(k.a.c.z,n.a))s.push(n)}r=B.b([B.hh(A.a4X,A.js9,A.jlf,j,k.gaX8())],t.p)
+if(A.f.k(k.a.c.z,n.a))s.push(n)}r=B.b([B.hh(A.a4X,A.js9,A.jld,j,k.gaX8())],t.p)
 for(p=k.a.c.w,o=p.length,q=0;q<p.length;p.length===o||(0,B.K)(p),++q){m=p[q]
 l=k.d.i(0,m)
 r.push(B.hh(A.Ca,j,B.f(l==null?"Watch the lesson":l,j,j,j,j,j,j,j,j),j,new B.bvj(k,m)))}for(p=k.a.c.x,o=p.length,q=0;q<p.length;p.length===o||(0,B.K)(p),++q){m=p[q]
@@ -179971,7 +179971,7 @@ s=l.a.c
 r=t.p
 s=B.b([new B.aK(B.P(B.b([g,A.Z,B.f(s.b,k,k,k,k,A.oe,k,k,k),A.T,B.f(s.e,k,k,k,k,A.VU,k,k,k)],r),A.y,k,A.j,A.k),new B.bGb(l),A.W,k),A.Y],r)
 if(l.a.d)s.push(l.b3j(i))
-if(!l.w)s.push(l.aac(u.uq,B.dS(A.N3,k,A.jv4,A.jnt,l.gaYC(),k)))
+if(!l.w)s.push(l.aac(u.uq,B.dS(A.N3,k,A.jv4,A.jns,l.gaYC(),k)))
 else{g=B.b([],r)
 q=h==null
 if(!q)g.push(l.b_x(h,i))
@@ -179979,7 +179979,7 @@ p=q?"Tap every finding that concerns you.":"Tap any finding to hear why."
 g.push(new B.O(A.a28,B.f(p,k,k,k,k,B.G(k,k,i.d,k,k,k,k,k,k,k,k,13.5,k,k,A.bf,k,k,!0,k,k,k,k,k,k,k,k),k,k,k),k))
 if(q)A.f.C(g,B.b([new B.KK('Or tap the microphone and say what concerns you, like "heart rate 128" or "new confusion".',l.gaOX(),30,!0,A.ju6),A.a0],r))
 for(p=l.a.c,p=B.rk(p.a+"/findings",p.f.length),o=p.length,n=0;n<p.length;p.length===o||(0,B.K)(p),++n)g.push(l.aYw(p[n],i))
-if(q)A.f.C(g,B.b([A.Y,B.cz(A.jkT,A.jrz,l.gaYE(),k)],r))
+if(q)A.f.C(g,B.b([A.Y,B.cz(A.jkR,A.jrz,l.gaYE(),k)],r))
 else{q=B.b([],r)
 p=l.a.c.r
 if(p!=null)q.push(l.aYx(p,i))
@@ -180315,7 +180315,7 @@ for(s=f.gX2(),r=s.length,q=f.e,p=0;p<s.length;s.length===r||(0,B.K)(s),++p){o=s[
 if(!q.aL(o))c.push(o)}n=f.r
 s=t.p
 r=B.b([],s)
-if(f.a.d==null)r.push(B.eK(A.bVV,A.jsz,A.jnp,new B.bJM(f,a),e))
+if(f.a.d==null)r.push(B.eK(A.bVV,A.jsz,A.jno,new B.bJM(f,a),e))
 r=B.bS(r,e,e,A.ayG,e,e)
 q=f.a.c
 q=B.b([new B.aK(B.P(B.b([B.f(q.b,e,e,e,e,A.ay4,e,e,e),A.Z,B.f(q.c,e,e,e,e,A.qt,e,e,e),A.Z,B.f(q.d,e,e,e,e,A.qu,e,e,e)],s),A.y,e,A.j,A.k),new B.bJN(f),A.W,e)],s)
@@ -180547,7 +180547,7 @@ p=n.gi5().r
 s=q.b
 o=B.b([B.f("The oncoming nurse has arrived. Build your SBAR handover for "+s+", whose condition changed this shift.",m,m,m,m,B.G(m,m,r.d,m,m,m,m,m,m,m,m,13.5,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m),A.Y],k)
 if(p==null)o.push(B.dS(A.N4,m,A.ju2,B.f("Hand over "+s,m,m,m,m,m,m,m,m),n.gaTY(),m))
-else A.f.C(o,B.b([new B.aK(B.f("Your handover scored "+p.b+"%.",m,m,m,m,A.e1,m,m,m),m,A.W,m),A.L,B.dS(A.bVE,m,A.uB,A.jnw,n.gb0z(),m)],k))
+else A.f.C(o,B.b([new B.aK(B.f("Your handover scored "+p.b+"%.",m,m,m,m,A.e1,m,m,m),m,A.W,m),A.L,B.dS(A.bVE,m,A.uB,A.jnv,n.gb0z(),m)],k))
 k=o
 break
 case 6:k=n.b0C()
@@ -180648,7 +180648,7 @@ for(o=B.b4(k.a.c.w,0,t.XZ),n=J.ai(o.a),o=o.b,m=new B.b7(n,o);m.q();){l=m.c
 l=l>=0?new B.v(o+l,n.gI()):B.aa(B.aO())
 p.push(k.b0D(l.a,l.b))}p.push(A.L)
 if(!i.d)p.push(B.cz(A.jo3,A.azi,r===q?new B.bKD(k):j,j))
-else p.push(B.dS(A.jO,j,A.uB,A.jkl,new B.bKE(k),j))
+else p.push(B.dS(A.jO,j,A.uB,A.jkj,new B.bKE(k),j))
 return p},
 b0D(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=null,c=this.c
 c.toString
@@ -180802,7 +180802,7 @@ for(a0=a0.gbjK(),j=a0.length,i=0;i<a0.length;a0.length===j||(0,B.K)(a0),++i){c=a
 g=B.b([],o)
 if(c.x!=null)g.push(b.aQT(c))
 if(c.w!=null)g.push(b.aQw(c))
-A.f.C(k,g)}return B.b([new B.aK(n,a,A.W,A.jrt),A.a0,m,A.a0,new B.aK(l,a,A.W,a),A.h3T,B.aA(A.Q,k,A.M,8,8),A.dS,B.hN(A.bVP,a,A.jlE,new B.bL8(b),a)],o)},
+A.f.C(k,g)}return B.b([new B.aK(n,a,A.W,A.jrt),A.a0,m,A.a0,new B.aK(l,a,A.W,a),A.h3T,B.aA(A.Q,k,A.M,8,8),A.dS,B.hN(A.bVP,a,A.jlC,new B.bL8(b),a)],o)},
 Xh(a){var s=this.c
 s.toString
 return B.b9(s,!1).aV(B.bT(new B.bKW(a),null,t.H))},
@@ -181217,7 +181217,7 @@ $S:0}
 B.Yj.prototype={
 U(){return new B.avB()}}
 B.avB.prototype={
-D(a){var s,r=this,q=null,p=B.N(a),o=B.bS(q,q,q,A.jnl,q,q),n=r.d
+D(a){var s,r=this,q=null,p=B.N(a),o=B.bS(q,q,q,A.jnj,q,q),n=r.d
 if(n===$){s=$.AU().bbN()
 r.d!==$&&B.b_()
 r.d=s
@@ -181364,7 +181364,7 @@ b5J(){var s,r=null,q=this.a.c,p=B.f(q.e,r,r,r,r,A.jgS,r,r,r)
 q=q.gGF().length
 s=this.c
 s.toString
-return B.b([p,A.L,B.f("The scene stops "+q+" times for you to decide. Watch the patient and the monitor closely.",r,r,r,r,B.G(r,r,B.N(s).d,r,r,r,r,r,r,r,r,13.5,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),A.dS,B.dS(A.td,r,A.jsS,A.jkq,new B.bTo(this),r)],t.p)},
+return B.b([p,A.L,B.f("The scene stops "+q+" times for you to decide. Watch the patient and the monitor closely.",r,r,r,r,B.G(r,r,B.N(s).d,r,r,r,r,r,r,r,r,13.5,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),A.dS,B.dS(A.td,r,A.jsS,A.jko,new B.bTo(this),r)],t.p)},
 b5H(){var s,r,q=this,p=null,o=q.w
 o.toString
 s=B.aKI(A.m4,A.jrT,new B.bTl(q),"Replay this scene")
@@ -181385,7 +181385,7 @@ m=B.b([j,A.Z,B.f(m,o,o,o,o,B.G(o,o,r.d,o,o,o,o,o,o,o,o,13,o,o,o,o,o,!0,o,o,o,o,o
 for(j=s.length,q=0;q<s.length;s.length===j||(0,B.K)(s),++q)m.push(p.b5K(l,s[q],k))
 m.push(A.L)
 if(!k&&n)m.push(B.cz(A.og,A.jrS,p.gb5D(),o))
-if(k)m.push(B.dS(A.td,o,A.jum,A.jl1,new B.bTm(p),o))
+if(k)m.push(B.dS(A.td,o,A.jum,A.jl_,new B.bTm(p),o))
 return m},
 b5K(a,b,c){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=a.c[b],g=a.a===A.Rx,f=g?j.z.k(0,b):j.Q===b,e=i,d=i
 if(c){if(g){if(h.b)s=f?A.fLD:A.fNV
@@ -181421,12 +181421,12 @@ k=h.i(0,p)
 n=k==null?0:k
 f.push(B.o5(!1,A.a9,i,i,!0,i,i,i,!0,i,o,i,i,i,i,i,!1,i,i,i,i,i,B.f(m.a+" \xb7 "+n+"%",i,i,i,i,i,i,i,i),i,l,i,i,i))}f.push(A.L)
 h=B.b([],g)
-if(j.a.c.x!=null)h.push(B.hh(A.a52,i,A.jna,i,j.gaU5()))
+if(j.a.c.x!=null)h.push(B.hh(A.a52,i,A.jn8,i,j.gaU5()))
 if(j.a.c.w!=null)h.push(B.hh(A.Ca,i,A.ayk,i,j.gaU_()))
 if(j.a.c.y!=null)h.push(B.hh(A.N5,i,A.ayp,i,new B.bTy(j)))
 f.push(B.aA(A.Q,h,A.M,8,8))
 f.push(A.dS)
-f.push(B.hN(A.m4,A.jrK,A.jmC,new B.bTz(j),i))
+f.push(B.hN(A.m4,A.jrK,A.jmA,new B.bTz(j),i))
 return f},
 Ys(a){var s=this.c
 s.toString
@@ -183738,7 +183738,7 @@ s=B.bU(s,2)
 r=j.c
 q=t.p
 p=B.b([A.jk4,A.b4,B.ah(B.f(r.w,i,1,A.c9,i,B.G(i,i,h?A.aMk:A.lE,i,i,i,i,i,i,i,i,11.5,i,i,A.bf,i,i,!0,i,i,i,i,i,i,i,i),i,i,i),1)],q)
-if(h)p.push(A.jli)
+if(h)p.push(A.jlg)
 h=B.a5(p,A.D,A.j,A.k,0,i)
 p=j.d
 o=B.bj(B.bo(i,i,i,new B.aiV(r.r,p,i),A.a3),74,i)
@@ -184247,7 +184247,7 @@ D(a){return new B.c9(new B.a5f(this.c,null),null)}}
 B.a5f.prototype={
 U(){return new B.avA()}}
 B.avA.prototype={
-D(a){var s,r,q,p=this,o=null,n=B.bS(o,o,o,A.jlh,o,o),m=$.O5(),l=m.length,k=p.c
+D(a){var s,r,q,p=this,o=null,n=B.bS(o,o,o,A.jlf,o,o),m=$.O5(),l=m.length,k=p.c
 k.toString
 k=B.f("YOUR WARD   /   "+l+" PATIENTS",o,o,o,o,B.G(o,o,B.N(k).r,o,o,o,o,o,o,o,o,11.5,o,o,A.O,o,o,!0,o,1.2,o,o,o,o,o,o),o,o,o)
 l=p.c
@@ -184870,7 +184870,7 @@ p.push(B.bn(h,h,B.f(k.b,h,h,h,h,h,h,h,h),new B.bSQ(l,i),i.dx===j,h,h))}q=B.b([B.
 p=i.dx
 if(p===0)q.push(i.aQe())
 else{o=i.a.c
-q.push(B.f([o.y,o.z,o.Q][p-1],h,h,h,h,A.zh,h,h,h))}return B.P7(new B.nf(g,B.caT(q,A.bGu,A.y,!1,A.ju_,s,new B.bSR(i),r,A.jm9),h),A.bM,h)},
+q.push(B.f([o.y,o.z,o.Q][p-1],h,h,h,h,A.zh,h,h,h))}return B.P7(new B.nf(g,B.caT(q,A.bGu,A.y,!1,A.ju_,s,new B.bSR(i),r,A.jm7),h),A.bM,h)},
 aQe(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.gfj().f
 d===$&&B.e()
 s=B.uB(d,t.N,t.i)
@@ -185272,7 +185272,7 @@ $S:0}
 B.bT3.prototype={
 $1(a){var s=null,r=this.a,q=""+(r.a+1)
 r=B.f("You left at step "+q+" of 6, "+r.c+". Resume keeps your answers, scores and the patient as you left them.",s,s,s,s,s,s,s,s)
-return B.c2U(B.b([B.mc(A.oh,s,s,s,new B.bT1(a),s,s),B.cz(B.f("Resume at step "+q,s,s,s,s,s,s,s,s),s,new B.bT2(a),s)],t.p),r,A.jn7)},
+return B.c2U(B.b([B.mc(A.oh,s,s,s,new B.bT1(a),s,s),B.cz(B.f("Resume at step "+q,s,s,s,s,s,s,s,s),s,new B.bT2(a),s)],t.p),r,A.jn5)},
 $S:188}
 B.bT1.prototype={
 $0(){return B.b9(this.a,!1).fW(!1)},
@@ -185837,7 +185837,7 @@ c=B.aQ(c,k?m:p,a,a,a)
 b=k?A.O:A.bf
 k=k?m:p
 a2.push(new B.O(A.dQ,new B.mX(B.d4(!1,new B.d9(d,d,d,d),!0,new B.O(A.bGp,B.a5(B.b([c,A.db,B.f(i.c,a,a,a,a,new B.J(!0,k,a,a,a,a,a,b,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,a,a)],a1),A.D,A.j,A.k,0,a),a),a,!0,a,a,a,a,a,a,a,a,a,a,new B.aZP(l,this),a,a,a,a,a,a,a),A.bg,!1,0,f,a,a,a,a,!0,A.G,A.ab,new B.d9(e,e,e,e),a),a))}a2.push(A.us)
-a2.push(B.eK(A.bWv,a,A.jlI,new B.aZQ(a3),B.md(A.cE,a,a,a,a,a,a,a,a,p,a,a,A.c3,a,a,a,a,a,a,a)))
+a2.push(B.eK(A.bWv,a,A.jlG,new B.aZQ(a3),B.md(A.cE,a,a,a,a,a,a,a,a,p,a,a,A.c3,a,a,a,a,a,a,a)))
 return B.dc(!1,A.ab,!0,a,B.bj(B.li(!0,new B.O(A.bGq,B.P(a2,A.V,a,A.j,A.k),a),!1,A.a9,!1,!0),a,220),A.G,a0.b,0,a,a,a,a,a,A.bg)}}
 B.aZP.prototype={
 $0(){return this.b.d.$1(this.a.a)},
@@ -185901,8 +185901,8 @@ l(){var s=this.gVC()
 s.ao$=$.be()
 s.ae$=0
 this.ai()},
-D(a){var s=this,r=null,q=B.cF(a,A.os,t.w).w,p=B.oz(r,A.A,!1,r,!0,A.b2,r,B.q4(),s.gVC(),r,r,r,r,r,2,A.bXz,A.b8,!0,r,!0,r,!1,r,A.fB,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,s.gb_9(),r,!1,r,r,!1,r,!0,r,A.eD,r,r,r,r,r,r,r,r,r,r,r,r,!0,A.aU,r,A.axA,r,r,r,r),o=B.cz(A.joq,r,new B.bE7(s),r),n=B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.a4U,r,r,r,r,new B.bE8(a),!1,r,r,r,r,r,B.f(s.aIF(a),r,r,r,r,r,r,r,r),r,A.joo,r,r,r),m=B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.N4,r,r,r,r,new B.bE9(a),!1,r,r,r,r,r,r,r,A.jnf,r,r,r),l=B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.bVT,r,r,r,r,new B.bEa(a),!1,r,r,r,r,r,r,r,A.ayt,r,r,r),k=$.bJ(),j=t.p
-return new B.O(new B.az(20,0,20,20+q.f.d),B.Ew(B.P(B.b([A.jnd,A.Y,p,A.L,o,A.L,n,m,l,new B.O(A.lV,B.P(B.b([A.fXY,A.L,new B.it(k.fx,new B.bEb(),r,r,t.au)],j),A.V,r,A.j,A.k),r),B.dk(A.a9,r,r,new B.bEc(s),A.bX2,A.jnm,A.jjQ,k.ga35()),B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.a50,r,r,r,r,new B.bEd(a),!1,r,r,r,r,r,r,r,A.ayu,r,r,r)],j),A.V,r,A.j,A.b9),r,r,r,A.a1),r)},
+D(a){var s=this,r=null,q=B.cF(a,A.os,t.w).w,p=B.oz(r,A.A,!1,r,!0,A.b2,r,B.q4(),s.gVC(),r,r,r,r,r,2,A.bXz,A.b8,!0,r,!0,r,!1,r,A.fB,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,s.gb_9(),r,!1,r,r,!1,r,!0,r,A.eD,r,r,r,r,r,r,r,r,r,r,r,r,!0,A.aU,r,A.axA,r,r,r,r),o=B.cz(A.joq,r,new B.bE7(s),r),n=B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.a4U,r,r,r,r,new B.bE8(a),!1,r,r,r,r,r,B.f(s.aIF(a),r,r,r,r,r,r,r,r),r,A.joo,r,r,r),m=B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.N4,r,r,r,r,new B.bE9(a),!1,r,r,r,r,r,r,r,A.jnd,r,r,r),l=B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.bVT,r,r,r,r,new B.bEa(a),!1,r,r,r,r,r,r,r,A.ayt,r,r,r),k=$.bJ(),j=t.p
+return new B.O(new B.az(20,0,20,20+q.f.d),B.Ew(B.P(B.b([A.jnb,A.Y,p,A.L,o,A.L,n,m,l,new B.O(A.lV,B.P(B.b([A.fXY,A.L,new B.it(k.fx,new B.bEb(),r,r,t.au)],j),A.V,r,A.j,A.k),r),B.dk(A.a9,r,r,new B.bEc(s),A.bX2,A.jnl,A.jjQ,k.ga35()),B.o5(!1,A.a9,r,r,!0,r,r,r,!0,r,A.a50,r,r,r,r,new B.bEd(a),!1,r,r,r,r,r,r,r,A.ayu,r,r,r)],j),A.V,r,A.j,A.b9),r,r,r,A.a1),r)},
 aIF(a){var s,r=$.bJ().cx
 if(r==null)return"Not set: add your exam date for a daily plan"
 s=B.ez(a,A.cD,t.B)
@@ -186063,7 +186063,7 @@ h=new B.ay(4,4)
 g=d.i(0,j)
 g.toString
 g=B.jM(o,B.ca9(j),6,g/c)
-p.push(new B.O(A.fM,B.P(B.b([i,A.Z,new B.nE(new B.d9(h,h,h,h),A.bM,g,f),A.Z,B.f(j.d,f,f,f,f,new B.J(!0,n,f,f,f,f,12.5,f,f,f,f,f,1.35,f,f,f,f,f,f,f,f,f,f,f,f,f),f,f,f)],q),A.y,f,A.j,A.k),f))}if(r>0)p.push(B.hN(A.bWK,A.jsU,A.jnb,new B.aDj(a),f))
+p.push(new B.O(A.fM,B.P(B.b([i,A.Z,new B.nE(new B.d9(h,h,h,h),A.bM,g,f),A.Z,B.f(j.d,f,f,f,f,new B.J(!0,n,f,f,f,f,12.5,f,f,f,f,f,1.35,f,f,f,f,f,f,f,f,f,f,f,f,f),f,f,f)],q),A.y,f,A.j,A.k),f))}if(r>0)p.push(B.hN(A.bWK,A.jsU,A.jn9,new B.aDj(a),f))
 p.push(A.T)
 r=c===1?"answer":"answers"
 p.push(B.f("Counted from "+c+" "+r+" where you said how sure you were. An answer to the same question again is counted again.",f,f,f,f,B.G(f,f,n,f,f,f,f,f,f,f,f,12,f,f,f,f,1.35,!0,f,f,f,f,f,f,f,f),f,f,f))
@@ -186418,7 +186418,7 @@ m=B.b([],h)
 l=p.a.a
 if(l.length!==0)m.push(B.f(l,i,i,i,i,A.jhV,i,i,i))
 m.push(A.T)
-l=B.b([B.f(p.a.b,i,i,i,i,A.jib,i,i,i),A.jla],h)
+l=B.b([B.f(p.a.b,i,i,i,i,A.jib,i,i,i),A.jl8],h)
 k=p.a
 j=k.d
 k=k.c
@@ -186583,7 +186583,7 @@ U(){return new B.ap9()}}
 B.ap9.prototype={
 D(a){var s=null,r=this.d,q=B.aq(10),p=this.a.c,o=r==null,n=o?A.Pa:B.aU([r.a,A.a7],t.N,t.n8)
 n=B.b([B.hB(q,new B.Dk(p,n,new B.bvP(this),!0,1,s),A.bM),A.L],t.p)
-if(o)n.push(A.jmL)
+if(o)n.push(A.jmJ)
 else n.push(B.r2(B.cJ(B.b([B.cJ(s,s,s,s,s,s,s,s,s,A.e1,r.b+": "),B.cJ(s,s,s,s,s,s,s,s,s,s,r.d)],t.VO),s,s,s,s,s,s,s,s,s,s),s,A.jfS,s))
 return B.P(n,A.V,s,A.j,A.k)}}
 B.bvP.prototype={
@@ -186958,7 +186958,7 @@ o=B.b([],t.M9)
 for(n=B.b4(g.a,0,t.N),m=J.ai(n.a),n=n.b,l=new B.b7(m,n),k=t.kZ;l.q();){j=l.c
 j=j>=0?new B.v(n+j,m.gI()):B.aa(B.aO())
 o.push(new B.iU(j.a,B.f(j.b,h,h,h,h,h,h,h,h),A.fH,h,k))}n=i.a.f?h:new B.bsu(i,b,a)
-return B.c40(B.aD(h,B.c3x(A.jnz,!0,!0,o,n,new B.bsv(g),p,A.c5,f,t.q),A.G,h,h,new B.aw(e,h,q,r,h,h,A.R),h,h,h,h,A.jK,h,h,h),h)},
+return B.c40(B.aD(h,B.c3x(A.jny,!0,!0,o,n,new B.bsv(g),p,A.c5,f,t.q),A.G,h,h,new B.aw(e,h,q,r,h,h,A.R),h,h,h,h,A.jK,h,h,h),h)},
 aP5(){var s,r,q,p,o,n,m=null,l=this.c
 l.toString
 l=B.N(l)
@@ -187293,7 +187293,7 @@ Ip(){var s=0,r=B.E(t.H),q=this
 var $async$Ip=B.F(function(a,b){if(a===1)return B.B(b,r)
 for(;;)switch(s){case 0:s=2
 return B.p($.bJ().nl("q:"+q.a.c.a,A.iN),$async$Ip)
-case 2:$.z().F("Added to your revision. It will come back for review.")
+case 2:$.z().F("Added to your review. It will come back later.")
 if(q.c!=null)q.u(new B.bCu(q))
 return B.C(null,r)}})
 return B.D($async$Ip,r)},
@@ -187362,7 +187362,7 @@ o=k.r
 if(!B.c0B(r)&&o>3)p.push(k.yd(A.wI,"Practice similar questions: "+r,k.gaXb()))
 r=k.e
 o=r?A.jM:A.N_
-n=r?"In your revision: no need to add it":"Add to revision"
+n=r?"In your review: no need to add it":"Add to review"
 p.push(k.yd(o,n,r?m:k.gaA7()))
 return B.P(p,A.y,m,A.j,A.k)},
 $S:1300}
@@ -187575,11 +187575,11 @@ q=$.bJ().Fu("lesson:")
 if(k===0&&i.a===0&&q.length===0)return A.c5
 p=A.e.e6((k*20+i.a*60+q.length*120)/60)
 s=t.p
-s=B.b([B.a5(B.b([B.aQ(A.N_,B.N(a).r,l,l,l),A.bu,B.ah(B.f("Today's revision \xb7 about "+p+" min",l,l,l,l,A.fW,l,l,l),1)],s),A.D,A.j,A.k,0,l)],s)
+s=B.b([B.a5(B.b([B.aQ(A.N_,B.N(a).r,l,l,l),A.bu,B.ah(B.f("Today's review \xb7 about "+p+" min",l,l,l,l,A.fW,l,l,l),1)],s),A.D,A.j,A.k,0,l)],s)
 if(k>0){o=k===1?"":"s"
 s.push(m.WZ(""+k+" flashcard"+o+" due",A.C6,new B.bId(m,k,a)))}o=i.a
 if(o!==0){n=o===1?"":"s"
-s.push(m.WZ(""+o+" medication"+n+" to revise",A.eF,new B.bIe(m,i)))}i=q.length
+s.push(m.WZ(""+o+" medication"+n+" to review",A.eF,new B.bIe(m,i)))}i=q.length
 if(i!==0){o=i===1?"":"s"
 s.push(m.WZ(""+i+" lesson concept"+o+" you missed",A.ej,new B.bIf(m,q)))}return new B.aK(B.P(s,A.y,l,A.j,A.k),l,A.W,l)},
 WZ(a,b,c){var s,r,q=null,p=B.aq(10),o=this.c
@@ -187600,7 +187600,7 @@ case 3:m=l.j_(k.jC(d,new B.bI9(a)))
 if(m==null||p.c==null){s=1
 break}o=$.z()
 n=b===1?"":"s"
-o.F(""+b+" medication"+n+" to revise. Starting with "+m.b+". Color each part and test your recall.")
+o.F(""+b+" medication"+n+" to review. Starting with "+m.b+". Color each part and test your recall.")
 n=p.c
 n.toString
 s=4
@@ -187705,8 +187705,8 @@ U(){return new B.avy($.z())}}
 B.avy.prototype={
 af(){this.aj()
 this.d.zB().bw(new B.bSD(this),t.P)},
-D(a){var s,r,q=this,p=null,o=q.e,n=B.cF(a,A.os,t.w).w,m=B.f("The app reads out what you touch, so you can study with your eyes on the question.",p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),l=q.d,k=B.dk(A.a9,p,p,new B.bSt(q),p,p,A.jkj,l.b),j=l.c,i=t.p
-j=B.b([A.jlC,A.Z,m,A.L,k,A.jHG,B.a5(B.b([B.ah(B.cN(8,p,B.cfM(j),1.5,0.7,new B.bSu(q),new B.bSv(q),j),1),B.bj(B.f(B.cfM(j),p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,A.N,p,p,!0,p,p,p,p,p,p,p,p),A.jt,p,p),p,58)],i),A.D,A.j,A.k,0,p)],i)
+D(a){var s,r,q=this,p=null,o=q.e,n=B.cF(a,A.os,t.w).w,m=B.f("The app reads out what you touch, so you can study with your eyes on the question.",p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),l=q.d,k=B.dk(A.a9,p,p,new B.bSt(q),p,p,A.jkh,l.b),j=l.c,i=t.p
+j=B.b([A.jlA,A.Z,m,A.L,k,A.jHG,B.a5(B.b([B.ah(B.cN(8,p,B.cfM(j),1.5,0.7,new B.bSu(q),new B.bSv(q),j),1),B.bj(B.f(B.cfM(j),p,p,p,p,B.G(p,p,B.N(a).d,p,p,p,p,p,p,p,p,12.5,p,p,A.N,p,p,!0,p,p,p,p,p,p,p,p),A.jt,p,p),p,58)],i),A.D,A.j,A.k,0,p)],i)
 m=B.b([A.jHF],i)
 if(o==null)m.push(A.faL)
 else{k=J.c1(o)
@@ -187719,7 +187719,7 @@ j.push(A.jHE)
 m=$.bJ().fr
 l=m.a.b
 j.push(B.cN(5,p,""+A.e.E(l*100)+"%",1.4,0.9,new B.bSx(q),new B.bSy(q),l))
-j.push(B.dk(A.a9,p,p,new B.bSz(q),p,A.jjZ,A.jks,m.a.a))
+j.push(B.dk(A.a9,p,p,new B.bSz(q),p,A.jjZ,A.jkq,m.a.a))
 $.O2()
 j.push(A.dS)
 j.push(B.hN(A.td,p,A.jjY,new B.bSA(q),p))
@@ -196970,8 +196970,8 @@ A.aHU=new B.Pa("Fail: notify the provider for an evaluation (echocardiogram)",2,
 A.aHV=new B.Pa("Repeat in 1 hour",1,"repeat")
 A.Ld=new B.az(24,24,24,24)
 A.a5=new B.wi(2,"center")
-A.jnB=new B.ab("No missed questions to review. Questions you answer incorrectly will be sorted here by type of mistake.",null,null,A.a5,null,null,null,null,null,null)
-A.faH=new B.O(A.Ld,A.jnB,null)
+A.jnA=new B.ab("No missed questions to review. Questions you answer incorrectly will be sorted here by type of mistake.",null,null,A.a5,null,null,null,null,null,null)
+A.faH=new B.O(A.Ld,A.jnA,null)
 A.aHW=new B.p1(A.bx,null,null,A.faH,null)
 A.jKY=new B.b5k(0,"material")
 A.HW=new B.Pf(null,null,null,null,null,null,null)
@@ -198216,14 +198216,14 @@ A.Ku=new B.lJ("Foam",3,"foam")
 A.bB8=new B.lJ("Antimicrobial dressing (per order)",5,"antimicrobial")
 A.Bc=new B.lJ("Transparent film",0,"transparentFilm")
 A.a1i=new B.ab3(null)
-A.jkV=new B.ab("None",null,null,null,null,null,null,null,null,null)
-A.bBu=new B.iU(null,A.jkV,A.fH,null,t.EP)
+A.jkT=new B.ab("None",null,null,null,null,null,null,null,null,null)
+A.bBu=new B.iU(null,A.jkT,A.fH,null,t.EP)
 A.bBy=new B.QB(null,null,null,null)
 A.Kw=new B.ab6(null)
 A.bBz=new B.HJ("Learning",1,"learning")
 A.a1j=new B.HJ("Mastered",3,"mastered")
 A.bBA=new B.HJ("Not started",0,"notStarted")
-A.bBB=new B.HJ("Needs revision",2,"needsRevision")
+A.bBB=new B.HJ("Needs review",2,"needsRevision")
 A.an=new B.bC(0)
 A.bBC=new B.bC(1000)
 A.eN=new B.bC(1e5)
@@ -198800,18 +198800,18 @@ A.bFM=new B.fX("Choose a second lead to compare.",null)
 A.bKQ=new B.bP(1,A.ah,A.bFM,null)
 A.O=new B.mO(800)
 A.mE=new B.J(!0,null,null,null,null,null,16,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jlB=new B.ab("Lesson complete",null,A.mE,null,null,null,null,null,null,null)
-A.bKR=new B.bP(1,A.ah,A.jlB,null)
+A.jlz=new B.ab("Lesson complete",null,A.mE,null,null,null,null,null,null,null)
+A.bKR=new B.bP(1,A.ah,A.jlz,null)
 A.jb=new B.mO(900)
 A.ay7=new B.J(!0,null,null,null,null,null,12,A.jb,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jl5=new B.ab("MECHANISM OF ACTION",null,A.ay7,null,null,null,null,null,null,null)
-A.bKS=new B.bP(1,A.ah,A.jl5,null)
+A.jl3=new B.ab("MECHANISM OF ACTION",null,A.ay7,null,null,null,null,null,null,null)
+A.bKS=new B.bP(1,A.ah,A.jl3,null)
 A.e1=new B.J(!0,null,null,null,null,null,null,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jmn=new B.ab("Overall",null,A.e1,null,null,null,null,null,null,null)
-A.bKU=new B.bP(1,A.ah,A.jmn,null)
+A.jml=new B.ab("Overall",null,A.e1,null,null,null,null,null,null,null)
+A.bKU=new B.bP(1,A.ah,A.jml,null)
 A.of=new B.J(!0,null,null,null,null,null,14,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jkb=new B.ab("Your shift, by the skills a real shift asks of you.",null,A.of,null,null,null,null,null,null,null)
-A.bKV=new B.bP(1,A.ah,A.jkb,null)
+A.jka=new B.ab("Your shift, by the skills a real shift asks of you.",null,A.of,null,null,null,null,null,null,null)
+A.bKV=new B.bP(1,A.ah,A.jka,null)
 A.jjO=new B.ab("2. Drag the plunger to the dose",null,A.e1,null,null,null,null,null,null,null)
 A.bKW=new B.bP(1,A.ah,A.jjO,null)
 A.XV=new B.P0(18,null)
@@ -198972,15 +198972,15 @@ A.bM2=new B.Ca(1,"low")
 A.wu=new B.Ca(2,"medium")
 A.M4=new B.Ca(3,"high")
 A.bMf=new B.Rd(null)
-A.jk6=new B.ab("I remembered",null,null,null,null,null,null,null,null,null)
-A.bMg=new B.mL(A.HN,A.bx,A.jk6,null)
+A.jk5=new B.ab("I remembered",null,null,null,null,null,null,null,null,null)
+A.bMg=new B.mL(A.HN,A.bx,A.jk5,null)
 A.VY=new B.ab("Practice again",null,null,null,null,null,null,null,null,null)
 A.bMh=new B.mL(A.HN,A.bx,A.VY,null)
 A.a3=new B.af(0,0)
 A.bMi=new B.abE(A.a3,A.a3)
 A.bMq=new B.Re(null)
 A.bME=new B.Rf(null)
-A.bMP=new B.pa("due","Today's revision","Cards due for spaced review")
+A.bMN=new B.pa("due","Today's review","Cards due for spaced review")
 A.BC=new B.xQ(null)
 A.ww=new B.I7(1)
 A.dk=new B.abH(1,"loose")
@@ -202671,8 +202671,8 @@ A.eQ8=new B.c(0.22,0.87)
 A.d7q=s([A.ahG,A.eNN,A.eQS,A.eQf,A.ePY,A.eOe,A.eN9,A.eNO,A.eQU,A.eR4,A.eQJ,A.eQ8],t.g)
 A.jjR=new B.ab("Light",null,null,null,null,null,null,null,null,null)
 A.aFj=new B.lC(A.zD,null,A.jjR,null,t.j3)
-A.jmy=new B.ab("Dark",null,null,null,null,null,null,null,null,null)
-A.aFi=new B.lC(A.Xl,null,A.jmy,null,t.j3)
+A.jmw=new B.ab("Dark",null,null,null,null,null,null,null,null,null)
+A.aFi=new B.lC(A.Xl,null,A.jmw,null,t.j3)
 A.joi=new B.ab("Auto",null,null,null,null,null,null,null,null,null)
 A.aFn=new B.lC(A.HG,null,A.joi,"Dark from 7 pm to 7 am",t.j3)
 A.joG=new B.ab("Device",null,null,null,null,null,null,null,null,null)
@@ -203922,8 +203922,8 @@ A.jJc=new B.rg(1,"incorrect")
 A.jnV=new B.ab("Incorrect",null,null,null,null,null,null,null,null,null)
 A.bBw=new B.iU(A.jJc,A.jnV,A.fH,null,t.w1)
 A.jJd=new B.rg(2,"flagged")
-A.jme=new B.ab("Flagged",null,null,null,null,null,null,null,null,null)
-A.bBv=new B.iU(A.jJd,A.jme,A.fH,null,t.w1)
+A.jmc=new B.ab("Flagged",null,null,null,null,null,null,null,null,null)
+A.bBv=new B.iU(A.jJd,A.jmc,A.fH,null,t.w1)
 A.jJe=new B.rg(3,"bookmarked")
 A.joj=new B.ab("Bookmarked",null,null,null,null,null,null,null,null,null)
 A.bBx=new B.iU(A.jJe,A.joj,A.fH,null,t.w1)
@@ -204836,8 +204836,8 @@ A.dTi=s(["Portal pressure backs blood into thin-walled veins at the lower esopha
 A.bWD=new B.bl(A.je,null,null,null,null)
 A.joh=new B.ab("Study",null,null,null,null,null,null,null,null,null)
 A.aFl=new B.lC(A.fo,A.bWD,A.joh,null,t.Pq)
-A.jnE=new B.ab("Exam",null,null,null,null,null,null,null,null,null)
-A.aFm=new B.lC(A.da,A.N3,A.jnE,null,t.Pq)
+A.jnD=new B.ab("Exam",null,null,null,null,null,null,null,null,null)
+A.aFm=new B.lC(A.da,A.N3,A.jnD,null,t.Pq)
 A.dTj=s([A.aFl,A.aFm],B.a0("x<lC<rO>>"))
 A.dTQ=s([A.vl,A.fI,A.Jt,A.cU,A.Iv,A.Jo],t.t_)
 A.byj=new B.cq("Pause the feeding, flush with water, give each drug separately with a flush between, then flush again",!0,"Separate doses and flushes keep the tube patent and stop drugs interacting with each other or the formula.",null)
@@ -204908,11 +204908,11 @@ A.bMK=new B.pa("antidotes","Antidotes & Reversals","Drug-to-antidote pairs you m
 A.bMR=new B.pa("suffixes","Drug Name Suffixes","Identify the class from the generic name ending")
 A.bMM=new B.pa("labvalues","Lab Values","Normal adult reference ranges")
 A.bMQ=new B.pa("precautions","Isolation Precautions","Match the infection to the right precaution and PPE")
-A.bMO=new B.pa("positioning","Patient Positioning","The right position for each procedure and condition")
-A.bMN=new B.pa("maternity","Maternity Quick Facts","High-yield OB and newborn essentials")
+A.bMP=new B.pa("positioning","Patient Positioning","The right position for each procedure and condition")
+A.bMO=new B.pa("maternity","Maternity Quick Facts","High-yield OB and newborn essentials")
 A.bMS=new B.pa("development","Growth & Development","Milestones, play, and Erikson stages")
 A.bML=new B.pa("mnemonics","Nursing Mnemonics","Memory hooks for priorities, emergencies, and assessment")
-A.dWD=s([A.bMK,A.bMR,A.bMM,A.bMQ,A.bMO,A.bMN,A.bMS,A.bML],B.a0("x<pa>"))
+A.dWD=s([A.bMK,A.bMR,A.bMM,A.bMQ,A.bMP,A.bMO,A.bMS,A.bML],B.a0("x<pa>"))
 A.aXT=new B.lG("\"I'm 33 weeks and I'm bleeding bright red. It doesn't hurt.\"",A.oi,"Painless bright-red bleeding late in pregnancy suggests placenta previa; she is evaluated now, with no vaginal exam until the placenta is located.","Danger Signs to Report")
 A.aXK=new B.lG('"My belly is hard and it hurts all the time, and there\'s some dark blood."',A.oi,"Constant pain with a rigid uterus suggests placental abruption, an emergency for both of them.","Danger Signs to Report")
 A.aXL=new B.lG('"I have the worst headache and I\'m seeing spots."',A.oi,"Headache with visual changes after 20 weeks can be preeclampsia with severe features; she needs a BP now.","Preeclampsia & Eclampsia")
@@ -204951,7 +204951,7 @@ A.Jx=new B.l6("Agreeing with a false belief","Pretends to share the hallucinatio
 A.dXT=s([A.h4,A.lK,A.kA,A.ky,A.n4,A.n5,A.n6,A.kz,A.AE,A.Jx,A.Jv,A.Ju,A.Jw],B.a0("x<l6>"))
 A.dY_=s([A.aY,A.tr,A.CI],B.a0("x<t2>"))
 A.dYc=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
-A.dYp=s(["Home. Your study dashboard with your streak, accuracy, and category mastery.","Learn. Study guides, flashcards, and the lab values reference.","Practice. Quiz yourself by category or take the adaptive CAT exam.","Simulate. Hands-on animated labs for clinical skills.","Progress. Your accuracy, weak areas and what to revise next."],t.s)
+A.dYp=s(["Home. Your study dashboard with your streak, accuracy, and category mastery.","Learn. Study guides, flashcards, and the lab values reference.","Practice. Quiz yourself by category or take the adaptive CAT exam.","Simulate. Hands-on animated labs for clinical skills.","Progress. Your accuracy, weak areas and what to review next."],t.s)
 A.dYr=s(["Right-sided weakness (right hemiparesis)","Aphasia in most right-handed people (language is usually on the left)","Slow, cautious behavior; aware of deficits","Right visual field loss (homonymous hemianopsia)"],t.s)
 A.dYy=s([A.Kc,A.w2,A.w3,A.AZ,A.Kb],B.a0("x<xB>"))
 A.eQ=s([A.iy,A.ns,A.jL,A.rZ],t.Qk)
@@ -204972,7 +204972,7 @@ A.a9J=s([A.fNj,A.fM4,A.fOj,A.fLs,A.fN2,A.fLH,A.fM1,A.fLR,A.fN3,A.fKQ,A.fMK,A.fN6
 A.jJP=new B.G4(A.je,"Learn","Topic hubs, Clinical Tutor lessons, drug cards and flashcards.",null)
 A.jJS=new B.G4(A.nt,"Practice","NCLEX-style questions with rationales, and adaptive exams.",null)
 A.jJQ=new B.G4(A.f6,"Simulate","Hands-on labs and a virtual ward of patients.",null)
-A.jJR=new B.G4(A.ME,"Progress","Your accuracy, weak areas and what to revise next.",null)
+A.jJR=new B.G4(A.ME,"Progress","Your accuracy, weak areas and what to review next.",null)
 A.dZ0=s([A.jJP,A.jJS,A.jJQ,A.jJR],t.p)
 A.mg=s([A.akT,A.akR,A.akU,A.akS],t.yB)
 A.jBU=new B.bc("stroke_alert","Call a stroke alert and notify the provider",A.fF,A.ax,2,A.ar,"The stroke team is on its way, the CT scanner is cleared and pharmacy is ready to mix alteplase. Orders follow.",A.aa,A.A,"",A.A,!1,!1)
@@ -229693,8 +229693,8 @@ A.akK=new B.aeq(0,"nearestOverlay")
 A.fay=new B.aeq(1,"rootOverlay")
 A.faz=new B.TU(null)
 A.VS=new B.J(!0,A.H,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jnu=new B.ab("Choose the smallest syringe that holds the dose.",null,A.VS,null,null,null,null,null,null,null)
-A.faA=new B.O(A.ci,A.jnu,null)
+A.jnt=new B.ab("Choose the smallest syringe that holds the dose.",null,A.VS,null,null,null,null,null,null,null)
+A.faA=new B.O(A.ci,A.jnt,null)
 A.bVI=new B.bl(A.a4q,null,null,null,null)
 A.faB=new B.O(A.iv,A.bVI,null)
 A.jdV=new B.J(!0,null,null,null,null,null,12,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -229711,28 +229711,28 @@ A.dVD=s([A.awW,A.bu,A.bP2],t.p)
 A.fXX=new B.qO(A.d5,A.j,A.k,A.D,null,A.hH,null,0,A.dVD,null)
 A.faD=new B.O(A.bH7,A.fXX,null)
 A.jgU=new B.J(!0,A.a7,null,null,null,null,11.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jl9=new B.ab("Head of bed above 30\xb0: the body slides down, adding shear on the sacrum.",null,A.jgU,A.a5,null,null,null,null,null,null)
-A.faE=new B.O(A.fn,A.jl9,null)
+A.jl7=new B.ab("Head of bed above 30\xb0: the body slides down, adding shear on the sacrum.",null,A.jgU,A.a5,null,null,null,null,null,null)
+A.faE=new B.O(A.fn,A.jl7,null)
 A.akP=new B.O(A.Ld,A.hQ,null)
 A.GA=new B.J(!0,A.H,null,null,null,null,null,A.N,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jlX=new B.ab("The airway emergency was not seen first.",null,A.GA,null,null,null,null,null,null,null)
-A.faF=new B.O(A.dQ,A.jlX,null)
+A.jlV=new B.ab("The airway emergency was not seen first.",null,A.GA,null,null,null,null,null,null,null)
+A.faF=new B.O(A.dQ,A.jlV,null)
 A.jfa=new B.J(!0,A.H,null,null,null,null,13,A.N,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.jol=new B.ab("This row says: notify the prescriber.",null,A.jfa,null,null,null,null,null,null,null)
 A.faG=new B.O(A.fn,A.jol,null)
 A.GB=new B.J(!0,A.S,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jkR=new B.ab("Drag in the close-up to fine-tune the plunger.",null,A.GB,null,null,null,null,null,null,null)
-A.faI=new B.O(A.fn,A.jkR,null)
-A.jlj=new B.ab("Not answered.",null,A.GA,null,null,null,null,null,null,null)
-A.faJ=new B.O(A.cr,A.jlj,null)
+A.jkP=new B.ab("Drag in the close-up to fine-tune the plunger.",null,A.GB,null,null,null,null,null,null,null)
+A.faI=new B.O(A.fn,A.jkP,null)
+A.jlh=new B.ab("Not answered.",null,A.GA,null,null,null,null,null,null,null)
+A.faJ=new B.O(A.cr,A.jlh,null)
 A.bWi=new B.bl(A.iA,36,A.J,null,null)
 A.db=new B.df(14,null,null,null)
 A.jeB=new B.J(!0,A.J,null,null,null,null,18,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.joe=new B.ab("My Virtual Shift",null,A.jeB,null,null,null,null,null,null,null)
 A.Z=new B.df(null,4,null,null)
 A.jhd=new B.J(!0,A.J,null,null,null,null,null,null,null,null,null,null,1.35,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jmg=new B.ab("Report, who first, delegate, rounds, an emergency and handover: a whole shift.",null,A.jhd,null,null,null,null,null,null,null)
-A.cgZ=s([A.joe,A.Z,A.jmg],t.p)
+A.jme=new B.ab("Report, who first, delegate, rounds, an emergency and handover: a whole shift.",null,A.jhd,null,null,null,null,null,null,null)
+A.cgZ=s([A.joe,A.Z,A.jme],t.p)
 A.aPv=new B.qf(A.a1,A.j,A.k,A.y,null,A.hH,null,0,A.cgZ,null)
 A.bKT=new B.bP(1,A.ah,A.aPv,null)
 A.bVD=new B.bl(A.wE,null,A.J,null,null)
@@ -230223,13 +230223,13 @@ A.arh=new B.ch("Modes",null,null)
 A.h46=new B.ch("Browse by body system",null,null)
 A.h47=new B.ch("Category mastery",null,null)
 A.h48=new B.ch("Resume",null,null)
-A.h49=new B.ch("Revise",null,null)
+A.h49=new B.ch("Review",null,null)
 A.h4a=new B.ch("By simulation",null,null)
 A.h4b=new B.ch("Content review",null,null)
-A.h4c=new B.ch("Today",null,null)
-A.h4d=new B.ch("Safety record",null,null)
-A.h4e=new B.ch("Walkthroughs",null,null)
-A.h4f=new B.ch("Revise next",null,null)
+A.h4c=new B.ch("Review next",null,null)
+A.h4d=new B.ch("Today",null,null)
+A.h4e=new B.ch("Safety record",null,null)
+A.h4f=new B.ch("Walkthroughs",null,null)
 A.h4g=new B.ch("Exam history",null,null)
 A.h4h=new B.ch("Read the rhythm",null,null)
 A.h4i=new B.ch("Unit practice",null,null)
@@ -230599,8 +230599,8 @@ A.j9F=new B.tA(3,"hide")
 A.jKV=new B.tA(4,"remove")
 A.j9G=new B.tA(5,"timeout")
 A.j9H=new B.KJ(null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jlN=new B.ab("No questions match those settings yet.",null,null,null,null,null,null,null,null,null)
-A.j9I=new B.wc(A.jlN,null,null,null,null,null,null,null,null,null,null,null,null,A.Bd,!1,null,null,null,A.b2,null)
+A.jlL=new B.ab("No questions match those settings yet.",null,null,null,null,null,null,null,null,null)
+A.j9I=new B.wc(A.jlL,null,null,null,null,null,null,null,null,null,null,null,null,A.Bd,!1,null,null,null,A.b2,null)
 A.ayr=new B.ab("That lesson is coming soon.",null,null,null,null,null,null,null,null,null)
 A.j9J=new B.wc(A.ayr,null,null,null,null,null,null,null,null,null,null,null,null,A.Bd,!1,null,null,null,A.b2,null)
 A.jom=new B.ab("Place all ten electrodes first.",null,null,null,null,null,null,null,null,null)
@@ -231199,258 +231199,258 @@ A.jk2=new B.ab("Read the strip: frozen strip, timing, VEAL CHOP",null,null,null,
 A.jk3=new B.ab("Reset to 350 mL",null,null,null,null,null,null,null,null,null)
 A.jir=new B.J(!0,A.lE,null,null,null,null,11,A.N,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.jk4=new B.ab("II",null,A.jir,null,null,null,null,null,null,null)
-A.axV=new B.J(!0,null,null,null,null,null,13,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jk5=new B.ab("Revise:",null,A.axV,null,null,null,null,null,null,null)
-A.jk7=new B.ab("Which drug is this?",null,A.mE,null,null,null,null,null,null,null)
+A.jk6=new B.ab("Which drug is this?",null,A.mE,null,null,null,null,null,null,null)
 A.og=new B.ab("Check",null,null,null,null,null,null,null,null,null)
-A.jk8=new B.ab("Your assessment",null,A.cW,null,null,null,null,null,null,null)
-A.jk9=new B.ab("1. Choose the syringe",null,A.e1,null,null,null,null,null,null,null)
-A.jka=new B.ab("Back to the unit",null,null,null,null,null,null,null,null,null)
+A.jk7=new B.ab("Your assessment",null,A.cW,null,null,null,null,null,null,null)
+A.jk8=new B.ab("1. Choose the syringe",null,A.e1,null,null,null,null,null,null,null)
+A.jk9=new B.ab("Back to the unit",null,null,null,null,null,null,null,null,null)
 A.aye=new B.ab("Check order",null,null,null,null,null,null,null,null,null)
-A.jkc=new B.ab("Next patient",null,null,null,null,null,null,null,null,null)
-A.jkd=new B.ab("Clear",null,A.GD,null,null,null,null,null,null,null)
-A.jke=new B.ab("Revisit (added to your revision):",null,A.ay0,null,null,null,null,null,null,null)
-A.jkf=new B.ab("Replay",null,null,null,null,null,null,null,null,null)
-A.jkg=new B.ab("Exertion",null,null,null,null,null,null,null,null,null)
-A.jkh=new B.ab("Include unfolding case studies",null,null,null,null,null,null,null,null,null)
-A.jki=new B.ab("Closed",null,null,null,null,null,null,null,null,null)
-A.jkj=new B.ab("Read things out",null,null,null,null,null,null,null,null,null)
-A.jkk=new B.ab("Delete this session?",null,null,null,null,null,null,null,null,null)
+A.jkb=new B.ab("Next patient",null,null,null,null,null,null,null,null,null)
+A.jkc=new B.ab("Clear",null,A.GD,null,null,null,null,null,null,null)
+A.jkd=new B.ab("Replay",null,null,null,null,null,null,null,null,null)
+A.jke=new B.ab("Exertion",null,null,null,null,null,null,null,null,null)
+A.jkf=new B.ab("Include unfolding case studies",null,null,null,null,null,null,null,null,null)
+A.jkg=new B.ab("Closed",null,null,null,null,null,null,null,null,null)
+A.jkh=new B.ab("Read things out",null,null,null,null,null,null,null,null,null)
+A.jki=new B.ab("Delete this session?",null,null,null,null,null,null,null,null,null)
 A.mD=new B.J(!0,A.S,null,null,null,null,11,null,A.bc,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 A.fc=new B.ab("Illustrative animation",null,A.mD,null,null,null,null,null,null,null)
-A.jkl=new B.ab("Start your rounds",null,null,null,null,null,null,null,null,null)
-A.jkm=new B.ab("Next step",null,null,null,null,null,null,null,null,null)
-A.jkn=new B.ab("Suction only while withdrawing",null,null,null,null,null,null,null,null,null)
-A.jko=new B.ab("Ten electrodes, twelve leads",null,null,null,null,null,null,null,null,null)
-A.jkp=new B.ab("Play again",null,null,null,null,null,null,null,null,null)
-A.jkq=new B.ab("Start watching",null,null,null,null,null,null,null,null,null)
-A.jkr=new B.ab("Approximate teaching ranges: real action varies with the product, dose, site, activity and the person. Shaded bands are peak windows, when hypoglycemia is most likely.",null,A.mD,null,null,null,null,null,null,null)
-A.jks=new B.ab("Reduce motion",null,null,null,null,null,null,null,null,null)
+A.jkj=new B.ab("Start your rounds",null,null,null,null,null,null,null,null,null)
+A.jkk=new B.ab("Next step",null,null,null,null,null,null,null,null,null)
+A.jkl=new B.ab("Suction only while withdrawing",null,null,null,null,null,null,null,null,null)
+A.jkm=new B.ab("Ten electrodes, twelve leads",null,null,null,null,null,null,null,null,null)
+A.jkn=new B.ab("Play again",null,null,null,null,null,null,null,null,null)
+A.jko=new B.ab("Start watching",null,null,null,null,null,null,null,null,null)
+A.jkp=new B.ab("Approximate teaching ranges: real action varies with the product, dose, site, activity and the person. Shaded bands are peak windows, when hypoglycemia is most likely.",null,A.mD,null,null,null,null,null,null,null)
+A.jkq=new B.ab("Reduce motion",null,null,null,null,null,null,null,null,null)
 A.ayf=new B.ab("Back",null,null,null,null,null,null,null,null,null)
-A.jkt=new B.ab("Putting on",null,null,null,null,null,null,null,null,null)
-A.jku=new B.ab("Fetal Monitor Lab",null,null,null,null,null,null,null,null,null)
-A.jkv=new B.ab("Not quite. Try again.",null,A.hG,null,null,null,null,null,null,null)
-A.jkw=new B.ab("Rapid push",null,null,null,null,null,null,null,null,null)
-A.jkx=new B.ab("Custom",null,null,null,null,null,null,null,null,null)
+A.jkr=new B.ab("Putting on",null,null,null,null,null,null,null,null,null)
+A.jks=new B.ab("Fetal Monitor Lab",null,null,null,null,null,null,null,null,null)
+A.jkt=new B.ab("Not quite. Try again.",null,A.hG,null,null,null,null,null,null,null)
+A.jku=new B.ab("Rapid push",null,null,null,null,null,null,null,null,null)
+A.jkv=new B.ab("Custom",null,null,null,null,null,null,null,null,null)
 A.ayg=new B.ab("Check my order",null,null,null,null,null,null,null,null,null)
 A.VF=new B.J(!0,A.S,null,null,null,null,12.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jky=new B.ab("Fetal heart rate (top) and contractions (bottom) on one timeline. Drag the line to compare their timing.",null,A.VF,null,null,null,null,null,null,null)
-A.jkz=new B.ab("Next reply",null,null,null,null,null,null,null,null,null)
+A.jkw=new B.ab("Fetal heart rate (top) and contractions (bottom) on one timeline. Drag the line to compare their timing.",null,A.VF,null,null,null,null,null,null,null)
+A.jkx=new B.ab("Next reply",null,null,null,null,null,null,null,null,null)
 A.uz=new B.ab("Try again",null,null,null,null,null,null,null,null,null)
-A.jkA=new B.ab("Skills Lab",null,null,null,null,null,null,null,null,null)
-A.jkB=new B.ab("Another one",null,null,null,null,null,null,null,null,null)
-A.jkC=new B.ab("Mode:",null,A.e_,null,null,null,null,null,null,null)
-A.jkD=new B.ab("Syringe practice: choose and draw up a dose",null,null,null,null,null,null,null,null,null)
-A.jkE=new B.ab("Tidaling with breathing",null,null,null,null,null,null,null,null,null)
+A.jky=new B.ab("Skills Lab",null,null,null,null,null,null,null,null,null)
+A.jkz=new B.ab("Another one",null,null,null,null,null,null,null,null,null)
+A.jkA=new B.ab("Mode:",null,A.e_,null,null,null,null,null,null,null)
+A.jkB=new B.ab("Syringe practice: choose and draw up a dose",null,null,null,null,null,null,null,null,null)
+A.jkC=new B.ab("Tidaling with breathing",null,null,null,null,null,null,null,null,null)
 A.ayh=new B.ab("Next finding",null,null,null,null,null,null,null,null,null)
-A.jkF=new B.ab("Roller clamp",null,A.e1,null,null,null,null,null,null,null)
-A.jkG=new B.ab("Return to my results",null,null,null,null,null,null,null,null,null)
-A.jkH=new B.ab("Illustrative conversation",null,A.mD,A.a5,null,null,null,null,null,null)
+A.jkD=new B.ab("Roller clamp",null,A.e1,null,null,null,null,null,null,null)
+A.jkE=new B.ab("Return to my results",null,null,null,null,null,null,null,null,null)
+A.jkF=new B.ab("Illustrative conversation",null,A.mD,A.a5,null,null,null,null,null,null)
 A.ayi=new B.ab("Give me a hint",null,null,null,null,null,null,null,null,null)
-A.jkI=new B.ab("Clinical Tutor lesson",null,null,null,null,null,null,null,null,null)
+A.jkG=new B.ab("Clinical Tutor lesson",null,null,null,null,null,null,null,null,null)
 A.jgb=new B.J(!0,null,null,null,null,null,16.5,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jkJ=new B.ab("Every part of the app, step by step",null,A.jgb,null,null,null,null,null,null,null)
+A.jkH=new B.ab("Every part of the app, step by step",null,A.jgb,null,null,null,null,null,null,null)
 A.ayj=new B.ab("Show the math",null,null,null,null,null,null,null,null,null)
-A.jkK=new B.ab("Record this score",null,null,null,null,null,null,null,null,null)
-A.jkL=new B.ab("Three leads, one heartbeat",null,null,null,null,null,null,null,null,null)
-A.jkM=new B.ab("Technique (prefilled syringe)",null,A.cW,null,null,null,null,null,null,null)
-A.jkN=new B.ab("VEAL CHOP: tap a letter",null,A.e1,null,null,null,null,null,null,null)
-A.jkO=new B.ab("Rhythm Laboratory",null,null,null,null,null,null,null,null,null)
-A.jkP=new B.ab("Flashcards",null,null,null,null,null,null,null,null,null)
+A.jkI=new B.ab("Record this score",null,null,null,null,null,null,null,null,null)
+A.jkJ=new B.ab("Three leads, one heartbeat",null,null,null,null,null,null,null,null,null)
+A.jkK=new B.ab("Technique (prefilled syringe)",null,A.cW,null,null,null,null,null,null,null)
+A.jkL=new B.ab("VEAL CHOP: tap a letter",null,A.e1,null,null,null,null,null,null,null)
+A.jkM=new B.ab("Rhythm Laboratory",null,null,null,null,null,null,null,null,null)
+A.jkN=new B.ab("Flashcards",null,null,null,null,null,null,null,null,null)
 A.jiy=new B.J(!0,A.H,null,null,null,null,12.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jkQ=new B.ab("Status epilepticus: 5 minutes or more, or repeated seizures without recovery.",null,A.jiy,null,null,null,null,null,null,null)
-A.jkS=new B.ab("Expected: monitor",null,null,A.a5,null,null,null,null,null,null)
+A.jkO=new B.ab("Status epilepticus: 5 minutes or more, or repeated seizures without recovery.",null,A.jiy,null,null,null,null,null,null,null)
+A.jkQ=new B.ab("Expected: monitor",null,null,A.a5,null,null,null,null,null,null)
 A.VX=new B.ab("Clear",null,null,null,null,null,null,null,null,null)
-A.jkT=new B.ab("Submit",null,null,null,null,null,null,null,null,null)
+A.jkR=new B.ab("Submit",null,null,null,null,null,null,null,null,null)
 A.ayk=new B.ab("Watch the lesson",null,null,null,null,null,null,null,null,null)
-A.jkU=new B.ab("Try another ECG",null,null,null,null,null,null,null,null,null)
-A.jkW=new B.ab("Illustrative picture \xb7 sign colors vary by facility",null,A.mD,null,null,null,null,null,null,null)
+A.jkS=new B.ab("Try another ECG",null,null,null,null,null,null,null,null,null)
+A.jkU=new B.ab("Illustrative picture \xb7 sign colors vary by facility",null,A.mD,null,null,null,null,null,null,null)
 A.jhD=new B.J(!0,A.H,null,null,null,null,12,null,A.bc,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jkX=new B.ab("Teaching tool only: the prescriber orders the fluid and the rate. No potassium until the child has voided.",null,A.jhD,null,null,null,null,null,null,null)
-A.jkY=new B.ab("Check dose",null,null,null,null,null,null,null,null,null)
-A.jkZ=new B.ab("How do you triage this patient?",null,A.uy,null,null,null,null,null,null,null)
-A.jl_=new B.ab("Next exchange",null,null,null,null,null,null,null,null,null)
-A.jl0=new B.ab("Patients with chest tubes",null,null,null,null,null,null,null,null,null)
-A.jl1=new B.ab("Continue watching",null,null,null,null,null,null,null,null,null)
-A.jl2=new B.ab("Previous client",null,null,null,null,null,null,null,null,null)
-A.jl3=new B.ab("Explain simply (try the recall check first)",null,null,null,null,null,null,null,null,null)
-A.jl4=new B.ab("Therapeutic reply",null,null,null,null,null,null,null,null,null)
-A.jl6=new B.ab("No treatment yet",null,null,null,null,null,null,null,null,null)
-A.jl7=new B.ab("Barrier instead",null,null,null,null,null,null,null,null,null)
-A.jl8=new B.ab("Reset scores",null,null,null,null,null,null,null,null,null)
+A.jkV=new B.ab("Teaching tool only: the prescriber orders the fluid and the rate. No potassium until the child has voided.",null,A.jhD,null,null,null,null,null,null,null)
+A.jkW=new B.ab("Check dose",null,null,null,null,null,null,null,null,null)
+A.jkX=new B.ab("How do you triage this patient?",null,A.uy,null,null,null,null,null,null,null)
+A.jkY=new B.ab("Next exchange",null,null,null,null,null,null,null,null,null)
+A.jkZ=new B.ab("Patients with chest tubes",null,null,null,null,null,null,null,null,null)
+A.jl_=new B.ab("Continue watching",null,null,null,null,null,null,null,null,null)
+A.jl0=new B.ab("Previous client",null,null,null,null,null,null,null,null,null)
+A.jl1=new B.ab("Explain simply (try the recall check first)",null,null,null,null,null,null,null,null,null)
+A.jl2=new B.ab("Therapeutic reply",null,null,null,null,null,null,null,null,null)
+A.jl4=new B.ab("No treatment yet",null,null,null,null,null,null,null,null,null)
+A.jl5=new B.ab("Barrier instead",null,null,null,null,null,null,null,null,null)
+A.jl6=new B.ab("Reset scores",null,null,null,null,null,null,null,null,null)
 A.jdW=new B.J(!0,A.S,null,null,null,null,15,A.N,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jla=new B.ab("  =  ",null,A.jdW,null,null,null,null,null,null,null)
+A.jl8=new B.ab("  =  ",null,A.jdW,null,null,null,null,null,null,null)
 A.ayl=new B.ab("Check my choices",null,null,null,null,null,null,null,null,null)
-A.jlb=new B.ab("Sort again",null,null,null,null,null,null,null,null,null)
-A.jlc=new B.ab("Study plan",null,null,null,null,null,null,null,null,null)
-A.jld=new B.ab("Lab Values",null,null,null,null,null,null,null,null,null)
-A.jle=new B.ab("Toxicity changes (illustrative)",null,null,null,null,null,null,null,null,null)
-A.jlf=new B.ab("Practice questions",null,null,null,null,null,null,null,null,null)
-A.jlg=new B.ab("Draw up the dose",null,null,null,null,null,null,null,null,null)
+A.jl9=new B.ab("Sort again",null,null,null,null,null,null,null,null,null)
+A.jla=new B.ab("Study plan",null,null,null,null,null,null,null,null,null)
+A.jlb=new B.ab("Lab Values",null,null,null,null,null,null,null,null,null)
+A.jlc=new B.ab("Toxicity changes (illustrative)",null,null,null,null,null,null,null,null,null)
+A.jld=new B.ab("Practice questions",null,null,null,null,null,null,null,null,null)
+A.jle=new B.ab("Draw up the dose",null,null,null,null,null,null,null,null,null)
 A.aym=new B.ab("Check my handover",null,null,null,null,null,null,null,null,null)
-A.jlh=new B.ab("Clinical Scenarios",null,null,null,null,null,null,null,null,null)
+A.jlf=new B.ab("Clinical Scenarios",null,null,null,null,null,null,null,null,null)
 A.ji3=new B.J(!0,A.Jp,null,null,null,null,11,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jli=new B.ab("ALARM",null,A.ji3,null,null,null,null,null,null,null)
-A.jlk=new B.ab("Aortic dissection",null,null,null,null,null,null,null,null,null)
-A.jll=new B.ab("Show international (SI) units",null,null,null,null,null,null,null,null,null)
-A.jlm=new B.ab("How sure are you?",null,A.e_,null,null,null,null,null,null,null)
-A.jln=new B.ab("Usual direction",null,null,null,null,null,null,null,null,null)
-A.jlo=new B.ab("A memory aid only: always assess the whole picture (baseline, variability, the client and her labor) and follow your unit's protocol.",null,A.GB,null,null,null,null,null,null,null)
-A.jlp=new B.ab("ECG Lab",null,null,null,null,null,null,null,null,null)
-A.jlq=new B.ab("Back to Skills Lab",null,null,null,null,null,null,null,null,null)
-A.jlr=new B.ab("Insulin Mixing Station",null,null,null,null,null,null,null,null,null)
-A.jls=new B.ab("Challenge: read the 12-lead",null,null,null,null,null,null,null,null,null)
-A.jlt=new B.ab("Delete",null,null,null,null,null,null,null,null,null)
-A.jlu=new B.ab("Identify the rhythm:",null,A.uy,null,null,null,null,null,null,null)
-A.jlv=new B.ab("Next rhythm",null,null,null,null,null,null,null,null,null)
-A.jlw=new B.ab("Predict as I watch",null,null,null,null,null,null,null,null,null)
-A.jlx=new B.ab("End & review",null,null,null,null,null,null,null,null,null)
-A.jly=new B.ab("The beat stops before each wave and asks what lead II draws next.",null,null,null,null,null,null,null,null,null)
-A.jlz=new B.ab("Performance Analytics",null,null,null,null,null,null,null,null,null)
-A.jlA=new B.ab("Red rooms break a placement rule. Try the room-assignment puzzle in this sim's bedside tools.",null,A.cf,null,null,null,null,null,null,null)
-A.jlC=new B.ab("Voice and narration",null,A.oe,null,null,null,null,null,null,null)
-A.jlD=new B.ab("Unresponsive or not breathing",null,null,null,null,null,null,null,null,null)
-A.jlE=new B.ab("Choose another shift",null,null,null,null,null,null,null,null,null)
-A.jlF=new B.ab("Deviated to one side",null,null,null,null,null,null,null,null,null)
-A.jlG=new B.ab("My mistakes by type",null,null,null,null,null,null,null,null,null)
-A.jlH=new B.ab("Target",null,A.cW,null,null,null,null,null,null,null)
-A.jlI=new B.ab("Help & settings",null,null,null,null,null,null,null,null,null)
-A.jlJ=new B.ab("Palpate for a thrill",null,null,null,null,null,null,null,null,null)
-A.jlK=new B.ab("Next order",null,null,null,null,null,null,null,null,null)
-A.jlL=new B.ab("Don't",null,null,null,null,null,null,null,null,null)
-A.jlM=new B.ab("Simulation Lab Progress",null,null,null,null,null,null,null,null,null)
-A.jlO=new B.ab("Preoxygenated first",null,null,null,null,null,null,null,null,null)
+A.jlg=new B.ab("ALARM",null,A.ji3,null,null,null,null,null,null,null)
+A.jli=new B.ab("Aortic dissection",null,null,null,null,null,null,null,null,null)
+A.jlj=new B.ab("Show international (SI) units",null,null,null,null,null,null,null,null,null)
+A.jlk=new B.ab("How sure are you?",null,A.e_,null,null,null,null,null,null,null)
+A.jll=new B.ab("Usual direction",null,null,null,null,null,null,null,null,null)
+A.jlm=new B.ab("A memory aid only: always assess the whole picture (baseline, variability, the client and her labor) and follow your unit's protocol.",null,A.GB,null,null,null,null,null,null,null)
+A.jln=new B.ab("ECG Lab",null,null,null,null,null,null,null,null,null)
+A.jlo=new B.ab("Back to Skills Lab",null,null,null,null,null,null,null,null,null)
+A.jlp=new B.ab("Insulin Mixing Station",null,null,null,null,null,null,null,null,null)
+A.jlq=new B.ab("Challenge: read the 12-lead",null,null,null,null,null,null,null,null,null)
+A.jlr=new B.ab("Delete",null,null,null,null,null,null,null,null,null)
+A.jls=new B.ab("Identify the rhythm:",null,A.uy,null,null,null,null,null,null,null)
+A.jlt=new B.ab("Next rhythm",null,null,null,null,null,null,null,null,null)
+A.jlu=new B.ab("Predict as I watch",null,null,null,null,null,null,null,null,null)
+A.jlv=new B.ab("End & review",null,null,null,null,null,null,null,null,null)
+A.jlw=new B.ab("The beat stops before each wave and asks what lead II draws next.",null,null,null,null,null,null,null,null,null)
+A.jlx=new B.ab("Performance Analytics",null,null,null,null,null,null,null,null,null)
+A.jly=new B.ab("Red rooms break a placement rule. Try the room-assignment puzzle in this sim's bedside tools.",null,A.cf,null,null,null,null,null,null,null)
+A.jlA=new B.ab("Voice and narration",null,A.oe,null,null,null,null,null,null,null)
+A.jlB=new B.ab("Unresponsive or not breathing",null,null,null,null,null,null,null,null,null)
+A.jlC=new B.ab("Choose another shift",null,null,null,null,null,null,null,null,null)
+A.jlD=new B.ab("Deviated to one side",null,null,null,null,null,null,null,null,null)
+A.jlE=new B.ab("My mistakes by type",null,null,null,null,null,null,null,null,null)
+A.jlF=new B.ab("Target",null,A.cW,null,null,null,null,null,null,null)
+A.jlG=new B.ab("Help & settings",null,null,null,null,null,null,null,null,null)
+A.jlH=new B.ab("Palpate for a thrill",null,null,null,null,null,null,null,null,null)
+A.jlI=new B.ab("Next order",null,null,null,null,null,null,null,null,null)
+A.jlJ=new B.ab("Don't",null,null,null,null,null,null,null,null,null)
+A.jlK=new B.ab("Simulation Lab Progress",null,null,null,null,null,null,null,null,null)
+A.jlM=new B.ab("Preoxygenated first",null,null,null,null,null,null,null,null,null)
 A.jeS=new B.J(!0,null,null,null,null,null,13.5,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jlP=new B.ab("Rule of 15: give 15 g fast carbs \u2192 wait 15 min \u2192 recheck \u2192 repeat until glucose is above 70, then add a complex carb + protein snack.\n\nUnconscious, NPO, or unable to swallow safely? Nothing by mouth \u2014 IV D50, or IM glucagon without an IV.\n\nOn a sulfonylurea? Lows recur \u2014 keep checking for hours.",null,A.jeS,null,null,null,null,null,null,null)
-A.jlQ=new B.ab("Unexpected: act now",null,null,A.a5,null,null,null,null,null,null)
-A.jlR=new B.ab("Do",null,null,null,null,null,null,null,null,null)
+A.jlN=new B.ab("Rule of 15: give 15 g fast carbs \u2192 wait 15 min \u2192 recheck \u2192 repeat until glucose is above 70, then add a complex carb + protein snack.\n\nUnconscious, NPO, or unable to swallow safely? Nothing by mouth \u2014 IV D50, or IM glucagon without an IV.\n\nOn a sulfonylurea? Lows recur \u2014 keep checking for hours.",null,A.jeS,null,null,null,null,null,null,null)
+A.jlO=new B.ab("Unexpected: act now",null,null,A.a5,null,null,null,null,null,null)
+A.jlP=new B.ab("Do",null,null,null,null,null,null,null,null,null)
 A.ayo=new B.ab("Illustrative animation",null,A.mD,A.a5,null,null,null,null,null,null)
-A.jlS=new B.ab("Documentation",null,A.axV,null,null,null,null,null,null,null)
-A.jlT=new B.ab("Measure and compare",null,null,null,null,null,null,null,null,null)
-A.jlU=new B.ab("Confirm assessment (3 min)",null,null,null,null,null,null,null,null,null)
+A.axV=new B.J(!0,null,null,null,null,null,13,A.O,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+A.jlQ=new B.ab("Documentation",null,A.axV,null,null,null,null,null,null,null)
+A.jlR=new B.ab("Measure and compare",null,null,null,null,null,null,null,null,null)
+A.jlS=new B.ab("Confirm assessment (3 min)",null,null,null,null,null,null,null,null,null)
 A.ayp=new B.ab("Care for this patient in the ward",null,null,null,null,null,null,null,null,null)
-A.jlV=new B.ab("Save plan",null,null,null,null,null,null,null,null,null)
-A.jlW=new B.ab("Try a right angle",null,null,null,null,null,null,null,null,null)
-A.jlY=new B.ab("Exam Center",null,null,null,null,null,null,null,null,null)
-A.jlZ=new B.ab("Check rooms",null,null,null,null,null,null,null,null,null)
-A.jm_=new B.ab("The NCLEX uses US units.",null,null,null,null,null,null,null,null,null)
-A.jm0=new B.ab("Skip",null,null,null,null,null,null,null,null,null)
-A.jm1=new B.ab("Tap to reveal the cause",null,null,null,null,null,null,null,null,null)
-A.jm2=new B.ab("Monday: fistula A",null,null,null,null,null,null,null,null,null)
-A.jm3=new B.ab("Taking off",null,null,null,null,null,null,null,null,null)
+A.jlT=new B.ab("Save plan",null,null,null,null,null,null,null,null,null)
+A.jlU=new B.ab("Try a right angle",null,null,null,null,null,null,null,null,null)
+A.jlW=new B.ab("Exam Center",null,null,null,null,null,null,null,null,null)
+A.jlX=new B.ab("Check rooms",null,null,null,null,null,null,null,null,null)
+A.jlY=new B.ab("The NCLEX uses US units.",null,null,null,null,null,null,null,null,null)
+A.jlZ=new B.ab("Skip",null,null,null,null,null,null,null,null,null)
+A.jm_=new B.ab("Tap to reveal the cause",null,null,null,null,null,null,null,null,null)
+A.jm0=new B.ab("Monday: fistula A",null,null,null,null,null,null,null,null,null)
+A.jm1=new B.ab("Taking off",null,null,null,null,null,null,null,null,null)
 A.ayq=new B.ab("Who First?",null,null,null,null,null,null,null,null,null)
-A.jm4=new B.ab("Move a value and see what it may mean. Typical adult teaching ranges: each laboratory sets its own, and a result does not always produce these findings.",null,A.VF,null,null,null,null,null,null,null)
-A.jm5=new B.ab("Check placement",null,null,null,null,null,null,null,null,null)
-A.jm6=new B.ab("Hints",null,A.qq,null,null,null,null,null,null,null)
-A.jm7=new B.ab("I need to practice again",null,null,null,null,null,null,null,null,null)
-A.jm8=new B.ab("Hypoglycemia Rescue",null,null,null,null,null,null,null,null,null)
-A.jm9=new B.ab("Chart",null,A.fz,null,null,null,null,null,null,null)
-A.jma=new B.ab("Cesarean birth",null,null,null,null,null,null,null,null,null)
-A.jmb=new B.ab("Open",null,null,null,null,null,null,null,null,null)
-A.jmc=new B.ab("Next: nursing response",null,null,null,null,null,null,null,null,null)
-A.jmd=new B.ab("Next group",null,null,null,null,null,null,null,null,null)
+A.jm2=new B.ab("Move a value and see what it may mean. Typical adult teaching ranges: each laboratory sets its own, and a result does not always produce these findings.",null,A.VF,null,null,null,null,null,null,null)
+A.jm3=new B.ab("Check placement",null,null,null,null,null,null,null,null,null)
+A.jm4=new B.ab("Hints",null,A.qq,null,null,null,null,null,null,null)
+A.jm5=new B.ab("I need to practice again",null,null,null,null,null,null,null,null,null)
+A.jm6=new B.ab("Hypoglycemia Rescue",null,null,null,null,null,null,null,null,null)
+A.jm7=new B.ab("Chart",null,A.fz,null,null,null,null,null,null,null)
+A.jm8=new B.ab("Cesarean birth",null,null,null,null,null,null,null,null,null)
+A.jm9=new B.ab("Open",null,null,null,null,null,null,null,null,null)
+A.jma=new B.ab("Next: nursing response",null,null,null,null,null,null,null,null,null)
+A.jmb=new B.ab("Next group",null,null,null,null,null,null,null,null,null)
 A.ays=new B.ab("Clinical Tutor",null,null,null,null,null,null,null,null,null)
 A.ayt=new B.ab("How to use this app",null,null,null,null,null,null,null,null,null)
-A.jmf=new B.ab("Practice weak areas",null,null,null,null,null,null,null,null,null)
-A.jmh=new B.ab("Vitals Triage Lab",null,null,null,null,null,null,null,null,null)
-A.jmi=new B.ab("Compare leads",null,null,null,null,null,null,null,null,null)
+A.jmd=new B.ab("Practice weak areas",null,null,null,null,null,null,null,null,null)
+A.jmf=new B.ab("Vitals Triage Lab",null,null,null,null,null,null,null,null,null)
+A.jmg=new B.ab("Compare leads",null,null,null,null,null,null,null,null,null)
 A.ayu=new B.ab("Report an issue",null,null,null,null,null,null,null,null,null)
-A.jmj=new B.ab("Overall accuracy",null,A.fW,null,null,null,null,null,null,null)
-A.jmk=new B.ab("Quiz me on this drug",null,null,null,null,null,null,null,null,null)
-A.jml=new B.ab("Next diagnosis",null,null,null,null,null,null,null,null,null)
-A.jmm=new B.ab("Clothing off removes most contamination; then wash with water. Set up upwind and uphill. Life-saving care is never delayed for radiation decontamination.",null,A.cf,null,null,null,null,null,null,null)
-A.jmo=new B.ab("Next drug",null,null,null,null,null,null,null,null,null)
-A.jmp=new B.ab("Compare with",null,A.e1,null,null,null,null,null,null,null)
-A.jmq=new B.ab("See the debrief",null,null,null,null,null,null,null,null,null)
-A.jmr=new B.ab("End shift: see the report",null,null,null,null,null,null,null,null,null)
+A.jmh=new B.ab("Overall accuracy",null,A.fW,null,null,null,null,null,null,null)
+A.jmi=new B.ab("Quiz me on this drug",null,null,null,null,null,null,null,null,null)
+A.jmj=new B.ab("Next diagnosis",null,null,null,null,null,null,null,null,null)
+A.jmk=new B.ab("Clothing off removes most contamination; then wash with water. Set up upwind and uphill. Life-saving care is never delayed for radiation decontamination.",null,A.cf,null,null,null,null,null,null,null)
+A.jmm=new B.ab("Next drug",null,null,null,null,null,null,null,null,null)
+A.jmn=new B.ab("Compare with",null,A.e1,null,null,null,null,null,null,null)
+A.jmo=new B.ab("See the debrief",null,null,null,null,null,null,null,null,null)
+A.jmp=new B.ab("End shift: see the report",null,null,null,null,null,null,null,null,null)
 A.ayv=new B.ab("Show hint",null,null,null,null,null,null,null,null,null)
-A.jms=new B.ab("See the full plan",null,null,null,null,null,null,null,null,null)
-A.jmt=new B.ab("At the referenced rate",null,null,null,null,null,null,null,null,null)
-A.jmu=new B.ab("ECG Rhythm Trainer",null,null,null,null,null,null,null,null,null)
-A.jmv=new B.ab("Build the handover",null,null,null,null,null,null,null,null,null)
-A.jmw=new B.ab("Dynamic Drills",null,null,null,null,null,null,null,null,null)
-A.jmx=new B.ab("All positions",null,null,null,null,null,null,null,null,null)
+A.jmq=new B.ab("See the full plan",null,null,null,null,null,null,null,null,null)
+A.jmr=new B.ab("At the referenced rate",null,null,null,null,null,null,null,null,null)
+A.jms=new B.ab("ECG Rhythm Trainer",null,null,null,null,null,null,null,null,null)
+A.jmt=new B.ab("Build the handover",null,null,null,null,null,null,null,null,null)
+A.jmu=new B.ab("Dynamic Drills",null,null,null,null,null,null,null,null,null)
+A.jmv=new B.ab("All positions",null,null,null,null,null,null,null,null,null)
 A.GE=new B.ab("Test my understanding",null,null,null,null,null,null,null,null,null)
-A.jmz=new B.ab("Check my rate",null,null,null,null,null,null,null,null,null)
-A.jmA=new B.ab("Show all signs",null,null,null,null,null,null,null,null,null)
-A.jmB=new B.ab("Next strip",null,null,null,null,null,null,null,null,null)
-A.jmC=new B.ab("Watch again",null,null,null,null,null,null,null,null,null)
-A.jmD=new B.ab("Quiz",null,null,null,null,null,null,null,null,null)
-A.jmE=new B.ab("Typical vision",null,null,null,null,null,null,null,null,null)
-A.jmF=new B.ab("Simulated practice. Always follow your facility's insulin policy, including any independent double-check.",null,A.GB,null,null,null,null,null,null,null)
-A.jmG=new B.ab("Early pregnancy: ruptured ectopic",null,null,null,null,null,null,null,null,null)
-A.jmH=new B.ab("DKA vs HHS at a glance",null,A.GC,null,null,null,null,null,null,null)
-A.jmI=new B.ab("Tuesday: fistula B",null,null,null,null,null,null,null,null,null)
-A.jmJ=new B.ab("Airborne: N95",null,null,null,null,null,null,null,null,null)
-A.jmK=new B.ab("My mistakes",null,null,null,null,null,null,null,null,null)
+A.jmx=new B.ab("Check my rate",null,null,null,null,null,null,null,null,null)
+A.jmy=new B.ab("Show all signs",null,null,null,null,null,null,null,null,null)
+A.jmz=new B.ab("Next strip",null,null,null,null,null,null,null,null,null)
+A.jmA=new B.ab("Watch again",null,null,null,null,null,null,null,null,null)
+A.jmB=new B.ab("Quiz",null,null,null,null,null,null,null,null,null)
+A.jmC=new B.ab("Typical vision",null,null,null,null,null,null,null,null,null)
+A.jmD=new B.ab("Simulated practice. Always follow your facility's insulin policy, including any independent double-check.",null,A.GB,null,null,null,null,null,null,null)
+A.jmE=new B.ab("Early pregnancy: ruptured ectopic",null,null,null,null,null,null,null,null,null)
+A.jmF=new B.ab("DKA vs HHS at a glance",null,A.GC,null,null,null,null,null,null,null)
+A.jmG=new B.ab("Tuesday: fistula B",null,null,null,null,null,null,null,null,null)
+A.jmH=new B.ab("Airborne: N95",null,null,null,null,null,null,null,null,null)
+A.jmI=new B.ab("My mistakes",null,null,null,null,null,null,null,null,null)
 A.jim=new B.J(!0,A.S,null,null,null,null,12,null,A.bc,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.jmL=new B.ab("Tap any part of the drawing.",null,A.jim,null,null,null,null,null,null,null)
+A.jmJ=new B.ab("Tap any part of the drawing.",null,A.jim,null,null,null,null,null,null,null)
 A.oh=new B.ab("Start again",null,null,null,null,null,null,null,null,null)
-A.jmM=new B.ab("Front view",null,null,null,null,null,null,null,null,null)
-A.jmN=new B.ab("Check position",null,null,null,null,null,null,null,null,null)
-A.jmO=new B.ab("Seizing",null,null,null,null,null,null,null,null,null)
-A.jmP=new B.ab("One heartbeat, as two leads record it",null,null,null,null,null,null,null,null,null)
-A.jmQ=new B.ab("Save backup",null,null,null,null,null,null,null,null,null)
-A.jmR=new B.ab('Memory trick: "R.N." \u2014 Regular before NPH. Air goes into the cloudy vial first, but insulin is drawn clear first so the regular vial is never contaminated with NPH.',null,A.Gw,null,null,null,null,null,null,null)
-A.jmS=new B.ab("Roller clamp",null,null,null,null,null,null,null,null,null)
-A.jmT=new B.ab("Egg-sized clots",null,null,null,null,null,null,null,null,null)
-A.jmU=new B.ab("Magnify",null,null,null,null,null,null,null,null,null)
-A.jmV=new B.ab("Learn the why",null,A.mE,null,null,null,null,null,null,null)
-A.jmW=new B.ab("Cognitive impairment",null,null,null,null,null,null,null,null,null)
+A.jmK=new B.ab("Front view",null,null,null,null,null,null,null,null,null)
+A.jmL=new B.ab("Check position",null,null,null,null,null,null,null,null,null)
+A.jmM=new B.ab("Seizing",null,null,null,null,null,null,null,null,null)
+A.jmN=new B.ab("One heartbeat, as two leads record it",null,null,null,null,null,null,null,null,null)
+A.jmO=new B.ab("Save backup",null,null,null,null,null,null,null,null,null)
+A.jmP=new B.ab('Memory trick: "R.N." \u2014 Regular before NPH. Air goes into the cloudy vial first, but insulin is drawn clear first so the regular vial is never contaminated with NPH.',null,A.Gw,null,null,null,null,null,null,null)
+A.jmQ=new B.ab("Roller clamp",null,null,null,null,null,null,null,null,null)
+A.jmR=new B.ab("Egg-sized clots",null,null,null,null,null,null,null,null,null)
+A.jmS=new B.ab("Magnify",null,null,null,null,null,null,null,null,null)
+A.jmT=new B.ab("Learn the why",null,A.mE,null,null,null,null,null,null,null)
+A.jmU=new B.ab("Cognitive impairment",null,null,null,null,null,null,null,null,null)
 A.ayx=new B.ab("Next client",null,null,null,null,null,null,null,null,null)
-A.jmX=new B.ab("Follow the electricity",null,null,null,null,null,null,null,null,null)
-A.jmY=new B.ab("Wall suction on",null,null,null,null,null,null,null,null,null)
-A.jmZ=new B.ab("ABG explorer: sliders and guided steps",null,null,null,null,null,null,null,null,null)
-A.jn_=new B.ab("Back to the rhythms",null,null,null,null,null,null,null,null,null)
+A.jmV=new B.ab("Follow the electricity",null,null,null,null,null,null,null,null,null)
+A.jmW=new B.ab("Wall suction on",null,null,null,null,null,null,null,null,null)
+A.jmX=new B.ab("ABG explorer: sliders and guided steps",null,null,null,null,null,null,null,null,null)
+A.jmY=new B.ab("Back to the rhythms",null,null,null,null,null,null,null,null,null)
 A.ayy=new B.ab("Reset",null,null,null,null,null,null,null,null,null)
-A.jn0=new B.ab("The Electrical Compass",null,null,null,null,null,null,null,null,null)
-A.jn1=new B.ab("Can swallow safely",null,null,null,null,null,null,null,null,null)
-A.jn2=new B.ab("Try",null,A.e1,null,null,null,null,null,null,null)
-A.jn3=new B.ab("Can self-report",null,null,null,null,null,null,null,null,null)
-A.jn4=new B.ab("New strip",null,null,null,null,null,null,null,null,null)
-A.jn5=new B.ab("ABG explorer",null,null,null,null,null,null,null,null,null)
-A.jn6=new B.ab("Tap the facial nerve",null,null,null,null,null,null,null,null,null)
-A.jn7=new B.ab("Continue this patient?",null,null,null,null,null,null,null,null,null)
+A.jmZ=new B.ab("The Electrical Compass",null,null,null,null,null,null,null,null,null)
+A.jn_=new B.ab("Can swallow safely",null,null,null,null,null,null,null,null,null)
+A.jn0=new B.ab("Try",null,A.e1,null,null,null,null,null,null,null)
+A.jn1=new B.ab("Can self-report",null,null,null,null,null,null,null,null,null)
+A.jn2=new B.ab("New strip",null,null,null,null,null,null,null,null,null)
+A.jn3=new B.ab("ABG explorer",null,null,null,null,null,null,null,null,null)
+A.jn4=new B.ab("Tap the facial nerve",null,null,null,null,null,null,null,null,null)
+A.jn5=new B.ab("Continue this patient?",null,null,null,null,null,null,null,null,null)
 A.ayz=new B.ab("Place the electrodes",null,null,null,null,null,null,null,null,null)
-A.jn8=new B.ab("Try this board again",null,null,null,null,null,null,null,null,null)
-A.jn9=new B.ab("IV hands-on",null,null,null,null,null,null,null,null,null)
-A.jna=new B.ab("Clinical map",null,null,null,null,null,null,null,null,null)
-A.jnb=new B.ab("Open my mistakes",null,null,null,null,null,null,null,null,null)
-A.jnc=new B.ab("IV access in place",null,null,null,null,null,null,null,null,null)
-A.jnd=new B.ab("Profile and settings",null,A.oe,null,null,null,null,null,null,null)
-A.jne=new B.ab("Drag the two orange lines. Measure R to R for rate and regularity, the start of P to the start of QRS for the PR interval (0.12-0.20 s), and across the QRS (under 0.12 s). One small box is 0.04 s; one large box is 0.20 s. A 6-second strip: count the QRS complexes and multiply by 10.",null,A.axO,null,null,null,null,null,null,null)
-A.jnf=new B.ab("Voice, text size and motion",null,null,null,null,null,null,null,null,null)
-A.jng=new B.ab("Study days",null,A.fW,null,null,null,null,null,null,null)
-A.jnh=new B.ab("Slow motion",null,null,null,null,null,null,null,null,null)
-A.jni=new B.ab("Read the notes",null,null,null,null,null,null,null,null,null)
-A.jnj=new B.ab("Back to lessons",null,null,null,null,null,null,null,null,null)
-A.jnk=new B.ab("Go to the unit",null,null,null,null,null,null,null,null,null)
-A.jnl=new B.ab("Watch, Pause and Decide",null,null,null,null,null,null,null,null,null)
-A.jnm=new B.ab("Short study tips at key moments",null,null,null,null,null,null,null,null,null)
-A.jnn=new B.ab("Restore",null,null,null,null,null,null,null,null,null)
-A.jno=new B.ab("Outward = reabsorbed \xb7 inward = secreted \xb7 illustrative animation",null,A.mD,A.a5,null,null,null,null,null,null)
-A.jnp=new B.ab("Say it",null,null,null,null,null,null,null,null,null)
-A.jnq=new B.ab("Continue the case",null,null,null,null,null,null,null,null,null)
-A.jnr=new B.ab("Around the chest: V1 to V6",null,null,null,null,null,null,null,null,null)
-A.jns=new B.ab("Run the shift again",null,null,null,null,null,null,null,null,null)
+A.jn6=new B.ab("Try this board again",null,null,null,null,null,null,null,null,null)
+A.jn7=new B.ab("IV hands-on",null,null,null,null,null,null,null,null,null)
+A.jn8=new B.ab("Clinical map",null,null,null,null,null,null,null,null,null)
+A.jn9=new B.ab("Open my mistakes",null,null,null,null,null,null,null,null,null)
+A.jna=new B.ab("IV access in place",null,null,null,null,null,null,null,null,null)
+A.jnb=new B.ab("Profile and settings",null,A.oe,null,null,null,null,null,null,null)
+A.jnc=new B.ab("Drag the two orange lines. Measure R to R for rate and regularity, the start of P to the start of QRS for the PR interval (0.12-0.20 s), and across the QRS (under 0.12 s). One small box is 0.04 s; one large box is 0.20 s. A 6-second strip: count the QRS complexes and multiply by 10.",null,A.axO,null,null,null,null,null,null,null)
+A.jnd=new B.ab("Voice, text size and motion",null,null,null,null,null,null,null,null,null)
+A.jne=new B.ab("Study days",null,A.fW,null,null,null,null,null,null,null)
+A.jnf=new B.ab("Slow motion",null,null,null,null,null,null,null,null,null)
+A.jng=new B.ab("Read the notes",null,null,null,null,null,null,null,null,null)
+A.jnh=new B.ab("Back to lessons",null,null,null,null,null,null,null,null,null)
+A.jni=new B.ab("Go to the unit",null,null,null,null,null,null,null,null,null)
+A.jnj=new B.ab("Watch, Pause and Decide",null,null,null,null,null,null,null,null,null)
+A.jnk=new B.ab("Revisit (added to your review):",null,A.ay0,null,null,null,null,null,null,null)
+A.jnl=new B.ab("Short study tips at key moments",null,null,null,null,null,null,null,null,null)
+A.jnm=new B.ab("Restore",null,null,null,null,null,null,null,null,null)
+A.jnn=new B.ab("Outward = reabsorbed \xb7 inward = secreted \xb7 illustrative animation",null,A.mD,A.a5,null,null,null,null,null,null)
+A.jno=new B.ab("Say it",null,null,null,null,null,null,null,null,null)
+A.jnp=new B.ab("Continue the case",null,null,null,null,null,null,null,null,null)
+A.jnq=new B.ab("Around the chest: V1 to V6",null,null,null,null,null,null,null,null,null)
+A.jnr=new B.ab("Run the shift again",null,null,null,null,null,null,null,null,null)
 A.ayA=new B.ab("Knee-chest position",null,null,null,null,null,null,null,null,null)
-A.jnt=new B.ab("Start the 30 seconds",null,null,null,null,null,null,null,null,null)
-A.jnv=new B.ab("Play this case again",null,null,null,null,null,null,null,null,null)
-A.jnw=new B.ab("See my shift report",null,null,null,null,null,null,null,null,null)
-A.jnx=new B.ab("Adaptive (CAT)",null,null,null,null,null,null,null,null,null)
-A.jny=new B.ab("Count the drops",null,null,null,null,null,null,null,null,null)
-A.jnz=new B.ab("Select",null,A.eY,null,null,null,null,null,null,null)
-A.jnA=new B.ab("Timer",null,null,null,null,null,null,null,null,null)
-A.jnC=new B.ab("Clinical Maps",null,null,null,null,null,null,null,null,null)
-A.jnD=new B.ab("Compare two leads",null,null,null,null,null,null,null,null,null)
-A.jnF=new B.ab("Lab explorer: move a value, see what it means",null,null,null,null,null,null,null,null,null)
-A.jnG=new B.ab("I remembered this",null,null,null,null,null,null,null,null,null)
-A.jnH=new B.ab("Which drug?",null,null,null,null,null,null,null,null,null)
-A.jnI=new B.ab("Clinical Simulation Lab",null,A.fz,null,null,null,null,null,null,null)
-A.jnJ=new B.ab("Strength",null,A.qq,null,null,null,null,null,null,null)
-A.jnK=new B.ab("Simulation coming soon",null,null,null,null,null,null,null,null,null)
-A.jnL=new B.ab("Guided mode: reveal one step at a time",null,null,null,null,null,null,null,null,null)
-A.jnM=new B.ab("Struggling to breathe",null,null,null,null,null,null,null,null,null)
+A.jns=new B.ab("Start the 30 seconds",null,null,null,null,null,null,null,null,null)
+A.jnu=new B.ab("Play this case again",null,null,null,null,null,null,null,null,null)
+A.jnv=new B.ab("See my shift report",null,null,null,null,null,null,null,null,null)
+A.jnw=new B.ab("Adaptive (CAT)",null,null,null,null,null,null,null,null,null)
+A.jnx=new B.ab("Count the drops",null,null,null,null,null,null,null,null,null)
+A.jny=new B.ab("Select",null,A.eY,null,null,null,null,null,null,null)
+A.jnz=new B.ab("Timer",null,null,null,null,null,null,null,null,null)
+A.jnB=new B.ab("Clinical Maps",null,null,null,null,null,null,null,null,null)
+A.jnC=new B.ab("Compare two leads",null,null,null,null,null,null,null,null,null)
+A.jnE=new B.ab("Lab explorer: move a value, see what it means",null,null,null,null,null,null,null,null,null)
+A.jnF=new B.ab("I remembered this",null,null,null,null,null,null,null,null,null)
+A.jnG=new B.ab("Which drug?",null,null,null,null,null,null,null,null,null)
+A.jnH=new B.ab("Clinical Simulation Lab",null,A.fz,null,null,null,null,null,null,null)
+A.jnI=new B.ab("Strength",null,A.qq,null,null,null,null,null,null,null)
+A.jnJ=new B.ab("Simulation coming soon",null,null,null,null,null,null,null,null,null)
+A.jnK=new B.ab("Guided mode: reveal one step at a time",null,null,null,null,null,null,null,null,null)
+A.jnL=new B.ab("Struggling to breathe",null,null,null,null,null,null,null,null,null)
+A.jnM=new B.ab("Review:",null,A.axV,null,null,null,null,null,null,null)
 A.jnN=new B.ab("Remove plan",null,null,null,null,null,null,null,null,null)
 A.jnO=new B.ab("What is the compensation status?",null,A.uy,null,null,null,null,null,null,null)
 A.jnP=new B.ab("Keep going",null,null,null,null,null,null,null,null,null)
