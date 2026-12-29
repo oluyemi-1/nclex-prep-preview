@@ -32853,7 +32853,7 @@ _.b=b
 _.d=c
 _.e=d
 _.f=e},
-cmk(){return!1},
+cmk(){return!0},
 aL5(){var s,r,q=B.b([],t.fP)
 for(s=0;s<12;++s){r=A.jc[s]
 if(r.f!=null)q.push(r)}return q},
@@ -40342,7 +40342,7 @@ _.d=b
 _.e=c
 _.f=d
 _.a=e},
-cgW(){return!1},
+cgW(){return!0},
 cM4(a){var s,r,q,p,o,n=t.N,m=B.Y(n,t.yp)
 for(s=t.f,r=s.a(a.i(0,"order")).gcl(),r=r.ga4(r),q=t.j;r.p();){p=r.gG()
 o=B.aR(p.a)
@@ -52355,11 +52355,10 @@ _.c=b
 _.d=c
 _.a=d},
 aaR:function aaR(){},
-d2X(a){var s,r,q,p,o
+d2X(a){var s,r,q,p
 for(s=$.cDP(),r=0;r<10;++r){q=s[r]
 p=q.b
-o=A.o.bc(p.b,"ECG Lab")
-if(o)continue
+A.o.bc(p.b,"ECG Lab")
 if(q.a.b.test(a))return p}return null},
 cbH:function cbH(){},
 cbI:function cbI(){},
@@ -52439,7 +52438,9 @@ for(s=$.bg().wm("drug:"),r=s.length,q=0;q<s.length;s.length===r||(0,B.M)(s),++q)
 o=o.a
 s=$.bg()
 r=s.wm("lesson:").length
-return p+o+r+(B.cgW()?s.wm("sheet:"):A.n).length},
+B.cgW()
+s=s.wm("sheet:")
+return p+o+r+s.length},
 YE:function YE(a,b){this.c=a
 this.a=b},
 axe:function axe(){this.c=this.a=null},
@@ -147271,7 +147272,9 @@ if(k.gbQ(r)){j=k.gM(r)
 i=j===1?"":"s"
 l.push(""+j+" drug card"+i)}j=t.p
 l=B.b([B.a5(B.b([new B.RR(o,p,64,f),A.dv,B.a8(B.e(A.e.a7(l," \xb7 "),f,f,f,f,B.D(f,f,B.P(a).d,f,f,f,f,f,f,f,f,13.5,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),f,f,f),1)],j),A.r,A.j,A.k,0,f)],j)
-if(o==="heart"&&B.cmk())A.e.v(l,B.b([A.hC9,new B.ir(A.fv,p,"ECG Lab","One heart, twelve views \xb7 compass, leads, bedside cases",!1,new B.bg7(a),A.keQ)],j))
+o=o==="heart"
+if(o)B.cmk()
+if(o)A.e.v(l,B.b([A.hC9,new B.ir(A.fv,p,"ECG Lab","One heart, twelve views \xb7 compass, leads, bedside cases",!1,new B.bg7(a),A.keQ)],j))
 l.push(A.hBt)
 for(o=n.length,h=0;h<n.length;n.length===o||(0,B.M)(n),++h){g=n[h]
 l.push(new B.ir(A.j6,p,g.c,""+g.d.length+" sections \xb7 learning path",!1,new B.bg8(q,a,g),f))}if(m.gbQ(s)){p=B.b([A.hC5],j)
@@ -150212,19 +150215,22 @@ s=B.bL(q.a.i(0,"lastLessonId"))
 q=r.as
 if(q==null||s!=r.Q){r.Q=s
 q=r.as=s==null?B.f6(null,t.JZ):$.ku().fY(s)}return B.jo(new B.bzC(r,s),q,t.JZ)},
-aWM(){var s,r,q,p,o,n=this,m=null,l=$.bg(),k=B.cmk()?l.gbkr():m,j=B.u3(l.ay,t.N,t.jg).gcl()
-j=j.k6(j,new B.bzF(n))
-s=B.cYI(k,j.gM(j),n.w.a)
-if(s==null)return A.cc
-j=n.c
-j.toString
-r=B.P(j)
-j=s.a
-q=j===A.Ni||j===A.Nj
-j=q?A.jX:A.uR
-p=r.d
-o=t.p
-return new B.O(A.y9,new B.aT(B.a5(B.b([B.aM(j,q?A.I:r.r,m,m,28),A.dv,B.a8(B.F(B.b([B.e("CONTINUE YOUR LEARNING",m,m,m,m,B.D(m,m,p,m,m,m,m,m,m,m,m,11.5,m,m,A.M,m,m,!0,m,0.8,m,m,m,m,m,m),m,m,m),A.S,B.e(s.b,m,m,m,m,B.D(m,m,r.c,m,m,m,m,m,m,m,m,16,m,m,A.M,m,1.3,!0,m,m,m,m,m,m,m,m),m,m,m),A.bF,B.e(s.c,m,m,m,m,B.D(m,m,p,m,m,m,m,m,m,m,m,13.5,m,m,m,m,1.35,!0,m,m,m,m,m,m,m,m),m,m,m),A.R,B.e(s.d+" \u2192",m,m,m,m,B.D(m,m,r.r,m,m,m,m,m,m,m,m,14,m,m,A.M,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)],o),A.C,m,A.j,A.k),1)],o),A.r,A.j,A.k,0,m),new B.bzG(n,s,k),A.Z,A.kdL),m)},
+aWM(){var s,r,q,p,o,n,m,l=this,k=null,j=$.bg()
+B.cmk()
+s=j.gbkr()
+r=B.u3(j.ay,t.N,t.jg).gcl()
+r=r.k6(r,new B.bzF(l))
+q=B.cYI(s,r.gM(r),l.w.a)
+if(q==null)return A.cc
+r=l.c
+r.toString
+p=B.P(r)
+r=q.a
+o=r===A.Ni||r===A.Nj
+r=o?A.jX:A.uR
+n=p.d
+m=t.p
+return new B.O(A.y9,new B.aT(B.a5(B.b([B.aM(r,o?A.I:p.r,k,k,28),A.dv,B.a8(B.F(B.b([B.e("CONTINUE YOUR LEARNING",k,k,k,k,B.D(k,k,n,k,k,k,k,k,k,k,k,11.5,k,k,A.M,k,k,!0,k,0.8,k,k,k,k,k,k),k,k,k),A.S,B.e(q.b,k,k,k,k,B.D(k,k,p.c,k,k,k,k,k,k,k,k,16,k,k,A.M,k,1.3,!0,k,k,k,k,k,k,k,k),k,k,k),A.bF,B.e(q.c,k,k,k,k,B.D(k,k,n,k,k,k,k,k,k,k,k,13.5,k,k,k,k,1.35,!0,k,k,k,k,k,k,k,k),k,k,k),A.R,B.e(q.d+" \u2192",k,k,k,k,B.D(k,k,p.r,k,k,k,k,k,k,k,k,14,k,k,A.M,k,k,!0,k,k,k,k,k,k,k,k),k,k,k)],m),A.C,k,A.j,A.k),1)],m),A.r,A.j,A.k,0,k),new B.bzG(l,q,s),A.Z,A.kdL),k)},
 Ws(a,b,c){var s=null,r=B.aM(a,b,s,s,20),q=this.c
 q.toString
 return B.a5(B.b([r,A.aX,B.a8(B.e(c,s,s,s,s,B.D(s,s,B.P(q).c,s,s,s,s,s,s,s,s,13.5,s,s,A.bf,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),1)],t.p),A.r,A.j,A.k,0,s)},
@@ -150728,8 +150734,10 @@ s=p==null?q:J.ct(p)
 p=new B.aTC(a)
 o=s==null?"Lessons":B.R(s)+" lessons"
 o=B.b([new B.jw(A.fM,A.e6,"Clinical Tutor",o,new B.aTo(p),q,q),new B.jw(A.jX,A.I,"Skills Lab","Red flags, SBAR, maps",new B.aTp(p),q,A.kbF)],t.QU)
-if(B.cgW())o.push(new B.jw(A.EC,A.dS,"Study Sheets","One condition, one page",new B.aTq(p),q,A.kcf))
-if(B.cmk())o.push(new B.jw(A.fv,A.o6,"ECG Lab","One heart, twelve views",new B.aTr(p),q,A.kc7))
+B.cgW()
+o.push(new B.jw(A.EC,A.dS,"Study Sheets","One condition, one page",new B.aTq(p),q,A.kcf))
+B.cmk()
+o.push(new B.jw(A.fv,A.o6,"ECG Lab","One heart, twelve views",new B.aTr(p),q,A.kc7))
 n=B.P(a)
 r=m==null?"Medicines":B.R(m)+" medicines"
 o.push(new B.jw(A.eP,n.r,"Drug cards",r,new B.aTs(p),q,q))
@@ -198613,7 +198621,8 @@ s=j.f
 r=this.b
 q=r.r
 p=B.d1m(q,B.vP(),s)
-o=B.cgW()?B.ic(new B.aK(A.Sj,new B.bNU(r),t.tY)):l
+B.cgW()
+o=B.ic(new B.aK(A.Sj,new B.bNU(r),t.tY))
 r=B.b([],t.p)
 if(o!=null)r.push(j.vm(A.EC,"Read the study sheet: Asthma",new B.bNV(j,o)))
 if(s!=null)r.push(j.vm(A.EA,"Read the clinical map: "+s.b,new B.bNW(j,s)))
@@ -198849,7 +198858,8 @@ C(a){var s,r,q,p,o,n,m,l=this,k=null,j=B.ce4().length,i=$.bg().wm("drug:"),h=B.a
 for(s=i.length,r=0;r<i.length;i.length===s||(0,B.M)(i),++r)h.I(0,i[r].split(":")[1])
 s=$.bg()
 q=s.wm("lesson:")
-p=B.cgW()?s.wm("sheet:"):A.n
+B.cgW()
+p=s.wm("sheet:")
 if(j===0&&h.a===0&&q.length===0&&p.length===0)return A.cc
 o=A.f.dT((j*20+h.a*60+q.length*120+p.length*30)/60)
 s=t.p
@@ -247644,7 +247654,7 @@ s($,"d6P","cB3",()=>new B.aQP())
 s($,"d7Z","bg",()=>{var q=t.N,p=t.q
 return new B.ajL(B.aP(q),B.aP(q),B.aP(q),B.aP(q),B.Y(q,p),B.Y(q,p),B.Y(q,p),B.Y(q,p),B.aP(q),B.aP(q),B.Y(q,p),B.aP(q),B.Y(q,t.u4),B.Y(q,t.jg),B.aP(p),B.aP(q),B.Y(q,q),B.O1(new B.Ii(!1,1)),B.O1(A.BV),B.O1(""),B.O1(0))})
 r($,"d85","k9",()=>B.cL8())
-r($,"d8V","QZ",()=>{var q="https://pub-45496159609941f08ef1e831078ec3a5.r2.dev/ --dart-define=ECG_LAB=true --dart-define=STUDY_SHEETS=true",p=A.o.gaj(q)||A.o.md(q,"/")?q:"https://pub-45496159609941f08ef1e831078ec3a5.r2.dev/ --dart-define=ECG_LAB=true --dart-define=STUDY_SHEETS=true/",o=$.mx()
+r($,"d8V","QZ",()=>{var q="https://pub-45496159609941f08ef1e831078ec3a5.r2.dev/",p=A.o.gaj(q)||A.o.md(q,"/")?q:"https://pub-45496159609941f08ef1e831078ec3a5.r2.dev//",o=$.mx()
 return new B.bc0(p,new B.bc_(),o,A.a6,A.esO)})
 s($,"d8W","q",()=>{var q=new B.agi()
 A.p6.kO(q.gbnm())
