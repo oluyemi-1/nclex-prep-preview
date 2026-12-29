@@ -346,12 +346,12 @@
           "Use the rescue inhaler first; wait 5 minutes, then use the steroid inhaler.",
           "Use a spacer with a metered-dose inhaler; wait 1 minute between puffs of the same drug.",
           "Check peak flow daily and follow the written asthma action plan by zone.",
-          "Using the rescue inhaler more than 2 days a week means asthma is not controlled: see the provider.",
+          "Needing a SABA reliever for symptoms more than twice a week may indicate inadequate asthma control: see the provider. Preventive use before exercise does not count, and this does not apply to ICS–formoterol reliever regimens.",
           "Get a yearly influenza vaccine; avoid smoke and known triggers."
         ],
         "mistakes": [
           "Reading a quieter wheeze as improvement — a silent chest with distress means airflow has almost stopped.",
-          "Using salmeterol or an inhaled steroid for an acute attack — only a short-acting bronchodilator (albuterol) rescues.",
+          "Using budesonide alone or salmeterol for immediate relief — albuterol is a rapid-relief bronchodilator, and some prescribed asthma action plans use an ICS–formoterol inhaler for symptom relief.",
           "Seeing a normal PaCO2 in an attack as reassuring — it should be low; normal means the client is tiring.",
           "Giving propranolol for tachycardia caused by albuterol — nonselective beta blockers can trigger bronchospasm."
         ]
